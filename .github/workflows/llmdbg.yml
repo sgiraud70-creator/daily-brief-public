@@ -1,0 +1,30 @@
+name: DBG llm
+
+on:
+  push:
+    branches: [claude/project-overview-kalf7c]
+    paths: [scripts/debug_llm.py, .github/workflows/llmdbg.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: llmdbg
+  cancel-in-progress: true
+
+env:
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+jobs:
+  dbg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install requests
+      - name: Test Gemini (une seule requête)
+        run: python -m scripts.debug_llm

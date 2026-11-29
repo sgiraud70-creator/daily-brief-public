@@ -93,7 +93,11 @@ def _gemini(system: str, user: str, *, temperature: float, max_tokens: int,
     override = os.environ.get("GEMINI_MODEL", "").strip()
     models = [override] if override else GEMINI_MODELS
 
-    gen: dict = {"temperature": temperature, "maxOutputTokens": max_tokens}
+    # thinkingBudget=0 : désactive le « raisonnement » interne des modèles
+    # récents, qui sinon consomme maxOutputTokens et renvoie un JSON vide/tronqué
+    # (→ relances → quota 429). Ignoré sans effet par les modèles sans thinking.
+    gen: dict = {"temperature": temperature, "maxOutputTokens": max_tokens,
+                 "thinkingConfig": {"thinkingBudget": 0}}
     if json_mode:
         gen["responseMimeType"] = "application/json"
     payload = {
