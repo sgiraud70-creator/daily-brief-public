@@ -17,6 +17,7 @@ permissions:
 env:
   METEOFRANCE_APP_ID: ${{ secrets.METEOFRANCE_APP_ID }}
   GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}   # fournisseur LLM de secours
   MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
   GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
   GMAIL_USER: ${{ secrets.GMAIL_USER }}
