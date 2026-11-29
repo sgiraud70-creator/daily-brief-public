@@ -117,6 +117,47 @@ def steelers_next() -> dict | None:
     return _next_multi(["Pittsburgh Steelers"], "Steelers")
 
 
+# ───────────────── Actualités d'équipe : Google Actualités (RSS) ────────────
+GOOGLE_NEWS_RSS = "https://news.google.com/rss/search"
+
+
+def team_news(query: str, n: int = 3) -> list[dict]:
+    """3 actualités récentes (titre, source, lien) sur une équipe, via le flux
+    RSS de Google Actualités (gratuit, sans clé, rafraîchi en continu → du neuf
+    chaque jour). Renvoie [] si injoignable (dégradé propre, aucune invention).
+    """
+    try:
+        r = requests.get(GOOGLE_NEWS_RSS, params={
+            "q": query, "hl": "fr", "gl": "FR", "ceid": "FR:fr",
+        }, headers=UA_BROWSER, timeout=TIMEOUT)
+        r.raise_for_status()
+        body = r.text
+    except Exception as e:  # noqa: BLE001
+        print(f"⚠ actus [{query}]: {e!r}")
+        return []
+    out: list[dict] = []
+    for it in re.findall(r"<item>(.*?)</item>", body, re.S):
+        mt = re.search(r"<title>(.*?)</title>", it, re.S)
+        ml = re.search(r"<link>(.*?)</link>", it, re.S)
+        ms = re.search(r"<source[^>]*>(.*?)</source>", it, re.S)
+        if not mt:
+            continue
+        titre = _clean(mt.group(1))
+        source = _clean(ms.group(1)) if ms else ""
+        # Google News met « Titre - Source » : on retire le suffixe source.
+        if source and titre.endswith(f"- {source}"):
+            titre = titre[: -(len(source) + 2)].strip()
+        elif " - " in titre:
+            titre, source = (p.strip() for p in titre.rsplit(" - ", 1))
+        if titre:
+            out.append({"titre": titre, "source": source,
+                        "url": _clean(ml.group(1)) if ml else ""})
+        if len(out) >= n:
+            break
+    return out
+
+
+
 # ─────────────── Fiches d'équipe (3 infos) : TheSportsDB ────────────────────
 def team_info(nom: str) -> dict | None:
     """3 informations factuelles sur un club (stade, ville, année de fondation).
