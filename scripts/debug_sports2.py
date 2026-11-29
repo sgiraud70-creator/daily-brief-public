@@ -1,44 +1,47 @@
-"""DEBUG temporaire : teste la nouvelle clé TheSportsDB "123" et inspecte la
-structure de la page NFL-TV (tv-sports.fr). À SUPPRIMER ensuite.
+"""DEBUG temporaire : inspecte la NOUVELLE structure de tv-sports.fr/NFL
+(la page est passée de 217 Ko à 22 Ko). Cherche données embarquées / API.
+À SUPPRIMER ensuite.
 """
 from __future__ import annotations
 
-import datetime as dt
+import html
 import re
 
 import requests
 
 from src.collecte import sports
 
-today = dt.date.today()
-print("### today:", today)
+UA = sports.UA_BROWSER
 
-# --- TheSportsDB : ancienne clé "3" vs nouvelle clé de test "123" ------------
-for key in ["3", "123"]:
-    base = f"https://www.thesportsdb.com/api/v1/json/{key}"
-    for ep in ["searchteams.php?t=Pittsburgh%20Steelers", "eventsnext.php?id=134925"]:
-        try:
-            r = requests.get(f"{base}/{ep}", headers=sports.UA, timeout=20)
-            snippet = r.text[:200].replace("\n", " ")
-            print(f"[key {key}] {ep} → HTTP {r.status_code} ({len(r.content)}o) : {snippet!r}")
-        except Exception as e:  # noqa: BLE001
-            print(f"[key {key}] {ep} ERR {e!r}")
 
-# --- tv-sports.fr : structure encore valide ? -------------------------------
-print("\n### tv-sports.fr NFL :")
-try:
-    r = requests.get(sports.NFL_TV_URL, headers=sports.UA_BROWSER, timeout=25)
-    body = r.text
-    print("  HTTP", r.status_code, len(body), "octets")
-    print("  <li class=\"schedule-item\" :", len(re.findall(r'<li class="schedule-item', body)))
-    dts = re.findall(r'<time[^>]*datetime="([^"]+)"', body)
-    print("  datetimes trouvés :", len(dts))
-    for d in dts[:14]:
-        print("     ", d)
-    print("  matchs aujourd'hui :", [d for d in dts if d[:10] == str(today)])
-    h3 = re.search(r"<h3>\s*<a[^>]*>(.*?)</a>", body, re.S)
-    print("  1er <h3> équipes :", (re.sub(r"\s+", " ", h3.group(1)).strip() if h3 else "AUCUN"))
-    chan = re.search(r'(?:logoChaine|channel-logo)[^>]*alt="([^"]+)"', body)
-    print("  1re chaîne (alt) :", chan.group(1) if chan else "AUCUNE")
-except Exception as e:  # noqa: BLE001
-    print("  ERREUR", repr(e))
+def clean(s: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
+
+
+r = requests.get(sports.NFL_TV_URL, headers=UA, timeout=25)
+body = r.text
+print("HTTP", r.status_code, "| octets:", len(body),
+      "| content-type:", r.headers.get("content-type"))
+print("final URL:", r.url)
+
+# Indices de rendu côté client / données embarquées
+for needle in ["__NEXT_DATA__", "application/ld+json", "application/json",
+               "window.__", "schedule-item", "datetime=", "beIN", "diffusion",
+               "data-schedule", "api.", "/api/", "fetch(", "match", "NFL"]:
+    print(f"  '{needle}': {body.count(needle)}")
+
+print("\n--- TEXTE lisible (0..1500) ---")
+print(clean(body)[:1500])
+
+print("\n--- balises <script src> (origines) ---")
+for s in re.findall(r'<script[^>]+src="([^"]+)"', body)[:20]:
+    print("  ", s)
+
+print("\n--- blocs <script type=...json...> (aperçu) ---")
+for m in re.findall(r'<script[^>]*type="application/[^"]*json"[^>]*>(.*?)</script>',
+                    body, re.S)[:3]:
+    print("  >>", m.strip()[:400])
+
+print("\n--- liens internes vers des matchs (href …-tv-x…) ---")
+for h in re.findall(r'href="(/[^"]*-tv-x\d+)"', body)[:10]:
+    print("  ", h)

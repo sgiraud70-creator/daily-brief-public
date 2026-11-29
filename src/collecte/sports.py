@@ -25,7 +25,7 @@ import requests
 TIMEOUT = 25
 PARIS = ZoneInfo("Europe/Paris")
 UA = {"User-Agent": "DailyBriefBot/1.0 (brief quotidien personnel)"}
-BASE = "https://www.thesportsdb.com/api/v1/json/3"   # clé de test gratuite
+BASE = "https://www.thesportsdb.com/api/v1/json/123"  # clé de test gratuite (l'ancienne « 3 » a été désactivée)
 WIKI = "https://fr.wikipedia.org/w/api.php"
 WIKI_EN = "https://en.wikipedia.org/w/api.php"
 NFL_TV_URL = "https://tv-sports.fr/football-americain/nfl"
