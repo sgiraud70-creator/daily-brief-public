@@ -1,47 +1,45 @@
-"""DEBUG temporaire : inspecte la NOUVELLE structure de tv-sports.fr/NFL
-(la page est passée de 217 Ko à 22 Ko). Cherche données embarquées / API.
-À SUPPRIMER ensuite.
+"""DEBUG temporaire : confirme Steelers (clé 123) et regarde ce que TheSportsDB
+fournit pour les matchs NFL (planning + chaîne TV éventuelle). À SUPPRIMER.
 """
 from __future__ import annotations
 
-import html
-import re
+import datetime as dt
+import json
 
 import requests
 
 from src.collecte import sports
 
-UA = sports.UA_BROWSER
+today = dt.date.today()
+print("### today:", today, "| BASE:", sports.BASE)
 
+print("\n### steelers_next():")
+sn = sports.steelers_next()
+print(" ", repr(sn))
+print("### steelers_context():")
+print(" ", repr(sports.steelers_context(sn, today)))
+print("### team_info('Pittsburgh Steelers'):")
+print(" ", repr(sports.team_info("Pittsburgh Steelers")))
 
-def clean(s: str) -> str:
-    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
+# Quels champs TV TheSportsDB donne-t-il ? (eventsnext Steelers, brut)
+print("\n### eventsnext brut (champs TV) :")
+r = requests.get(f"{sports.BASE}/eventsnext.php", params={"id": "134925"},
+                 headers=sports.UA, timeout=20)
+ev = (r.json().get("events") or [])
+for e in ev[:3]:
+    print("  -", e.get("strEvent"), "|", e.get("strTimestamp"),
+          "| strTVStation =", repr(e.get("strTVStation")),
+          "| strChannel =", repr(e.get("strChannel")))
 
-
-r = requests.get(sports.NFL_TV_URL, headers=UA, timeout=25)
-body = r.text
-print("HTTP", r.status_code, "| octets:", len(body),
-      "| content-type:", r.headers.get("content-type"))
-print("final URL:", r.url)
-
-# Indices de rendu côté client / données embarquées
-for needle in ["__NEXT_DATA__", "application/ld+json", "application/json",
-               "window.__", "schedule-item", "datetime=", "beIN", "diffusion",
-               "data-schedule", "api.", "/api/", "fetch(", "match", "NFL"]:
-    print(f"  '{needle}': {body.count(needle)}")
-
-print("\n--- TEXTE lisible (0..1500) ---")
-print(clean(body)[:1500])
-
-print("\n--- balises <script src> (origines) ---")
-for s in re.findall(r'<script[^>]+src="([^"]+)"', body)[:20]:
-    print("  ", s)
-
-print("\n--- blocs <script type=...json...> (aperçu) ---")
-for m in re.findall(r'<script[^>]*type="application/[^"]*json"[^>]*>(.*?)</script>',
-                    body, re.S)[:3]:
-    print("  >>", m.strip()[:400])
-
-print("\n--- liens internes vers des matchs (href …-tv-x…) ---")
-for h in re.findall(r'href="(/[^"]*-tv-x\d+)"', body)[:10]:
-    print("  ", h)
+# Planning NFL complet (prochains matchs de la ligue) : id ligue NFL = 4391
+print("\n### eventsnextleague NFL (id 4391), 8 premiers :")
+try:
+    r = requests.get(f"{sports.BASE}/eventsnextleague.php", params={"id": "4391"},
+                     headers=sports.UA, timeout=20)
+    evs = (r.json().get("events") or [])
+    print("  total:", len(evs))
+    for e in evs[:8]:
+        print("   ", e.get("strTimestamp"), e.get("strEvent"),
+              "| TV:", repr(e.get("strTVStation")))
+except Exception as ex:  # noqa: BLE001
+    print("  ERREUR", repr(ex))
