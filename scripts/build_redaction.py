@@ -46,9 +46,25 @@ def build_fete_rubrique() -> dict | None:
     }]}
 
 
+def _add_actus(sujet: dict, query: str) -> None:
+    """Ajoute 3 actualités du jour (titres + sources cliquables) au sujet sport.
+    Source : Google Actualités (RSS). Rafraîchi chaque jour, aucune invention."""
+    actus = sports.team_news(query, 3)
+    if not actus:
+        return
+    sujet["bullets"].append("Actus du jour :")
+    sujet.setdefault("sources", [])
+    for a in actus:
+        suffixe = f" ({a['source']})" if a.get("source") else ""
+        sujet["bullets"].append(f"📰 {a['titre']}{suffixe}")
+        if a.get("url"):
+            sujet["sources"].append({"name": a.get("source") or "article",
+                                     "url": a["url"]})
+
+
 def build_sport_rubriques() -> list[dict]:
     # Steelers : prochain match + classement AFC Nord + classement adversaire
-    # + 3 infos sur l'équipe. Tout est déterministe (aucune invention).
+    # + 3 actualités du jour sur l'équipe. Tout est déterministe (aucune invention).
     sm = sports.steelers_next()
     steelers = _match_sujet(sm, "les Steelers")
     sctx = sports.steelers_context(sm)
@@ -56,11 +72,10 @@ def build_sport_rubriques() -> list[dict]:
         steelers["bullets"].append(f"Classement : {sctx['mon_rang']}")
     if sctx.get("adv_rang"):
         steelers["bullets"].append(f"Adversaire au classement : {sctx['adv_rang']}")
-    if sctx.get("infos"):
-        steelers["bullets"].append("Les Steelers — " + " · ".join(sctx["infos"]["infos"]))
+    _add_actus(steelers, "Pittsburgh Steelers")
 
     # PSG : prochain match + classement Ligue 1 + Ligue des champions (si en lice)
-    # + classement de l'adversaire + 3 infos sur l'adversaire.
+    # + classement de l'adversaire + 3 actualités du jour sur le PSG.
     pm = sports.psg_next()
     psg = _match_sujet(pm, "le PSG")
     pctx = sports.psg_context(pm)
@@ -70,9 +85,7 @@ def build_sport_rubriques() -> list[dict]:
         psg["bullets"].append(f"Ligue des champions : {pctx['ucl']}")
     if pctx.get("adv_rang"):
         psg["bullets"].append(f"Adversaire au classement : {pctx['adv_rang']}")
-    if pctx.get("adv_infos"):
-        ai = pctx["adv_infos"]
-        psg["bullets"].append(f"{ai['nom']} — " + " · ".join(ai["infos"]))
+    _add_actus(psg, "Paris Saint-Germain")
 
     rubriques = [
         {"label": "Sport — Pittsburgh Steelers", "sujets": [steelers]},
