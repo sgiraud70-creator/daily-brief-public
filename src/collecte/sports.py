@@ -579,7 +579,7 @@ def nfl_tv_today(today: dt.date | None = None) -> list[dict]:
             continue
         title = _tag("title")
         equipes = re.sub(r"\s*\([^)]*\)\s*$", "", title).strip()   # retire « (Chaîne) »
-        if not equipes:
+        if not equipes or not re.search(r"\s[–-]\s", equipes):      # exige un vrai « Équipe – Équipe »
             continue
         mc = re.search(r"\|\s*([^|]+?)\s*Voir sur", desc)           # chaîne dans la description
         chaine = mc.group(1).strip() if mc else ""
