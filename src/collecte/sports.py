@@ -29,6 +29,9 @@ BASE = "https://www.thesportsdb.com/api/v1/json/123"  # clé de test gratuite (l
 WIKI = "https://fr.wikipedia.org/w/api.php"
 WIKI_EN = "https://en.wikipedia.org/w/api.php"
 NFL_TV_URL = "https://tv-sports.fr/football-americain/nfl"
+# Flux RSS (non protégé par l'anti-robot Cloudflare, contrairement à la page HTML).
+# sport 138 = football américain (NFL + NCAA ; on filtre le NFL dans le code).
+NFL_TV_RSS = "https://tv-sports.fr/rss/sport/138/football-americain"
 UA_BROWSER = {"User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                              "AppleWebKit/537.36 (KHTML, like Gecko) "
                              "Chrome/124 Safari/537.36")}
@@ -536,44 +539,58 @@ def steelers_context(match: dict | None, today: dt.date | None = None) -> dict:
 
 
 def nfl_tv_today(today: dt.date | None = None) -> list[dict]:
-    """Diffusions NFL à la TV française **aujourd'hui** (source tv-sports.fr).
+    """Diffusions NFL à la TV française **aujourd'hui** (source : flux RSS de
+    tv-sports.fr). Renvoie [{match, heure, chaine, direct}] dans l'ordre horaire.
 
-    Renvoie [{match, heure, chaine, direct}] dans l'ordre horaire ; liste vide
-    s'il n'y a rien aujourd'hui ou si la page est illisible (dégradé propre,
-    aucune invention). Chaque carte de diffusion est un <li class="schedule-item">
-    portant un datetime ISO, data-is-match, data-schedule-type (live/replay),
-    un <h3> avec les équipes et un logo de chaîne (alt = nom de la chaîne).
+    On lit le flux RSS plutôt que la page HTML (passée derrière un anti-robot
+    Cloudflare). Chaque <item> porte : un titre « Équipe A – Équipe B (Chaîne) »,
+    une pubDate (date/heure exactes), et une description « [En direct|Rediffusion]
+    … | Football américain - NFL | <Chaîne> … ». Le flux mêle NFL et NCAA : on
+    ne garde que le NFL. Liste vide si rien aujourd'hui ou flux illisible
+    (dégradé propre, aucune invention).
     """
+    from email.utils import parsedate_to_datetime
+
     today = today or dt.datetime.now(PARIS).date()
     try:
-        r = requests.get(NFL_TV_URL, headers=UA_BROWSER, timeout=TIMEOUT)
+        r = requests.get(NFL_TV_RSS, headers=UA_BROWSER, timeout=TIMEOUT)
         r.raise_for_status()
         body = r.text
     except Exception as e:  # noqa: BLE001
-        print(f"⚠ NFL TV [tv-sports.fr]: {e!r}")
+        print(f"⚠ NFL TV [flux RSS tv-sports.fr]: {e!r}")
         return []
     out: list[dict] = []
-    for c in re.split(r'(?=<li class="schedule-item )', body):
-        mdt = re.search(r'<time[^>]*datetime="([^"]+)"', c)
-        if not mdt or 'data-is-match="1"' not in c:
+    for it in re.findall(r"<item>(.*?)</item>", body, re.S):
+        def _tag(t: str) -> str:
+            m = re.search(rf"<{t}[^>]*>(.*?)</{t}>", it, re.S)
+            return _clean(m.group(1)) if m else ""
+
+        desc = _tag("description")
+        if "nfl" not in desc.lower():        # écarte le NCAA et autres
+            continue
+        mpub = re.search(r"<pubDate>(.*?)</pubDate>", it, re.S)
+        if not mpub:
             continue
         try:
-            d = dt.datetime.fromisoformat(mdt.group(1))
-        except ValueError:
+            d = parsedate_to_datetime(mpub.group(1).strip()).astimezone(PARIS)
+        except Exception:  # noqa: BLE001
             continue
-        if d.astimezone(PARIS).date() != today:
+        if d.date() != today:
             continue
-        mh3 = re.search(r"<h3>\s*<a[^>]*>(.*?)</a>", c, re.S)
-        equipes = _clean(mh3.group(1)) if mh3 else ""
+        title = _tag("title")
+        equipes = re.sub(r"\s*\([^)]*\)\s*$", "", title).strip()   # retire « (Chaîne) »
         if not equipes:
             continue
-        mchan = re.search(r'(?:logoChaine|channel-logo)[^>]*alt="([^"]+)"', c)
-        stype = (re.search(r'data-schedule-type="([^"]+)"', c) or [None, ""])[1]
+        mc = re.search(r"\|\s*([^|]+?)\s*Voir sur", desc)           # chaîne dans la description
+        chaine = mc.group(1).strip() if mc else ""
+        if not chaine:
+            mt = re.search(r"\(([^)]+)\)\s*$", title)
+            chaine = mt.group(1).strip() if mt else ""
         out.append({
             "match": equipes,
-            "heure": f"{d.astimezone(PARIS).hour:02d}h{d.astimezone(PARIS).minute:02d}",
-            "chaine": (mchan.group(1).strip() if mchan else ""),
-            "direct": stype == "live",
+            "heure": f"{d.hour:02d}h{d.minute:02d}",
+            "chaine": chaine,
+            "direct": "[en direct]" in desc.lower(),
         })
     out.sort(key=lambda x: x["heure"])
     return out
