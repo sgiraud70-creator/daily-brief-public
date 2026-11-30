@@ -22,32 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Budget 2027 : Olivier Faure prévient un projet de budget régressif",
+          "title": "Défilé des candidats présidentiels dans les outre-mer",
           "bullets": [
-            "Le premier secrétaire du PS sera reçu lundi soir à Matignon",
-            "Il affirme que le PS censurera le projet de budget s'il reste tel quel",
-            "Le débat porte sur le budget 2027 proposé par le gouvernement",
-            "Cette prise de position intervient avant la réunion officielle"
+            "Plusieurs candidats se rendront dans les territoires d'outre-mer",
+            "Ces visites visent à mobiliser les électeurs locaux",
+            "Les enjeux portent sur les suffrages convoités",
+            "Le calendrier prévoit des meetings dans les semaines à venir"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/11/30/budget-2027-avant-une-reunion-a-matignon-olivier-faure-affirme-qu-en-l-etat-le-ps-censurera-un-projet-de-budget-regressif_6816622_823448.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-chasse-croise-des-candidats-dans-les-outre-mer-terres-de-suffrages-convoites_6816608_823448.html"
             }
           ]
         },
         {
-          "title": "Rima Hassan condamnée pour apologie du terrorisme",
+          "title": "Le ministère du Travail critique la réforme des retraites du RN",
           "bullets": [
-            "La journaliste est condamnée à six mois de prison avec sursis",
-            "Aucune peine d’inéligibilité n’est prononcée",
-            "Les faits remontent à une publication sur X en mars",
-            "La décision a été rendue par le tribunal correctionnel"
+            "Une note de 14 pages a été publiée",
+            "Le ministère estime que la réforme est économiquement insoutenable",
+            "Des chiffres et scénarios sont présentés pour contrer le RN",
+            "Le débat s'inscrit dans le contexte de la présidentielle 2027"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/societe/article/2026/11/30/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme_6816616_3224.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html"
             }
           ]
         }
@@ -57,32 +57,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Corée du Nord renforce son statut de puissance nucléaire",
+          "title": "Bombardements russes en Ukraine : coupures d'électricité et froid",
           "bullets": [
-            "Six jours après l’échec d’une rencontre diplomatique, la Corée du Nord intensifie ses essais",
-            "Le pays cherche à affirmer sa capacité nucléaire",
-            "Les tensions régionales augmentent",
-            "Les actions sont suivies de près par la communauté internationale"
+            "Des frappes ont touché 22 sites d'infrastructure",
+            "La population subit des coupures d'électricité généralisées",
+            "Les températures sont négatives, aggravant la situation",
+            "Les autorités locales appellent à la solidarité internationale"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/11/30/comment-la-coree-du-nord-tente-d-affirmer-son-statut-de-puissance-nucleaire_6816626_3210.html"
+              "url": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-sous-les-bombardements-russes-la-population-subit-coupures-d-electricite-et-temperatures-negatives_6816226_3210.html"
             }
           ]
         },
         {
-          "title": "Algérie‑Maroc se disputent la paternité du zellige à l’UNESCO",
+          "title": "Élections en Espagne : victoire des conservateurs",
           "bullets": [
-            "Les deux pays revendiquent la création du zellige",
-            "Le débat se déroule lors d’une session de l’UNESCO",
-            "Il s’agit d’un enjeu culturel et patrimonial",
-            "La décision pourrait influencer la reconnaissance du patrimoine"
+            "Le Parti populaire obtient 132 sièges",
+            "Le parti d'extrême droite renforce sa présence",
+            "Pedro Sánchez subit une défaite électorale",
+            "Les réactions se multiplient en Europe"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/afrique/article/2026/11/30/a-l-unesco-l-algerie-et-le-maroc-se-disputent-la-paternite-du-zellige_6816621_3212.html"
+              "url": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-elections-en-espagne-apres-la-defaite-de-pedro-sanchez-et-la-victoire-des-conservateurs-suivez-les-dernieres-informations-et-reactions_6816331_3210.html"
             }
           ]
         }
@@ -92,32 +92,32 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Collision à Echenoz-la-Méline : quatre blessés",
+          "title": "Accident grave en Haute‑Saône : deux blessés",
           "bullets": [
-            "Un accident de la route a eu lieu en Haute‑Saône",
-            "Quatre personnes sont blessées, dont deux graves",
+            "Un choc frontal a eu lieu sur une route de la Haute‑Saône",
+            "Deux personnes sont gravement blessées",
             "Les secours sont intervenus rapidement",
-            "L’enquête sur les causes de la collision est ouverte"
+            "L'enquête sur les causes de l'accident est ouverte"
           ],
           "sources": [
             {
-              "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUVhtRnJkTVF3ZWViWDFRN0ZBUGk3UUtQcWNuTzhDSi1pT3pmQjZIWnNMS0RnWC1JQWgyd3pEc2ZZNGptT0VaNlhkNFc4S2EwUFowOTluOE91YXVTUDdDejVFY2d0U0tub3JzWHg0NVpfUWl0UnhDcjFzazN6cGNzM0xRWmFmYlV0UzhxRVl1ckhnN25oODZpN2h5Z1hkVVh2QWQyNFhJanpkaFg4ZEFETjVEbXF1NXphYWM3cmdsYXU?oc=5"
+              "name": "Les Affiches de la Haute‑Saône",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGxPUmVPQzZEMmpvamZkaGxpY1VvLUIyeldLVUZNM3RLSmtLb29tRHYzSVFKaG1HaWpXeVBFYXBNMzBENUswbHhERnhEZE91aVJnLU15UnV0UXBLMHZjRDZhTDVTeVN0VUhjcU1Ec1VXcXI0eHU3dVlVUXRqRGRJMHBla1lPZkJtTGlkMUlTWUtlSzR4bHR6OU5B?oc=5"
             }
           ]
         },
         {
-          "title": "Saran s’impose face à Vesoul 38‑34 en basket",
+          "title": "Condamnation à perpétuité du djihadiste irakien Romain Garnier",
           "bullets": [
-            "Le match de basket opposant Saran à Vesoul se solde par une victoire 38‑34 pour Saran",
-            "Une défense solide a été décisive dans le résultat",
-            "Le match s’est déroulé dans le cadre d’une compétition régionale",
-            "Le score reflète un final serré et décisif"
+            "Romain Garnier, ancien champion de natation, a rejoint Daesh en Syrie",
+            "Il a été jugé par la justice irakienne",
+            "La peine prononcée est la réclusion à perpétuité",
+            "L'affaire souligne les risques de radicalisation en France"
           ],
           "sources": [
             {
-              "name": "La République du Centre",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS01tRkt1SkRFaDFaUk1XVExkRTBrZlcxVVdGTTdfMS15Xy00R2FPTnpvU290bVR2TVdrblF3bWlUSXQtRjFLOHlYS01ZZWZUNlRiWTZnZllwWHBrMnJvM09Rc0lWQW5waTU3V2ljYTlPcG9nME94WWtFWHFWTE0yTG10dWV6Q2RMRVZxSjUzbGRUdWo2eEd3eXU4aXJqdV8ySWoxRmd5Z3c3RllvNmdOcVNQUWVkQllMNUdFZVNPeXNvdXhtNVdTXzBOV2dfUQ?oc=5"
+              "name": "France 3 Régions",
+              "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNQjRVZFZabTNfMEhGZHRCenRSXzEyZ0lDQWpKb0p4eGpoQk5JRS1NaW1nb2VlenZOTWNOMGI3LXNfRDF4T2k3WlhUaUZSMmVfYWg0ZElNekZqUXoyM0ZLZ3ZpSmlWSmNUVTQzV0dxUS11c1RERXUzMDBRWG1lSVFfR0ZWTy1pSEhXUS1Bcm9pcER5T1NxdlNyeWRiUEdzY2RxZDN1ck9qdTRzcFE0ZzRyTkVTTVVMcVZvZzlaeVJneGVxYXAzWDhmZXNiQ0RLOGNNRTJIRE5SWE9TRWplY0ZRSGo2Y1BaWmctcFZZN1dSQ3AtTzVoVnNDaFloMEJ3S2FIb3hQOHlkWTdSLTFnOXNaX05IN1Z5RFFCejZON1FqWnpXS3l0MVprN2dLd1ltcnZyaFpFcHppY0dBMU9VT2tqZXQ1M1Jmajc0MjljRXJ3WTJrdWV6ZnRhVW1Udk5IaWRYTGlYOG5BVEczdFRq?oc=5"
             }
           ]
         }
@@ -127,27 +127,32 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "GTA 6 consomme l’autonomie de la manette PS5",
+          "title": "Disponibilité du Spotify Wrapped 2026",
           "bullets": [
-            "Rockstar Games a lancé GTA 6 avec des exigences élevées",
-            "Le jeu réduit notablement l’autonomie de la manette PS5",
-            "Les joueurs signalent une décharge rapide de la batterie",
-            "Cette situation suscite des critiques sur l’optimisation"
-          ],
-          "sources": []
-        },
-        {
-          "title": "Amazon baisse le prix du radiateur connecté Dreo pour le Cyber Monday",
-          "bullets": [
-            "Le radiateur Dreo, connecté, voit son prix réduit",
-            "L’offre est proposée dans le cadre du Cyber Monday",
-            "Le produit vise à préparer les foyers à l’hiver",
-            "C’est une promotion mise en avant sur le site d’Amazon"
+            "Spotify prépare la rétrospective annuelle 2026",
+            "Les utilisateurs attendent la publication de leurs statistiques",
+            "Le service indique une sortie prévue dans les prochains mois",
+            "Cette fonctionnalité reste gratuite pour les abonnés"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/tech/2387689-pour-le-cyber-monday-amazon-baisse-le-prix-du-radiateur-connecte-dreo-pour-etre-pret-pour-lhiver.html"
+              "url": "https://www.numerama.com/pop-culture/2387733-quand-sera-disponible-le-spotify-wrapped-2026.html"
+            }
+          ]
+        },
+        {
+          "title": "GTA 6 impacte l’autonomie de la manette PS5",
+          "bullets": [
+            "Rockstar Games a optimisé le jeu pour une immersion maximale",
+            "Les tests montrent une consommation accrue de la batterie de la manette PS5",
+            "Les joueurs signalent une autonomie réduite de plusieurs heures",
+            "Des solutions de gestion d’énergie sont proposées par la communauté"
+          ],
+          "sources": [
+            {
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/pop-culture/2387583-attention-gta-6-devore-lautonomie-de-la-manette-ps5.html"
             }
           ]
         }
@@ -157,32 +162,17 @@
       "label": "Applications · no-code · automatisation",
       "sujets": [
         {
-          "title": "Agent IA en finance : enjeux au-delà du juridique",
+          "title": "Fives automatise le drive E. Leclerc de Tourlaville",
           "bullets": [
-            "Un article explore les implications de l’IA en finance",
-            "Il souligne que les questions juridiques ne sont pas les seules préoccupations",
-            "Les aspects éthiques et opérationnels sont mis en avant",
-            "Le texte provient de Décideurs Magazine"
+            "L’entreprise Fives déploie une solution d’automatisation",
+            "Le nouveau drive E. Leclerc ouvre en Normandie",
+            "Le projet vise à améliorer la rapidité du service client",
+            "Cette initiative s’inscrit dans la modernisation du commerce de proximité"
           ],
           "sources": [
             {
-              "name": "Décideurs Magazine",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUGRHT0VsaTRCNnNuWWh1eVpvZE9zN3B0SzNSUVdVUlp5bDdRZnRQNUtPcnNxN3FsNGJyd205aUg2ZnI0VVdrcThucS1BZGNyUWdOWlRrbFV0eXJRWXQtRlBpb1ZFQXJLeTNWYUpkejE5a3lnVEQxby1VR1JocFNJNEdZeEFXczVrYThYUFA3QzFRYXRsV3UyZFphX2lRT2RfdTdBV2FUQmlmNERMaHpiYmlyVzFZUDkwN1pWTVBrdEtRY2JHYzFuTHBseDU?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "AutoStore : automatisation intelligente des entrepôts",
-          "bullets": [
-            "AutoStore propose des solutions d’automatisation pour les entrepôts",
-            "Le système vise à rendre les entrepôts autonomes",
-            "Il s’appuie sur la robotique et la gestion intelligente des stocks",
-            "L’article est publié par TIME France"
-          ],
-          "sources": [
-            {
-              "name": "TIME France",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa09jRk8yZ3Z1ck1lakMydnJsNWY2bmZyekMtdWgyUnE0T2NiUWloSGR6U1FOTVNScU8yS2dlZ3l3TEZPSURXSmE4Mk1qcXBrSTBDVklJZF9SU3FJemVVXzBUOWUxRTZZbHppX2pjWXlGY0JqNlFrUUJZamk1OHpXM1dRcDhsX0dMUWFIZXRwcWhodHRHU1FKWVlaaXJkSS1UQi1vc1psUzhBTm11bVNjLVNXYw?oc=5"
+              "name": "Voxlog",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ0s1aG5ZdFhaUDRtQ2tXZkliakY1b1pybEhrTnI1UE93Sm5SaUZMUklSUV9BTC0xMDV6T3ZVakdWT19qVDl0SXlfMmtxWGZxTmVBeGs3UTY1RjEwZVg0M01BYnJ5MnZMbHNyLUxzaFJBeHEzYk1wVHVvbzR2VjgyaTlqeWY0cUxsS1Q4dDBhNTVNNDE5WFJCVU5pQWFBV2k3ZHpFNnlabmRiWHB2Z1E?oc=5"
             }
           ]
         }
@@ -192,32 +182,32 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "InfiMaker K1 : usinage 5 axes en bureau",
+          "title": "Imprimante 3D à 450 $ capable de fabriquer des matériaux vivants",
           "bullets": [
-            "Le nouveau InfiMaker K1 propose l’usinage 5 axes",
-            "Il rend cette technologie accessible en environnement de bureau",
-            "Initialement réservée aux ateliers industriels",
-            "Le dispositif est présenté sur 3dnatives.com"
+            "Un nouveau modèle d’imprimante 3D coûte 450 dollars",
+            "Il permet de créer des structures biologiques vivantes",
+            "Cette technologie ouvre des perspectives en biotechnologie",
+            "Les premiers prototypes sont déjà testés en laboratoire"
           ],
           "sources": [
             {
-              "name": "3dnatives.com",
-              "url": "https://www.3dnatives.com/infimaker-k1-usinage-5-axes-30112026/"
+              "name": "Journal du Geek",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVUR5UzNnR3lkQWtHSFlhRjhFcmI2ZE5vUGw4MllxN251Q3FTM2EzTXlfZy1IT0R6eEktOGJPYmpZRmh2OW11eF9RU3gzaEh3TkR6TUNwdmpwZ2hmVEJFOGxteDN5MlFEUEhFdjRMX3FiSUhzUVFPYkJiS3RRc2h0N21XNDdJOGY3SENyME9XUllUUkhpM0ExWmMzdmhYNVRwTzExVjM3dHYtSGRzQlE?oc=5"
             }
           ]
         },
         {
-          "title": "EOS M4 ONYX : 200 systèmes commandés",
+          "title": "Semaine d’impression 3D #569",
           "bullets": [
-            "EOS a reçu une commande de 200 systèmes M4 ONYX",
-            "Cette acquisition montre le changement d’échelle de la fabrication additive",
-            "Le système concerne l’impression 3D métal",
-            "L’information provient de primante3d"
+            "Une sélection d’articles et projets 3D a été publiée",
+            "Elle couvre des innovations matérielles et logicielles",
+            "Les contributeurs partagent leurs expériences de prototypage",
+            "Cette édition vise à inspirer la communauté maker"
           ],
           "sources": [
             {
-              "name": "primante3d",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11TkltNWwyVFdQcVNwdEg0S0k5OFBMVnpiVmtpcUQtY1c0TWVJWmNDNkg3VVlHWHB1anAzMmM4V19RUXl6ZlNNdVJWTnduZVNQUVJGSF84MGNMRS1OSl92SzBtYlVjVlNZRnotU2VR?oc=5"
+              "name": "Les Imprimantes 3D .fr",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzRERTdTNrNThLWHVORE1mV1Z4UXpzYVNsbHd4MTZLaXUyTk1zaXFybnNEc1VSVjFMaGN6dXRWYUJmSEdCMVNGMjhHY1luc1JPbkMxeEtoRGJvblZvQ0haeDgzTElxSjlmRTRuZWRSVzFqenY4RlE?oc=5"
             }
           ]
         }
@@ -227,17 +217,17 @@
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Vague d’arnaques au faux abonnement",
+          "title": "Promesses de la droite espagnole après son arrivée au pouvoir",
           "bullets": [
-            "Des escroqueries ciblent les consommateurs avec de faux abonnements",
-            "Les victimes sont incitées à payer pour des services inexistants",
-            "L’alerte est diffusée par Radio France",
-            "Des précautions sont recommandées pour éviter le piège"
+            "Alberto Feijóo annonce un million de logements neufs",
+            "Des baisses d’impôts sont prévues",
+            "Le programme inclut le prolongement du parc nucléaire",
+            "Ces mesures visent à relancer l’économie espagnole"
           ],
           "sources": [
             {
-              "name": "Radio France",
-              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdkxycE9ZYnZqdGx3SlpHV19wSGFWU0hWRnVNRTNXUzNtcWxCTjZGakFOMkcwbkgyVi1GaWE0Q05iV0RfV2pwQ2xsajVlMHR0eDQ0R0lGdE1BX3BVSUprYUxlaXhka2l5T2ZUb2FXOFRORHFTemhjNmxLbEZ2WndVQlM3UFpGbEhFR2Q4LWliRV9LV21XZzcyb2l3alQtUVVPM3Jv?oc=5"
+              "name": "BFM",
+              "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPV1JHa0lGVGRHNDZmSnFEcEVvRkp2R0lQY21oRmRXaEVGdU13TDVjTVpJbW0yejQ2VV9VZGlrMjl5QnlTLTlvX2pidGZKX0tEcFNuUUlldjI4TWVIOVJyZ2pGLXlmcjRYNzNYUnlqYm5nQlJnZnVCeUg4YXoxTGNXVkVaRXowNFdvWVBvVWdJc1Y0SzV2R1RFVVYtRFU2b3kwQ2RKdlNrSjNtNHRsdFNTck5XSEZNVU5FQlJ6YVVweFpRTnowZUZPVVFoVGRFeU5BQVRUNmd0dUlMZXk3dXFKRllLWFF5Zldkb2RxZmR6N0hVTTJ0Mm5UdkJRTDdDQW4wX3ZLRUhITVdWdUJtVjVFb0NfcGluRzRSX2NfbllSZlRMWkFsMm90ei05NEpGcDh1aGVLd0NYRDROd3hZaEwzTmFnUEdkRWktTEJ1U3BTbjEzaXgxMkxuNVBFVXdzMmxtaVlwMW5mMFg2MngtbVBvQUJR?oc=5"
             }
           ]
         }
