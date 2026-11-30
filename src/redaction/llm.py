@@ -73,8 +73,6 @@ BACKENDS = {"mistral": _mistral}
 # Surchargeable par la variable d'environnement GEMINI_MODEL.
 GEMINI_MODELS = [
     "gemini-flash-latest",
-    "gemini-2.5-flash",
-    "gemini-3-flash",
     "gemini-flash-lite-latest",
 ]
 

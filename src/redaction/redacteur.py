@@ -122,8 +122,8 @@ def rediger(collected: dict, deja_traites: list[str] | None = None) -> list[dict
         ("Gemini (complet)", ["gemini"],
          build_user_payload(collected, deja), 8000),
         ("Groq (réduit)", ["groq"],
-         build_user_payload(collected, deja, max_items=4, resume_len=110,
-                            deja_max=20), 3000),
+         build_user_payload(collected, deja, max_items=3, resume_len=90,
+                            deja_max=10), 2400),
     ]
 
     last = None
