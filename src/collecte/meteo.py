@@ -19,6 +19,10 @@ from zoneinfo import ZoneInfo
 import requests
 
 OPEN_METEO = "https://api.open-meteo.com/v1/forecast"
+# MET Norway (Yr) : 2e source gratuite sans clé, en repli d'Open-Meteo.
+# Exige un User-Agent identifiant l'application (générique, sans donnée perso).
+METNO_URL = "https://api.met.no/weatherapi/locationforecast/2.0/compact"
+METNO_UA = "LeBriefQuotidien/1.0 (brief meteo, GitHub Actions)"
 REQUEST_TIMEOUT = 25
 METEO_RETRIES = 3            # Open-Meteo a parfois un timeout passager ;
 METEO_BACKOFF = [2, 5, 10]   # on réessaie avant tout repli (jamais de fausse météo)
@@ -70,8 +74,25 @@ def _is_night(hour: int) -> bool:
     return hour < 7 or hour >= 21
 
 
-def get_weather(lat: float, lon: float, tz: str = "Europe/Paris") -> dict:
-    """Renvoie une structure météo normalisée à partir d'Open-Meteo."""
+def _fetch_retry(label: str, do_request) -> requests.Response:
+    """Appelle do_request() (→ Response) en réessayant sur erreur réseau/HTTP."""
+    last = None
+    for attempt in range(METEO_RETRIES + 1):
+        try:
+            r = do_request()
+            r.raise_for_status()
+            return r
+        except requests.exceptions.RequestException as e:
+            last = e
+            if attempt < METEO_RETRIES:
+                wait = METEO_BACKOFF[min(attempt, len(METEO_BACKOFF) - 1)]
+                print(f"  {label} {e.__class__.__name__} → réessai dans "
+                      f"{wait}s ({attempt + 1}/{METEO_RETRIES})")
+                time.sleep(wait)
+    raise last
+
+
+def _open_meteo(lat: float, lon: float, tz: str) -> dict:
     params = {
         "latitude": lat,
         "longitude": lon,
@@ -82,20 +103,31 @@ def get_weather(lat: float, lon: float, tz: str = "Europe/Paris") -> dict:
                   "precipitation_sum,precipitation_probability_max,wind_speed_10m_max"),
         "current": "temperature_2m,apparent_temperature,weather_code,wind_speed_10m",
     }
-    last = None
-    for attempt in range(METEO_RETRIES + 1):
-        try:
-            r = requests.get(OPEN_METEO, params=params, timeout=REQUEST_TIMEOUT)
-            r.raise_for_status()
-            return normalize(r.json(), tz)
-        except requests.exceptions.RequestException as e:
-            last = e
-            if attempt < METEO_RETRIES:
-                wait = METEO_BACKOFF[min(attempt, len(METEO_BACKOFF) - 1)]
-                print(f"  Open-Meteo {e.__class__.__name__} → réessai dans "
-                      f"{wait}s ({attempt + 1}/{METEO_RETRIES})")
-                time.sleep(wait)
-    raise last  # tous les essais ont échoué → le script appelant décide du repli
+    r = _fetch_retry("Open-Meteo", lambda: requests.get(
+        OPEN_METEO, params=params, timeout=REQUEST_TIMEOUT))
+    return normalize(r.json(), tz)
+
+
+def _met_norway(lat: float, lon: float, tz: str) -> dict:
+    r = _fetch_retry("MET Norway", lambda: requests.get(
+        METNO_URL, params={"lat": round(lat, 4), "lon": round(lon, 4)},
+        headers={"User-Agent": METNO_UA}, timeout=REQUEST_TIMEOUT))
+    return _normalize_metno(r.json(), tz)
+
+
+def get_weather(lat: float, lon: float, tz: str = "Europe/Paris") -> dict:
+    """Météo normalisée : Open-Meteo d'abord, MET Norway en repli.
+
+    Chaque source est réessayée (timeouts passagers). Ne lève que si LES DEUX
+    échouent — le script appelant décide alors du dernier repli (données
+    d'exemple en dev). Jamais de fausse météo tant qu'une source répond.
+    """
+    try:
+        return _open_meteo(lat, lon, tz)
+    except requests.exceptions.RequestException as e:
+        print(f"  ⚠ Open-Meteo indisponible ({e.__class__.__name__}) "
+              f"→ bascule MET Norway")
+    return _met_norway(lat, lon, tz)
 
 
 def normalize(raw: dict, tz: str) -> dict:
@@ -148,6 +180,127 @@ def normalize(raw: dict, tz: str) -> dict:
         "wind": round(daily["wind_speed_10m_max"][0]),
     }
     return {"current": current, "steps": steps, "days": days, "source": "Open-Meteo"}
+
+
+def _metno_wmo(symbol: str) -> int:
+    """Convertit un symbol_code MET Norway vers un code WMO (icônes/libellés)."""
+    if not symbol:
+        return 3
+    s = symbol.split("_")[0].lower()   # retire _day/_night/_polartwilight
+    heavy, light = "heavy" in s, "light" in s
+    if "thunder" in s:
+        return 95
+    if "snow" in s:
+        return 75 if heavy else 71 if light else 73
+    if "sleet" in s:
+        return 67 if heavy else 66
+    if "rain" in s:
+        shower = "showers" in s
+        if heavy:
+            return 82 if shower else 65
+        if light:
+            return 80 if shower else 61
+        return 81 if shower else 63
+    if "fog" in s:
+        return 45
+    if s == "partlycloudy":
+        return 2
+    if "cloudy" in s:
+        return 3
+    if s == "fair":
+        return 1
+    if s == "clearsky":
+        return 0
+    return 3
+
+
+def _normalize_metno(raw: dict, tz: str) -> dict:
+    """Normalise la réponse MET Norway (compact) au format d'Open-Meteo."""
+    local = ZoneInfo(tz)
+    pts = []
+    for ts in raw["properties"]["timeseries"]:
+        t = dt.datetime.fromisoformat(
+            ts["time"].replace("Z", "+00:00")).astimezone(local)
+        pts.append((t, ts.get("data", {})))
+
+    def _sym(d):
+        return (d.get("next_1_hours") or {}).get("summary", {}).get("symbol_code", "")
+
+    def _precip(d):
+        return float((d.get("next_1_hours") or {}).get("details", {})
+                     .get("precipitation_amount", 0.0) or 0.0)
+
+    now_loc = dt.datetime.now(local)
+    today = now_loc.date()
+
+    # Tranches de 2 h (07..23 h) pour aujourd'hui
+    by_hour = {t.hour: (t, d) for t, d in pts if t.date() == today}
+    steps = []
+    for h in [7, 9, 11, 13, 15, 17, 19, 21, 23]:
+        if h not in by_hour:
+            continue
+        _, d = by_hour[h]
+        inst = d.get("instant", {}).get("details", {})
+        precip = _precip(d) + (_precip(by_hour[h + 1][1]) if h + 1 in by_hour else 0.0)
+        steps.append({
+            "hh": f"{h:02d}h",
+            "code": _metno_wmo(_sym(d)),
+            "is_night": _is_night(h),
+            "temp": round(inst.get("air_temperature", 0)),
+            "precip": round(precip, 1),
+            "wind": round(inst.get("wind_speed", 0) * 3.6),
+        })
+
+    # Agrégats par jour (min/max/vent + symbole de mi-journée)
+    daily: dict = {}
+    for t, d in pts:
+        inst = d.get("instant", {}).get("details", {})
+        if "air_temperature" not in inst:
+            continue
+        temp = inst["air_temperature"]
+        a = daily.setdefault(t.date(), {"min": temp, "max": temp, "wind": 0.0,
+                                        "h": 0, "rain": 0, "noon": None})
+        a["min"], a["max"] = min(a["min"], temp), max(a["max"], temp)
+        a["wind"] = max(a["wind"], inst.get("wind_speed", 0) * 3.6)
+        if _sym(d):
+            a["h"] += 1
+            if _precip(d) > 0:
+                a["rain"] += 1
+        if a["noon"] is None or abs(t.hour - 13) < abs(a["noon"][0] - 13):
+            a["noon"] = (t.hour, _sym(d) or (d.get("next_6_hours") or {})
+                         .get("summary", {}).get("symbol_code", ""))
+
+    days = []
+    for j in range(1, 7):
+        day = today + dt.timedelta(days=j)
+        a = daily.get(day)
+        if not a:
+            continue
+        days.append({
+            "name": DAYS_FR[day.weekday()],
+            "code": _metno_wmo(a["noon"][1] if a["noon"] else ""),
+            "tmax": round(a["max"]),
+            "tmin": round(a["min"]),
+        })
+
+    # Conditions courantes : échéance la plus proche de maintenant
+    t0, d0 = min(pts, key=lambda p: abs((p[0] - now_loc).total_seconds()))
+    inst0 = d0.get("instant", {}).get("details", {})
+    at = daily.get(today, {"min": inst0.get("air_temperature", 0),
+                           "max": inst0.get("air_temperature", 0),
+                           "wind": inst0.get("wind_speed", 0) * 3.6, "h": 0, "rain": 0})
+    temp0 = round(inst0.get("air_temperature", at["max"]))
+    current = {
+        "temp": temp0,
+        "feels": temp0,  # MET compact ne fournit pas le ressenti
+        "code": _metno_wmo(_sym(d0)),
+        "is_night": _is_night(now_loc.hour),
+        "tmax": round(at["max"]),
+        "tmin": round(at["min"]),
+        "precip_prob": int(round(100 * at["rain"] / at["h"])) if at["h"] else 0,
+        "wind": round(at["wind"]),
+    }
+    return {"current": current, "steps": steps, "days": days, "source": "MET Norway"}
 
 
 _VIG_COULEURS = {1: "vert", 2: "jaune", 3: "orange", 4: "rouge"}
