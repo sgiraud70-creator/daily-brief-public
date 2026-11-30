@@ -8,6 +8,7 @@ le reste du code (rédacteur) n'a rien à changer.
 from __future__ import annotations
 
 import os
+import re
 import time
 
 import requests
@@ -73,8 +74,6 @@ BACKENDS = {"mistral": _mistral}
 # Surchargeable par la variable d'environnement GEMINI_MODEL.
 GEMINI_MODELS = [
     "gemini-flash-latest",
-    "gemini-2.5-flash",
-    "gemini-3-flash",
     "gemini-flash-lite-latest",
 ]
 
@@ -182,6 +181,11 @@ def _groq(system: str, user: str, *, temperature: float, max_tokens: int,
                      {"role": "user", "content": user}],
         "temperature": temperature,
         "max_tokens": max_tokens,
+        # Les modèles gpt-oss « raisonnent » par défaut (effort moyen), ce qui
+        # consomme tout le budget de sortie et renvoie une génération vide
+        # (json_validate_failed). On force un raisonnement minimal pour laisser
+        # la place au JSON. Ignoré par les modèles sans raisonnement.
+        "reasoning_effort": "low",
     }
     if json_mode:
         base["response_format"] = {"type": "json_object"}
@@ -213,6 +217,24 @@ def _groq(system: str, user: str, *, temperature: float, max_tokens: int,
                       f"→ modèle suivant")
                 last_err = f"Groq {r.status_code}: {r.text[:150]}"
                 break
+            # 413 « requête trop grosse » : le palier gratuit plafonne les
+            # jetons/minute (ex. 8000). On recalcule max_tokens pour que
+            # (entrée + sortie) tienne sous la limite, puis on réessaie.
+            if r.status_code == 413 and attempt < RETRIES:
+                m_lim = re.search(r"Limit (\d+)", r.text)
+                m_req = re.search(r"Requested (\d+)", r.text)
+                if m_lim and m_req:
+                    limit, requested = int(m_lim.group(1)), int(m_req.group(1))
+                    entree = requested - payload["max_tokens"]   # jetons d'entrée
+                    nouveau = limit - entree - 300               # marge
+                    if nouveau >= 400:
+                        print(f"  Groq 413 (demandé {requested} > {limit}) → "
+                              f"max_tokens {payload['max_tokens']}→{nouveau}, "
+                              f"réessai")
+                        payload = dict(payload, max_tokens=nouveau)
+                        continue
+                last_err = f"Groq 413: {r.text[:150]}"
+                break
             # Débit/indisponibilité → réessai sur le même modèle
             if r.status_code in (429, 500, 502, 503) and attempt < RETRIES:
                 wait = BACKOFF[min(attempt, len(BACKOFF) - 1)]
@@ -228,24 +250,28 @@ BACKENDS["groq"] = _groq
 
 
 def chat(system: str, user: str, *, temperature: float = 0.2,
-         max_tokens: int = 4000, json_mode: bool = True) -> str:
+         max_tokens: int = 4000, json_mode: bool = True,
+         providers: list[str] | None = None) -> str:
     """Rédige via une CHAÎNE de fournisseurs avec bascule automatique.
 
     On tente le premier fournisseur ; s'il est indisponible (429 quota, panne,
-    clé absente → LLMError), on passe au suivant. Par défaut : Gemini puis Groq
-    (secours). LLM_PROVIDER (singulier) force UN seul fournisseur ;
-    LLM_PROVIDERS (pluriel, séparés par des virgules) règle l'ordre.
+    clé absente → LLMError), on passe au suivant. L'argument `providers` force
+    la liste (ex. ["groq"]) ; sinon LLM_PROVIDER (singulier) force UN seul
+    fournisseur, LLM_PROVIDERS (pluriel, virgules) règle l'ordre, et le défaut
+    est Gemini puis Groq (secours).
     """
     forced = os.environ.get("LLM_PROVIDER", "").strip()
-    if forced:
-        providers = [forced]
+    if providers is not None:
+        chain = list(providers)
+    elif forced:
+        chain = [forced]
     else:
-        providers = [p.strip() for p in
-                     os.environ.get("LLM_PROVIDERS", "gemini,groq").split(",")
-                     if p.strip()]
+        chain = [p.strip() for p in
+                 os.environ.get("LLM_PROVIDERS", "gemini,groq").split(",")
+                 if p.strip()]
 
     errors = []
-    for name in providers:
+    for name in chain:
         backend = BACKENDS.get(name)
         if backend is None:
             errors.append(f"{name} : fournisseur inconnu")

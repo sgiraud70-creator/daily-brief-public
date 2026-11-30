@@ -30,22 +30,26 @@ SORTIE : un objet JSON STRICTEMENT valide, en français, SANS commentaire ni mar
 Conserve l'ordre et les libellés des rubriques fournis."""
 
 
-def _trim_items(items: list[dict]) -> list[dict]:
+def _trim_items(items: list[dict], max_items: int = MAX_ITEMS_IN,
+                resume_len: int = 150) -> list[dict]:
     out = []
-    for it in items[:MAX_ITEMS_IN]:
+    for it in items[:max_items]:
         out.append({
             "title": it.get("title", ""),
             "source": it.get("source", ""),
             "url": it.get("url", ""),
-            "resume": (it.get("summary") or "")[:150],
+            "resume": (it.get("summary") or "")[:resume_len],
         })
     return out
 
 
-def build_user_payload(collected: dict, deja_traites: list[str]) -> str:
-    rubriques = [{"label": label, "items": _trim_items(items)}
+def build_user_payload(collected: dict, deja_traites: list[str], *,
+                       max_items: int = MAX_ITEMS_IN, resume_len: int = 150,
+                       deja_max: int = 60) -> str:
+    rubriques = [{"label": label,
+                  "items": _trim_items(items, max_items, resume_len)}
                  for label, items in collected["rubriques"].items()]
-    return json.dumps({"rubriques": rubriques, "deja_traites": deja_traites[:60]},
+    return json.dumps({"rubriques": rubriques, "deja_traites": deja_traites[:deja_max]},
                       ensure_ascii=False)
 
 
@@ -105,15 +109,38 @@ def _coerce(raw: str, allowed_urls: set[str]) -> list[dict]:
 
 
 def rediger(collected: dict, deja_traites: list[str] | None = None) -> list[dict]:
-    user = build_user_payload(collected, deja_traites or [])
+    deja = deja_traites or []
     urls = _valid_urls(collected)
-    # le modèle 8B produit parfois du JSON invalide : on régénère jusqu'à 3 fois
+
+    # Deux PLANS de rédaction, essayés dans l'ordre :
+    #  1) Gemini en pleine taille (palier gratuit 250k jetons/min) — qualité max ;
+    #  2) Groq en SECOURS avec une requête RÉDUITE, car son palier gratuit est
+    #     plafonné à 8000 jetons/min : moins d'items et sortie plus courte pour
+    #     tenir sous la limite. Les rubriques sport/météo (ajoutées hors LLM) ne
+    #     sont pas affectées.
+    plans = [
+        ("Gemini (complet)", ["gemini"],
+         build_user_payload(collected, deja), 8000),
+        ("Groq (réduit)", ["groq"],
+         build_user_payload(collected, deja, max_items=2, resume_len=70,
+                            deja_max=0), 3000),
+    ]
+
     last = None
-    for attempt in range(3):
-        raw = llm.chat(SYSTEM, user, temperature=0.2, max_tokens=8000, json_mode=True)
-        try:
-            return _coerce(raw, urls)
-        except (json.JSONDecodeError, ValueError, TypeError) as e:
-            last = e
-            print(f"  ⚠ JSON invalide (essai {attempt + 1}/3), régénération…")
-    raise RuntimeError(f"Rédaction : JSON invalide après 3 essais ({last!r})")
+    for nom, providers, user, max_tokens in plans:
+        for attempt in range(3):
+            try:
+                raw = llm.chat(SYSTEM, user, temperature=0.2,
+                               max_tokens=max_tokens, json_mode=True,
+                               providers=providers)
+            except llm.LLMError as e:
+                last = e
+                print(f"  ⚠ {nom} indisponible ({str(e)[:120]}) → plan suivant")
+                break  # ce fournisseur est hors-service → plan suivant
+            try:
+                return _coerce(raw, urls)
+            except (json.JSONDecodeError, ValueError, TypeError) as e:
+                last = e
+                print(f"  ⚠ {nom} : JSON invalide (essai {attempt + 1}/3), "
+                      f"régénération…")
+    raise RuntimeError(f"Rédaction impossible après tous les plans ({last!r})")
