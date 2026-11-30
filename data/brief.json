@@ -1,18 +1,18 @@
 {
-  "date_str": "Mercredi 25 novembre 2026",
+  "date_str": "Lundi 30 novembre 2026",
   "audio_minutes": 11,
-  "read_minutes": 9,
+  "read_minutes": 4,
   "rubriques": [
     {
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Catherine et Béatrice",
+          "title": "Aujourd'hui, on souhaite la fête : André et Maxence",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/25/11/2026/25-Novembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/30/11/2026/30-Novembre-2026.html"
             }
           ]
         }
@@ -22,77 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Réforme des retraites du RN : Zemmour critique l'absence de retour à 62 ans et d'assurance à 64 ans",
+          "title": "Budget 2027 : Olivier Faure prévient un projet de budget régressif",
           "bullets": [
-            "L'économiste Michaël Zemmour souligne que la réforme proposée par le Rassemblement National (RN) ne garantit pas un départ à 62 ans ni un droit automatique à 64 ans.",
-            "Les jeunes, travailleurs peu qualifiés et à temps partiel seraient les plus affectés par cette réforme.",
-            "Le RN prévoit de financer cette réforme par des mesures ciblées sur le logement et les précaires.",
-            "Cette analyse intervient dans un contexte de préparation à la présidentielle 2027 où le RN se positionne comme une alternative aux réformes actuelles."
+            "Le premier secrétaire du PS sera reçu lundi soir à Matignon",
+            "Il affirme que le PS censurera le projet de budget s'il reste tel quel",
+            "Le débat porte sur le budget 2027 proposé par le gouvernement",
+            "Cette prise de position intervient avant la réunion officielle"
           ],
           "sources": [
             {
-              "name": "Le Monde",
-              "url": "https://www.lemonde.fr/idees/article/2026/11/25/michael-zemmour-economiste-la-reforme-des-retraites-proposee-par-le-rn-ne-retablit-pas-un-depart-a-62-ans-et-n-en-garantit-pas-le-droit-a-64-ans_6815038_3232.html"
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/politique/article/2026/11/30/budget-2027-avant-une-reunion-a-matignon-olivier-faure-affirme-qu-en-l-etat-le-ps-censurera-un-projet-de-budget-regressif_6816622_823448.html"
             }
           ]
         },
         {
-          "title": "LFI attire les électeurs de gauche en vue de la présidentielle 2027",
+          "title": "Rima Hassan condamnée pour apologie du terrorisme",
           "bullets": [
-            "La France Insoumise (LFI) se positionne comme une force d’attraction à gauche après des gains récents, notamment avec la majorité du groupe communiste à l’Assemblée nationale.",
-            "Marine Tondelier, secrétaire nationale des Écologistes, et d’autres figures de gauche expriment leur soutien ou leur intérêt pour une alliance avec LFI.",
-            "Ce positionnement vise à contrer la montée de l’extrême droite et à rassembler les forces progressistes en vue des élections présidentielles de 2027.",
-            "LFI mise sur un discours radical sur les questions sociales et climatiques pour séduire les jeunes électeurs."
+            "La journaliste est condamnée à six mois de prison avec sursis",
+            "Aucune peine d’inéligibilité n’est prononcée",
+            "Les faits remontent à une publication sur X en mars",
+            "La décision a été rendue par le tribunal correctionnel"
           ],
           "sources": [
             {
-              "name": "Le Monde",
-              "url": "https://www.lemonde.fr/politique/article/2026/11/25/presidentielle-2027-lfi-force-d-attraction-a-gauche_6815035_823448.html"
-            }
-          ]
-        },
-        {
-          "title": "Maires inquiets : le « ras-le-bol général » des électeurs avant la présidentielle 2027",
-          "bullets": [
-            "Le congrès de l’Association des maires de France met en lumière une méfiance croissante des électeurs envers les institutions.",
-            "Les maires soulignent une lassitude face aux politiques publiques et une demande croissante de solutions locales et concrètes.",
-            "Cette inquiétude reflète un contexte social tendu et une défiance envers les partis traditionnels.",
-            "Les maires appellent à des réformes pour répondre aux attentes des citoyens et éviter une abstention massive."
-          ],
-          "sources": [
-            {
-              "name": "Le Monde",
-              "url": "https://www.lemonde.fr/politique/article/2026/11/24/presidentielle-2027-les-maires-s-inquietent-du-ras-le-bol-general-des-electeurs_6814869_823448.html"
-            }
-          ]
-        },
-        {
-          "title": "Marine Le Pen promet plus de « liberté » pour les communes et une réforme du « millefeuille territorial »",
-          "bullets": [
-            "Lors du congrès des maires de France, Marine Le Pen a réaffirmé son intention de réduire les contraintes administratives pour les communes.",
-            "Elle propose de simplifier et de décentraliser les compétences territoriales pour renforcer l’autonomie des collectivités locales.",
-            "Cette annonce vise à séduire les maires et les électeurs locaux en promettant une meilleure gestion des ressources et des services publics.",
-            "Le RN mise sur cette réforme pour se positionner comme un parti favorable à la décentralisation et à la proximité."
-          ],
-          "sources": [
-            {
-              "name": "Le Monde",
-              "url": "https://www.lemonde.fr/politique/article/2026/11/24/presidentielle-2027-devant-des-maires-marine-le-pen-promet-plus-de-liberte-pour-les-communes-et-veut-s-attaquer-au-millefeuille-territorial_6814839_823448.html"
-            }
-          ]
-        },
-        {
-          "title": "Budget 2027 : adoption d’un premier texte, mais compromis incertain",
-          "bullets": [
-            "La loi de fin de gestion pour 2026 a été validée par le Parlement, mais l’accord sur le budget 2027 reste incertain.",
-            "Sébastien Lecornu, ministre de l’Agriculture, appelle à un compromis pour éviter des tensions budgétaires.",
-            "Les négociations entre majorité et opposition s’annoncent difficiles, notamment sur les dépenses publiques et les recettes.",
-            "Le gouvernement doit trouver un équilibre pour éviter un rejet par la Commission européenne."
-          ],
-          "sources": [
-            {
-              "name": "Le Monde",
-              "url": "https://www.lemonde.fr/politique/article/2026/11/24/budget-un-premier-texte-adopte-par-le-parlement-sebastien-lecornu-reve-desormais-d-un-compromis-pour-2027_6814842_823448.html"
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/societe/article/2026/11/30/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme_6816616_3224.html"
             }
           ]
         }
@@ -102,77 +57,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Guerre en Ukraine : frappes revendiquées par Kiev contre des navires russes en Libye, deux militaires libyens tués",
+          "title": "Corée du Nord renforce son statut de puissance nucléaire",
           "bullets": [
-            "Kiev revendique des frappes contre des navires russes à Benghazi, en Libye, causant la mort de deux militaires libyens.",
-            "Le commandant en chef adjoint des Forces armées arabes libyennes dénonce une « attaque criminelle » contre la base navale de Benghazi.",
-            "Cette action s’inscrit dans le cadre des tensions géopolitiques autour de la guerre en Ukraine et des soutiens extérieurs à la Russie.",
-            "La Libye, pays en crise, voit son territoire instrumentalisé dans les conflits indirects liés à la guerre en Ukraine."
+            "Six jours après l’échec d’une rencontre diplomatique, la Corée du Nord intensifie ses essais",
+            "Le pays cherche à affirmer sa capacité nucléaire",
+            "Les tensions régionales augmentent",
+            "Les actions sont suivies de près par la communauté internationale"
           ],
           "sources": [
             {
-              "name": "Le Monde",
-              "url": "https://www.lemonde.fr/international/live/2026/11/25/en-direct-guerre-en-ukraine-deux-militaires-libyens-succombent-a-leurs-blessures-apres-les-frappes-revendiquees-par-kiev-contre-des-navires-russes-a-benghazi_6814183_3210.html"
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/international/article/2026/11/30/comment-la-coree-du-nord-tente-d-affirmer-son-statut-de-puissance-nucleaire_6816626_3210.html"
             }
           ]
         },
         {
-          "title": "Bangladesh : revalorisation du salaire minimum pour les ouvriers du textile",
+          "title": "Algérie‑Maroc se disputent la paternité du zellige à l’UNESCO",
           "bullets": [
-            "Les ouvriers du textile, secteur clé de l’économie bangladaise, obtiennent une revalorisation de leur salaire minimum après des manifestations.",
-            "Cette hausse répond à des revendications salariales portées par les travailleurs depuis plusieurs mois.",
-            "Le secteur du textile, très dépendant des exportations, subit des pressions pour améliorer les conditions de travail et les revenus.",
-            "Cette décision pourrait influencer d’autres pays producteurs de vêtements à revaloriser les salaires dans le secteur."
+            "Les deux pays revendiquent la création du zellige",
+            "Le débat se déroule lors d’une session de l’UNESCO",
+            "Il s’agit d’un enjeu culturel et patrimonial",
+            "La décision pourrait influencer la reconnaissance du patrimoine"
           ],
           "sources": [
             {
-              "name": "Le Monde",
-              "url": "https://www.lemonde.fr/international/article/2026/11/25/au-bangladesh-les-ouvriers-du-textile-secteur-cle-de-l-economie-nationale-obtiennent-une-revalorisation-du-salaire-minimum_6815049_3210.html"
-            }
-          ]
-        },
-        {
-          "title": "Nouvelle-Zélande : technologie pour réduire les émissions de méthane du bétail",
-          "bullets": [
-            "La Nouvelle-Zélande mise sur des solutions technologiques pour réduire les émissions de méthane liées à son élevage, responsable de 53 % de ses émissions de gaz à effet de serre.",
-            "Les autorités abandonnent les approches traditionnelles pour privilégier des innovations comme les additifs alimentaires et les vaccins.",
-            "Ce virage technologique vise à atteindre les objectifs climatiques du pays tout en préservant son secteur agricole.",
-            "La Nouvelle-Zélande cherche à se positionner comme un leader dans la lutte contre le changement climatique via l’innovation."
-          ],
-          "sources": [
-            {
-              "name": "Le Monde",
-              "url": "https://www.lemonde.fr/planete/article/2026/11/25/pour-reduire-les-emissions-de-methane-de-son-betail-la-nouvelle-zelande-s-en-remet-entierement-a-la-technologie_6815047_3244.html"
-            }
-          ]
-        },
-        {
-          "title": "Colombie : prise d’otages en cours dans un supermarché à Carthagène",
-          "bullets": [
-            "Le président colombien et l’armée se rendent à Carthagène pour gérer une prise d’otages en cours dans un supermarché.",
-            "Le chef de l’État, Abelardo de la Espriella, qualifie cette prise d’otages de « criminalité de droit commun », excluant toute implication de groupes armés.",
-            "Les forces de sécurité tentent de négocier la libération des otages tout en sécurisant la zone.",
-            "Cette situation s’inscrit dans un contexte de criminalité persistante malgré les efforts de pacification du pays."
-          ],
-          "sources": [
-            {
-              "name": "Le Monde",
-              "url": "https://www.lemonde.fr/international/article/2026/11/25/en-colombie-le-president-et-l-armee-a-carthagenes-pour-une-prise-d-otages-en-cours-dans-un-supermarche_6814815_3211.html"
-            }
-          ]
-        },
-        {
-          "title": "Inde : montée des extrémistes hindous et thèses conspirationnistes",
-          "bullets": [
-            "En Inde, les jeunes extrémistes hindous se radicalisent autour de la protection de l’identité hindoue et rejettent les minorités, notamment musulmanes.",
-            "Kartik Hindu, 25 ans, illustre cette tendance avec des discours conspirationnistes et une vision polarisée de la société indienne.",
-            "Ce phénomène s’accompagne d’une instrumentalisation des réseaux sociaux pour diffuser ces idées.",
-            "Les autorités indiennes doivent faire face à cette radicalisation croissante et à ses conséquences sociales."
-          ],
-          "sources": [
-            {
-              "name": "Le Monde",
-              "url": "https://www.lemonde.fr/international/article/2026/11/25/je-suis-avant-tout-un-protecteur-de-l-identite-hindoue-en-inde-les-jeunes-extremistes-baignent-dans-les-theses-conspirationnistes_6815040_3210.html"
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/afrique/article/2026/11/30/a-l-unesco-l-algerie-et-le-maroc-se-disputent-la-paternite-du-zellige_6816621_3212.html"
             }
           ]
         }
@@ -182,24 +92,34 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Sécheresse en Haute-Saône et Jura : 42 communes reconnues en catastrophe naturelle",
+          "title": "Collision à Echenoz-la-Méline : quatre blessés",
           "bullets": [
-            "La sécheresse en Haute-Saône et dans le Jura a conduit à la reconnaissance de la catastrophe naturelle pour 42 communes, dont Gray et Luxeuil-les-Bains.",
-            "Les mesures d’urgence doivent être prises avant le 21 décembre pour bénéficier des aides financières.",
-            "Les restrictions d’eau sont allégées mais restent en vigueur dans certaines zones critiques.",
-            "Les habitants et les collectivités locales doivent se préparer à des mesures supplémentaires en cas d’aggravation de la situation."
+            "Un accident de la route a eu lieu en Haute‑Saône",
+            "Quatre personnes sont blessées, dont deux graves",
+            "Les secours sont intervenus rapidement",
+            "L’enquête sur les causes de la collision est ouverte"
           ],
-          "sources": []
+          "sources": [
+            {
+              "name": "L'Est Républicain",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUVhtRnJkTVF3ZWViWDFRN0ZBUGk3UUtQcWNuTzhDSi1pT3pmQjZIWnNMS0RnWC1JQWgyd3pEc2ZZNGptT0VaNlhkNFc4S2EwUFowOTluOE91YXVTUDdDejVFY2d0U0tub3JzWHg0NVpfUWl0UnhDcjFzazN6cGNzM0xRWmFmYlV0UzhxRVl1ckhnN25oODZpN2h5Z1hkVVh2QWQyNFhJanpkaFg4ZEFETjVEbXF1NXphYWM3cmdsYXU?oc=5"
+            }
+          ]
         },
         {
-          "title": "Eric Zemmour seul candidat à la présidentielle présent à la Sainte-Catherine de Vesoul",
+          "title": "Saran s’impose face à Vesoul 38‑34 en basket",
           "bullets": [
-            "Eric Zemmour est le seul candidat à la présidentielle 2027 présent à la Sainte-Catherine de Vesoul, une foire historique.",
-            "Cette présence médiatique vise à renforcer son image et à mobiliser ses soutiens locaux avant les élections.",
-            "La Sainte-Catherine, avec 40 000 visiteurs attendus, offre une vitrine importante pour les candidats.",
-            "Les autres candidats se concentrent sur d’autres événements pour toucher les électeurs."
+            "Le match de basket opposant Saran à Vesoul se solde par une victoire 38‑34 pour Saran",
+            "Une défense solide a été décisive dans le résultat",
+            "Le match s’est déroulé dans le cadre d’une compétition régionale",
+            "Le score reflète un final serré et décisif"
           ],
-          "sources": []
+          "sources": [
+            {
+              "name": "La République du Centre",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS01tRkt1SkRFaDFaUk1XVExkRTBrZlcxVVdGTTdfMS15Xy00R2FPTnpvU290bVR2TVdrblF3bWlUSXQtRjFLOHlYS01ZZWZUNlRiWTZnZllwWHBrMnJvM09Rc0lWQW5waTU3V2ljYTlPcG9nME94WWtFWHFWTE0yTG10dWV6Q2RMRVZxSjUzbGRUdWo2eEd3eXU4aXJqdV8ySWoxRmd5Z3c3RllvNmdOcVNQUWVkQllMNUdFZVNPeXNvdXhtNVdTXzBOV2dfUQ?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -207,47 +127,97 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Porsche 718 Boxster électrique : 0 à 100 km/h en moins de 3 secondes et faux son de 6 cylindres",
+          "title": "GTA 6 consomme l’autonomie de la manette PS5",
           "bullets": [
-            "La Porsche 718 Boxster électrique affiche un temps de 0 à 100 km/h inférieur à 3 secondes, rivalisant avec les modèles thermiques.",
-            "Le faux son de 6 cylindres ajoute une dimension immersive pour une expérience de conduite plus authentique.",
-            "Cette performance technique vise à séduire les amateurs de sport automobile tout en promouvant l’électrification.",
-            "Porsche mise sur l’innovation technologique pour maintenir son leadership dans le segment des sportives."
+            "Rockstar Games a lancé GTA 6 avec des exigences élevées",
+            "Le jeu réduit notablement l’autonomie de la manette PS5",
+            "Les joueurs signalent une décharge rapide de la batterie",
+            "Cette situation suscite des critiques sur l’optimisation"
+          ],
+          "sources": []
+        },
+        {
+          "title": "Amazon baisse le prix du radiateur connecté Dreo pour le Cyber Monday",
+          "bullets": [
+            "Le radiateur Dreo, connecté, voit son prix réduit",
+            "L’offre est proposée dans le cadre du Cyber Monday",
+            "Le produit vise à préparer les foyers à l’hiver",
+            "C’est une promotion mise en avant sur le site d’Amazon"
           ],
           "sources": [
             {
-              "name": "Numerama",
-              "url": "https://www.numerama.com/vroom/2383907-moins-de-3-secondes-de-0-a-100-km-h-et-faux-son-de-6-cylindres-la-porsche-718-boxster-electrique-promet-des-sensations-fortes.html"
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/tech/2387689-pour-le-cyber-monday-amazon-baisse-le-prix-du-radiateur-connecte-dreo-pour-etre-pret-pour-lhiver.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Applications · no-code · automatisation",
+      "sujets": [
+        {
+          "title": "Agent IA en finance : enjeux au-delà du juridique",
+          "bullets": [
+            "Un article explore les implications de l’IA en finance",
+            "Il souligne que les questions juridiques ne sont pas les seules préoccupations",
+            "Les aspects éthiques et opérationnels sont mis en avant",
+            "Le texte provient de Décideurs Magazine"
+          ],
+          "sources": [
+            {
+              "name": "Décideurs Magazine",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUGRHT0VsaTRCNnNuWWh1eVpvZE9zN3B0SzNSUVdVUlp5bDdRZnRQNUtPcnNxN3FsNGJyd205aUg2ZnI0VVdrcThucS1BZGNyUWdOWlRrbFV0eXJRWXQtRlBpb1ZFQXJLeTNWYUpkejE5a3lnVEQxby1VR1JocFNJNEdZeEFXczVrYThYUFA3QzFRYXRsV3UyZFphX2lRT2RfdTdBV2FUQmlmNERMaHpiYmlyVzFZUDkwN1pWTVBrdEtRY2JHYzFuTHBseDU?oc=5"
             }
           ]
         },
         {
-          "title": "GTA 6 : découverte d’un portail secret par les joueurs",
+          "title": "AutoStore : automatisation intelligente des entrepôts",
           "bullets": [
-            "Les joueurs de GTA 6 ont découvert un portail secret caché dans le jeu, ajoutant une couche de mystère et de contenu supplémentaire.",
-            "Ce secret renforce l’immersion et satisfait les fans des jeux de la série Vice City.",
-            "Rockstar Games continue de surprendre les joueurs avec des détails inattendus après la sortie du jeu.",
-            "Cette découverte illustre l’attention portée aux détails et à l’expérience utilisateur dans GTA 6."
+            "AutoStore propose des solutions d’automatisation pour les entrepôts",
+            "Le système vise à rendre les entrepôts autonomes",
+            "Il s’appuie sur la robotique et la gestion intelligente des stocks",
+            "L’article est publié par TIME France"
           ],
           "sources": [
             {
-              "name": "Numerama",
-              "url": "https://www.numerama.com/pop-culture/2383323-gta-6-rockstar-a-cache-un-portail-secret-qui-plaira-aux-fans-des-vieux-gta.html"
+              "name": "TIME France",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa09jRk8yZ3Z1ck1lakMydnJsNWY2bmZyekMtdWgyUnE0T2NiUWloSGR6U1FOTVNScU8yS2dlZ3l3TEZPSURXSmE4Mk1qcXBrSTBDVklJZF9SU3FJemVVXzBUOWUxRTZZbHppX2pjWXlGY0JqNlFrUUJZamk1OHpXM1dRcDhsX0dMUWFIZXRwcWhodHRHU1FKWVlaaXJkSS1UQi1vc1psUzhBTm11bVNjLVNXYw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Impression 3D",
+      "sujets": [
+        {
+          "title": "InfiMaker K1 : usinage 5 axes en bureau",
+          "bullets": [
+            "Le nouveau InfiMaker K1 propose l’usinage 5 axes",
+            "Il rend cette technologie accessible en environnement de bureau",
+            "Initialement réservée aux ateliers industriels",
+            "Le dispositif est présenté sur 3dnatives.com"
+          ],
+          "sources": [
+            {
+              "name": "3dnatives.com",
+              "url": "https://www.3dnatives.com/infimaker-k1-usinage-5-axes-30112026/"
             }
           ]
         },
         {
-          "title": "BYD envisage un rachat de l’usine Ineos en Moselle pour produire des véhicules en France",
+          "title": "EOS M4 ONYX : 200 systèmes commandés",
           "bullets": [
-            "BYD, géant chinois de l’automobile, est en négociations exclusives pour racheter l’usine de Hambach en Moselle, propriété d’Ineos Automotive.",
-            "Cette acquisition permettrait à BYD de produire des véhicules électriques en France et de renforcer sa présence sur le marché européen.",
-            "L’usine, inaugurée en 1997, est spécialisée dans la fabrication de 4x4 et pourrait être adaptée à la production de modèles BYD.",
-            "Ce projet s’inscrit dans une stratégie globale de BYD pour diversifier ses chaînes d’approvisionnement et réduire sa dépendance aux marchés asiatiques."
+            "EOS a reçu une commande de 200 systèmes M4 ONYX",
+            "Cette acquisition montre le changement d’échelle de la fabrication additive",
+            "Le système concerne l’impression 3D métal",
+            "L’information provient de primante3d"
           ],
           "sources": [
             {
-              "name": "Numerama",
-              "url": "https://www.numerama.com/vroom/2383677-bientot-des-byd-made-in-france-le-geant-chinois-veut-racheter-lusine-des-4x4-ineos.html"
+              "name": "primante3d",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11TkltNWwyVFdQcVNwdEg0S0k5OFBMVnpiVmtpcUQtY1c0TWVJWmNDNkg3VVlHWHB1anAzMmM4V19RUXl6ZlNNdVJWTnduZVNQUVJGSF84MGNMRS1OSl92SzBtYlVjVlNZRnotU2VR?oc=5"
             }
           ]
         }
@@ -257,59 +227,19 @@
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Arnaque aux sentiments : la Caisse d’Épargne n’est pas tenue de rembourser la victime",
+          "title": "Vague d’arnaques au faux abonnement",
           "bullets": [
-            "La Caisse d’Épargne n’a pas l’obligation légale de rembourser les victimes d’arnaques aux sentiments, selon une décision récente.",
-            "Les victimes sont souvent confrontées à des difficultés pour récupérer leurs économies après avoir été manipulées par des escrocs.",
-            "Les banques peuvent refuser de rembourser sous prétexte de fraude ou de négligence de la part de la victime.",
-            "Les associations de consommateurs et les régulateurs appellent à une meilleure protection des victimes et à des mécanismes de remboursement plus efficaces."
+            "Des escroqueries ciblent les consommateurs avec de faux abonnements",
+            "Les victimes sont incitées à payer pour des services inexistants",
+            "L’alerte est diffusée par Radio France",
+            "Des précautions sont recommandées pour éviter le piège"
           ],
-          "sources": []
-        },
-        {
-          "title": "Black Friday 2026 : conseils pour éviter les arnaques en ligne",
-          "bullets": [
-            "Le Black Friday est propice aux arnaques, avec des fausses promotions, des contrefaçons et des sites frauduleux.",
-            "Les consommateurs sont invités à vérifier l’authenticité des offres et à utiliser des plateformes sécurisées.",
-            "Les autorités alertent sur les risques liés aux achats impulsifs et aux paiements non sécurisés.",
-            "Des conseils pratiques sont partagés pour distinguer les bonnes affaires des arnaques et protéger ses données personnelles."
-          ],
-          "sources": []
-        }
-      ]
-    },
-    {
-      "label": "Sport général",
-      "sujets": [
-        {
-          "title": "Rugby : finale du Championnat des nations France vs Springboks diffusée au Grand Rex à Paris",
-          "bullets": [
-            "La finale du Championnat des nations entre la France et les Springboks sera diffusée exceptionnellement au Grand Rex à Paris.",
-            "Cet événement marque une première pour le rugby français, offrant une expérience unique aux fans.",
-            "La France affronte les Springboks, champions du monde en titre, dans un match haut en enjeux sportifs et médiatiques.",
-            "Cette diffusion spectaculaire vise à renforcer l’attrait du rugby en France et à mobiliser un large public."
-          ],
-          "sources": []
-        },
-        {
-          "title": "Paris Basketball : septième victoire consécutive en Euroligue",
-          "bullets": [
-            "Le Paris Basketball remporte une septième victoire consécutive en Euroligue, battant Besiktas sur son parquet.",
-            "Cette série de succès renforce la position du club parisien dans la compétition européenne.",
-            "Le Paris Basketball se distingue par son jeu offensif et sa cohésion d’équipe.",
-            "Cette performance illustre l’ambition du club de rester compétitif dans l’élite européenne du basket-ball."
-          ],
-          "sources": []
-        },
-        {
-          "title": "Gilbert Bauvin, légende du cyclisme français, est décédé",
-          "bullets": [
-            "Gilbert Bauvin, ancien coureur cycliste français et légende du sport, est décédé à 86 ans.",
-            "Il a marqué l’histoire du cyclisme par ses performances et son engagement dans le sport amateur.",
-            "Gilbert Bauvin était connu pour son professionnalisme et son esprit de compétition.",
-            "Sa disparition est un hommage à une époque dorée du cyclisme français et à une carrière exemplaire."
-          ],
-          "sources": []
+          "sources": [
+            {
+              "name": "Radio France",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdkxycE9ZYnZqdGx3SlpHV19wSGFWU0hWRnVNRTNXUzNtcWxCTjZGakFOMkcwbkgyVi1GaWE0Q05iV0RfV2pwQ2xsajVlMHR0eDQ0R0lGdE1BX3BVSUprYUxlaXhka2l5T2ZUb2FXOFRORHFTemhjNmxLbEZ2WndVQlM3UFpGbEhFR2Q4LWliRV9LV21XZzcyb2l3alQtUVVPM3Jv?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -317,12 +247,38 @@
       "label": "Sport — Pittsburgh Steelers",
       "sujets": [
         {
-          "title": "les Steelers — prochain match",
+          "title": "Prochain match : les Steelers à domicile contre Houston Texans",
           "bullets": [
-            "Information indisponible ce matin.",
-            "Classement : 3e de l'AFC Nord (6-4)"
+            "Adversaire : Houston Texans (à domicile)",
+            "Compétition : NFL",
+            "Date : lundi 7 décembre à 02h20 (heure de Paris)",
+            "Stade : Acrisure Stadium",
+            "Diffusion : à confirmer",
+            "Classement : 2e de l'AFC Nord (7-4)",
+            "Adversaire au classement : 2e de l'AFC Sud (5-6)",
+            "Actus du jour :",
+            "📰 « C'est inacceptable » : viré par les Pittsburgh Steelers à quelques semaines de la fin de sa carrière, le légendaire Aaron Rodgers au pied du mur (L'Équipe)",
+            "📰 Après avoir été libéré par les Pittsburgh Steelers, quelle est la suite pour Aaron Rodgers ? (DAZN)",
+            "📰 Broncos vs. Steelers : avant-match Week 12 (DAZN)"
           ],
-          "sources": []
+          "sources": [
+            {
+              "name": "TheSportsDB",
+              "url": "https://www.thesportsdb.com/team/134925"
+            },
+            {
+              "name": "L'Équipe",
+              "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNZ0RxNlVDb1o2T01YeVBQSGtCQXFfazF5aENGRjluY0s0OVhwTzVxcGdGS0FKSHk1cEVRaWx2U0RNWnNoUTN6d2ZIY0xkNWZXcmJBSkZsTkZMdVFXOERZblhrcXlMOGdsb1lhTTQ2ZG1JM01jQzMya0RPUWpUUkdrTjlubXlia0JKYVZvZlFUQ2ZWWGU5T2xLXzVtbXlkODFhODBJSnFiOEEwT0gydV90WENzeWc5NmxCUFpkLTY2WmFmN09NSnpHMzZyZlRKUzFVSjFDUTdCbW1lOFVZei1pd0JEMmd3Mkttc3Fqank2TlJvTC0xTzlGa0w1aGR2MXZJOVZBREVac1QtczNzSFJFZDlvNElMeS1fZ21HTThxbXJpZkRaNUZEZmg5NmdjWFktZVFxN2RTSlVfTlc1bW9z?oc=5"
+            },
+            {
+              "name": "DAZN",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ2l5ckJNZ1QxeTkwOFBoSUZ3dVotYzI2LVdSZTN2bVJrVE45ZEN5UzJWMmx3clY3QmtnQXM5Ty1KWTNmVTRTOWxVajdfYTlObXE5QktBYnZpVG1hMzRfWGV2OEtld3lSbnc3Q0FxTTJuU09TeldiTzJXMm9OVVB2TGM5Z2lER1RPMVdkSjJybnFjc25lS1MzVHJMbVFCbU5HaUtjYkJOc0s1MjJKenp4OENNYjdWYzNSNkkwUE9tQUEyZU45RVRnZkJVT3N4Tm1lNlZleHRBWVFZS2Vmbi12aHRLeXA0ejlpMFE3Tw?oc=5"
+            },
+            {
+              "name": "DAZN",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN2FPa2dLdTIwYThLMlQwcXZFX015cW1FcnE1QW96NXI3cU1vdzNSU2gzNWNyYW40dDBjOHFLd0dIZUc5LUhvMXlhNGdMUmNvb2wzVnh6UW05Y0V0LVVXTnRGcWhZc2o5TVlMWVY1RjRfQTh0cENXX0w5ZWZnb21WRk9uaWF4RzJFSHFiYzJhc3lOeE5qZHdfT056THlmYkhaZEd2dEpaaGhoNkxReXQtLVBiLUhUS1dqWDhNSXh3aUFLTVJ5Z01hSXVxYlBJT3Yz?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -330,20 +286,57 @@
       "label": "Sport — PSG",
       "sujets": [
         {
-          "title": "Prochain match : le PSG à domicile contre AS Rome",
+          "title": "Prochain match : le PSG à l'extérieur contre Toulouse FC",
           "bullets": [
-            "Adversaire : AS Rome (à domicile)",
-            "Date : mercredi 25 novembre à 21h00 (heure de Paris)",
-            "Stade : Parc des Princes",
-            "Diffusion : Canal+",
-            "Classement : 1er de Ligue 1 — 26 pts en 11 matchs",
-            "Ligue des champions : 2e de la phase de ligue (12 pts)",
-            "AS Monaco — Stade : Stade Louis-II · Capacité : 16 500 places · Entraîneur : Filipe Luís"
+            "Adversaire : Toulouse FC (à l'extérieur)",
+            "Compétition : Ligue 1",
+            "Date : vendredi 4 décembre à 20h45 (heure de Paris)",
+            "Diffusion : Ligue 1+",
+            "Classement : 1er de Ligue 1 — 29 pts en 12 matchs",
+            "Ligue des champions : 2e de la phase de ligue (13 pts)",
+            "Adversaire au classement : 10e de Ligue 1 (17 pts)",
+            "Actus du jour :",
+            "📰 Mercato : Nico Williams répond à l’intérêt du PSG (Foot Mercato)",
+            "📰 PSG 2-0 Lorient, Ligue 1 : Le PSG prend de l'avance (L'Équipe)",
+            "📰 PSG : Lucas Digne, la catastrophe est confirmée (Foot01)"
           ],
           "sources": [
             {
               "name": "Wikipédia",
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
+            },
+            {
+              "name": "Foot Mercato",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXFOakdIMkk4b29pLVNJOWt6bWFFSFVfZENOUE10VklwQ3pDbXQzbEVFSmtjLTdTN2RDcGVfcXhpamxSdTVjeHZUaFllZWNmUzN1SWdRSDljcmNWSy1OdXpQaVRHdVh4Z1dNTFhtSjBrOUV6ZjctS3ZCTmhtS2NXZm5zZDZtWl9GMnRMMW9YaDFMQ3paME15ZWNR?oc=5"
+            },
+            {
+              "name": "L'Équipe",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQzJveXhDWUV6NVZNbzAtYzdueG1NNVk4UEhOVWJXbDRuS1djQktDMW5Ha0ZTZDdRMmZ2Z21wM0NwUjhtMU5XRDhPUjh4Mm1zTHpKb1pCYllkdjZxd01RUjl6RnduMWFXX3pkck9CanhIZ0J1Um5iVFdKWnhOeFhHYTNpWk5IWEVLYWZYLVRLVQ?oc=5"
+            },
+            {
+              "name": "Foot01",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LWE5lOE92TTRLa2h0NS1mNVNQRGdkT1FXUlZ3aHpTaFdvRUJVQzBmcGI4QVRnRjBoRnBLQkdiS3N0Q3dDUnc2YU91MUxibDVuVTB2cW9MQVFldTBMZlV6dHdzbDhKam9TOTRkOGtMU3ZLdkJLZF9yVHAzVzl0UQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sport — NFL à la TV aujourd'hui",
+      "sujets": [
+        {
+          "title": "Football américain à la télévision (heures de Paris)",
+          "bullets": [
+            "Cleveland Browns – Las Vegas Raiders · 02h15 · beIN SPORTS 2 · direct",
+            "Cincinnati Bengals – New Orleans Saints · 10h45 · beIN SPORTS 3 · rediffusion",
+            "San Francisco 49ers – Seattle Seahawks · 13h15 · beIN SPORTS 3 · rediffusion",
+            "Cleveland Browns – Las Vegas Raiders · 16h00 · beIN SPORTS 2 · rediffusion",
+            "Cincinnati Bengals – New Orleans Saints · 23h45 · beIN SPORTS 2 · rediffusion"
+          ],
+          "sources": [
+            {
+              "name": "tv-sports.fr",
+              "url": "https://tv-sports.fr/football-americain/nfl"
             }
           ]
         }
