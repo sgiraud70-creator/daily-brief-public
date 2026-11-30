@@ -12,6 +12,7 @@ Open-Meteo l'assure, MET Norway sert de repli.
 from __future__ import annotations
 
 import datetime as dt
+import time
 from typing import Optional
 from zoneinfo import ZoneInfo
 
@@ -19,6 +20,8 @@ import requests
 
 OPEN_METEO = "https://api.open-meteo.com/v1/forecast"
 REQUEST_TIMEOUT = 25
+METEO_RETRIES = 3            # Open-Meteo a parfois un timeout passager ;
+METEO_BACKOFF = [2, 5, 10]   # on réessaie avant tout repli (jamais de fausse météo)
 
 # --- Correspondance des codes météo WMO -> (clé d'icône, libellé français) ---
 WMO = {
@@ -79,9 +82,20 @@ def get_weather(lat: float, lon: float, tz: str = "Europe/Paris") -> dict:
                   "precipitation_sum,precipitation_probability_max,wind_speed_10m_max"),
         "current": "temperature_2m,apparent_temperature,weather_code,wind_speed_10m",
     }
-    r = requests.get(OPEN_METEO, params=params, timeout=REQUEST_TIMEOUT)
-    r.raise_for_status()
-    return normalize(r.json(), tz)
+    last = None
+    for attempt in range(METEO_RETRIES + 1):
+        try:
+            r = requests.get(OPEN_METEO, params=params, timeout=REQUEST_TIMEOUT)
+            r.raise_for_status()
+            return normalize(r.json(), tz)
+        except requests.exceptions.RequestException as e:
+            last = e
+            if attempt < METEO_RETRIES:
+                wait = METEO_BACKOFF[min(attempt, len(METEO_BACKOFF) - 1)]
+                print(f"  Open-Meteo {e.__class__.__name__} → réessai dans "
+                      f"{wait}s ({attempt + 1}/{METEO_RETRIES})")
+                time.sleep(wait)
+    raise last  # tous les essais ont échoué → le script appelant décide du repli
 
 
 def normalize(raw: dict, tz: str) -> dict:
