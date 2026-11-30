@@ -152,12 +152,109 @@ def _gemini(system: str, user: str, *, temperature: float, max_tokens: int,
 BACKENDS["gemini"] = _gemini
 
 
+# Modèles Groq (palier GRATUIT, sans carte) — fournisseur de SECOURS si Gemini
+# est indisponible (429 quota). Les anciens Llama ont été retirés (août 2026) ;
+# on cible les modèles gpt-oss/qwen actuels. L'ordre = préférence ; un modèle
+# retiré (404/400) passe au suivant. Surchargeable par GROQ_MODEL.
+GROQ_MODELS = [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b",
+    "qwen/qwen3.6-27b",
+]
+
+
+def _groq(system: str, user: str, *, temperature: float, max_tokens: int,
+          json_mode: bool) -> str:
+    """Groq (API compatible OpenAI, palier GRATUIT sans carte).
+
+    Sert de secours quand Gemini renvoie 429 (quota épuisé). Essaie plusieurs
+    identifiants de modèle (les noms Groq changent souvent) : un « modèle
+    introuvable » (404/400) passe au suivant ; 429/5xx déclenche un réessai.
+    """
+    key = os.environ.get("GROQ_API_KEY")
+    if not key:
+        raise LLMError("GROQ_API_KEY manquant")
+    override = os.environ.get("GROQ_MODEL", "").strip()
+    models = [override] if override else GROQ_MODELS
+
+    base: dict = {
+        "messages": [{"role": "system", "content": system},
+                     {"role": "user", "content": user}],
+        "temperature": temperature,
+        "max_tokens": max_tokens,
+    }
+    if json_mode:
+        base["response_format"] = {"type": "json_object"}
+
+    last_err = "aucun modèle Groq disponible"
+    for model in models:
+        payload = dict(base, model=model)
+        for attempt in range(RETRIES + 1):
+            try:
+                r = requests.post(
+                    "https://api.groq.com/openai/v1/chat/completions",
+                    headers={"Authorization": f"Bearer {key}"},
+                    json=payload, timeout=TIMEOUT)
+            except requests.exceptions.RequestException as e:
+                if attempt < RETRIES:
+                    wait = BACKOFF[min(attempt, len(BACKOFF) - 1)]
+                    print(f"  Groq réseau ({e.__class__.__name__}) → nouvel "
+                          f"essai dans {wait}s ({attempt + 1}/{RETRIES})")
+                    time.sleep(wait)
+                    continue
+                last_err = f"Groq réseau: {e!r}"
+                break
+            if r.status_code < 400:
+                return r.json()["choices"][0]["message"]["content"]
+            # Modèle inconnu/retiré → on tente le modèle suivant
+            if r.status_code in (403, 404) or (
+                    r.status_code == 400 and "model" in r.text.lower()):
+                print(f"  Groq modèle {model} indisponible ({r.status_code}) "
+                      f"→ modèle suivant")
+                last_err = f"Groq {r.status_code}: {r.text[:150]}"
+                break
+            # Débit/indisponibilité → réessai sur le même modèle
+            if r.status_code in (429, 500, 502, 503) and attempt < RETRIES:
+                wait = BACKOFF[min(attempt, len(BACKOFF) - 1)]
+                print(f"  Groq {r.status_code} → nouvel essai dans {wait}s "
+                      f"({attempt + 1}/{RETRIES})")
+                time.sleep(wait)
+                continue
+            raise LLMError(f"Groq {r.status_code}: {r.text[:200]}")
+    raise LLMError(last_err)
+
+
+BACKENDS["groq"] = _groq
+
+
 def chat(system: str, user: str, *, temperature: float = 0.2,
          max_tokens: int = 4000, json_mode: bool = True) -> str:
-    # Fournisseur par défaut : Gemini (Mistral a fermé son API gratuite — 402).
-    provider = os.environ.get("LLM_PROVIDER", "gemini")
-    backend = BACKENDS.get(provider)
-    if backend is None:
-        raise LLMError(f"Fournisseur LLM inconnu : {provider}")
-    return backend(system, user, temperature=temperature,
-                   max_tokens=max_tokens, json_mode=json_mode)
+    """Rédige via une CHAÎNE de fournisseurs avec bascule automatique.
+
+    On tente le premier fournisseur ; s'il est indisponible (429 quota, panne,
+    clé absente → LLMError), on passe au suivant. Par défaut : Gemini puis Groq
+    (secours). LLM_PROVIDER (singulier) force UN seul fournisseur ;
+    LLM_PROVIDERS (pluriel, séparés par des virgules) règle l'ordre.
+    """
+    forced = os.environ.get("LLM_PROVIDER", "").strip()
+    if forced:
+        providers = [forced]
+    else:
+        providers = [p.strip() for p in
+                     os.environ.get("LLM_PROVIDERS", "gemini,groq").split(",")
+                     if p.strip()]
+
+    errors = []
+    for name in providers:
+        backend = BACKENDS.get(name)
+        if backend is None:
+            errors.append(f"{name} : fournisseur inconnu")
+            continue
+        try:
+            return backend(system, user, temperature=temperature,
+                           max_tokens=max_tokens, json_mode=json_mode)
+        except LLMError as e:
+            print(f"  ⚠ Fournisseur « {name} » indisponible → bascule. ({e})")
+            errors.append(f"{name} : {e}")
+    raise LLMError("Tous les fournisseurs LLM ont échoué — "
+                   + " | ".join(errors))

@@ -19,6 +19,7 @@ concurrency:
 
 env:
   GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
   GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
   METEOFRANCE_APP_ID: ${{ secrets.METEOFRANCE_APP_ID }}
   BRANCH_RAW: https://raw.githubusercontent.com/sgiraud70-creator/daily-brief-public/claude/project-overview-kalf7c/public
