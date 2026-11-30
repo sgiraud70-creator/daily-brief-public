@@ -22,32 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Défilé des candidats présidentiels dans les outre-mer",
+          "title": "Présidentielle 2027 : Bruno Retailleau dépassé par David Lisnard dans les sondages",
           "bullets": [
-            "Plusieurs candidats se rendront dans les territoires d'outre-mer",
-            "Ces visites visent à mobiliser les électeurs locaux",
-            "Les enjeux portent sur les suffrages convoités",
-            "Le calendrier prévoit des meetings dans les semaines à venir"
+            "Bruno Retailleau voit sa position dans les intentions de vote bousculée",
+            "David Lisnard, maire de Cannes, le devance dans les sondages",
+            "Retailleau reste optimiste quant à une remontée future",
+            "Contexte de la campagne présidentielle de 2027"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-chasse-croise-des-candidats-dans-les-outre-mer-terres-de-suffrages-convoites_6816608_823448.html"
+              "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html"
             }
           ]
         },
         {
-          "title": "Le ministère du Travail critique la réforme des retraites du RN",
+          "title": "Fin de la grève des agents des finances publiques : reprise du paiement des chèques au Trésor",
           "bullets": [
-            "Une note de 14 pages a été publiée",
-            "Le ministère estime que la réforme est économiquement insoutenable",
-            "Des chiffres et scénarios sont présentés pour contrer le RN",
-            "Le débat s'inscrit dans le contexte de la présidentielle 2027"
+            "Après 43 jours de grève, les agents reprennent le travail le 30 novembre",
+            "Les chèques du Trésor sont à nouveau encaissés",
+            "La grève avait paralysé le paiement des prestations publiques",
+            "Reprise attendue comme un retour à la normale pour les usagers"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/11/30/apres-43-jours-de-greve-les-agents-des-finances-publiques-encaissent-de-nouveau-les-cheques-au-tresor_6816628_823448.html"
             }
           ]
         }
@@ -57,32 +57,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Bombardements russes en Ukraine : coupures d'électricité et froid",
+          "title": "Élections en Espagne : montée d’une nostalgie de la dictature chez les jeunes",
           "bullets": [
-            "Des frappes ont touché 22 sites d'infrastructure",
-            "La population subit des coupures d'électricité généralisées",
-            "Les températures sont négatives, aggravant la situation",
-            "Les autorités locales appellent à la solidarité internationale"
+            "Une tribune du Monde évoque une mode chez les jeunes espagnols",
+            "Certains jeunes jugent la dictature passée comme moins mauvaise",
+            "Ce phénomène apparaît dans le contexte des élections espagnoles",
+            "Analyse sociopolitique de la perception historique"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-sous-les-bombardements-russes-la-population-subit-coupures-d-electricite-et-temperatures-negatives_6816226_3210.html"
+              "url": "https://www.lemonde.fr/idees/article/2026/11/30/elections-en-espagne-dire-que-la-dictature-n-etait-pas-si-mauvaise-est-devenu-une-mode-parmi-les-jeunes_6816639_3232.html"
             }
           ]
         },
         {
-          "title": "Élections en Espagne : victoire des conservateurs",
+          "title": "Décès du syrien Riad Seif, entrepreneur et opposant atypique",
           "bullets": [
-            "Le Parti populaire obtient 132 sièges",
-            "Le parti d'extrême droite renforce sa présence",
-            "Pedro Sánchez subit une défaite électorale",
-            "Les réactions se multiplient en Europe"
+            "Riad Seif, ancien député et prisonnier politique syrien, est décédé",
+            "Il était revenu d’exil en 2024 après plusieurs années d’opposition",
+            "Sa mort marque la perte d’une figure singulière de l’opposition syrienne",
+            "Contexte de son engagement politique et économique"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-elections-en-espagne-apres-la-defaite-de-pedro-sanchez-et-la-victoire-des-conservateurs-suivez-les-dernieres-informations-et-reactions_6816331_3210.html"
+              "url": "https://www.lemonde.fr/disparitions/article/2026/11/30/le-syrien-riad-seif-entrepreneur-et-opposant-atypique-est-mort_6816638_3382.html"
             }
           ]
         }
@@ -92,32 +92,32 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Accident grave en Haute‑Saône : deux blessés",
+          "title": "Suspension de l’activité de l’abattoir de Haute‑Saône suite à une enquête",
           "bullets": [
-            "Un choc frontal a eu lieu sur une route de la Haute‑Saône",
-            "Deux personnes sont gravement blessées",
-            "Les secours sont intervenus rapidement",
-            "L'enquête sur les causes de l'accident est ouverte"
+            "L’abattoir de Haute‑Saône est mis à l’arrêt",
+            "Une enquête officielle a conduit à cette suspension",
+            "Impact sur l’emploi local et l’approvisionnement en viande",
+            "En attente de conclusions de l’enquête"
           ],
           "sources": [
             {
-              "name": "Les Affiches de la Haute‑Saône",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGxPUmVPQzZEMmpvamZkaGxpY1VvLUIyeldLVUZNM3RLSmtLb29tRHYzSVFKaG1HaWpXeVBFYXBNMzBENUswbHhERnhEZE91aVJnLU15UnV0UXBLMHZjRDZhTDVTeVN0VUhjcU1Ec1VXcXI0eHU3dVlVUXRqRGRJMHBla1lPZkJtTGlkMUlTWUtlSzR4bHR6OU5B?oc=5"
+              "name": "30 Millions d'Amis",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWZxTXFVUWU1dWgtY1ZVX1RFelY3eGNwZTBkbWJXcVlYQk1rODJ3TkJWaXJ5YVFKWHZpaDk3T0NEQ2IzbXRZWFhsbUZIa3dHX1BSWnpTZ2JVOFhkbmdQREdQcTNsZENBeTBmUTJDYkZfaS1UbWFxREVUd2VOWEI2aWVETFd3SnhYOHdFcnFYLUhXMXlJczFsQzhqU09KSUN4Wkg0TUh3MnM4QUUt?oc=5"
             }
           ]
         },
         {
-          "title": "Condamnation à perpétuité du djihadiste irakien Romain Garnier",
+          "title": "Meilleures sorties et activités en Haute‑Saône du 30 novembre au 6 décembre 2026",
           "bullets": [
-            "Romain Garnier, ancien champion de natation, a rejoint Daesh en Syrie",
-            "Il a été jugé par la justice irakienne",
-            "La peine prononcée est la réclusion à perpétuité",
-            "L'affaire souligne les risques de radicalisation en France"
+            "Sélection d’événements culturels et de loisirs dans le département 70",
+            "Propositions pour le week‑end et la semaine suivante",
+            "Ciblé aux résidents et visiteurs de la région",
+            "Informations pratiques sur dates et lieux"
           ],
           "sources": [
             {
-              "name": "France 3 Régions",
-              "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNQjRVZFZabTNfMEhGZHRCenRSXzEyZ0lDQWpKb0p4eGpoQk5JRS1NaW1nb2VlenZOTWNOMGI3LXNfRDF4T2k3WlhUaUZSMmVfYWg0ZElNekZqUXoyM0ZLZ3ZpSmlWSmNUVTQzV0dxUS11c1RERXUzMDBRWG1lSVFfR0ZWTy1pSEhXUS1Bcm9pcER5T1NxdlNyeWRiUEdzY2RxZDN1ck9qdTRzcFE0ZzRyTkVTTVVMcVZvZzlaeVJneGVxYXAzWDhmZXNiQ0RLOGNNRTJIRE5SWE9TRWplY0ZRSGo2Y1BaWmctcFZZN1dSQ3AtTzVoVnNDaFloMEJ3S2FIb3hQOHlkWTdSLTFnOXNaX05IN1Z5RFFCejZON1FqWnpXS3l0MVprN2dLd1ltcnZyaFpFcHppY0dBMU9VT2tqZXQ1M1Jmajc0MjljRXJ3WTJrdWV6ZnRhVW1Udk5IaWRYTGlYOG5BVEczdFRq?oc=5"
+              "name": "20 Minutes",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmNvX0tiLXptOEtwdGtFRmdiVl9xc2tqejRKZi1PeXRiTHNCc1FPMjNCTE9yZVBWdlRLZEpJZmNYdU5KajZ2aUwyVlJvS0NqTUdQWXdEQVBhMlY3S19raU9sdG9EbGpMakhyMV9rOGdpM2tGZTFHS0VpTzk4ZFE4WkNlMWRYWXVsUXhGVVhRakpaS24taFA3QmJqZEpNZklZUjVhU2RfQjJTN0c5RHhGTllFRV9JTjlPcmZqN2FJTmk1ajNtNll3UUpfR0JKTGF4OXlGeA?oc=5"
             }
           ]
         }
@@ -127,32 +127,32 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Disponibilité du Spotify Wrapped 2026",
+          "title": "Spectrum Super Heavy : la fusée européenne deux fois plus puissante qu’Ariane 6",
           "bullets": [
-            "Spotify prépare la rétrospective annuelle 2026",
-            "Les utilisateurs attendent la publication de leurs statistiques",
-            "Le service indique une sortie prévue dans les prochains mois",
-            "Cette fonctionnalité reste gratuite pour les abonnés"
+            "Isar Aerospace a présenté la fusée Spectrum Super Heavy",
+            "Puissance annoncée deux fois supérieure à Ariane 6",
+            "Visée pour des missions lourdes en orbite",
+            "Dévoilement le 30 novembre 2026"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/pop-culture/2387733-quand-sera-disponible-le-spotify-wrapped-2026.html"
+              "url": "https://www.numerama.com/sciences/2387867-ariane-6-na-qua-bien-se-tenir-voila-la-fusee-europeenne-spectrum-super-heavy-deux-fois-plus-puissante.html"
             }
           ]
         },
         {
-          "title": "GTA 6 impacte l’autonomie de la manette PS5",
+          "title": "Un astronaute de la NASA capture une aurore polaire depuis l’ISS avec un iPhone",
           "bullets": [
-            "Rockstar Games a optimisé le jeu pour une immersion maximale",
-            "Les tests montrent une consommation accrue de la batterie de la manette PS5",
-            "Les joueurs signalent une autonomie réduite de plusieurs heures",
-            "Des solutions de gestion d’énergie sont proposées par la communauté"
+            "L’astronaute Anil Menon publie une photo d’aurore depuis l’ISS",
+            "La prise de vue a été réalisée avec un iPhone",
+            "Publication le 28 novembre 2026",
+            "Illustration de la qualité des smartphones modernes"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/pop-culture/2387583-attention-gta-6-devore-lautonomie-de-la-manette-ps5.html"
+              "url": "https://www.numerama.com/sciences/2387785-un-astronaute-de-la-nasa-photographie-une-magnifique-aurore-polaire-depuis-liss-avec-un-simple-iphone.html"
             }
           ]
         }
@@ -162,17 +162,17 @@
       "label": "Applications · no-code · automatisation",
       "sujets": [
         {
-          "title": "Fives automatise le drive E. Leclerc de Tourlaville",
+          "title": "AI & Automation Ops : expert IA & automatisation low‑code chez Collective.work",
           "bullets": [
-            "L’entreprise Fives déploie une solution d’automatisation",
-            "Le nouveau drive E. Leclerc ouvre en Normandie",
-            "Le projet vise à améliorer la rapidité du service client",
-            "Cette initiative s’inscrit dans la modernisation du commerce de proximité"
+            "Annonce d’un poste d’expert IA et automatisation low‑code",
+            "Le poste est proposé par Collective.work",
+            "Ciblé aux professionnels du no‑code et de l’automatisation",
+            "Publication via Brief IA"
           ],
           "sources": [
             {
-              "name": "Voxlog",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ0s1aG5ZdFhaUDRtQ2tXZkliakY1b1pybEhrTnI1UE93Sm5SaUZMUklSUV9BTC0xMDV6T3ZVakdWT19qVDl0SXlfMmtxWGZxTmVBeGs3UTY1RjEwZVg0M01BYnJ5MnZMbHNyLUxzaFJBeHEzYk1wVHVvbzR2VjgyaTlqeWY0cUxsS1Q4dDBhNTVNNDE5WFJCVU5pQWFBV2k3ZHpFNnlabmRiWHB2Z1E?oc=5"
+              "name": "Brief IA",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2ZXSU1sMHM1enhnX0l0V0h1Y2ZwNC03aWgwYnI1X3pNcklPTllyblZ0YnhZTjR4T2o5Y3gtUVBHSnh1ZllkN09PanVkaTRzWjhxZUhtVGFGcVQyVjZqdnRvZVVfMzJKUkFoV2tQZVVNSWVsUUFhYVY0TDd5RUNDdFpzQWFHZGtrR256MlVsVFpORUtMMWdXUy1BQTRQRDlLT3cxeW5n?oc=5"
             }
           ]
         }
@@ -182,32 +182,32 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "Imprimante 3D à 450 $ capable de fabriquer des matériaux vivants",
+          "title": "Cyber Monday 2026 : promotions sur les imprimantes 3D pour les néophytes",
           "bullets": [
-            "Un nouveau modèle d’imprimante 3D coûte 450 dollars",
-            "Il permet de créer des structures biologiques vivantes",
-            "Cette technologie ouvre des perspectives en biotechnologie",
-            "Les premiers prototypes sont déjà testés en laboratoire"
+            "Sélection d’offres promotionnelles pour imprimantes 3D",
+            "Visées aux consommateurs souhaitant se lancer",
+            "Différents modèles et marques présentés",
+            "Date de l’offre : Cyber Monday 2026"
           ],
           "sources": [
             {
-              "name": "Journal du Geek",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVUR5UzNnR3lkQWtHSFlhRjhFcmI2ZE5vUGw4MllxN251Q3FTM2EzTXlfZy1IT0R6eEktOGJPYmpZRmh2OW11eF9RU3gzaEh3TkR6TUNwdmpwZ2hmVEJFOGxteDN5MlFEUEhFdjRMX3FiSUhzUVFPYkJiS3RRc2h0N21XNDdJOGY3SENyME9XUllUUkhpM0ExWmMzdmhYNVRwTzExVjM3dHYtSGRzQlE?oc=5"
+              "name": "Frandroid",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRlA0TjhVand5aXhnNXJxZDFTYXNyUnRON0ZOYTlBYzl5bTZOcEJiUmlMY0xfV2lfTDlqYVMyUHBCQlJSVWR6bW9VWE1udnFlc2tHanM5YTk5UDRhelQycmpiZDdTWE1zb2VUX01kNzBGWFA4aUpUTjF0eWFpUmcxTHdJSGhTanhaQ0JvQ1F6QmxrNDhFNXlkYTRYSlBJT0N1UTVTaUZ4VG94R1VfeUE?oc=5"
             }
           ]
         },
         {
-          "title": "Semaine d’impression 3D #569",
+          "title": "InfiMaker K1 : l’usinage 5 axes accessible en bureau",
           "bullets": [
-            "Une sélection d’articles et projets 3D a été publiée",
-            "Elle couvre des innovations matérielles et logicielles",
-            "Les contributeurs partagent leurs expériences de prototypage",
-            "Cette édition vise à inspirer la communauté maker"
+            "InfiMaker K1 propose l’usinage 5 axes pour usage de bureau",
+            "Solution destinée aux petites structures et makers",
+            "Annonce publiée par 3Dnatives",
+            "Mise en avant de la polyvalence de la machine"
           ],
           "sources": [
             {
-              "name": "Les Imprimantes 3D .fr",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzRERTdTNrNThLWHVORE1mV1Z4UXpzYVNsbHd4MTZLaXUyTk1zaXFybnNEc1VSVjFMaGN6dXRWYUJmSEdCMVNGMjhHY1luc1JPbkMxeEtoRGJvblZvQ0haeDgzTElxSjlmRTRuZWRSVzFqenY4RlE?oc=5"
+              "name": "3Dnatives",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wT29OZEFoZF9vamI5QlZBbTd4TEhZZzhUNzNhVXFPTWNSdEFDbzdtMmIyYkJuSkNSMDdHbkVwV003S3hiTGNFcE91NnVmVXhFRkZndXZUc1ZTSERURTR3VUpCbTlPb0RsMENyZ3NMT3PSAXZBVV95cUxOWDBQMlpNeDRtd3FTdWFxWjF6ckR1OHphV1FjeElwV2tvRk1IVUtSUHRlVXkxWjJHVlIteXYxS1hNTmNGZ2VGRUxnbEpVX3FPQ1EyNUUwSnZOOV9QenhlME5weW5JQkxEZlhDakZmNnA4X1VmSjNR?oc=5"
             }
           ]
         }
@@ -217,17 +217,17 @@
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Promesses de la droite espagnole après son arrivée au pouvoir",
+          "title": "Investir dans le bitcoin pour réduire ses impôts en 2027 : un dispositif méconnu en France",
           "bullets": [
-            "Alberto Feijóo annonce un million de logements neufs",
-            "Des baisses d’impôts sont prévues",
-            "Le programme inclut le prolongement du parc nucléaire",
-            "Ces mesures visent à relancer l’économie espagnole"
+            "Le bitcoin peut être utilisé pour optimiser la fiscalité en 2027",
+            "Placement encore peu connu des contribuables français",
+            "Avantages fiscaux déjà applicables aujourd’hui",
+            "Analyse des risques et bénéfices"
           ],
           "sources": [
             {
               "name": "BFM",
-              "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPV1JHa0lGVGRHNDZmSnFEcEVvRkp2R0lQY21oRmRXaEVGdU13TDVjTVpJbW0yejQ2VV9VZGlrMjl5QnlTLTlvX2pidGZKX0tEcFNuUUlldjI4TWVIOVJyZ2pGLXlmcjRYNzNYUnlqYm5nQlJnZnVCeUg4YXoxTGNXVkVaRXowNFdvWVBvVWdJc1Y0SzV2R1RFVVYtRFU2b3kwQ2RKdlNrSjNtNHRsdFNTck5XSEZNVU5FQlJ6YVVweFpRTnowZUZPVVFoVGRFeU5BQVRUNmd0dUlMZXk3dXFKRllLWFF5Zldkb2RxZmR6N0hVTTJ0Mm5UdkJRTDdDQW4wX3ZLRUhITVdWdUJtVjVFb0NfcGluRzRSX2NfbllSZlRMWkFsMm90ei05NEpGcDh1aGVLd0NYRDROd3hZaEwzTmFnUEdkRWktTEJ1U3BTbjEzaXgxMkxuNVBFVXdzMmxtaVlwMW5mMFg2MngtbVBvQUJR?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdUhNU0p5ZUV4d19nVFZOTV82alVZcWpvRUVXYXl4SzFSZUh0dk82QTVMWGlxcXA4aVJQZVlJTDZWajVScThjRDM3MlJMTzFXb2p5RGxKVXpiV3gzbWZUVDE3R1FEemh6Y1JBMmV0MGxyWHJpWkVENFI0NGhUcHdjam82eDJfQmJiaWk0NDhwaWRZaE1IOXVQNVRYODFBWC11OTlkdWNLR0h3T0ZDbHNvZHI4dWsyMl9Xd0JLOHJKWjlicVJnSHpXSWlnekhVbDhnb3FJcy1CWG5QZVcwZkREV3FCdzh5MERBc1lHeVNXcElFTTNKeWxNV0pvRkZQMGtS?oc=5"
             }
           ]
         }
@@ -286,9 +286,9 @@
             "Ligue des champions : 2e de la phase de ligue (13 pts)",
             "Adversaire au classement : 10e de Ligue 1 (17 pts)",
             "Actus du jour :",
-            "📰 Mercato : Nico Williams répond à l’intérêt du PSG (Foot Mercato)",
-            "📰 PSG 2-0 Lorient, Ligue 1 : Le PSG prend de l'avance (L'Équipe)",
-            "📰 PSG : Lucas Digne, la catastrophe est confirmée (Foot01)"
+            "📰 Mercato PSG : Ferran Torres se voit revenir à Valence après la C1 (DailyMercato)",
+            "📰 PSG : Ferran Torres est cash sur son avenir (Foot Mercato)",
+            "📰 En difficulté à Paris, Ferran Torres ouvre la porte à un retour en Liga avec des mots directs (Yahoo Actualités)"
           ],
           "sources": [
             {
@@ -296,16 +296,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
+              "name": "DailyMercato",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdzVLMGFvMnNUbHVlUjlGeEIwQm1zVGJkblFJenVhX29yeWl4YURZNlpXOUZUVmtDLU1BWnZ1cWZ4VG1Palk2MmduVnBGWHNvTk5aQlZiRkNiUmdaRk8zRmpMVWFJN0ZaaEZrNi00NzRnN0NBYnVkcEtVa1pQcjJwRE9EWkJJUHN2Ty10TllESGhWZ1pQNzRYMm9qanluQUk?oc=5"
+            },
+            {
               "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXFOakdIMkk4b29pLVNJOWt6bWFFSFVfZENOUE10VklwQ3pDbXQzbEVFSmtjLTdTN2RDcGVfcXhpamxSdTVjeHZUaFllZWNmUzN1SWdRSDljcmNWSy1OdXpQaVRHdVh4Z1dNTFhtSjBrOUV6ZjctS3ZCTmhtS2NXZm5zZDZtWl9GMnRMMW9YaDFMQ3paME15ZWNR?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeG8zMU85RlBFTlpxaUJUTHpPakNSUE9nYmEzeDc5c2dKdEdxT2ZiZG5sdnFadkxmSkFaQjlJaGtfNTdVdlBYRlFMR3c1QzdYc0VBWDJzcXdBZk5RVmFQaW1sQnA0YXY2dDdqelF5WjYzbTF5TmppT3JwdlBLNEdVN2E3N1pPTXhMeVlxdUlrNG8xcnNk?oc=5"
             },
             {
-              "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQzJveXhDWUV6NVZNbzAtYzdueG1NNVk4UEhOVWJXbDRuS1djQktDMW5Ha0ZTZDdRMmZ2Z21wM0NwUjhtMU5XRDhPUjh4Mm1zTHpKb1pCYllkdjZxd01RUjl6RnduMWFXX3pkck9CanhIZ0J1Um5iVFdKWnhOeFhHYTNpWk5IWEVLYWZYLVRLVQ?oc=5"
-            },
-            {
-              "name": "Foot01",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LWE5lOE92TTRLa2h0NS1mNVNQRGdkT1FXUlZ3aHpTaFdvRUJVQzBmcGI4QVRnRjBoRnBLQkdiS3N0Q3dDUnc2YU91MUxibDVuVTB2cW9MQVFldTBMZlV6dHdzbDhKam9TOTRkOGtMU3ZLdkJLZF9yVHAzVzl0UQ?oc=5"
+              "name": "Yahoo Actualités",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdmpJQUJMOUJGZHJBQVFXemhqX2hFSm1RU3pqNFNtSWlza21TSGRiaGdsUjVjOWJQbk5Mb200NGY4LUY2ekRDek0zQWZKc2lGV2FTRU9ISWgtdXNzcTZsOEtfaEwtenlEb0tIQWlSdWhXeEdaR21pUFQ4cjlheVNSa2NEdXNLNi1iOHhDa2VFQmt4MkU?oc=5"
             }
           ]
         }

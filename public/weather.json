@@ -1,13 +1,13 @@
 {
   "current": {
     "temp": 5,
-    "feels": 2,
-    "code": 45,
+    "feels": 3,
+    "code": 3,
     "is_night": false,
     "tmax": 6,
     "tmin": 3,
     "precip_prob": 5,
-    "wind": 8
+    "wind": 9
   },
   "steps": [
     {
@@ -36,19 +36,19 @@
     },
     {
       "hh": "13h",
-      "code": 3,
+      "code": 45,
       "is_night": false,
       "temp": 5,
       "precip": 0.0,
-      "wind": 6
+      "wind": 5
     },
     {
       "hh": "15h",
       "code": 3,
       "is_night": false,
-      "temp": 6,
+      "temp": 5,
       "precip": 0.0,
-      "wind": 6
+      "wind": 7
     },
     {
       "hh": "17h",
@@ -70,7 +70,7 @@
       "hh": "21h",
       "code": 3,
       "is_night": true,
-      "temp": 4,
+      "temp": 3,
       "precip": 0.0,
       "wind": 8
     },
@@ -80,7 +80,7 @@
       "is_night": true,
       "temp": 4,
       "precip": 0.0,
-      "wind": 7
+      "wind": 9
     }
   ],
   "days": [
