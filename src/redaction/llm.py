@@ -228,24 +228,28 @@ BACKENDS["groq"] = _groq
 
 
 def chat(system: str, user: str, *, temperature: float = 0.2,
-         max_tokens: int = 4000, json_mode: bool = True) -> str:
+         max_tokens: int = 4000, json_mode: bool = True,
+         providers: list[str] | None = None) -> str:
     """Rédige via une CHAÎNE de fournisseurs avec bascule automatique.
 
     On tente le premier fournisseur ; s'il est indisponible (429 quota, panne,
-    clé absente → LLMError), on passe au suivant. Par défaut : Gemini puis Groq
-    (secours). LLM_PROVIDER (singulier) force UN seul fournisseur ;
-    LLM_PROVIDERS (pluriel, séparés par des virgules) règle l'ordre.
+    clé absente → LLMError), on passe au suivant. L'argument `providers` force
+    la liste (ex. ["groq"]) ; sinon LLM_PROVIDER (singulier) force UN seul
+    fournisseur, LLM_PROVIDERS (pluriel, virgules) règle l'ordre, et le défaut
+    est Gemini puis Groq (secours).
     """
     forced = os.environ.get("LLM_PROVIDER", "").strip()
-    if forced:
-        providers = [forced]
+    if providers is not None:
+        chain = list(providers)
+    elif forced:
+        chain = [forced]
     else:
-        providers = [p.strip() for p in
-                     os.environ.get("LLM_PROVIDERS", "gemini,groq").split(",")
-                     if p.strip()]
+        chain = [p.strip() for p in
+                 os.environ.get("LLM_PROVIDERS", "gemini,groq").split(",")
+                 if p.strip()]
 
     errors = []
-    for name in providers:
+    for name in chain:
         backend = BACKENDS.get(name)
         if backend is None:
             errors.append(f"{name} : fournisseur inconnu")
