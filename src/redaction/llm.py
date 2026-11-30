@@ -8,6 +8,7 @@ le reste du code (rédacteur) n'a rien à changer.
 from __future__ import annotations
 
 import os
+import re
 import time
 
 import requests
@@ -180,6 +181,11 @@ def _groq(system: str, user: str, *, temperature: float, max_tokens: int,
                      {"role": "user", "content": user}],
         "temperature": temperature,
         "max_tokens": max_tokens,
+        # Les modèles gpt-oss « raisonnent » par défaut (effort moyen), ce qui
+        # consomme tout le budget de sortie et renvoie une génération vide
+        # (json_validate_failed). On force un raisonnement minimal pour laisser
+        # la place au JSON. Ignoré par les modèles sans raisonnement.
+        "reasoning_effort": "low",
     }
     if json_mode:
         base["response_format"] = {"type": "json_object"}
@@ -210,6 +216,24 @@ def _groq(system: str, user: str, *, temperature: float, max_tokens: int,
                 print(f"  Groq modèle {model} indisponible ({r.status_code}) "
                       f"→ modèle suivant")
                 last_err = f"Groq {r.status_code}: {r.text[:150]}"
+                break
+            # 413 « requête trop grosse » : le palier gratuit plafonne les
+            # jetons/minute (ex. 8000). On recalcule max_tokens pour que
+            # (entrée + sortie) tienne sous la limite, puis on réessaie.
+            if r.status_code == 413 and attempt < RETRIES:
+                m_lim = re.search(r"Limit (\d+)", r.text)
+                m_req = re.search(r"Requested (\d+)", r.text)
+                if m_lim and m_req:
+                    limit, requested = int(m_lim.group(1)), int(m_req.group(1))
+                    entree = requested - payload["max_tokens"]   # jetons d'entrée
+                    nouveau = limit - entree - 300               # marge
+                    if nouveau >= 400:
+                        print(f"  Groq 413 (demandé {requested} > {limit}) → "
+                              f"max_tokens {payload['max_tokens']}→{nouveau}, "
+                              f"réessai")
+                        payload = dict(payload, max_tokens=nouveau)
+                        continue
+                last_err = f"Groq 413: {r.text[:150]}"
                 break
             # Débit/indisponibilité → réessai sur le même modèle
             if r.status_code in (429, 500, 502, 503) and attempt < RETRIES:
