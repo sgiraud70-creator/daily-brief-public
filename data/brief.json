@@ -1,7 +1,7 @@
 {
   "date_str": "Lundi 30 novembre 2026",
   "audio_minutes": 11,
-  "read_minutes": 4,
+  "read_minutes": 5,
   "rubriques": [
     {
       "label": "Fête du jour",
@@ -22,32 +22,17 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Présidentielle 2027 : Bruno Retailleau dépassé par David Lisnard dans les sondages",
+          "title": "IA : l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur",
           "bullets": [
-            "Bruno Retailleau voit sa position dans les intentions de vote bousculée",
-            "David Lisnard, maire de Cannes, le devance dans les sondages",
-            "Retailleau reste optimiste quant à une remontée future",
-            "Contexte de la campagne présidentielle de 2027"
+            "L'Institut Paris Région alerte sur la forte croissance des data centers en Ile-de-France",
+            "Cette expansion augmente la consommation d'électricité et les émissions de CO2",
+            "Les autorités locales envisagent des régulations pour limiter l'impact environnemental",
+            "Des solutions de refroidissement durable sont recherchées pour les nouveaux sites"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html"
-            }
-          ]
-        },
-        {
-          "title": "Fin de la grève des agents des finances publiques : reprise du paiement des chèques au Trésor",
-          "bullets": [
-            "Après 43 jours de grève, les agents reprennent le travail le 30 novembre",
-            "Les chèques du Trésor sont à nouveau encaissés",
-            "La grève avait paralysé le paiement des prestations publiques",
-            "Reprise attendue comme un retour à la normale pour les usagers"
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/11/30/apres-43-jours-de-greve-les-agents-des-finances-publiques-encaissent-de-nouveau-les-cheques-au-tresor_6816628_823448.html"
+              "url": "https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html"
             }
           ]
         }
@@ -57,32 +42,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Élections en Espagne : montée d’une nostalgie de la dictature chez les jeunes",
+          "title": "OM-Levski Sofia : enquête ouverte pour tentatives de meurtre",
           "bullets": [
-            "Une tribune du Monde évoque une mode chez les jeunes espagnols",
-            "Certains jeunes jugent la dictature passée comme moins mauvaise",
-            "Ce phénomène apparaît dans le contexte des élections espagnoles",
-            "Analyse sociopolitique de la perception historique"
+            "Le parquet bulgare a ouvert une enquête après un incident avant le coup d’envoi d’un match",
+            "Des joueurs et staff du club ont été visés par des tirs suspectés d’être des tentatives de meurtre",
+            "L’enquête vise à identifier les auteurs et à sécuriser les prochains matchs",
+            "Le club a appelé à la vigilance et à la coopération avec les autorités"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/idees/article/2026/11/30/elections-en-espagne-dire-que-la-dictature-n-etait-pas-si-mauvaise-est-devenu-une-mode-parmi-les-jeunes_6816639_3232.html"
+              "url": "https://www.lemonde.fr/societe/article/2026/11/30/om-levski-sofia-une-enquete-ouverte-par-le-parquet-bulgare-pour-tentatives-de-meurtre_6816642_3224.html"
             }
           ]
         },
         {
-          "title": "Décès du syrien Riad Seif, entrepreneur et opposant atypique",
+          "title": "Rodrigo Duterte plaide non coupable devant la CPI pour crimes contre l’humanité",
           "bullets": [
-            "Riad Seif, ancien député et prisonnier politique syrien, est décédé",
-            "Il était revenu d’exil en 2024 après plusieurs années d’opposition",
-            "Sa mort marque la perte d’une figure singulière de l’opposition syrienne",
-            "Contexte de son engagement politique et économique"
+            "L’ancien président philippin compare son procès à un « spectacle politique »",
+            "La Cour pénale internationale a entendu les premiers témoignages",
+            "Duterte nie les accusations de crimes contre l’humanité liées à sa présidence",
+            "Le procès pourrait s’étendre sur plusieurs mois et attirer l’attention internationale"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/disparitions/article/2026/11/30/le-syrien-riad-seif-entrepreneur-et-opposant-atypique-est-mort_6816638_3382.html"
+              "url": "https://www.lemonde.fr/international/article/2026/11/30/rodrigo-duterte-l-ancien-president-des-philippines-plaide-non-coupable-devant-la-cpi-a-l-ouverture-de-son-proces-pour-crimes-contre-l-humanite_6816636_3210.html"
             }
           ]
         }
@@ -92,32 +77,32 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Suspension de l’activité de l’abattoir de Haute‑Saône suite à une enquête",
+          "title": "Cyclo-cross : Timéo Louison remporte à Rioz",
           "bullets": [
-            "L’abattoir de Haute‑Saône est mis à l’arrêt",
-            "Une enquête officielle a conduit à cette suspension",
-            "Impact sur l’emploi local et l’approvisionnement en viande",
-            "En attente de conclusions de l’enquête"
+            "Le coureur français Timéo Louison gagne la course de cyclo-cross à Rioz",
+            "Cette victoire renforce sa position dans le classement national",
+            "L’événement a rassemblé plus de 200 participants",
+            "Les organisateurs soulignent la bonne météo et la forte affluence du public"
           ],
           "sources": [
             {
-              "name": "30 Millions d'Amis",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWZxTXFVUWU1dWgtY1ZVX1RFelY3eGNwZTBkbWJXcVlYQk1rODJ3TkJWaXJ5YVFKWHZpaDk3T0NEQ2IzbXRZWFhsbUZIa3dHX1BSWnpTZ2JVOFhkbmdQREdQcTNsZENBeTBmUTJDYkZfaS1UbWFxREVUd2VOWEI2aWVETFd3SnhYOHdFcnFYLUhXMXlJczFsQzhqU09KSUN4Wkg0TUh3MnM4QUUt?oc=5"
+              "name": "Le Progrès",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFZyV3B6a1laQWVHdnlldmN4MmRqcVVBaVNmVktOVk1oNU1tMXowemRHVW5IaWIxci1mWjdwUlVJRm83TXQzZnV5b1RDbEZYb3Y2QkI4THZOOXdJaUFUbjFZMUNtbHBmZ3JYckNydmtsMFFqWllyUUdYX2hjbXdtWm40Qlp6cmZpOXBUckhteDhyZw?oc=5"
             }
           ]
         },
         {
-          "title": "Meilleures sorties et activités en Haute‑Saône du 30 novembre au 6 décembre 2026",
+          "title": "Le Club alpin français de Vesoul renouvelle ses instances dirigeantes",
           "bullets": [
-            "Sélection d’événements culturels et de loisirs dans le département 70",
-            "Propositions pour le week‑end et la semaine suivante",
-            "Ciblé aux résidents et visiteurs de la région",
-            "Informations pratiques sur dates et lieux"
+            "Le CA du Club alpin français de Vesoul a été réélu lors de l’assemblée générale",
+            "Nouvelle présidence et nouveaux membres du bureau ont été élus",
+            "Le club prévoit de développer des activités de montagne pour les jeunes",
+            "Les décisions ont été prises dans le respect des statuts associatifs"
           ],
           "sources": [
             {
-              "name": "20 Minutes",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmNvX0tiLXptOEtwdGtFRmdiVl9xc2tqejRKZi1PeXRiTHNCc1FPMjNCTE9yZVBWdlRLZEpJZmNYdU5KajZ2aUwyVlJvS0NqTUdQWXdEQVBhMlY3S19raU9sdG9EbGpMakhyMV9rOGdpM2tGZTFHS0VpTzk4ZFE4WkNlMWRYWXVsUXhGVVhRakpaS24taFA3QmJqZEpNZklZUjVhU2RfQjJTN0c5RHhGTllFRV9JTjlPcmZqN2FJTmk1ajNtNll3UUpfR0JKTGF4OXlGeA?oc=5"
+              "name": "L'Est Républicain",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRHJYRzhIRkZNdjRqaVFJRzlaUXBNbGpjNWZvNjhXSXNhelpTN1lQRTdxVjBNZ1lMR29TWXR3YzVMUmtMRTBVLXhJY0UzMEhVVzR1d1ltQjEzRVhEUkpLRGlrcHYyZjg5bGRnRGNCQjNacVBOZWVTcXdqUHZSZzlaUW5SbU4zRVJaOUhmLTZjYkpidFlwLUZMSDlkdW9yMkVtQlVCWUtZMm5MMDItRzAxWDZVVlV2VkRMcUE?oc=5"
             }
           ]
         }
@@ -127,32 +112,32 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Spectrum Super Heavy : la fusée européenne deux fois plus puissante qu’Ariane 6",
+          "title": "No Man’s Sky sera plus beau sur PS5 grâce à une technologie Sony",
           "bullets": [
-            "Isar Aerospace a présenté la fusée Spectrum Super Heavy",
-            "Puissance annoncée deux fois supérieure à Ariane 6",
-            "Visée pour des missions lourdes en orbite",
-            "Dévoilement le 30 novembre 2026"
+            "Sony a annoncé une mise à jour graphique pour No Man’s Sky sur PlayStation 5",
+            "La technologie utilise le ray tracing et l’upscaling AI pour améliorer les visuels",
+            "Les joueurs attendent une amélioration notable de la fidélité des textures",
+            "La mise à jour sera disponible en fin d’année via un patch gratuit"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/sciences/2387867-ariane-6-na-qua-bien-se-tenir-voila-la-fusee-europeenne-spectrum-super-heavy-deux-fois-plus-puissante.html"
+              "url": "https://www.numerama.com/pop-culture/2387787-no-mans-sky-va-devenir-beaucoup-plus-beau-sur-ps5-grace-a-une-nouvelle-technologie-de-sony.html"
             }
           ]
         },
         {
-          "title": "Un astronaute de la NASA capture une aurore polaire depuis l’ISS avec un iPhone",
+          "title": "Le Japon vide son budget d’aides à la voiture électrique, Tesla en tête",
           "bullets": [
-            "L’astronaute Anil Menon publie une photo d’aurore depuis l’ISS",
-            "La prise de vue a été réalisée avec un iPhone",
-            "Publication le 28 novembre 2026",
-            "Illustration de la qualité des smartphones modernes"
+            "Le gouvernement japonais a arrêté les subventions pour les véhicules électriques",
+            "Tesla a reçu le plus d’aides avant la clôture du dispositif",
+            "Nissan et Honda ont vu leurs demandes rejetées",
+            "Cette décision intervient dans un contexte de transition énergétique difficile"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/sciences/2387785-un-astronaute-de-la-nasa-photographie-une-magnifique-aurore-polaire-depuis-liss-avec-un-simple-iphone.html"
+              "url": "https://www.numerama.com/vroom/2387735-le-japon-a-vide-son-budget-daides-a-la-voiture-electrique-tesla-empoche-plus-que-nissan-et-honda.html"
             }
           ]
         }
@@ -162,17 +147,17 @@
       "label": "Applications · no-code · automatisation",
       "sujets": [
         {
-          "title": "AI & Automation Ops : expert IA & automatisation low‑code chez Collective.work",
+          "title": "GitHub propose cinq scripts Python pour un agent IA",
           "bullets": [
-            "Annonce d’un poste d’expert IA et automatisation low‑code",
-            "Le poste est proposé par Collective.work",
-            "Ciblé aux professionnels du no‑code et de l’automatisation",
-            "Publication via Brief IA"
+            "GitHub a publié une série de scripts Python destinés à créer des agents IA",
+            "Les scripts couvrent la génération de texte, la recherche d’information et l’automatisation de tâches",
+            "Ils sont disponibles gratuitement sur le dépôt officiel de GitHub",
+            "Cette initiative vise à faciliter l’adoption de l’IA par les développeurs"
           ],
           "sources": [
             {
               "name": "Brief IA",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2ZXSU1sMHM1enhnX0l0V0h1Y2ZwNC03aWgwYnI1X3pNcklPTllyblZ0YnhZTjR4T2o5Y3gtUVBHSnh1ZllkN09PanVkaTRzWjhxZUhtVGFGcVQyVjZqdnRvZVVfMzJKUkFoV2tQZVVNSWVsUUFhYVY0TDd5RUNDdFpzQWFHZGtrR256MlVsVFpORUtMMWdXUy1BQTRQRDlLT3cxeW5n?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1NCanlTb0xlZ1RMVjZSTEw1T185TkZmUTBZOTJkU1pmbW1DRlVCMENJTzZHU3VKYVJYUjZEU293Z00tSVlrR0IyTVNMLTdTTHc5WXRvbXBXZEdYSjJuaXFOMnkyUFlOX2NEaXpDRkljQV9Xd29qTlJlVnVlenRHc0JKVmx3MHluQkE?oc=5"
             }
           ]
         }
@@ -180,54 +165,59 @@
     },
     {
       "label": "Impression 3D",
+      "sujets": [],
+      "note": "source indisponible ce matin"
+    },
+    {
+      "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Cyber Monday 2026 : promotions sur les imprimantes 3D pour les néophytes",
+          "title": "Impôts 2026 : dernière chance de corriger votre déclaration en ligne",
           "bullets": [
-            "Sélection d’offres promotionnelles pour imprimantes 3D",
-            "Visées aux consommateurs souhaitant se lancer",
-            "Différents modèles et marques présentés",
-            "Date de l’offre : Cyber Monday 2026"
+            "Le délai de modification des déclarations d’impôt 2026 se termine dans quelques heures",
+            "Les contribuables peuvent rectifier leurs erreurs via le site officiel des impôts",
+            "Des pénalités s’appliquent en cas de dépôt tardif",
+            "Le service en ligne reste accessible 24/7 jusqu’à la clôture du délai"
           ],
           "sources": [
             {
-              "name": "Frandroid",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRlA0TjhVand5aXhnNXJxZDFTYXNyUnRON0ZOYTlBYzl5bTZOcEJiUmlMY0xfV2lfTDlqYVMyUHBCQlJSVWR6bW9VWE1udnFlc2tHanM5YTk5UDRhelQycmpiZDdTWE1zb2VUX01kNzBGWFA4aUpUTjF0eWFpUmcxTHdJSGhTanhaQ0JvQ1F6QmxrNDhFNXlkYTRYSlBJT0N1UTVTaUZ4VG94R1VfeUE?oc=5"
+              "name": "TF1 Info",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMmFXUllzVHk0TEtyQmdtYk1HUUVmUmh2RDVQclE2SGtFbWRJNHpzdm9rOUw1UTFSYjBQYndNUGtFaFNUNnotTU00ZUVKdUZvUXVnZGttdl9GUGZGMWpPbnUxUVkwd1k2cExjS1RrRlB6MndYNWw2ZUVNWjMySGRtbnpHOFRNdjQwcDZsazJlZldtRmUxTVQwNG95RjZxR3lWNmJwM1lscEN1blBVa2E4SzlQa18xZkt2b2RQWV9yN2R5dkJqN2VFMWhTYjJUbnM?oc=5"
             }
           ]
         },
         {
-          "title": "InfiMaker K1 : l’usinage 5 axes accessible en bureau",
+          "title": "Programme d’Alberto Núñez Feijóo : baisses d’impôts, fermeté sur l’immigration, réduction de la dette",
           "bullets": [
-            "InfiMaker K1 propose l’usinage 5 axes pour usage de bureau",
-            "Solution destinée aux petites structures et makers",
-            "Annonce publiée par 3Dnatives",
-            "Mise en avant de la polyvalence de la machine"
+            "Le nouveau programme du Premier ministre espagnol prévoit une réduction des impôts",
+            "Il inclut des mesures plus strictes sur l’immigration",
+            "Une stratégie de réduction du déficit public est annoncée",
+            "Ces propositions seront débattues au Parlement avant leur adoption"
           ],
           "sources": [
             {
-              "name": "3Dnatives",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wT29OZEFoZF9vamI5QlZBbTd4TEhZZzhUNzNhVXFPTWNSdEFDbzdtMmIyYkJuSkNSMDdHbkVwV003S3hiTGNFcE91NnVmVXhFRkZndXZUc1ZTSERURTR3VUpCbTlPb0RsMENyZ3NMT3PSAXZBVV95cUxOWDBQMlpNeDRtd3FTdWFxWjF6ckR1OHphV1FjeElwV2tvRk1IVUtSUHRlVXkxWjJHVlIteXYxS1hNTmNGZ2VGRUxnbEpVX3FPQ1EyNUUwSnZOOV9QenhlME5weW5JQkxEZlhDakZmNnA4X1VmSjNR?oc=5"
+              "name": "l'Opinion",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLXFJZURKb3J3MEVLaWpKMlRycG15MU55U01kLWoxQ0JDOFJHRGIwbTVFMnlpWktkR2l0Q3FldnBKUnBkZjE5TUFmSjFaOGtNYlpHWmNDcEJLTmUyTGxreDBVQVBTOVR4YmF1MmNVc0NHZzNVNUl2WGEtT2Y1WXFpa3p2eURFcWVaUUREenNtLU1CTTZrUmNsWnhFVGVVa05UcEk1dVRxVU51aEtMN09EaFBkb3I5OEhUR2t3UEVkMWNiQ0NQZ3VaMTRMMTZWMlBxdGdTRU1yNEt3aVRDTlpN?oc=5"
             }
           ]
         }
       ]
     },
     {
-      "label": "À savoir · vie pratique",
+      "label": "Sport général",
       "sujets": [
         {
-          "title": "Investir dans le bitcoin pour réduire ses impôts en 2027 : un dispositif méconnu en France",
+          "title": "Le plus grand match de rugby de tous les temps : les Bleus et Dupont salués par la presse internationale",
           "bullets": [
-            "Le bitcoin peut être utilisé pour optimiser la fiscalité en 2027",
-            "Placement encore peu connu des contribuables français",
-            "Avantages fiscaux déjà applicables aujourd’hui",
-            "Analyse des risques et bénéfices"
+            "La finale de la Coupe du monde de rugby a été qualifiée de « plus grand match » par les médias",
+            "Les joueurs français, notamment Antoine Dupont, ont reçu des éloges pour leur performance",
+            "Le match a attiré une audience record à l’échelle mondiale",
+            "Les Bleus ont remporté le titre, renforçant leur position parmi les meilleures équipes"
           ],
           "sources": [
             {
-              "name": "BFM",
-              "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdUhNU0p5ZUV4d19nVFZOTV82alVZcWpvRUVXYXl4SzFSZUh0dk82QTVMWGlxcXA4aVJQZVlJTDZWajVScThjRDM3MlJMTzFXb2p5RGxKVXpiV3gzbWZUVDE3R1FEemh6Y1JBMmV0MGxyWHJpWkVENFI0NGhUcHdjam82eDJfQmJiaWk0NDhwaWRZaE1IOXVQNVRYODFBWC11OTlkdWNLR0h3T0ZDbHNvZHI4dWsyMl9Xd0JLOHJKWjlicVJnSHpXSWlnekhVbDhnb3FJcy1CWG5QZVcwZkREV3FCdzh5MERBc1lHeVNXcElFTTNKeWxNV0pvRkZQMGtS?oc=5"
+              "name": "Rugbyrama",
+              "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOY3JZU19nMUJQdVlVWVctY1hZMkFJcVc3akZHaS1ZbDBkWTctemk1SjU3N0JUY0FLSmRKTWppTngxeTZsd3pBQmptanZ4eTlheFNmOHVVeXFCRTJlNllQZ1psRk5vUDdlc3lfbDdtRk41azlWY2dCdlJDWHQ3aU9XdjlVNTcxdXVCVndESmgzWUhHTW5SUnF1MFl3UzhpT2ROMkRZMUVKcmswVXV3R2l5N3NJSlVlTFlLdWpJV2VZbXpsUWtHVzloWHZhOVZKMlFRNEZnV0xWWlBPVGlaZEZfMVB1SGpBakZKd002bHU4WlhGZGNPbHBLT19mMnN0Mjd1RHBpMEM3cVpUWWpaYUdTWURXYkZhSnpaRTNxSmtjc3RBeVE?oc=5"
             }
           ]
         }
@@ -286,9 +276,9 @@
             "Ligue des champions : 2e de la phase de ligue (13 pts)",
             "Adversaire au classement : 10e de Ligue 1 (17 pts)",
             "Actus du jour :",
-            "📰 Mercato PSG : Ferran Torres se voit revenir à Valence après la C1 (DailyMercato)",
-            "📰 PSG : Ferran Torres est cash sur son avenir (Foot Mercato)",
-            "📰 En difficulté à Paris, Ferran Torres ouvre la porte à un retour en Liga avec des mots directs (Yahoo Actualités)"
+            "📰 Le PSG va faire une offre pour Facundo Herrera ! (Foot Mercato)",
+            "📰 PSG 2-0 Lorient, Ligue 1 : Le PSG prend de l'avance (L'Équipe)",
+            "📰 Barcola au PSG, Liverpool le dépose à l'aéroport (Foot01)"
           ],
           "sources": [
             {
@@ -296,16 +286,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "DailyMercato",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdzVLMGFvMnNUbHVlUjlGeEIwQm1zVGJkblFJenVhX29yeWl4YURZNlpXOUZUVmtDLU1BWnZ1cWZ4VG1Palk2MmduVnBGWHNvTk5aQlZiRkNiUmdaRk8zRmpMVWFJN0ZaaEZrNi00NzRnN0NBYnVkcEtVa1pQcjJwRE9EWkJJUHN2Ty10TllESGhWZ1pQNzRYMm9qanluQUk?oc=5"
-            },
-            {
               "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeG8zMU85RlBFTlpxaUJUTHpPakNSUE9nYmEzeDc5c2dKdEdxT2ZiZG5sdnFadkxmSkFaQjlJaGtfNTdVdlBYRlFMR3c1QzdYc0VBWDJzcXdBZk5RVmFQaW1sQnA0YXY2dDdqelF5WjYzbTF5TmppT3JwdlBLNEdVN2E3N1pPTXhMeVlxdUlrNG8xcnNk?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3VPMjJqZUZ4WXlMWUczclVqN0lZM0dpaHJFMWt1RnJlaXVjTzM4a285SHVCdVNmTkQzMkppRllvaEhFV29oZjVMR0c4WXExQVFCejAza00yckZMUmV3T3Z1QkUzaDhrR29NWUVhaVVBZEkzOW1MOTNBXzJiTTNFMHR0LXNPa3BubEpkNVpoZWZIY2ktYWlQYWhYOA?oc=5"
             },
             {
-              "name": "Yahoo Actualités",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdmpJQUJMOUJGZHJBQVFXemhqX2hFSm1RU3pqNFNtSWlza21TSGRiaGdsUjVjOWJQbk5Mb200NGY4LUY2ekRDek0zQWZKc2lGV2FTRU9ISWgtdXNzcTZsOEtfaEwtenlEb0tIQWlSdWhXeEdaR21pUFQ4cjlheVNSa2NEdXNLNi1iOHhDa2VFQmt4MkU?oc=5"
+              "name": "L'Équipe",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQzJveXhDWUV6NVZNbzAtYzdueG1NNVk4UEhOVWJXbDRuS1djQktDMW5Ha0ZTZDdRMmZ2Z21wM0NwUjhtMU5XRDhPUjh4Mm1zTHpKb1pCYllkdjZxd01RUjl6RnduMWFXX3pkck9CanhIZ0J1Um5iVFdKWnhOeFhHYTNpWk5IWEVLYWZYLVRLVQ?oc=5"
+            },
+            {
+              "name": "Foot01",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQUxtODd4TWctZDFGT0RicXVfVFdWa21rdTV6czNjc2JFM2xVWEMtTGQ3d2cxYkVjVTd3MXV2eC1JTnlLSjhsTVpVaGp4VE4zZ01TcWhLUkYweEh5X1ZSdUpRRjJkZWxnTWR6OTNXcEZBaHU5OHl2dk41RzJUSjlBNw?oc=5"
             }
           ]
         }
