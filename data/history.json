@@ -1,71 +1,5 @@
 [
   {
-    "url": "https://www.lemonde.fr/idees/article/2026/11/23/antoine-lilti-historien-il-est-tres-frappant-dans-les-mobilisations-en-cours-de-voir-que-ces-jeunes-reclament-que-la-promesse-des-lumieres-soit-tenue_6814349_3232.html",
-    "title": "Mobilisations sociales : les jeunes réclament la réalisation des promesses des Lumières",
-    "rubrique": "France",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.lemonde.fr/politique/article/2026/11/23/en-guadeloupe-la-defaillance-de-la-securite-sociale-met-en-difficulte-de-nombreux-beneficiaires_6814340_823448.html",
-    "title": "Crise de la Sécurité sociale en Guadeloupe : des milliers de bénéficiaires en difficulté",
-    "rubrique": "France",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.lemonde.fr/outre-mer/article/2026/11/22/guadeloupe-le-chu-victime-d-une-cyberattaque-de-grande-ampleur-le-plan-blanc-declenche_6814248_1840826.html",
-    "title": "Cyberattaque majeure au CHU de Guadeloupe : le plan blanc déclenché",
-    "rubrique": "France",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.lemonde.fr/politique/article/2026/11/22/a-angers-militants-identitaires-et-antifascistes-se-toisent-en-marge-d-un-rassemblement-interdit-contre-le-racisme-anti-blancs_6814249_823448.html",
-    "title": "Conflit identitaire à Angers : affrontements entre militants d’extrême droite et antifascistes",
-    "rubrique": "France",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.lemonde.fr/societe/article/2026/11/23/l-itineraire-d-hugues-moutouh-prefet-provocateur-et-dominant-ex-bras-droit-de-claude-gueant-aujourd-hui-soupconne-d-etre-une-taupe-du-rn_6814310_3224.html",
-    "title": "Hugues Moutouh, ex-bras droit de Claude Guéant, soupçonné d’être une « taupe » du RN",
-    "rubrique": "France",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.lemonde.fr/afrique/article/2026/11/23/maman-les-gens-qui-t-ont-decoupee-sont-revenus-nous-chercher-dans-l-est-de-la-rdc-la-guerre-impossible-contre-les-adf-groupe-arme-affilie-a-l-etat-islamique_6814346_3212.html",
-    "title": "RDC : atrocités commises par les ADF, groupe armé affilié à l’État islamique",
-    "rubrique": "International",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.lemonde.fr/international/article/2026/11/22/a-istanbul-des-milliers-de-manifestants-ont-denonce-la-mise-sous-tutelle-des-medias-d-opposition-par-l-etat_6814246_3210.html",
-    "title": "Manifestations en Turquie : dénonciation de la tutelle étatique sur les médias d’opposition",
-    "rubrique": "International",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.lemonde.fr/international/article/2026/11/23/des-criminels-et-des-russes-sous-sanction-ont-pu-agir-en-europe-grace-a-des-papiers-d-identite-roumains-frauduleux_6814344_3210.html",
-    "title": "Roumanie : des criminels et Russes sous sanctions utilisent des papiers d’identité frauduleux",
-    "rubrique": "International",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.lemonde.fr/international/article/2026/11/23/puja-kumar-23-ans-si-vous-etes-ne-pauvre-en-inde-mieux-vaut-ne-pas-etre-ne-du-tout_6814353_3210.html",
-    "title": "Inde : précarité des jeunes et fonction publique comme dernier recours",
-    "rubrique": "International",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.numerama.com/tech/2379931-internet-cessera-de-fonctionner-sans-explication-attention-le-service-quad9-coupe-en-france-ce-mardi-verifiez-si-vous-lutilisez.html",
-    "title": "Quad9 coupe ses services en France à partir du 24 novembre : vérifiez votre configuration DNS",
-    "rubrique": "IA & nouvelles technologies",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.numerama.com/tech/2379779-cest-quoi-stryx-ai-cette-start-up-francaise-qui-veut-intercepter-les-drones.html",
-    "title": "Stryx AI : la start-up française qui vise à intercepter les drones",
-    "rubrique": "IA & nouvelles technologies",
-    "date": "2026-11-23"
-  },
-  {
     "url": "https://www.lemonde.fr/societe/article/2026/11/24/six-deputes-lfi-portent-plainte-pour-des-menaces-de-mort-anonymes_6814471_3224.html",
     "title": "Menaces de mort contre six députés LFI : enquête en cours",
     "rubrique": "France",
@@ -544,5 +478,71 @@
     "title": "Jordie Barrett élu meilleur joueur du monde, Louis Bielle‑Biarrey en deuxième place",
     "rubrique": "Sport général",
     "date": "2026-11-30"
+  },
+  {
+    "url": "https://www.lemonde.fr/politique/article/2026/12/01/budget-2027-les-discussions-entre-le-ps-et-sebastien-lecornu-dans-l-impasse_6817046_823448.html",
+    "title": "Budget 2027 : les discussions entre le PS et Sébastien Lecornu dans l’impasse",
+    "rubrique": "France",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
+    "title": "Réforme des retraites : propositions des candidats à la présidentielle de 2027",
+    "rubrique": "France",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.lemonde.fr/idees/article/2026/12/01/elections-legislatives-espagnoles-avec-vox-l-espagne-s-engage-dans-une-regression-memorielle_6817111_3232.html",
+    "title": "Elections législatives espagnoles : le risque de régression mémorielle avec Vox",
+    "rubrique": "International",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.lemonde.fr/international/article/2026/12/01/en-espagne-santiago-abascal-l-artisan-du-retour-de-l-extreme-droite-aux-portes-du-pouvoir_6817078_3210.html",
+    "title": "Santiago Abascal, l’artisan du retour de l’extrême droite aux portes du pouvoir en Espagne",
+    "rubrique": "International",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWWVBZEFEYUhUeXhfY284eXEzMUJaWTNXX1AwcnFhMTdLaVdsamd6NGJOemhCVWxNYmVsYlJGSE51eFVLYU0tVnRGTUtfU3RhOEJfdFphaXlOeWpCSmJFUWRUaVhwcE5PeHFtUzVJdDZkb19qMHV5NUEtQWNhQ05aSnpyQXdEeUVVSEpyc2JId2tlc2FVRUhyVmt5MTk3UHk4RDF5VkdLcEdpNDNFLVRpNVdEZlhnNHd0T1BTdlN6WUpMWDhkeng0OVJEOHRMdl8tN0ZFdmtOSQ?oc=5",
+    "title": "Arnaques au photocopieur : une commune de Haute‑Saône doit régler 692 000 €",
+    "rubrique": "Actualité locale",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZHFOYVNyRlJ2M2FyN2gzV2FiVlJvSjVfSDllejN5c09Ya3kxMmZ1aUp4NDJCRWMzeGotbExDYVpRNFJnek4wdHZnVFRFbU5mVU5aQXpzbTBwb2RUcWE3QW9fbVRZVkZXS3k0R2p6SEhXZUp1TDdWSEV2UFg5UVdyMWd2ZHphSllTQnc1dTdsZlpSdVl3YUdYYVdhRHNVcnpNVXVjQzV6b0NuSU1H?oc=5",
+    "title": "Google veut transformer son moteur de recherche en agent IA personnel",
+    "rubrique": "IA & nouvelles technologies",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXVwOFpEUjJETHFSWVU0bXpJTGk2YzZTYUdvNU9WZlBhUUNxN1hxWEZyZ1lRcGRraG9WZUgtZFVQYXdycXJXZFJXWnhHa2huQTlaamttb2F0aUVORHBLZHU1WjBFNWU2NW5nOTlKc3kzVDB1SXZOZENXb19nTGpUTl9oNk95WENvX1k1dDZRblhKVE0tVTdXTzdxY0hSZ2JxQUR3TGxHblFNMVFOUHYyZVNiVmt4TUc0ajVBVjR6QnYyYUdV?oc=5",
+    "title": "LoyJoy : plateforme d’agents IA pour automatiser chat et assistance téléphonique",
+    "rubrique": "IA & nouvelles technologies",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.3dnatives.com/artec-jet-scanner-3d-portable-01122026/",
+    "title": "Scanner 3D portable pour mesurer la fonte des glaces",
+    "rubrique": "Impression 3D",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeTYwZ2RsVUdZUlZSMzhaWHJSeTdPeEZVYmNGZzJyUDB0WUEyUG9wVHJNYTdZdzVJc2NqdG9TWncyNnRSUTU5RjdzaVRobHZVSS1EV0NMTFNlZ3A4M0taSk5HNFAtSlc0el9RR1hOSG5aZVhmdTBBX2V1ZlA5dDlhWmpqdjJoZnVsaEVuTVlyTzdxd1Y1a2pWQWlmNEpMVG5Id3I1UXluOGl4R0ZsVDRXU0x1R19EYWNfY2pOcWhoUnBmUjlFSnNqdU1SR2tLLWNzQXc?oc=5",
+    "title": "Colis vide, une arnaque fréquente sur les sites de revente entre particuliers",
+    "rubrique": "À savoir · vie pratique",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQSlFKNmFaMm5LM1lzQ3pwbEJaMkZUU1NpRVRqLTA3aDJqaGgyU0NNbTZybUVCU0VnVURIUU1wNFhzTzJGVndoWWoyYmdSUWpDOFVDYVExX25HS215WERlR2s4N2ZoOVl1Zk9kM1FhR0FEREs0RVNpUGRLdkFneWJ1bXplbU5TZ2pSczZybVBsXzVsS3c2dldhdUxoTUNHS2Q2NkdGWUowX0J3dG1vVFNsdzJBZTRnaUJnTjEwWVJIcF9yQVRqN2pwaFJHTWJIT3hQMHl0bXh2QWhXY2tpeDFSanA2SmQzTndMR3VQeWZvaXNtMGo4RTdZNmxzRjhHZTJtSWtLdkVBV3VEaTFFV01jbWN3?oc=5",
+    "title": "Arnaque au faux conseiller bancaire : 23 000 € détournés dans le Tarn",
+    "rubrique": "À savoir · vie pratique",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTG8zeEl6MTJPQzZfRTcwTzFwYkxqbDQ0aU1ZaHp3aXNiSjBOQ19fWFF1SHJWeVNVRGRreVRuZnI5VlJRRVZ3U0FwSDllRVFNUy1RSWFqNE5LaVU2cFpoT1VyZkpJYkZjSkJJMTRfZW9uYWd3WV9yam9WZnVUdXFlUnRpX0NsMERTYjNSRHp2SzZwMU51RC1ETV9hWlZMZjlBaUtfd1BsbXFwa2UtMHBjSUwxT1o3eDNzclJCNXk4T2hydWJ6YkVjZWl6X3ozeXlFcFNTRC1tcUNnUFY5S3hwMk0xWFNtbG94S0Q5eHcySnh1RjdJSDB1VUFCV3AzYl9DSDc5d0FJN3E?oc=5",
+    "title": "France s’en sort après un match à trois prolongations contre la Suède",
+    "rubrique": "Sport général",
+    "date": "2026-12-01"
   }
 ]
