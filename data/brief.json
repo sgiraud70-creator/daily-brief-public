@@ -1,18 +1,18 @@
 {
-  "date_str": "Mardi 1 décembre 2026",
+  "date_str": "Mercredi 2 décembre 2026",
   "audio_minutes": 11,
-  "read_minutes": 5,
+  "read_minutes": 4,
   "rubriques": [
     {
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Eloi, Florence et Rondro",
+          "title": "Aujourd'hui, on souhaite la fête : Bibiane, Silvère, Jan et Jessé",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/1/12/2026/1-Decembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/2/12/2026/2-Decembre-2026.html"
             }
           ]
         }
@@ -22,32 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Budget 2027 : les discussions entre le PS et Sébastien Lecornu dans l’impasse",
+          "title": "Présidentielle 2027 : Emmanuel Macron, l’impossible retrait",
           "bullets": [
-            "Les dirigeants socialistes ont été reçus lundi soir à Matignon",
-            "Le débat porte sur le projet de loi de finances 2027",
-            "Sébastien Lecornu, ministre de l’Intérieur, est l’interlocuteur du PS",
-            "Aucun accord n’a été trouvé, la situation reste bloquée"
+            "Le chef de l’État intervient à plusieurs reprises ces derniers jours",
+            "Sujet traité dans un article du Monde le 2 décembre 2026",
+            "Contexte de la prochaine élection présidentielle de 2027",
+            "Réactions politiques autour de la décision de retrait"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/01/budget-2027-les-discussions-entre-le-ps-et-sebastien-lecornu-dans-l-impasse_6817046_823448.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html"
             }
           ]
         },
         {
-          "title": "Réforme des retraites : propositions des candidats à la présidentielle de 2027",
+          "title": "Structures d’insertion : baisse de financement de l’État",
           "bullets": [
-            "Les candidats exposent leurs plans sur l’âge légal, la durée de cotisation et la prise en compte de la pénibilité",
-            "Le débat inclut la question de la capitalisation versus le système par répartition",
-            "Chaque programme propose des mesures pour garantir la pérennité du système",
-            "Les propositions suscitent des réactions contrastées parmi les syndicats et les experts"
+            "Les entreprises, agences de travail temporaire et associations sont concernées",
+            "Le financement de l’État a été réduit, affectant les postes d’insertion",
+            "Les acteurs dénoncent la rupture des engagements précédents",
+            "Impact sur l’emploi et les dispositifs d’insertion"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html"
+              "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/02/on-nous-a-dit-qu-il-fallait-doubler-les-postes-d-insertion-et-maintenant-qu-il-faut-tout-stopper-les-structures-d-insertion-vers-l-emploi-destabilisees-par-les-baisses-de-financement-de-l-etat_6817492_6768900.html"
             }
           ]
         }
@@ -57,32 +57,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Elections législatives espagnoles : le risque de régression mémorielle avec Vox",
+          "title": "Ford ferme son usine historique de Cologne, en Allemagne",
           "bullets": [
-            "Les résultats électoraux ouvrent la voie à une possible coalition avec le parti d’extrême droite Vox",
-            "Les analystes craignent un recul des droits historiques et des politiques mémorielles",
-            "Vox a obtenu 16 % des voix, renforçant son influence au Parlement",
-            "Le débat se joue sur la gouvernance et la préservation de la démocratie"
+            "Le constructeur américain met fin à la production à Cologne",
+            "Fermeture annoncée le 2 décembre 2026",
+            "Impact sur l’emploi local et la chaîne d’approvisionnement",
+            "Conséquences pour le secteur automobile allemand"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/idees/article/2026/12/01/elections-legislatives-espagnoles-avec-vox-l-espagne-s-engage-dans-une-regression-memorielle_6817111_3232.html"
+              "url": "https://www.lemonde.fr/economie/article/2026/12/02/ford-ferme-son-usine-historique-de-cologne-en-allemagne_6817494_3234.html"
             }
           ]
         },
         {
-          "title": "Santiago Abascal, l’artisan du retour de l’extrême droite aux portes du pouvoir en Espagne",
+          "title": "Après la défaite de Pedro Sanchez, l’UE bascule à droite",
           "bullets": [
-            "Ancien membre du Parti populaire, il dirige le parti Vox",
-            "Vox a consolidé son score avec 16 % des suffrages",
-            "Abascal joue un rôle clé dans les négociations de coalition",
-            "Sa montée alimente les inquiétudes sur la polarisation politique en Espagne"
+            "La défaite du Premier ministre espagnol modifie l’équilibre politique de l’UE",
+            "Les sociaux-démocrates ne sont plus au pouvoir",
+            "Analyse de la nouvelle orientation à droite de l’Union européenne",
+            "Conséquences pour les politiques européennes"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/01/en-espagne-santiago-abascal-l-artisan-du-retour-de-l-extreme-droite-aux-portes-du-pouvoir_6817078_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/02/apres-la-defaite-de-pedro-sanchez-en-espagne-jamais-l-union-europeenne-n-a-ete-aussi-a-droite_6817491_3210.html"
             }
           ]
         }
@@ -92,19 +92,24 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Arnaques au photocopieur : une commune de Haute‑Saône doit régler 692 000 €",
+          "title": "Plus de cent communes mobilisées au 40e Téléthon",
           "bullets": [
-            "Une fraude a été découverte concernant l’achat de photocopieurs",
-            "La collectivité locale est condamnée à rembourser 692 000 € aux fournisseurs",
-            "L’affaire met en lumière des failles de contrôle des marchés publics",
-            "Les élus promettent un audit complet des procédures d’achat"
+            "Une mobilisation massive de communes pour le Téléthon",
+            "Plus de cent collectivités participent",
+            "Événement organisé par L’Est Républicain",
+            "Objectif de collecte de fonds pour la recherche"
           ],
-          "sources": [
-            {
-              "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWWVBZEFEYUhUeXhfY284eXEzMUJaWTNXX1AwcnFhMTdLaVdsamd6NGJOemhCVWxNYmVsYlJGSE51eFVLYU0tVnRGTUtfU3RhOEJfdFphaXlOeWpCSmJFUWRUaVhwcE5PeHFtUzVJdDZkb19qMHV5NUEtQWNhQ05aSnpyQXdEeUVVSEpyc2JId2tlc2FVRUhyVmt5MTk3UHk4RDF5VkdLcEdpNDNFLVRpNVdEZlhnNHd0T1BTdlN6WUpMWDhkeng0OVJEOHRMdl8tN0ZFdmtOSQ?oc=5"
-            }
-          ]
+          "sources": []
+        },
+        {
+          "title": "Jean Tisserand sublime trois peintres haut-saônois",
+          "bullets": [
+            "Exposition artistique présentée par la Presse de Vesoul",
+            "Jean Tisserand met en avant trois peintres locaux",
+            "Événement culturel dans le Haut-Saône",
+            "Mise en lumière du patrimoine artistique régional"
+          ],
+          "sources": []
         }
       ]
     },
@@ -112,32 +117,67 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Google veut transformer son moteur de recherche en agent IA personnel",
+          "title": "Calendrier de sortie de la série HBO Harry Potter",
           "bullets": [
-            "Google explore le développement d’un assistant IA intégré au moteur de recherche",
-            "Le projet vise à offrir des réponses personnalisées et contextuelles",
-            "Il s’inscrit dans la concurrence avec les assistants vocaux et les IA génératives",
-            "Le déploiement pourrait commencer d’ici la fin de l’année"
+            "Annonce du calendrier de diffusion de la série HBO",
+            "Date de sortie précisée pour les fans de la saga",
+            "Informations publiées par Numerama le 2 décembre 2026",
+            "Attente médiatique autour du projet"
           ],
           "sources": [
             {
-              "name": "Next.ink",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZHFOYVNyRlJ2M2FyN2gzV2FiVlJvSjVfSDllejN5c09Ya3kxMmZ1aUp4NDJCRWMzeGotbExDYVpRNFJnek4wdHZnVFRFbU5mVU5aQXpzbTBwb2RUcWE3QW9fbVRZVkZXS3k0R2p6SEhXZUp1TDdWSEV2UFg5UVdyMWd2ZHphSllTQnc1dTdsZlpSdVl3YUdYYVdhRHNVcnpNVXVjQzV6b0NuSU1H?oc=5"
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/pop-culture/2389329-harry-potter-on-connait-enfin-le-calendrier-de-sortie-de-la-serie-hbo.html"
             }
           ]
         },
         {
-          "title": "LoyJoy : plateforme d’agents IA pour automatiser chat et assistance téléphonique",
+          "title": "Résumé de X‑Men avant Avengers : Doomsday",
           "bullets": [
-            "LoyJoy propose des agents IA dédiés aux entreprises",
-            "La solution automatise les réponses clients via chat et appels téléphoniques",
-            "Elle vise à réduire les coûts de support et améliorer la réactivité",
-            "Le service est disponible en mode SaaS avec intégrations multiples"
+            "Article de Numerama résumant l’intrigue X‑Men",
+            "Prépare le public à la sortie d’Avengers : Doomsday le 16 décembre 2026",
+            "Analyse des enjeux narratifs",
+            "Mise en contexte avec l’univers cinématographique"
           ],
           "sources": [
             {
-              "name": "quasa.io",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXVwOFpEUjJETHFSWVU0bXpJTGk2YzZTYUdvNU9WZlBhUUNxN1hxWEZyZ1lRcGRraG9WZUgtZFVQYXdycXJXZFJXWnhHa2huQTlaamttb2F0aUVORHBLZHU1WjBFNWU2NW5nOTlKc3kzVDB1SXZOZENXb19nTGpUTl9oNk95WENvX1k1dDZRblhKVE0tVTdXTzdxY0hSZ2JxQUR3TGxHblFNMVFOUHYyZVNiVmt4TUc0ajVBVjR6QnYyYUdV?oc=5"
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/pop-culture/2384031-en-attendant-avengers-doomsday-on-vous-resume-x-men.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Applications · no-code · automatisation",
+      "sujets": [
+        {
+          "title": "RPA ou agent IA ? Choisir la technologie adaptée",
+          "bullets": [
+            "Comparaison entre RPA et agents IA pour l’automatisation",
+            "Guide de sélection des tâches appropriées",
+            "Publication du Mag IT le 2 décembre 2026",
+            "Conseils pour les entreprises"
+          ],
+          "sources": [
+            {
+              "name": "Le Mag IT",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcXVUZlBRMlE0OE15NUI2ZVZTckw0MHlKRXBLWWt1cUxuTkw0WTAyWWxkZTVjVDVGcWRLQmtOM2ZaeEt2MFpzTTBDWWxwZklzSDdvdkhUbDk2LXlBWmQ4dE8xQVYxVkR5VGg1UnI4TlhBa3laR0dsX2pObVp0Y192UG5rWDlsQTZ5RlYyNktEZVRDQTlMb2ExMnlTTng0TGRfV0lyb2Fn?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Festo s’appuie sur Knapp pour l’automatisation",
+          "bullets": [
+            "Le fournisseur Festo collabore avec Knapp",
+            "Partenariat dans le domaine des technologies d’automatisation",
+            "Annonce diffusée par Voxlog le 2 décembre 2026",
+            "Impacts attendus sur les solutions industrielles"
+          ],
+          "sources": [
+            {
+              "name": "Voxlog",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3VENlpJUzRELUllazQ3a1VWU1J0YUk5OWVNM2tldEFZV1ZuUTVCWVc1dWQzaTRQU0stT09CT3cwaG1IS3p4MVU2ZlVLdGNhZTR2UUE1RVBrLXhZaUJEOFdLbmQ1cDZxRXFJaXFqNldJMWxNSGxWYWlHRDFZTXZ3bTQyMGd0NXRCWnNHVVpYWm5hQmtVX2llUC01WVZXNjNQUmVITHprU2ZpWjJsLVFn?oc=5"
             }
           ]
         }
@@ -147,17 +187,32 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "Scanner 3D portable pour mesurer la fonte des glaces",
+          "title": "AON3D vise la fiabilité de l’impression 3D haute température",
           "bullets": [
-            "Un nouveau scanner 3D portable a été développé",
-            "Il permet de cartographier la fonte des glaces en terrain difficile",
-            "L’appareil est destiné aux chercheurs et aux équipes de terrain",
-            "Il améliore la précision des mesures environnementales"
+            "AON3D développe des machines industrielles pour PEEK et ULTEM",
+            "Objectif d’améliorer la fiabilité à haute température",
+            "Article publié sur 3dnatives le 2 décembre 2026",
+            "Implications pour les applications industrielles"
           ],
           "sources": [
             {
               "name": "3dnatives.com",
-              "url": "https://www.3dnatives.com/artec-jet-scanner-3d-portable-01122026/"
+              "url": "https://www.3dnatives.com/aon3d-hylo-imprimante-3d-02122026/"
+            }
+          ]
+        },
+        {
+          "title": "Rôle de l’impression 3D dans la préfabrication",
+          "bullets": [
+            "Analyse de l’impact de l’impression 3D sur la préfabrication",
+            "Publication de Batiweb le 2 décembre 2026",
+            "Discussion des avantages et limites techniques",
+            "Perspectives pour le secteur du bâtiment"
+          ],
+          "sources": [
+            {
+              "name": "Batiweb",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOanc3NGE1ZGJodVdyVXk2RHNfTFdPRmlXOUNaMFlxYm9SeUxlYzNacWhVUWdBV1hmbDdjMzlxRWVGSnZuUG9wTUFmWjZhd1UwcFY5OVZ0X0FBZmlFQkpZME9uUlJLZ2N3VV9MMU5GQ0xYWUJldXY1OEpPdHUwMGlHUV8wd0Y4allRRktkb1hxems1THBnTWFRbA?oc=5"
             }
           ]
         }
@@ -167,54 +222,24 @@
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Colis vide, une arnaque fréquente sur les sites de revente entre particuliers",
+          "title": "Warren Buffett décède à 96 ans, voulait payer plus d’impôts",
           "bullets": [
-            "Des acheteurs reçoivent des colis vides après paiement",
-            "L’arnaque cible les plateformes de petites annonces entre particuliers",
-            "Les victimes perdent souvent l’argent sans recours facile",
-            "Les autorités recommandent de vérifier la réputation du vendeur"
+            "Le milliardaire américain est mort à 96 ans",
+            "Il avait exprimé le souhait de contribuer davantage aux impôts",
+            "Décès annoncé par Le HuffPost le 2 décembre 2026",
+            "Réactions sur son héritage fiscal et philanthropique"
           ],
-          "sources": [
-            {
-              "name": "Radio France",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeTYwZ2RsVUdZUlZSMzhaWHJSeTdPeEZVYmNGZzJyUDB0WUEyUG9wVHJNYTdZdzVJc2NqdG9TWncyNnRSUTU5RjdzaVRobHZVSS1EV0NMTFNlZ3A4M0taSk5HNFAtSlc0el9RR1hOSG5aZVhmdTBBX2V1ZlA5dDlhWmpqdjJoZnVsaEVuTVlyTzdxd1Y1a2pWQWlmNEpMVG5Id3I1UXluOGl4R0ZsVDRXU0x1R19EYWNfY2pOcWhoUnBmUjlFSnNqdU1SR2tLLWNzQXc?oc=5"
-            }
-          ]
+          "sources": []
         },
         {
-          "title": "Arnaque au faux conseiller bancaire : 23 000 € détournés dans le Tarn",
+          "title": "Warren Buffett, milliardaire américain, meurt à 96 ans",
           "bullets": [
-            "Un individu se faisant passer pour un conseiller bancaire a escroqué un foyer de 23 000 €",
-            "L’affaire a été révélée par France 3 Régions",
-            "Les victimes ont porté plainte et la police enquête",
-            "Les autorités alertent sur les techniques de phishing et les vérifications d’identité"
+            "Annonce du décès du magnat américain par Ouest‑France",
+            "Âge de 96 ans au moment du décès",
+            "Connu pour son désir de payer plus d’impôts",
+            "Impact sur le monde des affaires et la philanthropie"
           ],
-          "sources": [
-            {
-              "name": "France 3 Régions",
-              "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQSlFKNmFaMm5LM1lzQ3pwbEJaMkZUU1NpRVRqLTA3aDJqaGgyU0NNbTZybUVCU0VnVURIUU1wNFhzTzJGVndoWWoyYmdSUWpDOFVDYVExX25HS215WERlR2s4N2ZoOVl1Zk9kM1FhR0FEREs0RVNpUGRLdkFneWJ1bXplbU5TZ2pSczZybVBsXzVsS3c2dldhdUxoTUNHS2Q2NkdGWUowX0J3dG1vVFNsdzJBZTRnaUJnTjEwWVJIcF9yQVRqN2pwaFJHTWJIT3hQMHl0bXh2QWhXY2tpeDFSanA2SmQzTndMR3VQeWZvaXNtMGo4RTdZNmxzRjhHZTJtSWtLdkVBV3VEaTFFV01jbWN3?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Sport général",
-      "sujets": [
-        {
-          "title": "France s’en sort après un match à trois prolongations contre la Suède",
-          "bullets": [
-            "Le match de qualification pour la Coupe du monde s’est terminé après trois prolongations",
-            "La France a remporté la victoire dans un scénario très serré",
-            "Le résultat maintient les Bleus en lice pour la phase finale",
-            "Les performances individuelles ont été saluées par les entraîneurs"
-          ],
-          "sources": [
-            {
-              "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTG8zeEl6MTJPQzZfRTcwTzFwYkxqbDQ0aU1ZaHp3aXNiSjBOQ19fWFF1SHJWeVNVRGRreVRuZnI5VlJRRVZ3U0FwSDllRVFNUy1RSWFqNE5LaVU2cFpoT1VyZkpJYkZjSkJJMTRfZW9uYWd3WV9yam9WZnVUdXFlUnRpX0NsMERTYjNSRHp2SzZwMU51RC1ETV9hWlZMZjlBaUtfd1BsbXFwa2UtMHBjSUwxT1o3eDNzclJCNXk4T2hydWJ6YkVjZWl6X3ozeXlFcFNTRC1tcUNnUFY5S3hwMk0xWFNtbG94S0Q5eHcySnh1RjdJSDB1VUFCV3AzYl9DSDc5d0FJN3E?oc=5"
-            }
-          ]
+          "sources": []
         }
       ]
     },
@@ -232,9 +257,9 @@
             "Classement : 2e de l'AFC Nord (7-4)",
             "Adversaire au classement : 2e de l'AFC Sud (5-6)",
             "Actus du jour :",
-            "📰 Broncos vs. Steelers : avant-match Week 12 (DAZN)",
-            "📰 Les Pittsburgh Steelers oublient Aaron Rodgers et battent les Denver Broncos en NFL (L'Équipe)",
-            "📰 Steelers – Broncos (27-5) : Sans Rodgers, la vie redevient belle pour Pittsburgh (Touchdown Actu)"
+            "📰 Après avoir été libéré par les Pittsburgh Steelers, quelle est la suite pour Aaron Rodgers ? (DAZN)",
+            "📰 « C'est inacceptable » : viré par les Pittsburgh Steelers à quelques semaines de la fin de sa carrière, le légendaire Aaron Rodgers au pied du mur (L'Équipe)",
+            "📰 Buffalo Bills - Pittsburgh Steelers Statistiques: Football US Scores & Résultats (Eurosport)"
           ],
           "sources": [
             {
@@ -243,15 +268,15 @@
             },
             {
               "name": "DAZN",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN2FPa2dLdTIwYThLMlQwcXZFX015cW1FcnE1QW96NXI3cU1vdzNSU2gzNWNyYW40dDBjOHFLd0dIZUc5LUhvMXlhNGdMUmNvb2wzVnh6UW05Y0V0LVVXTnRGcWhZc2o5TVlMWVY1RjRfQTh0cENXX0w5ZWZnb21WRk9uaWF4RzJFSHFiYzJhc3lOeE5qZHdfT056THlmYkhaZEd2dEpaaGhoNkxReXQtLVBiLUhUS1dqWDhNSXh3aUFLTVJ5Z01hSXVxYlBJT3Yz?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ2l5ckJNZ1QxeTkwOFBoSUZ3dVotYzI2LVdSZTN2bVJrVE45ZEN5UzJWMmx3clY3QmtnQXM5Ty1KWTNmVTRTOWxVajdfYTlObXE5QktBYnZpVG1hMzRfWGV2OEtld3lSbnc3Q0FxTTJuU09TeldiTzJXMm9OVVB2TGM5Z2lER1RPMVdkSjJybnFjc25lS1MzVHJMbVFCbU5HaUtjYkJOc0s1MjJKenp4OENNYjdWYzNSNkkwUE9tQUEyZU45RVRnZkJVT3N4Tm1lNlZleHRBWVFZS2Vmbi12aHRLeXA0ejlpMFE3Tw?oc=5"
             },
             {
               "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ0pWa05NQklqWWVFclo3ZW0zTVhwLUdPOElsOWhvdGNMQ0NlMkYwSnhPZWNGMk5aZzFkcE9ldldTWkdFdkpRZU9ZUTNZNU5KdU1BSzZDdkFCamtKZzAyMWRkSU1MQmpJSU5OY2RSeGhpQXlEd3gyWVFEcTZiUGZ2aWFfOVB2ME4zVUU3SGx2VjQyc21ZNmRJNWhLY1paSk1JU0xBOW9YX1lGUXBvVXNuUEU2WnEydkViUXlQU1hlRXJ4VE5jZEgwbWc0MGZlOFZVakhCS2ZuUXBvVWN1?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNZ0RxNlVDb1o2T01YeVBQSGtCQXFfazF5aENGRjluY0s0OVhwTzVxcGdGS0FKSHk1cEVRaWx2U0RNWnNoUTN6d2ZIY0xkNWZXcmJBSkZsTkZMdVFXOERZblhrcXlMOGdsb1lhTTQ2ZG1JM01jQzMya0RPUWpUUkdrTjlubXlia0JKYVZvZlFUQ2ZWWGU5T2xLXzVtbXlkODFhODBJSnFiOEEwT0gydV90WENzeWc5NmxCUFpkLTY2WmFmN09NSnpHMzZyZlRKUzFVSjFDUTdCbW1lOFVZei1pd0JEMmd3Mkttc3Fqank2TlJvTC0xTzlGa0w1aGR2MXZJOVZBREVac1QtczNzSFJFZDlvNElMeS1fZ21HTThxbXJpZkRaNUZEZmg5NmdjWFktZVFxN2RTSlVfTlc1bW9z?oc=5"
             },
             {
-              "name": "Touchdown Actu",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNVljdmotcDFqRGpTN0R0eVpHRTRialpXczZUbzdIU0Z6STJsUWp3X2RQZ184cElsUjRIekxCZjA1MVQ1WG83RnB1YjQxX2lnVjhlR2xiLTR0aEkwUnZWYTg4eG9WeTVpT1gxM2RLaEhWY3NFR2lveklqS2d5QVUwb3VRVlFsbkhDYkZFM2NjYzE5bkt0V0xOZl90NGItMS1OZGtvVHZOejVfakE?oc=5"
+              "name": "Eurosport",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1p1cVJVTExFZXRvRzJJZkxnMXVsbnBhU2d5WGVzTElMUFRrRGdhRnMzUzM1cVREUl9INHhabkdOdUQ4R2xybG8ydXdTOEdJVmpDVFhoOFgtcVdYV0g3QjYyc2M0SE5PQXlOQXU3LU5KQ2ZxVWRzWVYtZlM1amxZY1ZWdDRHMHMwUXpFVm1Cd1Yxa1piSjgzS2o4aDM0YU9iaHRINUFMSm1HZW1oM0Jnb3MwRQ?oc=5"
             }
           ]
         }
@@ -271,9 +296,9 @@
             "Ligue des champions : 2e de la phase de ligue (13 pts)",
             "Adversaire au classement : 10e de Ligue 1 (17 pts)",
             "Actus du jour :",
-            "📰 « L’offre arrivera mardi », une recrue surprise annoncée au PSG (Sports.fr)",
-            "📰 PSG : le président de S-P. Milizac savoure (Maxifoot)",
-            "📰 Le PSG contre les amateurs de Saint-Pierre-de-Milizac, choc de Ligue 1 entre Nice et Toulouse… Découvrez le tirage au sort des 32es de finale de la Coupe de France (franceinfo)"
+            "📰 PSG, ASSE, RC Lens… Les décisions de la DNCG ce mardi (Sportune)",
+            "📰 DNCG : le verdict est tombé pour le PSG (Foot Mercato)",
+            "📰 Ligue 1 - La DNCG rend son verdict pour le PSG (MadeInParisiens)"
           ],
           "sources": [
             {
@@ -281,16 +306,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "Sports.fr",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT2Z1alNMRGVwRUNmQ05hMmhzMUZQbDhjYjZ5Y25EdzZjOE5PV2FGcHc2X1cxanpCa3ZDT2VfTGxEek5CejFZSk0ta0FzSW9BUFppd2ZWOUxrcmRxdGNPaDdSNmhCXzI5djNlY1FMbEZ6WVRTeXNLa1cwLUVubDZoZXZ0WGpKbk1EYV9xLVM5MlZ6c1FtOHZjdndCazloM0x4TGRmYkJGc29GRm40MXc?oc=5"
+              "name": "Sportune",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbG5NMEM0em9GZDExMUN0d19vQUxDaUJ6emhwdXNjYVVmbmVIeHlKS3VNaHR2cG9oTlFDTExTMm9rY3MwcHROOWc3WnlHd2IySEdWMFJvcGEyQTdVVUVuQThZSGttT3A3Z181RklUSUFXTkF5ZDY0dDdVWEhrTFZFUGsxc2RqTDlpNDBXd2dVeTBPYUdvLWFBdWcwLW0?oc=5"
             },
             {
-              "name": "Maxifoot",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ1JsUElORXVlNGZvSlZYcnpxMFVDQW1qVWQ1d3NLWnZQZWZBNm9TSUdpdEJkMWpiZG5hTWJ2QnhqU05UQVpDMERhQU96UWZRMjRZb0twUTRwb2RaVER5eGh2Z0pDQXhMYU92VU9CeldQQTdfMlNPazU2Wmd3MFdiUWs0ekxTYWM?oc=5"
+              "name": "Foot Mercato",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0gyMExNd2FSa1NPSGtSNXFsU0R4bUk5YjZCcVdnVU5sT1hIaV9KZlByOXhNUVlmaUk1VTVDY3E5RG5IU28yYmV3N193M1h3S085UVMzN1ZHNm80YU5xX1F6aXdwRktaQ3VEVk10QXNoQllqYlotMmNzTVllLTRlRkI3YnVPejZfSUw3eUJWbw?oc=5"
             },
             {
-              "name": "franceinfo",
-              "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNc2NXWENhUmdVUGJWM3gzQVNwVDVUa3FWejAxNkJSbEVDQ3J2RVpyLW9KaHBOZk1xQTFFbkpoVkU0UUZVY1Y5WmNMV1dqNVh3ZTIzMkphNVhUWDhwdWVacGlJdW9GN1VCNExrVjlzVGdVZzJZZEV2RXFuVGppUzItYlNPazdrRnU1WXVYaVVrN3VVZHJXdHV4YzFpajdYdThqenQ2UkhMa3JPX1hncFNFSElfUG50Zjd4R0ZRd2pvVnFnbk84RDFHVWxrcXdKcS0tMkxxREZjelU4Qi05ZkFGRFByR3d4bnNqYld3YTNpZ0kwdDIxYlB2Y2JuUXl2S0FLYWpiMGhZdFdFbHpPdkctU2xCQUR3Y2dK?oc=5"
+              "name": "MadeInParisiens",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdzFrSndoYVZvaE9mT1l1OEszVnNIY3hkYVVHNE5yemFiY1RHUUt2MFFpenBFN21ac2RSemtsTVZ3YnM3LVpncFhMVWhmaVIwdVA1VEh4V0IzM1A1ZTJtaXpVNE1jVks0WXl6cUttRnk2ZlpQbGhfQzlmVlVXazNSdGxwWFd2TnU0c2prMVVPQ1U2TWdpZHl5akpjTy1OSS11WXg5N1lha1V6cUgzM09B?oc=5"
             }
           ]
         }
@@ -302,11 +327,7 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Tampa Bay Buccaneers – Carolina Panthers · 02h15 · beIN SPORTS 2 · direct",
-            "Cleveland Browns – Las Vegas Raiders · 10h45 · beIN SPORTS 3 · rediffusion",
-            "Tampa Bay Buccaneers – Carolina Panthers · 13h15 · beIN SPORTS 3 · rediffusion",
-            "Cleveland Browns – Las Vegas Raiders · 20h30 · beIN SPORTS 3 · rediffusion",
-            "Tampa Bay Buccaneers – Carolina Panthers · 23h45 · beIN SPORTS 3 · rediffusion"
+            "Tampa Bay Buccaneers – Carolina Panthers · 10h45 · beIN SPORTS 3 · rediffusion"
           ],
           "sources": [
             {
