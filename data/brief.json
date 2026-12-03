@@ -1,5 +1,5 @@
 {
-  "date_str": "Mercredi 2 décembre 2026",
+  "date_str": "Jeudi 3 décembre 2026",
   "audio_minutes": 11,
   "read_minutes": 4,
   "rubriques": [
@@ -7,12 +7,12 @@
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Bibiane, Silvère, Jan et Jessé",
+          "title": "Aujourd'hui, on souhaite la fête : François Xavier, Attala, Galgano et Sophonie",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/2/12/2026/2-Decembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/3/12/2026/3-Décembre-2026.html"
             }
           ]
         }
@@ -22,32 +22,18 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Présidentielle 2027 : Emmanuel Macron, l’impossible retrait",
+          "title": "Magali Lafourcade, secrétaire générale de la CNCDH : « Imposer aux associations une obligation de neutralité politique revient à remettre en cause ce qu’est une démocratie libérale et ouverte »",
           "bullets": [
-            "Le chef de l’État intervient à plusieurs reprises ces derniers jours",
-            "Sujet traité dans un article du Monde le 2 décembre 2026",
-            "Contexte de la prochaine élection présidentielle de 2027",
-            "Réactions politiques autour de la décision de retrait"
+            "Marine Le Pen a dénoncé l’idée d’imposer la neutralité politique aux associations",
+            "Magali Lafourcade a réagi en affirmant que cela remettrait en cause la démocratie libérale",
+            "La CNCDH défend la liberté d’expression des associations",
+            "Le débat s’inscrit dans le contexte de la politique intérieure française",
+            "La décision n’a pas encore été prise par le gouvernement"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html"
-            }
-          ]
-        },
-        {
-          "title": "Structures d’insertion : baisse de financement de l’État",
-          "bullets": [
-            "Les entreprises, agences de travail temporaire et associations sont concernées",
-            "Le financement de l’État a été réduit, affectant les postes d’insertion",
-            "Les acteurs dénoncent la rupture des engagements précédents",
-            "Impact sur l’emploi et les dispositifs d’insertion"
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/02/on-nous-a-dit-qu-il-fallait-doubler-les-postes-d-insertion-et-maintenant-qu-il-faut-tout-stopper-les-structures-d-insertion-vers-l-emploi-destabilisees-par-les-baisses-de-financement-de-l-etat_6817492_6768900.html"
+              "url": "https://www.lemonde.fr/idees/article/2026/12/03/magali-lafourcade-secretaire-generale-de-la-cncdh-imposer-aux-associations-une-obligation-de-neutralite-politique-revient-a-remettre-en-cause-ce-qu-est-une-democratie-liberale-et-ouverte_6817822_3232.html"
             }
           ]
         }
@@ -57,32 +43,18 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Ford ferme son usine historique de Cologne, en Allemagne",
+          "title": "« Ça risque d’être la plus grande épidémie d’Ebola jamais observée » : des modélisations alertent sur une contagion régionale en Afrique",
           "bullets": [
-            "Le constructeur américain met fin à la production à Cologne",
-            "Fermeture annoncée le 2 décembre 2026",
-            "Impact sur l’emploi local et la chaîne d’approvisionnement",
-            "Conséquences pour le secteur automobile allemand"
+            "L’épidémie d’Ebola fait rage en République démocratique du Congo",
+            "Des modélisations prévoient une contagion régionale majeure",
+            "Les autorités sanitaires mettent en place des mesures de confinement",
+            "Les experts soulignent la nécessité de renforcer les capacités de dépistage",
+            "La situation est suivie de près par l’OMS"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/economie/article/2026/12/02/ford-ferme-son-usine-historique-de-cologne-en-allemagne_6817494_3234.html"
-            }
-          ]
-        },
-        {
-          "title": "Après la défaite de Pedro Sanchez, l’UE bascule à droite",
-          "bullets": [
-            "La défaite du Premier ministre espagnol modifie l’équilibre politique de l’UE",
-            "Les sociaux-démocrates ne sont plus au pouvoir",
-            "Analyse de la nouvelle orientation à droite de l’Union européenne",
-            "Conséquences pour les politiques européennes"
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/02/apres-la-defaite-de-pedro-sanchez-en-espagne-jamais-l-union-europeenne-n-a-ete-aussi-a-droite_6817491_3210.html"
+              "url": "https://www.lemonde.fr/planete/article/2026/12/03/ca-risque-d-etre-la-plus-grande-epidemie-d-ebola-jamais-observee-des-modelisations-alertent-sur-une-contagion-regionale-en-afrique_6817824_3244.html"
             }
           ]
         }
@@ -92,24 +64,20 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Plus de cent communes mobilisées au 40e Téléthon",
+          "title": "Haute-Saône : Derrière une sécheresse historique, les craintes d’un hiver délicat",
           "bullets": [
-            "Une mobilisation massive de communes pour le Téléthon",
-            "Plus de cent collectivités participent",
-            "Événement organisé par L’Est Républicain",
-            "Objectif de collecte de fonds pour la recherche"
+            "La région de Haute-Saône fait face à une sécheresse historique",
+            "Les autorités locales anticipent un hiver délicat",
+            "Des mesures d’économie d’eau sont mises en place",
+            "Les agriculteurs sont concernés par la baisse des précipitations",
+            "Les services de secours préparent les risques d’incendie"
           ],
-          "sources": []
-        },
-        {
-          "title": "Jean Tisserand sublime trois peintres haut-saônois",
-          "bullets": [
-            "Exposition artistique présentée par la Presse de Vesoul",
-            "Jean Tisserand met en avant trois peintres locaux",
-            "Événement culturel dans le Haut-Saône",
-            "Mise en lumière du patrimoine artistique régional"
-          ],
-          "sources": []
+          "sources": [
+            {
+              "name": "Les Affiches de la Haute-Saône",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd0dRVGFpQUc0Z0xvTWFCNEIxeVgzZ2t1MjY5SjQxSDZOaUdJSHRlb1pIODFOWC1kUkJ5ZVNKaHdiTmk0Z203SmFpbHN0WXNrMUZMQWlxWE9KdnZueE5Taks4bkRvTUZVcEtxUnVZNWh1a0JfTi1TOTJDUjExYW53c2Y0UG5HMFpnNjNiQWZ1RHZ6d01wNHFZdEVxVFhnbHRkczFOcVFpcDcyNHdUMnJzSkthdXJkS01DWE9N?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -117,32 +85,18 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Calendrier de sortie de la série HBO Harry Potter",
+          "title": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
           "bullets": [
-            "Annonce du calendrier de diffusion de la série HBO",
-            "Date de sortie précisée pour les fans de la saga",
-            "Informations publiées par Numerama le 2 décembre 2026",
-            "Attente médiatique autour du projet"
+            "Une neuropsychologue a analysé une réponse d’IA publiée sur LCP",
+            "Elle estime que la réponse a de fortes chances d’être fausse",
+            "L’expert souligne les limites actuelles de l’IA en matière de vérification",
+            "Le cas illustre les risques de désinformation générée par l’IA",
+            "La discussion s’inscrit dans le débat sur la fiabilité des modèles linguistiques"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/pop-culture/2389329-harry-potter-on-connait-enfin-le-calendrier-de-sortie-de-la-serie-hbo.html"
-            }
-          ]
-        },
-        {
-          "title": "Résumé de X‑Men avant Avengers : Doomsday",
-          "bullets": [
-            "Article de Numerama résumant l’intrigue X‑Men",
-            "Prépare le public à la sortie d’Avengers : Doomsday le 16 décembre 2026",
-            "Analyse des enjeux narratifs",
-            "Mise en contexte avec l’univers cinématographique"
-          ],
-          "sources": [
-            {
-              "name": "numerama.com",
-              "url": "https://www.numerama.com/pop-culture/2384031-en-attendant-avengers-doomsday-on-vous-resume-x-men.html"
+              "url": "https://www.numerama.com/tech/2390287-sur-lcp-cette-neuropsychologue-nous-explique-quune-reponse-dia-a-de-fortes-chances-detre-fausse-merci-mais-on-nest-plus-en-2022.html"
             }
           ]
         }
@@ -152,32 +106,18 @@
       "label": "Applications · no-code · automatisation",
       "sujets": [
         {
-          "title": "RPA ou agent IA ? Choisir la technologie adaptée",
+          "title": "OpenAI ouvre son agent IA Dots aux abonnés ChatGPT Plus : voici ce qu’il sait faire",
           "bullets": [
-            "Comparaison entre RPA et agents IA pour l’automatisation",
-            "Guide de sélection des tâches appropriées",
-            "Publication du Mag IT le 2 décembre 2026",
-            "Conseils pour les entreprises"
+            "OpenAI a lancé l’agent IA Dots pour les abonnés ChatGPT Plus",
+            "L’agent peut gérer des tâches quotidiennes et automatiser des processus",
+            "Il est intégré à la plateforme ChatGPT via une API dédiée",
+            "Les utilisateurs peuvent personnaliser les réponses de l’agent",
+            "OpenAI annonce des mises à jour régulières pour améliorer les performances"
           ],
           "sources": [
             {
-              "name": "Le Mag IT",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcXVUZlBRMlE0OE15NUI2ZVZTckw0MHlKRXBLWWt1cUxuTkw0WTAyWWxkZTVjVDVGcWRLQmtOM2ZaeEt2MFpzTTBDWWxwZklzSDdvdkhUbDk2LXlBWmQ4dE8xQVYxVkR5VGg1UnI4TlhBa3laR0dsX2pObVp0Y192UG5rWDlsQTZ5RlYyNktEZVRDQTlMb2ExMnlTTng0TGRfV0lyb2Fn?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Festo s’appuie sur Knapp pour l’automatisation",
-          "bullets": [
-            "Le fournisseur Festo collabore avec Knapp",
-            "Partenariat dans le domaine des technologies d’automatisation",
-            "Annonce diffusée par Voxlog le 2 décembre 2026",
-            "Impacts attendus sur les solutions industrielles"
-          ],
-          "sources": [
-            {
-              "name": "Voxlog",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3VENlpJUzRELUllazQ3a1VWU1J0YUk5OWVNM2tldEFZV1ZuUTVCWVc1dWQzaTRQU0stT09CT3cwaG1IS3p4MVU2ZlVLdGNhZTR2UUE1RVBrLXhZaUJEOFdLbmQ1cDZxRXFJaXFqNldJMWxNSGxWYWlHRDFZTXZ3bTQyMGd0NXRCWnNHVVpYWm5hQmtVX2llUC01WVZXNjNQUmVITHprU2ZpWjJsLVFn?oc=5"
+              "name": "lebigdata.fr",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVVM4MEY5VkdKMVl4dkFUOGtVb3d5WmViMG1lZlgzNXEwbkMwM0Y3NlJxX1NaVFZORnhuakh3aEZsQkljejZFRDVqdnY5cFZFTk9aYWNKZ3pFYmdtaXBUSUlIMmdxdTdWQVhCQ2drS3VhYVlyZ3NybWx1X21Eb3d2SGVONmQ1V3R4WkJId0MxaUVHWUxXcmlrdl9uS2FSNHR3cUVITWNyamQ?oc=5"
             }
           ]
         }
@@ -187,32 +127,18 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "AON3D vise la fiabilité de l’impression 3D haute température",
+          "title": "#Startup3D : TETMET réinvente les structures lattices",
           "bullets": [
-            "AON3D développe des machines industrielles pour PEEK et ULTEM",
-            "Objectif d’améliorer la fiabilité à haute température",
-            "Article publié sur 3dnatives le 2 décembre 2026",
-            "Implications pour les applications industrielles"
+            "TETMET développe des structures lattices innovantes pour l’impression 3D",
+            "La technologie vise à réduire le poids tout en conservant la résistance",
+            "Les applications potentielles incluent l’aéronautique et l’automobile",
+            "La startup a levé des fonds pour accélérer la production",
+            "Elle prévoit de collaborer avec des fabricants de pièces industrielles"
           ],
           "sources": [
             {
               "name": "3dnatives.com",
-              "url": "https://www.3dnatives.com/aon3d-hylo-imprimante-3d-02122026/"
-            }
-          ]
-        },
-        {
-          "title": "Rôle de l’impression 3D dans la préfabrication",
-          "bullets": [
-            "Analyse de l’impact de l’impression 3D sur la préfabrication",
-            "Publication de Batiweb le 2 décembre 2026",
-            "Discussion des avantages et limites techniques",
-            "Perspectives pour le secteur du bâtiment"
-          ],
-          "sources": [
-            {
-              "name": "Batiweb",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOanc3NGE1ZGJodVdyVXk2RHNfTFdPRmlXOUNaMFlxYm9SeUxlYzNacWhVUWdBV1hmbDdjMzlxRWVGSnZuUG9wTUFmWjZhd1UwcFY5OVZ0X0FBZmlFQkpZME9uUlJLZ2N3VV9MMU5GQ0xYWUJldXY1OEpPdHUwMGlHUV8wd0Y4allRRktkb1hxems1THBnTWFRbA?oc=5"
+              "url": "https://www.3dnatives.com/tetmet-structures-lattices-03122026/"
             }
           ]
         }
@@ -222,24 +148,41 @@
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Warren Buffett décède à 96 ans, voulait payer plus d’impôts",
+          "title": "Avec plusieurs dizaines de victimes chaque mois, l’arnaque au terminal de paiement dans les taxis fait des ravages",
           "bullets": [
-            "Le milliardaire américain est mort à 96 ans",
-            "Il avait exprimé le souhait de contribuer davantage aux impôts",
-            "Décès annoncé par Le HuffPost le 2 décembre 2026",
-            "Réactions sur son héritage fiscal et philanthropique"
+            "Des taxis utilisent des terminaux de paiement frauduleux pour escroquer les passagers",
+            "Les victimes subissent des prélèvements non autorisés",
+            "Les autorités enquêtent sur les réseaux d’escrocs",
+            "Les conducteurs sont invités à vérifier l’authenticité des terminaux",
+            "Des mesures de prévention sont mises en place par les associations de consommateurs"
           ],
-          "sources": []
-        },
+          "sources": [
+            {
+              "name": "Le Parisien",
+              "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZ3VLWnItZjZlemVVeE9TLWctVXFwOGt0VERFUURwVXN2U1RNbDFjblQ3QTB3WDgwNkRyYUhIVWpCbGRLOTJXekNUazFGc0FlMUFLbkZST0VIUS12cFF4U2FSVzRrbVZ5ZW8tMHlXTVhVZ1ltMFc0V3RSQVN0UVY4X1liYXpLNUtueV9qbHI4bWl5aTJjaXc5RmZhUG54Y2Y4Q2xtNVh3MXdBeXhPbng0SDJMWmZqMTc1ZGlGbmpVMWFmSFBHbVZVWkdCTG02ZjNWOFBwMGhGRmVmdUJCelhVTjFIdzl4bTFrY2V4MXZDcEJwMXFrUjFWSVd3WFFEdy1rUERNVk9kLTAweEdSQWx6azhiNWp4Rk02b2tpSXZR?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sport général",
+      "sujets": [
         {
-          "title": "Warren Buffett, milliardaire américain, meurt à 96 ans",
+          "title": "Comment survivre au « dry december », le mois (presque) sans tennis ?",
           "bullets": [
-            "Annonce du décès du magnat américain par Ouest‑France",
-            "Âge de 96 ans au moment du décès",
-            "Connu pour son désir de payer plus d’impôts",
-            "Impact sur le monde des affaires et la philanthropie"
+            "Le tennis est pratiqué à l’extérieur pendant le mois de décembre",
+            "Les conditions climatiques rendent la pratique difficile",
+            "Des alternatives comme le tennis en salle sont proposées",
+            "Les clubs organisent des séances d’entraînement spécifiques",
+            "Les joueurs doivent adapter leur entraînement pour rester en forme"
           ],
-          "sources": []
+          "sources": [
+            {
+              "name": "L'Équipe",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkdrMGNEZkxWSTN4MGFvV2d2Yjg5MTc0RUc0eldJLWlUWDF4NUNKNXctc0tGUzRFc2tNa0hfdlpKaGstQm9RSElFOWdLRmhlbVhMTGo0V283UVZfR2FWYU1wRk95V0NSR0pKNzNvRXFhcUtlQ0xqaXl2TGF1NURFTUZDZ2xPWHdmMHM2SFRrNkhOZVVxOU1xMFNiS3RiSGdaWTNPU2otejZOOWRmZzhybGMzWlJPU0luOVRfTw?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -258,8 +201,8 @@
             "Adversaire au classement : 2e de l'AFC Sud (5-6)",
             "Actus du jour :",
             "📰 Après avoir été libéré par les Pittsburgh Steelers, quelle est la suite pour Aaron Rodgers ? (DAZN)",
-            "📰 « C'est inacceptable » : viré par les Pittsburgh Steelers à quelques semaines de la fin de sa carrière, le légendaire Aaron Rodgers au pied du mur (L'Équipe)",
-            "📰 Buffalo Bills - Pittsburgh Steelers Statistiques: Football US Scores & Résultats (Eurosport)"
+            "📰 Carolina Panthers - Pittsburgh Steelers Statistiques: Football US Scores & Résultats (Eurosport)",
+            "📰 Les Pittsburgh Steelers oublient Aaron Rodgers et battent les Denver Broncos en NFL (L'Équipe)"
           ],
           "sources": [
             {
@@ -271,12 +214,12 @@
               "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ2l5ckJNZ1QxeTkwOFBoSUZ3dVotYzI2LVdSZTN2bVJrVE45ZEN5UzJWMmx3clY3QmtnQXM5Ty1KWTNmVTRTOWxVajdfYTlObXE5QktBYnZpVG1hMzRfWGV2OEtld3lSbnc3Q0FxTTJuU09TeldiTzJXMm9OVVB2TGM5Z2lER1RPMVdkSjJybnFjc25lS1MzVHJMbVFCbU5HaUtjYkJOc0s1MjJKenp4OENNYjdWYzNSNkkwUE9tQUEyZU45RVRnZkJVT3N4Tm1lNlZleHRBWVFZS2Vmbi12aHRLeXA0ejlpMFE3Tw?oc=5"
             },
             {
-              "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNZ0RxNlVDb1o2T01YeVBQSGtCQXFfazF5aENGRjluY0s0OVhwTzVxcGdGS0FKSHk1cEVRaWx2U0RNWnNoUTN6d2ZIY0xkNWZXcmJBSkZsTkZMdVFXOERZblhrcXlMOGdsb1lhTTQ2ZG1JM01jQzMya0RPUWpUUkdrTjlubXlia0JKYVZvZlFUQ2ZWWGU5T2xLXzVtbXlkODFhODBJSnFiOEEwT0gydV90WENzeWc5NmxCUFpkLTY2WmFmN09NSnpHMzZyZlRKUzFVSjFDUTdCbW1lOFVZei1pd0JEMmd3Mkttc3Fqank2TlJvTC0xTzlGa0w1aGR2MXZJOVZBREVac1QtczNzSFJFZDlvNElMeS1fZ21HTThxbXJpZkRaNUZEZmg5NmdjWFktZVFxN2RTSlVfTlc1bW9z?oc=5"
+              "name": "Eurosport",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUk1EdUlOazJVTnd5dUtadkZBVXRQaXc5eWxvSDRjWk1VdXNWcElmSmQ1bjRYYlFObW0yU3NFYVVsVkkwMkdBMVZQSXZfZ1lPZzVQbEN2ZUs1LWpUYzRzVmhTNnUxcFRhT1I0TjZURGlEY2VDS3hYLVo5QktFcjVFOU5tVl9zQWJ4MGtGZGNKY0NMdFNKUXdVekdldDhXVVoyaV84YVdha0FDREY0dVNWWWhIVVlkNHJv?oc=5"
             },
             {
-              "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1p1cVJVTExFZXRvRzJJZkxnMXVsbnBhU2d5WGVzTElMUFRrRGdhRnMzUzM1cVREUl9INHhabkdOdUQ4R2xybG8ydXdTOEdJVmpDVFhoOFgtcVdYV0g3QjYyc2M0SE5PQXlOQXU3LU5KQ2ZxVWRzWVYtZlM1amxZY1ZWdDRHMHMwUXpFVm1Cd1Yxa1piSjgzS2o4aDM0YU9iaHRINUFMSm1HZW1oM0Jnb3MwRQ?oc=5"
+              "name": "L'Équipe",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ0pWa05NQklqWWVFclo3ZW0zTVhwLUdPOElsOWhvdGNMQ0NlMkYwSnhPZWNGMk5aZzFkcE9ldldTWkdFdkpRZU9ZUTNZNU5KdU1BSzZDdkFCamtKZzAyMWRkSU1MQmpJSU5OY2RSeGhpQXlEd3gyWVFEcTZiUGZ2aWFfOVB2ME4zVUU3SGx2VjQyc21ZNmRJNWhLY1paSk1JU0xBOW9YX1lGUXBvVXNuUEU2WnEydkViUXlQU1hlRXJ4VE5jZEgwbWc0MGZlOFZVakhCS2ZuUXBvVWN1?oc=5"
             }
           ]
         }
@@ -296,9 +239,9 @@
             "Ligue des champions : 2e de la phase de ligue (13 pts)",
             "Adversaire au classement : 10e de Ligue 1 (17 pts)",
             "Actus du jour :",
-            "📰 PSG, ASSE, RC Lens… Les décisions de la DNCG ce mardi (Sportune)",
-            "📰 DNCG : le verdict est tombé pour le PSG (Foot Mercato)",
-            "📰 Ligue 1 - La DNCG rend son verdict pour le PSG (MadeInParisiens)"
+            "📰 PSG : Nico Williams ne coche pas toutes les cases (Maxifoot)",
+            "📰 Bilbao-PSG : finalement une ouverture pour Nico Williams ? (Foot Mercato)",
+            "📰 Le PSG ne fera aucune folie à 100 ME cet hiver (Foot01)"
           ],
           "sources": [
             {
@@ -306,16 +249,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "Sportune",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbG5NMEM0em9GZDExMUN0d19vQUxDaUJ6emhwdXNjYVVmbmVIeHlKS3VNaHR2cG9oTlFDTExTMm9rY3MwcHROOWc3WnlHd2IySEdWMFJvcGEyQTdVVUVuQThZSGttT3A3Z181RklUSUFXTkF5ZDY0dDdVWEhrTFZFUGsxc2RqTDlpNDBXd2dVeTBPYUdvLWFBdWcwLW0?oc=5"
+              "name": "Maxifoot",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rcENfaFl1U0Y3TGJBUTBEVHRXcF9Lb1BjRGlhNjhEX3drWUV4YUZaRjN2ZVZVdFN0VWRjYk1BS3RlaVd5NUphb1Qwa2YwejkyNjNHNXhVeExuemtWcXcw0gFXQVVfeXFMTTFVZDc0dXBuRlJoMG5oWXV4LXV0U2piX0FPYmVyM0ppbV9MNDcxdlk1a3M0M2xjb1poSzM1T0FmbHgtQ3pVVHhwaU9oWWt4aHI2Y3dFNFZn?oc=5"
             },
             {
               "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0gyMExNd2FSa1NPSGtSNXFsU0R4bUk5YjZCcVdnVU5sT1hIaV9KZlByOXhNUVlmaUk1VTVDY3E5RG5IU28yYmV3N193M1h3S085UVMzN1ZHNm80YU5xX1F6aXdwRktaQ3VEVk10QXNoQllqYlotMmNzTVllLTRlRkI3YnVPejZfSUw3eUJWbw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ01DZnpYeFIxS1ktVDU5R3RRUVhxMHFlbXhEeE9OV2RBbnNsM1dQbE9uQlV6QllfOW1jQ2xCelVtSUNTbEtIT21tQ3lVU1ZoNC10cFVxN1BWZE5QN3Q0T3pTQWlHY3lONmFKZ1pzXy05dENhVkhEWklUSjRiaFNPQWZtLTRuQ2ZNeGhTQ25FTGhmdU5tblB5TXJDYW1pX3M1eFVYbkh3?oc=5"
             },
             {
-              "name": "MadeInParisiens",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdzFrSndoYVZvaE9mT1l1OEszVnNIY3hkYVVHNE5yemFiY1RHUUt2MFFpenBFN21ac2RSemtsTVZ3YnM3LVpncFhMVWhmaVIwdVA1VEh4V0IzM1A1ZTJtaXpVNE1jVks0WXl6cUttRnk2ZlpQbGhfQzlmVlVXazNSdGxwWFd2TnU0c2prMVVPQ1U2TWdpZHl5akpjTy1OSS11WXg5N1lha1V6cUgzM09B?oc=5"
+              "name": "Foot01",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeUlSVXRPdWJHZmVucVpyTUpXenNhcWJCc09sbno5VXcxTklrZlFtM1ZLYzlNNllWVXAzcGQzbzJHYy1GUEIzcFhtSlVQaWVObWpWZ0w2MndzOGVER1M1VjBtUThDZlU3c3Z1NmlRREZXYzVGSUY0bE5nSEkwZU5WRA?oc=5"
             }
           ]
         }
@@ -327,7 +270,8 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Tampa Bay Buccaneers – Carolina Panthers · 10h45 · beIN SPORTS 3 · rediffusion"
+            "Cleveland Browns – Las Vegas Raiders · 00h45 · beIN SPORTS 3 · rediffusion",
+            "San Francisco 49ers – Seattle Seahawks · 09h30 · beIN SPORTS 3 · rediffusion"
           ],
           "sources": [
             {

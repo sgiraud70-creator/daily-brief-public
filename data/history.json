@@ -1,83 +1,5 @@
 [
   {
-    "url": "https://www.lemonde.fr/idees/article/2026/11/25/michael-zemmour-economiste-la-reforme-des-retraites-proposee-par-le-rn-ne-retablit-pas-un-depart-a-62-ans-et-n-en-garantit-pas-le-droit-a-64-ans_6815038_3232.html",
-    "title": "Réforme des retraites du RN : Zemmour critique l'absence de retour à 62 ans et d'assurance à 64 ans",
-    "rubrique": "France",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://www.lemonde.fr/politique/article/2026/11/25/presidentielle-2027-lfi-force-d-attraction-a-gauche_6815035_823448.html",
-    "title": "LFI attire les électeurs de gauche en vue de la présidentielle 2027",
-    "rubrique": "France",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://www.lemonde.fr/politique/article/2026/11/24/presidentielle-2027-les-maires-s-inquietent-du-ras-le-bol-general-des-electeurs_6814869_823448.html",
-    "title": "Maires inquiets : le « ras-le-bol général » des électeurs avant la présidentielle 2027",
-    "rubrique": "France",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://www.lemonde.fr/politique/article/2026/11/24/presidentielle-2027-devant-des-maires-marine-le-pen-promet-plus-de-liberte-pour-les-communes-et-veut-s-attaquer-au-millefeuille-territorial_6814839_823448.html",
-    "title": "Marine Le Pen promet plus de « liberté » pour les communes et une réforme du « millefeuille territorial »",
-    "rubrique": "France",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://www.lemonde.fr/politique/article/2026/11/24/budget-un-premier-texte-adopte-par-le-parlement-sebastien-lecornu-reve-desormais-d-un-compromis-pour-2027_6814842_823448.html",
-    "title": "Budget 2027 : adoption d’un premier texte, mais compromis incertain",
-    "rubrique": "France",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://www.lemonde.fr/international/live/2026/11/25/en-direct-guerre-en-ukraine-deux-militaires-libyens-succombent-a-leurs-blessures-apres-les-frappes-revendiquees-par-kiev-contre-des-navires-russes-a-benghazi_6814183_3210.html",
-    "title": "Guerre en Ukraine : frappes revendiquées par Kiev contre des navires russes en Libye, deux militaires libyens tués",
-    "rubrique": "International",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://www.lemonde.fr/international/article/2026/11/25/au-bangladesh-les-ouvriers-du-textile-secteur-cle-de-l-economie-nationale-obtiennent-une-revalorisation-du-salaire-minimum_6815049_3210.html",
-    "title": "Bangladesh : revalorisation du salaire minimum pour les ouvriers du textile",
-    "rubrique": "International",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://www.lemonde.fr/planete/article/2026/11/25/pour-reduire-les-emissions-de-methane-de-son-betail-la-nouvelle-zelande-s-en-remet-entierement-a-la-technologie_6815047_3244.html",
-    "title": "Nouvelle-Zélande : technologie pour réduire les émissions de méthane du bétail",
-    "rubrique": "International",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://www.lemonde.fr/international/article/2026/11/25/en-colombie-le-president-et-l-armee-a-carthagenes-pour-une-prise-d-otages-en-cours-dans-un-supermarche_6814815_3211.html",
-    "title": "Colombie : prise d’otages en cours dans un supermarché à Carthagène",
-    "rubrique": "International",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://www.lemonde.fr/international/article/2026/11/25/je-suis-avant-tout-un-protecteur-de-l-identite-hindoue-en-inde-les-jeunes-extremistes-baignent-dans-les-theses-conspirationnistes_6815040_3210.html",
-    "title": "Inde : montée des extrémistes hindous et thèses conspirationnistes",
-    "rubrique": "International",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://www.numerama.com/vroom/2383907-moins-de-3-secondes-de-0-a-100-km-h-et-faux-son-de-6-cylindres-la-porsche-718-boxster-electrique-promet-des-sensations-fortes.html",
-    "title": "Porsche 718 Boxster électrique : 0 à 100 km/h en moins de 3 secondes et faux son de 6 cylindres",
-    "rubrique": "IA & nouvelles technologies",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://www.numerama.com/pop-culture/2383323-gta-6-rockstar-a-cache-un-portail-secret-qui-plaira-aux-fans-des-vieux-gta.html",
-    "title": "GTA 6 : découverte d’un portail secret par les joueurs",
-    "rubrique": "IA & nouvelles technologies",
-    "date": "2026-11-25"
-  },
-  {
-    "url": "https://www.numerama.com/vroom/2383677-bientot-des-byd-made-in-france-le-geant-chinois-veut-racheter-lusine-des-4x4-ineos.html",
-    "title": "BYD envisage un rachat de l’usine Ineos en Moselle pour produire des véhicules en France",
-    "rubrique": "IA & nouvelles technologies",
-    "date": "2026-11-25"
-  },
-  {
     "url": "https://www.lemonde.fr/politique/article/2026/11/30/budget-2027-avant-une-reunion-a-matignon-olivier-faure-affirme-qu-en-l-etat-le-ps-censurera-un-projet-de-budget-regressif_6816622_823448.html",
     "title": "Budget 2027 : Olivier Faure prévient un projet de budget régressif",
     "rubrique": "France",
@@ -478,5 +400,53 @@
     "title": "Rôle de l’impression 3D dans la préfabrication",
     "rubrique": "Impression 3D",
     "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.lemonde.fr/idees/article/2026/12/03/magali-lafourcade-secretaire-generale-de-la-cncdh-imposer-aux-associations-une-obligation-de-neutralite-politique-revient-a-remettre-en-cause-ce-qu-est-une-democratie-liberale-et-ouverte_6817822_3232.html",
+    "title": "Magali Lafourcade, secrétaire générale de la CNCDH : « Imposer aux associations une obligation de neutralité politique revient à remettre en cause ce qu’est une démocratie libérale et ouverte »",
+    "rubrique": "France",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://www.lemonde.fr/planete/article/2026/12/03/ca-risque-d-etre-la-plus-grande-epidemie-d-ebola-jamais-observee-des-modelisations-alertent-sur-une-contagion-regionale-en-afrique_6817824_3244.html",
+    "title": "« Ça risque d’être la plus grande épidémie d’Ebola jamais observée » : des modélisations alertent sur une contagion régionale en Afrique",
+    "rubrique": "International",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd0dRVGFpQUc0Z0xvTWFCNEIxeVgzZ2t1MjY5SjQxSDZOaUdJSHRlb1pIODFOWC1kUkJ5ZVNKaHdiTmk0Z203SmFpbHN0WXNrMUZMQWlxWE9KdnZueE5Taks4bkRvTUZVcEtxUnVZNWh1a0JfTi1TOTJDUjExYW53c2Y0UG5HMFpnNjNiQWZ1RHZ6d01wNHFZdEVxVFhnbHRkczFOcVFpcDcyNHdUMnJzSkthdXJkS01DWE9N?oc=5",
+    "title": "Haute-Saône : Derrière une sécheresse historique, les craintes d’un hiver délicat",
+    "rubrique": "Actualité locale",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://www.numerama.com/tech/2390287-sur-lcp-cette-neuropsychologue-nous-explique-quune-reponse-dia-a-de-fortes-chances-detre-fausse-merci-mais-on-nest-plus-en-2022.html",
+    "title": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
+    "rubrique": "IA & nouvelles technologies",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVVM4MEY5VkdKMVl4dkFUOGtVb3d5WmViMG1lZlgzNXEwbkMwM0Y3NlJxX1NaVFZORnhuakh3aEZsQkljejZFRDVqdnY5cFZFTk9aYWNKZ3pFYmdtaXBUSUlIMmdxdTdWQVhCQ2drS3VhYVlyZ3NybWx1X21Eb3d2SGVONmQ1V3R4WkJId0MxaUVHWUxXcmlrdl9uS2FSNHR3cUVITWNyamQ?oc=5",
+    "title": "OpenAI ouvre son agent IA Dots aux abonnés ChatGPT Plus : voici ce qu’il sait faire",
+    "rubrique": "Applications · no-code · automatisation",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://www.3dnatives.com/tetmet-structures-lattices-03122026/",
+    "title": "#Startup3D : TETMET réinvente les structures lattices",
+    "rubrique": "Impression 3D",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZ3VLWnItZjZlemVVeE9TLWctVXFwOGt0VERFUURwVXN2U1RNbDFjblQ3QTB3WDgwNkRyYUhIVWpCbGRLOTJXekNUazFGc0FlMUFLbkZST0VIUS12cFF4U2FSVzRrbVZ5ZW8tMHlXTVhVZ1ltMFc0V3RSQVN0UVY4X1liYXpLNUtueV9qbHI4bWl5aTJjaXc5RmZhUG54Y2Y4Q2xtNVh3MXdBeXhPbng0SDJMWmZqMTc1ZGlGbmpVMWFmSFBHbVZVWkdCTG02ZjNWOFBwMGhGRmVmdUJCelhVTjFIdzl4bTFrY2V4MXZDcEJwMXFrUjFWSVd3WFFEdy1rUERNVk9kLTAweEdSQWx6azhiNWp4Rk02b2tpSXZR?oc=5",
+    "title": "Avec plusieurs dizaines de victimes chaque mois, l’arnaque au terminal de paiement dans les taxis fait des ravages",
+    "rubrique": "À savoir · vie pratique",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkdrMGNEZkxWSTN4MGFvV2d2Yjg5MTc0RUc0eldJLWlUWDF4NUNKNXctc0tGUzRFc2tNa0hfdlpKaGstQm9RSElFOWdLRmhlbVhMTGo0V283UVZfR2FWYU1wRk95V0NSR0pKNzNvRXFhcUtlQ0xqaXl2TGF1NURFTUZDZ2xPWHdmMHM2SFRrNkhOZVVxOU1xMFNiS3RiSGdaWTNPU2otejZOOWRmZzhybGMzWlJPU0luOVRfTw?oc=5",
+    "title": "Comment survivre au « dry december », le mois (presque) sans tennis ?",
+    "rubrique": "Sport général",
+    "date": "2026-12-03"
   }
 ]
