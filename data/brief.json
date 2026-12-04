@@ -1,5 +1,5 @@
 {
-  "date_str": "Jeudi 3 décembre 2026",
+  "date_str": "Vendredi 4 décembre 2026",
   "audio_minutes": 11,
   "read_minutes": 4,
   "rubriques": [
@@ -7,12 +7,12 @@
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : François Xavier, Attala, Galgano et Sophonie",
+          "title": "Aujourd'hui, on souhaite la fête : Barbara, Barbe, Ada, Cyran, Meadow, Osmond, Solal et Solick",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/3/12/2026/3-Décembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/4/12/2026/4-Décembre-2026.html"
             }
           ]
         }
@@ -22,18 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Magali Lafourcade, secrétaire générale de la CNCDH : « Imposer aux associations une obligation de neutralité politique revient à remettre en cause ce qu’est une démocratie libérale et ouverte »",
+          "title": "Allemagne : « L’AfD expose un programme éducatif et culturel explicitement basé sur un discours nazi de 1933 »",
           "bullets": [
-            "Marine Le Pen a dénoncé l’idée d’imposer la neutralité politique aux associations",
-            "Magali Lafourcade a réagi en affirmant que cela remettrait en cause la démocratie libérale",
-            "La CNCDH défend la liberté d’expression des associations",
-            "Le débat s’inscrit dans le contexte de la politique intérieure française",
-            "La décision n’a pas encore été prise par le gouvernement"
+            "Le philosophe Emmanuel Faye alerte dans une tribune au Monde",
+            "Le parti d’extrême droite allemand AfD propose un programme éducatif",
+            "Le programme s’inspire d’un discours nazi de 1933",
+            "Cette proposition suscite une vive polémique en Allemagne"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/idees/article/2026/12/03/magali-lafourcade-secretaire-generale-de-la-cncdh-imposer-aux-associations-une-obligation-de-neutralite-politique-revient-a-remettre-en-cause-ce-qu-est-une-democratie-liberale-et-ouverte_6817822_3232.html"
+              "url": "https://www.lemonde.fr/idees/article/2026/12/04/allemagne-l-afd-expose-un-programme-educatif-et-culturel-explicitement-base-sur-un-discours-nazi-de-1933_6818189_3232.html"
+            }
+          ]
+        },
+        {
+          "title": "Sur quelles sources d’énergie la France pourra‑t‑elle s’appuyer demain ? Les graphiques pour comprendre le débat",
+          "bullets": [
+            "Analyse des options énergétiques pour la France à l’horizon 2027",
+            "Discussion autour du relancement du nucléaire",
+            "Évaluation des énergies renouvelables et du gaz",
+            "Présence de graphiques explicatifs dans l’article"
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/sur-quelles-sources-d-energie-la-france-pourra-t-elle-s-appuyer-demain-les-graphiques-pour-comprendre-le-debat_6818188_4355770.html"
             }
           ]
         }
@@ -43,18 +57,17 @@
       "label": "International",
       "sujets": [
         {
-          "title": "« Ça risque d’être la plus grande épidémie d’Ebola jamais observée » : des modélisations alertent sur une contagion régionale en Afrique",
+          "title": "Aux îles Shetland, en Ecosse, les marins déçus du Brexit dénoncent la perte de leurs zones de pêche ancestrales",
           "bullets": [
-            "L’épidémie d’Ebola fait rage en République démocratique du Congo",
-            "Des modélisations prévoient une contagion régionale majeure",
-            "Les autorités sanitaires mettent en place des mesures de confinement",
-            "Les experts soulignent la nécessité de renforcer les capacités de dépistage",
-            "La situation est suivie de près par l’OMS"
+            "Des pêcheurs des Shetland protestent contre la perte de leurs droits de pêche post‑Brexit",
+            "Ils accusent le Royaume-Uni de ne pas respecter les accords précédents",
+            "La situation menace les économies locales dépendantes de la pêche",
+            "Le sujet est couvert par Le Monde"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/planete/article/2026/12/03/ca-risque-d-etre-la-plus-grande-epidemie-d-ebola-jamais-observee-des-modelisations-alertent-sur-une-contagion-regionale-en-afrique_6817824_3244.html"
+              "url": "https://www.lemonde.fr/economie/article/2026/12/04/aux-iles-shetland-en-ecosse-les-marins-decus-du-brexit-denoncent-la-perte-de-leurs-zones-de-peche-ancestrales_6818186_3234.html"
             }
           ]
         }
@@ -64,18 +77,30 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Haute-Saône : Derrière une sécheresse historique, les craintes d’un hiver délicat",
+          "title": "Décision du Tribunal judiciaire de Vesoul du 13 mai 2025",
           "bullets": [
-            "La région de Haute-Saône fait face à une sécheresse historique",
-            "Les autorités locales anticipent un hiver délicat",
-            "Des mesures d’économie d’eau sont mises en place",
-            "Les agriculteurs sont concernés par la baisse des précipitations",
-            "Les services de secours préparent les risques d’incendie"
+            "Publication d’une décision judiciaire à Vesoul",
+            "Le texte complet disponible via L'Argus de l'assurance",
+            "Contenu juridique non précisé dans le résumé fourni"
           ],
           "sources": [
             {
-              "name": "Les Affiches de la Haute-Saône",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd0dRVGFpQUc0Z0xvTWFCNEIxeVgzZ2t1MjY5SjQxSDZOaUdJSHRlb1pIODFOWC1kUkJ5ZVNKaHdiTmk0Z203SmFpbHN0WXNrMUZMQWlxWE9KdnZueE5Taks4bkRvTUZVcEtxUnVZNWh1a0JfTi1TOTJDUjExYW53c2Y0UG5HMFpnNjNiQWZ1RHZ6d01wNHFZdEVxVFhnbHRkczFOcVFpcDcyNHdUMnJzSkthdXJkS01DWE9N?oc=5"
+              "name": "L'Argus de l'assurance",
+              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdXZIRTc3MXlndGNCb2UtRE9NV1lWelgzZnBsSGRPbUhFY1lRSEtybjJvc25raHUzUEdlSUtRaUkzNGp5YWhTcy1iS1U5LVBUcFFEOUVnaUVfQmVjS2VnR1dHQ05ZdjhzN0JlU19qWmx3QVJNMVBGX0FVTlN0emkxQ05hdF9BSHBEYTdndTU1Q2ZwRU9SZ3Q4OFFpcEpkRkEwMGtKZlBRWHRwbkN5VHhsOUR2VXNFVlFtdnh5UUxNUkhRenFCRnF2UUo1aXB4SGZkcld2bG1DNFF6WXFoVGN2ZW9LMHQyWUVyY08xMUtyZlZTZllO?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Vesoul : exposition de Sylvie Dontenwill",
+          "bullets": [
+            "Annonce d’une exposition artistique à Vesoul",
+            "L’artiste présentée est Sylvie Dontenwill",
+            "L’événement relayé par La Presse de Vesoul"
+          ],
+          "sources": [
+            {
+              "name": "lapressedevesoul.com",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVgxTkYtRFdpQzJGM185enNSY2pRMVNPX1Z4VDhtSElfbDRxdXgyTXFhZVlIRW1zbnRfRGF3Q0tpWXhjN0dONDZRY3BFTldnTVpKV0hibEpaX3MzV09lV21VSUstbWxkdEYtV25TdHBpcmc5UkpoQWJ0VWV0NHB5LWZpc1BjQzJoTzJsOEpjQ0gxanBkcnZV?oc=5"
             }
           ]
         }
@@ -85,18 +110,32 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
+          "title": "Un contrat à 120 vols et une fusée géante qui n’a jamais décollé : le pari d’Amazon Leo pour rattraper Starlink",
           "bullets": [
-            "Une neuropsychologue a analysé une réponse d’IA publiée sur LCP",
-            "Elle estime que la réponse a de fortes chances d’être fausse",
-            "L’expert souligne les limites actuelles de l’IA en matière de vérification",
-            "Le cas illustre les risques de désinformation générée par l’IA",
-            "La discussion s’inscrit dans le débat sur la fiabilité des modèles linguistiques"
+            "Amazon a signé avec Blue Origin 120 lancements pour son projet Leo",
+            "Le projet vise à concurrencer le réseau satellite Starlink",
+            "La fusée prévue n’a jamais été mise en vol",
+            "Article publié par Numerama"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/tech/2390287-sur-lcp-cette-neuropsychologue-nous-explique-quune-reponse-dia-a-de-fortes-chances-detre-fausse-merci-mais-on-nest-plus-en-2022.html"
+              "url": "https://www.numerama.com/sciences/2391201-un-contrat-a-120-vols-et-une-fusee-geante-qui-na-jamais-decolle-le-pari-damazon-leo-pour-rattraper-starlink.html"
+            }
+          ]
+        },
+        {
+          "title": "Pourquoi Renault tourne le dos aux batteries sodium‑ion au profit d’une chimie sans cobalt",
+          "bullets": [
+            "Renault privilégie une nouvelle chimie de batterie sans cobalt",
+            "Le sodium‑ion est présenté comme alternative viable",
+            "Annonce faite lors d’une visite du centre R&D de Lardy",
+            "Détails publiés par Numerama"
+          ],
+          "sources": [
+            {
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/vroom/2391463-pourquoi-renault-tourne-le-dos-aux-batteries-sodium-ion-au-profit-dune-chimie-sans-cobalt.html"
             }
           ]
         }
@@ -106,18 +145,30 @@
       "label": "Applications · no-code · automatisation",
       "sujets": [
         {
-          "title": "OpenAI ouvre son agent IA Dots aux abonnés ChatGPT Plus : voici ce qu’il sait faire",
+          "title": "Apple chasse Open Minis de l'App Store, un excellent agent IA qui en faisait un peu trop",
           "bullets": [
-            "OpenAI a lancé l’agent IA Dots pour les abonnés ChatGPT Plus",
-            "L’agent peut gérer des tâches quotidiennes et automatiser des processus",
-            "Il est intégré à la plateforme ChatGPT via une API dédiée",
-            "Les utilisateurs peuvent personnaliser les réponses de l’agent",
-            "OpenAI annonce des mises à jour régulières pour améliorer les performances"
+            "Apple retire l’application Open Minis de l’App Store",
+            "L’application était un agent IA jugé excessif dans ses fonctions",
+            "Décision annoncée par iGeneration"
           ],
           "sources": [
             {
-              "name": "lebigdata.fr",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVVM4MEY5VkdKMVl4dkFUOGtVb3d5WmViMG1lZlgzNXEwbkMwM0Y3NlJxX1NaVFZORnhuakh3aEZsQkljejZFRDVqdnY5cFZFTk9aYWNKZ3pFYmdtaXBUSUlIMmdxdTdWQVhCQ2drS3VhYVlyZ3NybWx1X21Eb3d2SGVONmQ1V3R4WkJId0MxaUVHWUxXcmlrdl9uS2FSNHR3cUVITWNyamQ?oc=5"
+              "name": "iGeneration",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVXBHVmE1WkRLM2dGOUtUWXEtaHFBakFVRWhlUG5MMTR5c2JUOEVUMjBHZFFadWdnUXBKbWdJekJDdHlGQkhXamQtSzlTd2ZHamE4WjBmVjNqZ2tCVXY1UXVuU0dEZkoyY2U5Q0R2Mzc2NFJPRGlGbFJrNFIzX0FBVlF2WnJKNWtkcW4xM0tybjZSeHdLUnpCeEk5NE1fNWhPU1dvT1BKRTdjeXA4OS1Xd2NWRWgxWEZX?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Agent IA : vous n'achèterez plus rien vous‑même et vous serez heureux",
+          "bullets": [
+            "Article critique sur les agents IA de consommation",
+            "Il prédit une perte d’autonomie d’achat pour les utilisateurs",
+            "Publié par JDN"
+          ],
+          "sources": [
+            {
+              "name": "JDN",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQME9rRTFCVUNoMkk1aXJFbWlWRmlmbkRYeXMwWE53ZV9RRUltcFRFNVJxU01ZZ1JOT0djbm0yLUJ3LTJ2djMtdlRMWWE3MS13dk1uZ19RQWpVUTktRmtHTVJwZlU2TnNkSzgtb3p3Y3dkTkwzQ3c2TklwdWt5aXNFQzhTcURGYVdoTW45NjhOZ2RJemEzbC1jS1huT1NRMmZ1anBYRENpb0tPRW1lN2JfR1Bn?oc=5"
             }
           ]
         }
@@ -127,18 +178,30 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "#Startup3D : TETMET réinvente les structures lattices",
+          "title": "La conférence DDMC de Fraunhofer se tiendra en même temps que Formnext 2027",
           "bullets": [
-            "TETMET développe des structures lattices innovantes pour l’impression 3D",
-            "La technologie vise à réduire le poids tout en conservant la résistance",
-            "Les applications potentielles incluent l’aéronautique et l’automobile",
-            "La startup a levé des fonds pour accélérer la production",
-            "Elle prévoit de collaborer avec des fabricants de pièces industrielles"
+            "La conférence DDMC organisée par Fraunhofer sera parallèle à Formnext 2027",
+            "Elle abordera les dernières recherches en fabrication additive",
+            "Annonce publiée sur 3dnatives.com"
           ],
           "sources": [
             {
               "name": "3dnatives.com",
-              "url": "https://www.3dnatives.com/tetmet-structures-lattices-03122026/"
+              "url": "https://www.3dnatives.com/conference-ddmc-fraunhofer-formnext-2027-04122026/"
+            }
+          ]
+        },
+        {
+          "title": "Impression 3D métal à 3 300 € : la Mesa 1 se passe de laser et de gaz",
+          "bullets": [
+            "La machine Mesa 1 propose l’impression métal sans laser ni gaz",
+            "Prix annoncé à 3 300 euros",
+            "Publication d’All3DP"
+          ],
+          "sources": [
+            {
+              "name": "All3DP",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTmxxYkI4S0I2NmJGWTNsdFo0dFdnSTcyS0JkLW9pSy1oUU1hcDQ5Umx5MnBWaGhPQVpxaDd0bHNJa2xXNHhBR1VmRE9teUFCamZYUDZwZzFyTXBGYnoxR05DVW04Rnl5T3JuSHlVcnF2SkJnajlHdnhCeV9aOGNpcmtNQmdLenRQMnRSOGZ3Qk9kVGFrWjA0?oc=5"
             }
           ]
         }
@@ -148,39 +211,30 @@
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Avec plusieurs dizaines de victimes chaque mois, l’arnaque au terminal de paiement dans les taxis fait des ravages",
+          "title": "« Erreur » de virgule dans les VTC et taxis : attention, cette arnaque à la carte bancaire se multiplie à Paris",
           "bullets": [
-            "Des taxis utilisent des terminaux de paiement frauduleux pour escroquer les passagers",
-            "Les victimes subissent des prélèvements non autorisés",
-            "Les autorités enquêtent sur les réseaux d’escrocs",
-            "Les conducteurs sont invités à vérifier l’authenticité des terminaux",
-            "Des mesures de prévention sont mises en place par les associations de consommateurs"
+            "Une fraude à la carte bancaire ciblant les VTC et taxis à Paris",
+            "Elle repose sur une mauvaise utilisation de la virgule dans les montants",
+            "Signalée par CNews"
           ],
           "sources": [
             {
-              "name": "Le Parisien",
-              "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZ3VLWnItZjZlemVVeE9TLWctVXFwOGt0VERFUURwVXN2U1RNbDFjblQ3QTB3WDgwNkRyYUhIVWpCbGRLOTJXekNUazFGc0FlMUFLbkZST0VIUS12cFF4U2FSVzRrbVZ5ZW8tMHlXTVhVZ1ltMFc0V3RSQVN0UVY4X1liYXpLNUtueV9qbHI4bWl5aTJjaXc5RmZhUG54Y2Y4Q2xtNVh3MXdBeXhPbng0SDJMWmZqMTc1ZGlGbmpVMWFmSFBHbVZVWkdCTG02ZjNWOFBwMGhGRmVmdUJCelhVTjFIdzl4bTFrY2V4MXZDcEJwMXFrUjFWSVd3WFFEdy1rUERNVk9kLTAweEdSQWx6azhiNWp4Rk02b2tpSXZR?oc=5"
+              "name": "CNews",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTjJWYVpaMnl3SVlCbWZ3NUlCdGRBMU1EdTNUbmh4R2ZYUmd6d3lwLVNOeURXRzZER0hSQnZnOV8wOWpPUUtOUng3bW9Ya1JTaHlONnZXUHBaZEhtV1BUaTdMNjlBRWhzODlETUc3M2NPdUYyVjk5U2RKdXF4d0lpRUF5ekloc0k4MzdaR3ZlRlh5SmdnMGF2SVNXQ3hEcWswNWFEblJmUjZCMzJCdE5STllHbWlvU0JFTnRwMQ?oc=5"
             }
           ]
-        }
-      ]
-    },
-    {
-      "label": "Sport général",
-      "sujets": [
+        },
         {
-          "title": "Comment survivre au « dry december », le mois (presque) sans tennis ?",
+          "title": "Impôts : c’est quoi cette démarche à effectuer d’ici le 6 décembre pour éviter les mauvaises surprises en 2027 ?",
           "bullets": [
-            "Le tennis est pratiqué à l’extérieur pendant le mois de décembre",
-            "Les conditions climatiques rendent la pratique difficile",
-            "Des alternatives comme le tennis en salle sont proposées",
-            "Les clubs organisent des séances d’entraînement spécifiques",
-            "Les joueurs doivent adapter leur entraînement pour rester en forme"
+            "Annonce d’une procédure fiscale à réaliser avant le 6 décembre 2026",
+            "Visée à prévenir des désagréments fiscaux en 2027",
+            "Détails fournis par Actu.fr"
           ],
           "sources": [
             {
-              "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkdrMGNEZkxWSTN4MGFvV2d2Yjg5MTc0RUc0eldJLWlUWDF4NUNKNXctc0tGUzRFc2tNa0hfdlpKaGstQm9RSElFOWdLRmhlbVhMTGo0V283UVZfR2FWYU1wRk95V0NSR0pKNzNvRXFhcUtlQ0xqaXl2TGF1NURFTUZDZ2xPWHdmMHM2SFRrNkhOZVVxOU1xMFNiS3RiSGdaWTNPU2otejZOOWRmZzhybGMzWlJPU0luOVRfTw?oc=5"
+              "name": "Actu.fr",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNblVfVlM5RXdoSjZsWEhVcWZ0bEE2SHhYUXhfWnhDbDFqaDVjdDRJZ0pTOTBVN21pVktrcjVucFFvb001aDRxbGNBalNIYkVtdzB1eUxMaGdGNGdmQTRfcTBXZ0YtODF2Y1NTSXRCZGktSVVweC1IYlR3Y1MzOUNac1otbUFHYndWUHBHR2lWdV91VnNkc0NycjllcDRCWUl3YU1McGhvSDJ4eXNQdVZfT1VWSGk4dnVjUHlGSzE0YkswaWpnTmVJLVlYZDRBejhyd3FkcU4xS2VCR0ZiYmgwUA?oc=5"
             }
           ]
         }
@@ -200,8 +254,8 @@
             "Classement : 2e de l'AFC Nord (7-4)",
             "Adversaire au classement : 2e de l'AFC Sud (5-6)",
             "Actus du jour :",
+            "📰 Aaron Rodgers est libéré par les Steelers (RDS)",
             "📰 Après avoir été libéré par les Pittsburgh Steelers, quelle est la suite pour Aaron Rodgers ? (DAZN)",
-            "📰 Carolina Panthers - Pittsburgh Steelers Statistiques: Football US Scores & Résultats (Eurosport)",
             "📰 Les Pittsburgh Steelers oublient Aaron Rodgers et battent les Denver Broncos en NFL (L'Équipe)"
           ],
           "sources": [
@@ -210,12 +264,12 @@
               "url": "https://www.thesportsdb.com/team/134925"
             },
             {
-              "name": "DAZN",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ2l5ckJNZ1QxeTkwOFBoSUZ3dVotYzI2LVdSZTN2bVJrVE45ZEN5UzJWMmx3clY3QmtnQXM5Ty1KWTNmVTRTOWxVajdfYTlObXE5QktBYnZpVG1hMzRfWGV2OEtld3lSbnc3Q0FxTTJuU09TeldiTzJXMm9OVVB2TGM5Z2lER1RPMVdkSjJybnFjc25lS1MzVHJMbVFCbU5HaUtjYkJOc0s1MjJKenp4OENNYjdWYzNSNkkwUE9tQUEyZU45RVRnZkJVT3N4Tm1lNlZleHRBWVFZS2Vmbi12aHRLeXA0ejlpMFE3Tw?oc=5"
+              "name": "RDS",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPalFEbS1PeGVRQWd4MVVSdWVtR2RRWVBjQXZ4ZzZ5NlZqbDBldFhETGZHM2ppMzRkNmtTb3VBa1lNZ2hRYUQwbnVzcm00YVFDTkI1c2ZKdms2ZlA3NXZkb29VVUw5ODhzX1JCNG94UkZNeFJWUV83TEMxNWZaQ0dUUmUwNnlURnNJZjVNM2FVZjBZdlJodGlJOTZWSUM?oc=5"
             },
             {
-              "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUk1EdUlOazJVTnd5dUtadkZBVXRQaXc5eWxvSDRjWk1VdXNWcElmSmQ1bjRYYlFObW0yU3NFYVVsVkkwMkdBMVZQSXZfZ1lPZzVQbEN2ZUs1LWpUYzRzVmhTNnUxcFRhT1I0TjZURGlEY2VDS3hYLVo5QktFcjVFOU5tVl9zQWJ4MGtGZGNKY0NMdFNKUXdVekdldDhXVVoyaV84YVdha0FDREY0dVNWWWhIVVlkNHJv?oc=5"
+              "name": "DAZN",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ2l5ckJNZ1QxeTkwOFBoSUZ3dVotYzI2LVdSZTN2bVJrVE45ZEN5UzJWMmx3clY3QmtnQXM5Ty1KWTNmVTRTOWxVajdfYTlObXE5QktBYnZpVG1hMzRfWGV2OEtld3lSbnc3Q0FxTTJuU09TeldiTzJXMm9OVVB2TGM5Z2lER1RPMVdkSjJybnFjc25lS1MzVHJMbVFCbU5HaUtjYkJOc0s1MjJKenp4OENNYjdWYzNSNkkwUE9tQUEyZU45RVRnZkJVT3N4Tm1lNlZleHRBWVFZS2Vmbi12aHRLeXA0ejlpMFE3Tw?oc=5"
             },
             {
               "name": "L'Équipe",
@@ -239,9 +293,9 @@
             "Ligue des champions : 2e de la phase de ligue (13 pts)",
             "Adversaire au classement : 10e de Ligue 1 (17 pts)",
             "Actus du jour :",
-            "📰 PSG : Nico Williams ne coche pas toutes les cases (Maxifoot)",
-            "📰 Bilbao-PSG : finalement une ouverture pour Nico Williams ? (Foot Mercato)",
-            "📰 Le PSG ne fera aucune folie à 100 ME cet hiver (Foot01)"
+            "📰 PSG : bonne nouvelle pour Khvicha Kvaratskhelia (Foot Mercato)",
+            "📰 \"Sinon ça aurait été catastrophique\", la décision prise cet été par le PSG dont se félicite Luis Enrique (RMC Sport)",
+            "📰 TV : Toulouse - PSG, à quelle heure et sur quelle chaîne ? (Foot01)"
           ],
           "sources": [
             {
@@ -249,16 +303,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "Maxifoot",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rcENfaFl1U0Y3TGJBUTBEVHRXcF9Lb1BjRGlhNjhEX3drWUV4YUZaRjN2ZVZVdFN0VWRjYk1BS3RlaVd5NUphb1Qwa2YwejkyNjNHNXhVeExuemtWcXcw0gFXQVVfeXFMTTFVZDc0dXBuRlJoMG5oWXV4LXV0U2piX0FPYmVyM0ppbV9MNDcxdlk1a3M0M2xjb1poSzM1T0FmbHgtQ3pVVHhwaU9oWWt4aHI2Y3dFNFZn?oc=5"
+              "name": "Foot Mercato",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0NzUmxpTUFJMG1DQTk4X1d3aW5NTVNvZ3dwRTNvR3hKSlpBcy1ITnROM2dOanNiNktjcF9YMG1TSHlReS1sb0R0bmMtQkx6aVRjZmRqWEthbWk1NTdnZFdSSkIwanp0YzMyemJHT3lUYUFPMUw3d3lETS1GX1B6MndoeTdPcUFvU0JBMWl0OHZmNDQzaWVic3Jn?oc=5"
             },
             {
-              "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ01DZnpYeFIxS1ktVDU5R3RRUVhxMHFlbXhEeE9OV2RBbnNsM1dQbE9uQlV6QllfOW1jQ2xCelVtSUNTbEtIT21tQ3lVU1ZoNC10cFVxN1BWZE5QN3Q0T3pTQWlHY3lONmFKZ1pzXy05dENhVkhEWklUSjRiaFNPQWZtLTRuQ2ZNeGhTQ25FTGhmdU5tblB5TXJDYW1pX3M1eFVYbkh3?oc=5"
+              "name": "RMC Sport",
+              "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMzR6MDdiQTJXN0Y3X3JsSHl1T0JLWUNnekM0RG04cU5XTlE1c3l5bTUtX0pfSVA1dlNuMmZBSkpOdGhWQUhGSFlPbGVTYWtXUm90TDJZY1RaZkZCX0o1a0UzZlpsYlJLV1ZxdFdvcDlJeUxXSk5XcEo5dWhVNlFwSjUxdDRlTUlJaXlCUmNpY0hIUGRIMTNvclEzYTFvN3RMMzgteXkyTWRfSzVrSWotTDN5TGZLc2lJcWNzYzZsUDlRZ1lHbzFWRTROSk5VVUQ4TFpDV1hJdHpHaFNrOTFSb2Z0S3RxQzFiSkFPSUdnRmxEZHB2eFlLUGk1Z0VYQjRjUms4?oc=5"
             },
             {
               "name": "Foot01",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeUlSVXRPdWJHZmVucVpyTUpXenNhcWJCc09sbno5VXcxTklrZlFtM1ZLYzlNNllWVXAzcGQzbzJHYy1GUEIzcFhtSlVQaWVObWpWZ0w2MndzOGVER1M1VjBtUThDZlU3c3Z1NmlRREZXYzVGSUY0bE5nSEkwZU5WRA?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1hMdVFHU1hvUFBrMDNGYVB4VXRfQ3lmemx0Y0dvZmo5V0RuakFpMXRRMHY0S29iSm50Y0ktMUdPME1QVnExR01KSS05Sy1jNWZHSWl4NUwxTUZlZjh1eXQzSGU3R0t2REh2b1BLeG16Q1YySHh5cnB5b3RKTllvckpNdm13WlFa?oc=5"
             }
           ]
         }
@@ -270,8 +324,8 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Cleveland Browns – Las Vegas Raiders · 00h45 · beIN SPORTS 3 · rediffusion",
-            "San Francisco 49ers – Seattle Seahawks · 09h30 · beIN SPORTS 3 · rediffusion"
+            "Los Angeles Rams – Kansas City Chiefs · 02h15 · beIN SPORTS 2 · direct",
+            "Los Angeles Rams – Kansas City Chiefs · 13h30 · beIN SPORTS 1 · rediffusion"
           ],
           "sources": [
             {
