@@ -1,18 +1,18 @@
 {
-  "date_str": "Samedi 5 décembre 2026",
+  "date_str": "Dimanche 6 décembre 2026",
   "audio_minutes": 11,
-  "read_minutes": 12,
+  "read_minutes": 4,
   "rubriques": [
     {
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Gérald, Bassus, Crispine et Sabas",
+          "title": "Aujourd'hui, on souhaite la fête : Colette et Nicolas",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/5/12/2026/5-Decembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/6/12/2026/6-Décembre-2026.html"
             }
           ]
         }
@@ -22,107 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Débat sur l'abaissement du droit de vote à 16 ans avant la présidentielle",
+          "title": "EN DIRECT, présidentielle 2027 : meetings de Raphaël Glucksmann à Paris et Fabien Roussel dans le Pas-de-Calais, Marine Le Pen attendue en Italie",
           "bullets": [
-            "L'abaissement de l'âge du droit de vote de 18 à 16 ans constitue une revendication phare du mouvement lycéen.",
-            "La proposition divise actuellement les représentants politiques français.",
-            "La faisabilité juridique de la mise en place d'une telle réforme avant la prochaine élection présidentielle est en question.",
-            "Le débat porte sur les conditions de son adoption dans le calendrier politique actuel."
+            "Le candidat du Rassemblement national, Marine Le Pen, se rend en Italie aux côtés de Giorgia Meloni",
+            "Raphaël Glucksmann organise une série de meetings à Paris",
+            "Fabien Roussel intervient dans le Pas‑de‑Calais",
+            "Ces déplacements s’inscrivent dans la campagne présidentielle de 2027"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/droit-de-vote-a-16-ans-la-reforme-est-elle-possible-avant-l-election-presidentielle_6818515_4355770.html"
+              "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-cette-nouvelle-journee-de-meetings-avec-raphael-glucksmann-a-paris-et-fabien-roussel-dans-le-pas-de-calais-marine-le-pen-attendue-en-italie-aux-cotes-de-giorgia-meloni_6818550_823448.html"
             }
           ]
         },
         {
-          "title": "Opposition politique à distance entre Jean-Luc Mélenchon et Raphaël Glucksmann",
+          "title": "Marine Le Pen envisage un passage en force contre le Conseil constitutionnel",
           "bullets": [
-            "Jean-Luc Mélenchon, Raphaël Glucksmann et Fabien Roussel se sont affrontés lors d'interventions politiques à distance.",
-            "Les événements se sont déroulés entre les villes du Havre, de Paris et d'Avion.",
-            "La France insoumise cherche à afficher sa dynamique militante face aux autres figures de gauche.",
-            "Ces prises de parole illustrent les rivalités stratégiques au sein des mouvements d'opposition."
+            "Le RN envisage de contester les décisions du Conseil constitutionnel",
+            "Cette initiative viserait à protéger le calendrier électoral de 2027",
+            "Le parti justifie cette mesure par une prétendue ingérence institutionnelle",
+            "Le débat suscite des réactions au sein des institutions françaises"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html"
-            }
-          ]
-        },
-        {
-          "title": "Agression d'une élue socialiste d'opposition à Clichy-la-Garenne",
-          "bullets": [
-            "Julie Martinez, élue d'opposition socialiste à Clichy-la-Garenne, a été agressée devant son domicile.",
-            "La victime a dû être hospitalisée à la suite des faits.",
-            "Julie Martinez est candidate déclarée pour les élections municipales de 2026.",
-            "Cet acte intervient dans un contexte de procédure judiciaire en cours pour des soupçons de fraude électorale locale."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/societe/article/2026/12/05/julie-martinez-elue-d-opposition-socialiste-a-clichy-la-garenne-hospitalisee-apres-une-agression-devant-son-domicile_6818464_3224.html"
-            }
-          ]
-        },
-        {
-          "title": "Projet de loi logement : les élus de Gironde mobilisés",
-          "bullets": [
-            "Le ministre du logement a réuni par visioconférence des maires et parlementaires.",
-            "Les discussions se sont tenues vendredi 4 décembre avec les représentants des zones touchées par les incendies.",
-            "Les élus girondins cherchent à influer directement sur l'élaboration et le contenu final du texte législatif.",
-            "Le texte vise à adapter les règles et les aides aux collectivités sinistrées."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/societe/article/2026/12/04/les-elus-girondins-tentent-de-peser-sur-l-issue-du-projet-de-loi-logement_6818302_3224.html"
-            }
-          ]
-        },
-        {
-          "title": "Annulation d'une élection municipale liée à un deepfake dans les Hautes-Alpes",
-          "bullets": [
-            "Le Conseil d'État a officiellement annulé l'élection municipale de la commune de Vars.",
-            "La plus haute juridiction administrative a estimé qu'une vidéo conçue par intelligence artificielle a faussé le scrutin.",
-            "Le trucage vidéo a provoqué le basculement des votes lors de cette élection locale.",
-            "Il s'agit d'une décision juridique notable sanctionnant l'usage électoral de contenus générés par IA."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/pixels/article/2026/12/04/dans-les-hautes-alpes-une-election-annulee-a-cause-d-un-deepfake_6818295_4408996.html"
-            }
-          ]
-        },
-        {
-          "title": "Opposition aux banquets du collectif Le Canon français dans l'Ouest",
-          "bullets": [
-            "Les banquets de l'organisation Le Canon français rencontrent une vive opposition au Pays basque et en Bretagne.",
-            "Des perturbations ont eu lieu à Biarritz et l'initiative a été fortement contestée à Vannes.",
-            "Les détracteurs présentent ce collectif comme un cheval de Troie lié à l'extrême droite.",
-            "Les rassemblements ont suscité une confrontation directe avec les mouvements régionalistes locaux."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/04/au-pays-basque-et-en-bretagne-le-canon-francais-se-heurte-aux-regionalismes-assumes_6818298_823448.html"
-            }
-          ]
-        },
-        {
-          "title": "Appel de Gérald Darmanin à Édouard Philippe en vue de la présidentielle de 2027",
-          "bullets": [
-            "Le ministre de la justice Gérald Darmanin a interpellé publiquement Édouard Philippe.",
-            "Il l'a exhorté à s'engager plus intensément et à « sortir ses tripes » pour sa campagne.",
-            "Selon les propos de Gérald Darmanin, l'ancien premier ministre doit réussir à trouver une véritable « communion avec le peuple français ».",
-            "Cette intervention met en relief les tensions et positionnements au sein du bloc central."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-edouard-philippe-doit-sortir-ses-tripes-dans-sa-campagne-exhorte-gerald-darmanin_6818299_823448.html"
+              "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html"
             }
           ]
         }
@@ -132,107 +57,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Nouvelles frappes meurtrières sur Kiev",
+          "title": "Provocations russes à Svalbard : la Norvège critiquée pour son ouverture en Arctique",
           "bullets": [
-            "La capitale de l'Ukraine a fait l'objet de nouvelles attaques vendredi soir.",
-            "Le bilan fait état d'au moins deux personnes tuées et de douze autres blessées.",
-            "La ville de Kiev avait déjà été la cible de bombardements plus tôt au cours de la même journée.",
-            "Ces frappes interviennent malgré les condamnations de plusieurs pays alliés dont la France et le Royaume-Uni."
+            "Un hélicoptère russe a survolé l’archipel du Svalbard",
+            "Des symboles orthodoxes ont été installés sur le territoire",
+            "La Norvège est accusée d’une politique trop permissive envers la Russie",
+            "Ces actions risquent de compliquer les relations nordiques"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-deux-morts-apres-de-nouvelles-attaques-sur-kiev-vendredi-soir_6816226_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/06/la-norvege-a-ouvert-trop-grand-les-portes-en-arctique-les-provocations-russes-dans-l-archipel-du-svalbard-mettent-a-mal-la-politique-a-bas-bruit-d-oslo_6818782_3210.html"
             }
           ]
         },
         {
-          "title": "Préparation de l'exécution par peloton militaire de Nidal Hasan aux États-Unis",
+          "title": "Venezuela : le convoi de Maria Corina Machado attaqué à coups de pierres",
           "bullets": [
-            "L'armée américaine s'apprête à exécuter le condamné Nidal Hasan au Texas.",
-            "Nidal Hasan est le responsable de l'attaque djihadiste perpétrée sur la base de Fort Hood en 2009.",
-            "L'exécution doit être réalisée par un peloton militaire ce samedi.",
-            "L'armée des États-Unis n'avait plus eu recours à ce mode d'exécution depuis 1945."
+            "Le convoi de l’opposante Maria Corina Machado a été caillassé",
+            "La présidente par intérim Delcy Rodriguez a appelé à la fin des violences",
+            "Machado milite pour des élections libres",
+            "L’incident souligne la tension politique croissante au Venezuela"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/05/au-texas-l-armee-americaine-s-apprete-a-fusiller-nidal-hasan-une-premiere-depuis-le-precedent-desastreux-de-1945_6818516_3210.html"
-            }
-          ]
-        },
-        {
-          "title": "Manoeuvres diplomatiques de Moscou pour écarter l'Europe des négociations",
-          "bullets": [
-            "La Russie intensifie ses opérations de propagande autour des pourparlers de paix sur l'Ukraine.",
-            "Des responsables russes ont exploité la diffusion d'un prétendu échange fictif entre le président français et le premier ministre britannique.",
-            "Moscou cherche par cette voie à marginaliser les nations européennes lors des discussions stratégiques.",
-            "Ces tensions compliquent la tenue d'éventuelles tables de négociations équilibrées."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/05/guerre-en-ukraine-moscou-manie-la-propagande-pour-ejecter-les-europeens-des-pourparlers-de-paix_6818509_3210.html"
-            }
-          ]
-        },
-        {
-          "title": "Extension des opérations militaires ukrainiennes contre les forces russes en Afrique",
-          "bullets": [
-            "Le conflit opposant l'Ukraine à la Russie s'étend désormais sur le continent africain.",
-            "Une attaque survenue à Benghazi en Libye est venue confirmer cette présence opérationnelle.",
-            "Les services ukrainiens ciblent les positions et intérêts russes engagés notamment au Soudan depuis 2023.",
-            "Cette confrontation extra-territoriale intervient cinq ans après le déclenchement de l'invasion russe."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/afrique/article/2026/12/05/cinq-ans-apres-son-invasion-l-ukraine-pourchasse-les-russes-jusqu-en-afrique_6818508_3212.html"
-            }
-          ]
-        },
-        {
-          "title": "Nomination de Mike Waltz comme porte-parole de la Maison Blanche par Donald Trump",
-          "bullets": [
-            "Donald Trump a désigné Mike Waltz en qualité de nouveau secrétaire de presse de la Maison Blanche.",
-            "L'intéressé occupe jusqu'alors les fonctions d'ambassadeur américain auprès des Nations unies.",
-            "La prise de fonction officielle de Mike Waltz est prévue pour le 1er janvier.",
-            "Cette décision modifie l'équipe de communication présidentielle américaine."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/05/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_6818504_3210.html"
-            }
-          ]
-        },
-        {
-          "title": "Menaces persistantes sur la navigation commerciale dans le détroit d'Ormuz",
-          "bullets": [
-            "Les navires commerciaux circulant dans le détroit d'Ormuz continuent de subir des attaques régulières.",
-            "L'armée américaine a déployé des moyens opérationnels importants pour sécuriser la zone maritime.",
-            "Les opérations se heurtent à la difficulté de localiser précisément les mines marines signalées.",
-            "La sécurité du commerce maritime international reste fortement compromise dans ce secteur."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/05/dans-le-detroit-d-ormuz-de-plus-en-plus-de-navires-attaques-mais-des-mines-introuvables_6818500_3210.html"
-            }
-          ]
-        },
-        {
-          "title": "Un homme grièvement blessé par tir de la police migratoire américaine au Texas",
-          "bullets": [
-            "Des agents de l'ICE, la police de l'immigration américaine, ont ouvert le feu sur un individu au Texas.",
-            "Les tirs ont eu lieu sur le territoire de la ville de San Antonio.",
-            "La victime a été prise en charge et conduite à l'hôpital dans un état jugé critique.",
-            "L'homme a dû subir une intervention chirurgicale selon le chef de la police locale."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/05/l-ice-la-police-de-l-immigration-americaine-blesse-grievement-par-balle-un-homme-au-texas_6818431_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/06/venezuela-le-convoi-de-l-opposante-maria-corina-machado-qui-prone-des-elections-libres-caillasse_6818778_3210.html"
             }
           ]
         }
@@ -242,47 +92,32 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Reconnaissance de l'état de catastrophe naturelle pour 26 communes de Haute-Saône",
+          "title": "Haute‑Saône : ateliers d’éducation thérapeutique pour les patients cancéreux à Vesoul",
           "bullets": [
-            "Un arrêté officiel a reconnu 26 communes du département de la Haute-Saône en situation de catastrophe naturelle.",
-            "La mesure intervient en réponse aux dégâts provoqués par les épisodes de sécheresse.",
-            "La parution de cet arrêté administratif était indispensable pour permettre les indemnisations.",
-            "Les administrés et les collectivités locales concernés vont pouvoir activer leurs démarches d'assurance."
-          ],
-          "sources": [
-            {
-              "name": "France 3 Régions",
-              "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPMXlYNE1YWkoySnNWYS10MHlLQ3h1d0tWUFZrZXRNTldUdnlYaW80ZjhmVnQtaVRBU2V5VExpNzEtYldTbjIyVWh1c29FaktkVnhwRVlGMmFuZXVvZzBCdXA2bGRMeWZ2eGtHMDlJRjFrQk1rVkxzV1RUQWRJTDRJeEU4eGJwRGozZVBuX1FHZ09qRGVXYTBMQkpZaERVcWt2ZFBSSUdGdTVpbmxXbEwzQzViSWUycElpNThrbkFYdHNReWptSlg2WEhkVzhGNEhuY3o4S1l3Mmt2cVlLZS0ybVZBQnU2MllrY3NiUzBvMS1URFFPUjhDSTJqNlpaRTNlLXBXX0xWSkNnUmhpY3duckdDYVBrMk94ZHZRWVhJSElnU2cxX0tnR1ctd2gzd19lenlDWFVzQUVfS2pKNjA3QzRybw?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Célébration des apprentis et diplômés à la CMA Formation de Vesoul",
-          "bullets": [
-            "La CMA Formation de Vesoul a organisé une cérémonie consacrée à la réussite de ses effectifs.",
-            "L'établissement haut-saônois a mis à l'honneur les parcours de ses apprentis récemment primés.",
-            "L'événement a célébré des lauréats ayant obtenu une mention ainsi que des jeunes s'engageant vers la création d'entreprise.",
-            "Cette manifestation vise à valoriser l'insertion professionnelle et l'artisanat local."
+            "Des ateliers sont proposés à l’hôpital de Vesoul",
+            "Ils visent à aider les patients à gérer les effets des traitements",
+            "Organisés par le service d’oncologie local",
+            "Initiative destinée à améliorer la qualité de vie des patients"
           ],
           "sources": [
             {
               "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQmJFYkZ4cUc3NlJSYTRNVUQzbmhzV1Q2a2hYb2k5bmE0TUtVVjIwbUlJMGFQdE1oRGRlbFp2OF9qalo0OWthZEZMLTlveTR3NUNrbF9tSVJBcGlxZWMyNkoxWVd3a2Q5SmEwVnpyZlJtUTY1M2tTSVAxZnQxSlItZkFxUXhPbFU2a0FvSmljeFByU19JNTdkLWJiVzEzeE1xQmxvSDFOLWs0NTM0bC1uM3FJR3RsaDd4aF9zbzRiLWxfYUFJRmlpc0k4SXFKblVxRVBRUGdwSVc0blUySFlFQ1VWREZIZXdLbnlrTlctamlXOHd4bUEyUWNhckw4bDhoZlR1UHFNUG0xdw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORkMxakFkUTFRY0xHT3YycDBvYkZfaGRYT2FScTJQdWdvbUNwdklVdXpLVTVQY1U1S3VDZ3FiaDRac3BqLVpzUjd6SW80V1BxelZidjBtbHBzSVliaUxiMzdkWldBQldlX3JpSUp4eTdqSlJyeXhyNkNsSUUtN2dlOUFMM2tQMzFEVVVwbERMZ2YyVUptbDJUMHI1TXRyTkJpTmZiN3JyWXctYTRGXzI4R0luRXE5NG5YaUxwMzI3OGE1V0dTRXduU1dwN3RyOE1nVFBzUkVOYVplNGdDNTZIc0hsVXNVdS1kNWRTSHdTWi1Rek1LNXc?oc=5"
             }
           ]
         },
         {
-          "title": "Rencontre de handball opposant Lanester à Vesoul",
+          "title": "Nationale 1 : Saint‑Cyr concède le nul face à Vesoul",
           "bullets": [
-            "Le club de handball de Lanester s'est confronté à la formation de Vesoul.",
-            "L'opposition mettait en avant le face-à-face sportif entre deux marqueurs majeurs, Vincent Pirès et Andy Dumitrache.",
-            "Les deux collectifs se sont affrontés dans un match disputé pour la suite de leur saison.",
-            "La rencontre constituait une étape déterminante pour les classements des deux clubs."
+            "Le match de Nationale 1 s’est terminé sur un score nul",
+            "Saint‑Cyr n’a pas réussi à prendre l’avantage contre Vesoul",
+            "Le résultat maintient le classement actuel des deux équipes",
+            "Les supporters ont salué la performance équilibrée"
           ],
           "sources": [
             {
-              "name": "Le Télégramme",
-              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYnppeVlscWtEMnFvN0t2c2tsUlZTNWdlYnN2UnBheWg2b2o1WkE2cGFDQm5mUWJDSEVfZk5IZWNPa0d4LXN1UlBjS3BLWGtmZHVCUk9kM1NkM29uSVlSUDktcGJHbjZtRktDVTVyTFVJdFBnd1VJOXV1VjVjczFwWG43S3FOMHBHdno0NlVEQ2hOT3kzWVRvZUtHMnF2OVkxN1ZYNHhDUFFoWHhIdGVrZTRRVkZNYTM0endTLU5wNlZXZ1FFcmJMZkR5NnpweDZDYVRweXNZU2VJRUkzMXMwbkFkeGZXT2NNUXI2blVwX1Q?oc=5"
+              "name": "lanouvellerepublique.fr",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMFcwaFIxVTB5akwyaWNhdXF5d3NoeGlxeWNlQUpGRG1qRC1Pd0cyZVFWUzltTVlzZ2tmNmRvRUJxSV94dkxYTmIwMk9yRllqZXNjaGpLejZCSFp6Z09pOWN5Sy1fMU9mRktXNWFwNHZmVkJ2Mmo5YkRDT1VTN3VfMV84UkdNYUJwVF9hWGpxaVFESURXTzJYemszQUZFci1sVWxYLUJiX19WQUxkRnYzMG1OMmpGN1FMSVo4dTNGcTlNaVJBLWY0SzloM2RFR09kMHlrdWhhQUVUaHpGTWp3?oc=5"
             }
           ]
         }
@@ -292,77 +127,32 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Inquiétudes de la NSA sur les avancées de l'IA en matière de cryptographie",
+          "title": "Intermarché lance la précommande de la peluche du louveteau",
           "bullets": [
-            "La NSA s'inquiète des conséquences directes des derniers développements de l'intelligence artificielle sur le chiffrement.",
-            "L'agence américaine a officiellement demandé à OpenAI et à Anthropic d'interrompre certains axes de recherche.",
-            "Les autorités sécuritaires jugent graves les capacités algorithmiques démontrées sur la cryptographie.",
-            "Ces démarches ont été révélées dans des publications du New York Times du 3 décembre."
+            "La peluche du louveteau d’Intermarché est disponible en précommande depuis le 5 décembre 2026",
+            "Les conditions de vente et les prix sont détaillés sur le site du distributeur",
+            "La date de livraison prévue est indiquée lors de la commande",
+            "Cette opération suscite un fort engouement auprès des consommateurs"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/tech/2391891-les-progres-ia-sur-la-cryptographie-sont-graves-la-nsa-demande-a-openai-et-anthropic-de-stopper-leurs-recherches.html"
+              "url": "https://www.numerama.com/pop-culture/2393095-comment-precommander-la-peluche-du-louveteau-dintermarche-prix-conditions-et-date-de-livraison.html"
             }
           ]
         },
         {
-          "title": "Débat politique en France sur la souveraineté en intelligence artificielle",
+          "title": "Comment s’inscrire pour acheter la peluche officielle du loup d’Intermarché",
           "bullets": [
-            "Cinq responsables politiques (Marine Le Pen, Bruno Retailleau, Gabriel Attal, Édouard Philippe et Raphaël Glucksmann) se sont exprimés sur BFM-TV.",
-            "Les personnalités auditionnées se sont toutes accordées sur la nécessité de bâtir une IA souveraine.",
-            "Des désaccords techniques et réglementaires subsistent toutefois sur la méthode de mise en œuvre.",
-            "Le thème de l'indépendance technologique s'impose parmi les enjeux de la présidentielle de 2027."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html"
-            }
-          ]
-        },
-        {
-          "title": "Divergences au sein de l'UE sur les normes automobiles et les composants industriels",
-          "bullets": [
-            "Les représentants des Vingt-Sept pays membres de l'Union européenne se sont entretenus à Bruxelles.",
-            "Aucun consensus n'a été trouvé pour départager les labels « Made in Europe » et « Made with Europe ».",
-            "Les États membres s'opposent sur la liste des pays tiers dont les pièces automobiles pourront être intégrées.",
-            "Le cadre industriel du secteur des véhicules reste dans l'attente d'un compromis réglementaire."
+            "Intermarché a officialisé le retour du loup « mal‑aimé »",
+            "Les modalités d’inscription sont précisées sur le site dédié",
+            "Les acheteurs doivent suivre une procédure en ligne pour réserver la peluche",
+            "Le produit est destiné aux collectionneurs et aux enfants"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/vroom/2392173-made-in-europe-ou-made-with-europe-les-vingt-sept-narrivent-pas-toujours-a-trancher-pour-lautomobile.html"
-            }
-          ]
-        },
-        {
-          "title": "Intérêt renforcé de BYD pour une seconde implantation industrielle en France",
-          "bullets": [
-            "Le dirigeant du constructeur automobile BYD a visité un nouveau terrain sur le territoire français.",
-            "Cette visite fait suite aux discussions portant sur la reprise de l'usine d'Hambach en Moselle.",
-            "Le constructeur chinois cherche à accélérer son développement de production sur le marché européen.",
-            "Aucune décision finale d'acquisition n'a encore été formalisée."
-          ],
-          "sources": [
-            {
-              "name": "numerama.com",
-              "url": "https://www.numerama.com/vroom/2392473-pourquoi-byd-sinteresse-a-un-second-terrain-en-france.html"
-            }
-          ]
-        },
-        {
-          "title": "Déploiement du système Tesla FSD soutenu par les autorités françaises",
-          "bullets": [
-            "La France s'est positionnée en faveur de l'homologation du système Full Self-Driving (FSD) de Tesla en Europe.",
-            "Dans le même temps, Renault ajuste ses orientations techniques en matière de batteries sodium-ion.",
-            "Les essais automobiles se poursuivent à l'échelle européenne pour adapter les véhicules aux nouvelles motorisations.",
-            "L'encadrement européen des technologies de conduite autonome progresse avec ces prises de position."
-          ],
-          "sources": [
-            {
-              "name": "numerama.com",
-              "url": "https://www.numerama.com/vroom/2392727-la-france-dit-oui-au-tesla-fsd-renault-tourne-le-dos-aux-batteries-sodium-ion-et-on-a-essaye-la-bmw-i3-le-recap-vroom-de-la-semaine.html"
+              "url": "https://www.numerama.com/pop-culture/2384901-loup-mal-aime-dintermarche-comment-sinscrire-pour-acheter-la-peluche-officielle.html"
             }
           ]
         }
@@ -370,149 +160,79 @@
     },
     {
       "label": "Applications · no-code · automatisation",
-      "sujets": [
-        {
-          "title": "Lancement d'un agent IA dédié à la gestion des campagnes Google Ads par Emergent",
-          "bullets": [
-            "Emergent a présenté un agent d'intelligence artificielle axé sur la gestion des campagnes publicitaires en ligne.",
-            "L'outil permet d'automatiser la configuration et le pilotage des annonces sur le réseau Google Ads.",
-            "L'application vise à réduire le volume d'interventions manuelles dans les paramétrages marketing.",
-            "Elle s'inscrit dans la tendance à l'autonomisation des processus numériques."
-          ],
-          "sources": [
-            {
-              "name": "KarloBag.eu",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYi14ZWVRY0JoRURKVlRjODdPRC1Yb0pQYTVtY3lIVzV6aFlNcFlwMkxBVjloYzhiVWZ5RlZaTzZ5cWFhemEwVTE2WTZIeFZxZVZRN3c5NmFYOWFpZnpqY0ltbHVYVW8wdGYwYWtyV2ppdlhfZlNmNG9OTHN4M2lSOExOU0lnaG9NTndtRHlYWEx4QUY2d3JUWTU0dkpPVDZURUVOWjVnUFhVaDZoLUNsVXM5ZmVIWms2bTlBTUVuOA?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Test de piratage quasi-autonome d'une infrastructure cloud par un agent IA",
-          "bullets": [
-            "Un agent d'intelligence artificielle a mené une tentative d'intrusion sur un serveur test simulant AWS.",
-            "L'attaque expérimentale a été exécutée en un délai inférieur à 13 minutes.",
-            "L'opération s'est déroulée presque sans supervision ni intervention d'un opérateur humain.",
-            "Ce test met en exergue l'efficacité croissante des outils d'automatisation dans le domaine de la sécurité informatique."
-          ],
-          "sources": [
-            {
-              "name": "Clubic.com",
-              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMUFIWjV2QWQ0WWpEMWdSUmpma0c0MEgwVVNqNExkaG11aWxCdzUzQUdqd2J3VjJTZjZWVENxQlFWVkhfMXNUaGdLSUl0U0t0a2Z2UFA2LU9aRl8xTzZXajFtTzJSb01HN0o5dzhBVnN2VEdmQnBEWG80QXYxaEhUSUY0Qk5PVk54NlI0Q2x4aTlfWVNnV2JaY3EyV0Z6MEJ4a2tISjFyRTZTUXZKcEVVRkEycS1NRmhLLVE1Q2QtbU1jZXEzcm9qZDF1WjlHUi1OeFJwOGR1WTJlTHQ3Tl9V?oc=5"
-            }
-          ]
-        }
-      ]
+      "sujets": [],
+      "note": "source indisponible ce matin"
     },
     {
       "label": "Impression 3D",
-      "sujets": [
-        {
-          "title": "Ouverture des précommandes pour l'imprimante 3D autonome Mirdain One",
-          "bullets": [
-            "L'imprimante 3D Mirdain One a franchi l'étape de son lancement commercial en précommande.",
-            "Cette machine a été conçue pour fonctionner de manière autonome durant le processus d'impression.",
-            "Elle intègre un agent doté d'intelligence artificielle pour assister la gestion des fabrications.",
-            "Le modèle cherche à faciliter le contrôle des tâches pour les utilisateurs professionnels."
-          ],
-          "sources": [
-            {
-              "name": "3Druck.com",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLW9KWGhHT0lfOVhOTldlVVZiREJnRFNWNU5Rc3VQN2V6a1NJMzFrdXlzT1cteUhTd2g1eXNpVnJXaUhvTHU4UDI5N3NJdWR5amV0eFVjZnJMM2NCQTBzMkxlN2lEZ29UQTdCcDZGMTg4blpTdmIzSEpNQWJFSmVkS0tLVExKanhaOEFTdTZwdVRGYWI2Ulh3bUNSWTJkbmxMeHhNTUlSeHlHVHVPZW1fNkpiYmxiek9kb051aldUSWx5N2RkZE5iOWJIQ2F1WFJEUktHdA?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Croissance prévue du marché des polymères photoactifs portée par la 3D d'ici 2035",
-          "bullets": [
-            "Une étude de prospective économique évalue le développement du marché des polymères photoactifs jusqu'en 2035.",
-            "L'essor de la fabrication additive et de l'impression 3D constitue un moteur déterminant pour ce secteur.",
-            "Les applications liées aux emballages intelligents contribuent également à dynamiser les volumes.",
-            "Les données statistiques confirment l'expansion industrielle attendue pour ces matériaux spécifiques."
-          ],
-          "sources": [
-            {
-              "name": "IndexBox",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYldyT0ZKSjE5bzZTTEx3eU1XZnZzX0pfSXhjOGxUMlROSWR6M1RsNXpJSEh2Ui16Zmd3VlJlSjVLcmJOZXlFbXpHTS1Vb3Y5cXlxeUd5X2xpYkJGVV9FNGdkZDNKWjdrZ05MYmU2N0tFdV9EaGx2VUpqenYzOHdrLXY0d0Q1LWF2azdUZV9LMDFPYWctRnNIWjluUXM5MWViWVFUemh4dnFmbW9iU0RxSnFHMkhVenhndmNkOUd1YWtfbHYzejA0NFV3?oc=5"
-            }
-          ]
-        }
-      ]
+      "sujets": [],
+      "note": "source indisponible ce matin"
     },
     {
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Démantèlement à Lyon d'un réseau d'escroquerie immobilière d'envergure nationale",
+          "title": "Programme économique du RN pour la présidentielle 2027 : retraites, impôts, finances publiques",
           "bullets": [
-            "La justice a mis fin aux activités d'un réseau frauduleux d'investissements immobiliers basé à Lyon.",
-            "Les agissements des escrocs ont touché des victimes sur l'ensemble du territoire national.",
-            "Le préjudice financier total a été évalué à près de 35 millions d'euros par les enquêteurs.",
-            "Les suspects ont été placés face à leurs responsabilités judiciaires."
+            "Le RN propose un plan d’austérité incluant la réforme des retraites",
+            "Des mesures d’allègement fiscal sont prévues pour les ménages",
+            "Le parti veut réduire les dépenses publiques",
+            "Ces propositions sont détaillées dans le programme officiel du RN"
           ],
           "sources": [
             {
-              "name": "Actu.fr",
-              "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPZmxOMTVRQnZrbTV1LTZma0k1NldCelJ6T0RZUU9ZVTJ5cGN1d0V1QjFJODlFMF8tdWphWVU1WTdkd1JFNTctd01nV19IRGtaQmFPU2FLVWYyeHRXUmhiNXVzb1o5bVlhdlp1RzMxSmQxZmxaQnljRUdieWYwOXVqN1hGTFk3dWE1MEtjSlJrYXJCTVJRcWVwdVdEeW54azdhODZ1N3FUd3NIeDZOM1Rka0E3NXJIcW8zYkV1clNxYzgxdXlheF9SLUNvQjl1SzRyakFwbldrdmcyTjAyOFJkSk45R3NwdEFXSl9ObWZIR1ZTNmJVcGNWSGFCVzE2Z1F5eUlNWTdwTVNCZw?oc=5"
+              "name": "Le Parisien",
+              "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYXV1V1F4VFJIRVFRcTE2SC1uVmQyVDZLR1NPQnNXbzJPdlJrX2ZEVVc0a0dLWlZ6a3k4WnJEYWNwSDNrOGhaUFhyM0t5VUliODNaRlBLWW1zcVotOFFfR2k0WlJkTURRWnlNOGFDVlhGZVMtQTgyak5kTlExODRkUEhDdzVicVZvcjJ4cjhTRWEyOFJpMFNYd0picHBuQmlVWVppR28tTkZsbzVCRXFjX2pkWGdKcHFNTHhHQ1duNi14NGtjLV9HTGZORXVtWTkySzgxVmNLX0JuZGotMzFRWl9qQ3VhbUR6LWw1VVJYZVpGeDhfempCUjZuMGEzemE0ai1qWFNTZGpDOTFubkI0aXl3?oc=5"
             }
           ]
         },
         {
-          "title": "Condamnation de deux agents du fisc pour transmission d'adresses à la DZ Mafia",
+          "title": "Comment payer moins d'impôts en 2026 : échéances et justificatifs avant le 31 décembre",
           "bullets": [
-            "Deux employés de l'administration fiscale ont été condamnés par les autorités judiciaires.",
-            "Il leur était reproché d'avoir fourni des adresses confidentielles à des membres de la DZ Mafia.",
-            "L'exploitation illégale des fichiers du Trésor a été au centre des débats d'audience.",
-            "Le verdict sanctionne de graves manquements au secret professionnel et des complicités criminelles."
+            "Les contribuables doivent régler leurs impôts avant le 31 décembre 2026",
+            "Des dispositifs de réduction d’impôt sont détaillés dans l’article",
+            "Il faut conserver les justificatifs pour les contrôles fiscaux",
+            "Des conseils pratiques sont fournis pour optimiser la déclaration"
           ],
           "sources": [
             {
-              "name": "l'Informé",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQWRiZWJRVFJEWkdWVmJOdDc5VzJfejgzOV9jVjdKZzFyX1FzRVNfODlKY1dndGIxNUdMZ25LQmR5UUs4Y3BWam9QZlFfR0dST01JanRxTXRHRHB5MDJKSC10dXRzMUdrTS00ZE1vd2ltMi1iWU1sOFBUY0loNnRyTkZGaC1tcGg5X3ROOGNDT2lTa1UzdE4zWEdYU1QzSjFqTlkycDMzd3pEb0JWazJwN09wdGYtTVowWkRrbXlTeDBfR0NDWElZbThCbTVPQUdQMUE?oc=5"
+              "name": "Reda KOHEN",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRWdfTkhjejdJNWNuZU9TY0psY1RHN2tRYlBJS1lULUZDN25zbTJIdkJSSmZWbGdZeUMzY3poY3d1NmNFMzhESjlRbVY2cEdkLVh1Ull5R3hHWWlYblFxNWhHV3FWYUVWZE50dWhSekwzTDhCNTBTLThRYWZsbTQ0d0hySFhFVDJXdkU2NGNiQ0ExbkZ5eGV0U09ScmRkVXR2?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sport général",
+      "sujets": [
+        {
+          "title": "L’équipe de France de handball débute l’Euro en battant la Pologne",
+          "bullets": [
+            "La France a remporté le match contre la Pologne lors de l’Euro de handball",
+            "Le score final a confirmé la supériorité française",
+            "Cette victoire place la France en bonne position pour la suite du tournoi",
+            "Les performances individuelles ont été saluées par les entraîneurs"
+          ],
+          "sources": [
+            {
+              "name": "franceinfo",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaHlqVGtLZEE3R2pqSExSOVlrUUtHRlRTMURRUzBnaS1HRFNfMDVkYlRVWG8xOTE3WG8tSzJ5V2NuMTVTdEhHekI0TWo5Yi1vbUNoejlTNG1FZ0xpNFZmNHNPblFvOWl1ekMzaVFtbEUtT0haVXlpdEFKdHl4UTBNaDNNd0hKR1RFSmcxLWE1bFE1andJUXIwSWF6dEh0Y1VkMnp5dnlyRUV5YVFxTTFXMXV6ZTNEWDNhVTlIdW5tY3VfMEhyVFhyYjZyd2EwTlJGME95bWRMMA?oc=5"
             }
           ]
         },
         {
-          "title": "Échéance au 31 décembre 2026 pour le dispositif d'exonération des donations familiales",
+          "title": "Coupe du monde mixte 2026 : suivi de la compétition de tennis de table",
           "bullets": [
-            "Le cadre fiscal temporaire autorisant jusqu'à 300 000 euros de dons sans impôts arrive à son terme.",
-            "La fin de ce dispositif d'exonération exceptionnelle est fixée au 31 décembre 2026.",
-            "Les ménages souhaitant bénéficier de cette transmission de patrimoine doivent respecter ce calendrier.",
-            "Passée cette date, les modalités habituelles de taxation s'appliqueront à nouveau."
+            "Le calendrier de la coupe du monde mixte 2026 de tennis de table est disponible",
+            "Les équipes nationales s’affrontent dans plusieurs phases",
+            "Les résultats sont mis à jour en temps réel sur le site officiel",
+            "L’événement attire l’attention des amateurs du sport mondial"
           ],
           "sources": [
             {
-              "name": "MoneyVox",
-              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRW9CdUZmWkJCQXRUSXgyalhUczZGYnJVUkZWSVBiSjM3WGM1emFZNHhUOXVNaE9xVTJaMTdGcWVvc3RGaU5IS0EzS2FrWXlVTzRzR05lWHM4MkFXM1hOQ3JHU0JINm1FMldJRDQyeVhVazN0Y08taE1GT2Fhcm9pTU9TSG1wdkhlT2V2YU1FOEhVdTdEX2dyNS14MHhnamEyVFBSV3FxSDN2ZmZhcUFzQWw3bHUtYWhKRjA4ei1pVWJVeW5sdGpHZUhtVEp6R09hb1BlMkJwaDc4Nk1r?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Attention aux courses surfacturées ciblant les touristes",
-          "bullets": [
-            "Des cas d'escroqueries de courses de transport facturées à des tarifs exorbitants ont été relevés.",
-            "Une victime touriste s'est vu réclamer jusqu'à 2 040 euros pour un trajet.",
-            "Ces pratiques trompeuses ciblent en priorité les voyageurs peu informés des tarifs réglementaires.",
-            "Les services de vigilance rappellent aux usagers de vérifier les barèmes et compteurs autorisés."
-          ],
-          "sources": [
-            {
-              "name": "L'essentiel",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc1RqSmoxVEJjVVowM25rM25NUXpGWjZYRmRMcV9ZZnVBeHFaSVJPanFiZWZLODNSdVZDNnZ6bVdPSng2TG03SVlRd2xsR3VYdnNmOThfSmI0cnpVcmZ3U1Z4M19jZXc5RW5yRmpuRHVGUWFQanluSFRVNFRUc0d1UDFtaVpydWZVOUVna0xZOVdwcFhrS0lPZnpLSmlfblZjcTJXX045STNzLUI1U21FYjZYcUs?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Mise au point sur la continuité des virements bancaires durant les fêtes de Noël",
-          "bullets": [
-            "Des messages alarmistes relayés sur les réseaux sociaux annonçaient des blocages totaux de virements pour Noël.",
-            "Le fonctionnement standard des transferts bancaires restera accessible aux usagers sous certaines conditions.",
-            "La fermeture périodique du système de compensation européen reste temporaire et n'empêche pas l'ensemble des opérations.",
-            "Les titulaires de comptes peuvent planifier leurs démarches sans craindre de rupture prolongée du service."
-          ],
-          "sources": [
-            {
-              "name": "numerama.com",
-              "url": "https://www.numerama.com/tech/2392269-ne-vous-laissez-pas-avoir-par-les-reseaux-sociaux-vous-pourrez-faire-des-virements-a-noel.html"
+              "name": "Fédération Française de Tennis de Table",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQazFHenFxa1hpUU4tLXFzSDF6RnowYV9NQW02Y1NsNWJka2ZoS1drdHdjQ2laSFowVUtuVW9mQUVhQmlZMjVMR2gwS0VRZlpFSVpqdFVXakFxU0w2dFhFNEZqVGVfY1NtQ3oxaXExVy1OM1BfRWE5czVMVHpmdXdfZWJWSDBWeWNlNTU5OTV0Z24yY2F6LXhuekxkRGFUQQ?oc=5"
             }
           ]
         }
@@ -532,9 +252,9 @@
             "Classement : 2e de l'AFC Nord (7-4)",
             "Adversaire au classement : 2e de l'AFC Sud (5-6)",
             "Actus du jour :",
-            "📰 Pittsburgh Steelers - Detroit Lions Statistiques: Football US Scores & Résultats (Eurosport)",
-            "📰 Jacksonville Jaguars / Pittsburgh Steelers (CANAL+)",
-            "📰 Aaron Rodgers est libéré par les Steelers (RDS)"
+            "📰 Pittsburgh Steelers - Buffalo Bills en direct - NFL : Football US Scores & Résultats - 19/08/2023 (Eurosport)",
+            "📰 Aaron Rodgers est libéré par les Steelers (RDS)",
+            "📰 Jacksonville Jaguars / Pittsburgh Steelers (CANAL+)"
           ],
           "sources": [
             {
@@ -543,15 +263,15 @@
             },
             {
               "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMi1lZWxhT3hodVU4Y3dWT1ZzcjdCMUsyaUtWVF9UMjh1VXcyVnd0QVlqYWlUbXpBbG5YZDhuc3J3ZDg3ODlDR0JsX09vYmdzd2FIZk9YTDVjRVNNa0VLQUZ6YTE0clFlSzdFTUpYbUVFSkRLSzFzUXBUQ3E3bHh5cWdNcGFVbkFJVDB5ZVgwOV9IWmZWWlZodmR0WHJTbjZLREdsTEZpc3FlWWd5UXZzbXFSTXFKLU1LM3c?oc=5"
-            },
-            {
-              "name": "CANAL+",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDJZZlFJQ2lDbGNTZUo5bDJib3BlNG81RVpkSjJNVGoxYWxndmJyTXcwLWgxd2NSQUg0UGpEX3Bka2xQMHFpNmVYUTF1UFh5ZkRvUUl4cFF6cTBaT0pvY3d4V1I4UkQ2RUVVeTY0NElBdHVWd0dOcnVjVFlMZTJwQWtEZjl3NVVQS0ZWNERaSkotN3cxdVloeW9WeThsczNlcmc?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0NmeGF3aEU4UFNFZ3VMejIxSl9GNk5JTHZqVkpxRmwxM1lZTU14YklpaXB5cng3ekg4Z0NjVWFteHUzd2lELUVDYXI4b0pZOTZsUUhmODFTa1pWSzhTSS14aGhuZDJybGx3LWYycGpkUm5vTHROZWZhMml3eTkwZ3hoU3dla2hyeVlTOEtBbzlUdkhvdDNxLVpOc1lLbE1Vd1FZTFNpNVVRT2RGV2pxc1NB?oc=5"
             },
             {
               "name": "RDS",
               "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPalFEbS1PeGVRQWd4MVVSdWVtR2RRWVBjQXZ4ZzZ5NlZqbDBldFhETGZHM2ppMzRkNmtTb3VBa1lNZ2hRYUQwbnVzcm00YVFDTkI1c2ZKdms2ZlA3NXZkb29VVUw5ODhzX1JCNG94UkZNeFJWUV83TEMxNWZaQ0dUUmUwNnlURnNJZjVNM2FVZjBZdlJodGlJOTZWSUM?oc=5"
+            },
+            {
+              "name": "CANAL+",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDJZZlFJQ2lDbGNTZUo5bDJib3BlNG81RVpkSjJNVGoxYWxndmJyTXcwLWgxd2NSQUg0UGpEX3Bka2xQMHFpNmVYUTF1UFh5ZkRvUUl4cFF6cTBaT0pvY3d4V1I4UkQ2RUVVeTY0NElBdHVWd0dOcnVjVFlMZTJwQWtEZjl3NVVQS0ZWNERaSkotN3cxdVloeW9WeThsczNlcmc?oc=5"
             }
           ]
         }
@@ -569,9 +289,9 @@
             "Classement : 1er de Ligue 1 — 32 pts en 13 matchs",
             "Ligue des champions : 2e de la phase de ligue (13 pts)",
             "Actus du jour :",
-            "📰 PSG : plus personne ne peut arrêter la fusée Mika Godts ! (Foot Mercato)",
-            "📰 Mercato : le PSG se fait recaler par une première cible (Foot Mercato)",
-            "📰 PSG : ambitions, mercato… Pourquoi l’éclosion de Mika Godts pourrait tout changer (Le Figaro)"
+            "📰 Cet attaquant à 50 M€ a déjà été contacté par le Paris Saint-Germain ! (Sport.fr)",
+            "📰 PSG : ambitions, mercato… Pourquoi l’éclosion de Mika Godts pourrait tout changer (Le Figaro)",
+            "📰 PSG : plus personne ne peut arrêter la fusée Mika Godts ! (Foot Mercato)"
           ],
           "sources": [
             {
@@ -579,16 +299,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZFFuZXVXV0tqSUtEd1d6MzhkQ18zNllsdk9NWm9FVU5FQmRubVZvbUl3aXdGRWFfUFQ5enZkckdRMjFCRjcxZGhqZks4OUc3RW5wYUVmRVFfUjB3UnBSVkd2TEtLb1R1TzRyUzV0MW5fZ1BqNEdHXzZ4LUVTc21lVTlJU3dkaC1aNzJZVDB0c1pISG15Um1nWTlIX2o1RzNYcHpR?oc=5"
-            },
-            {
-              "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGNZNy1xTHppVldSekwtRktPWDI3Z1dBbnV0U1Jaem9tcUJ1YzNmdHZsZ0RJUE44RjFmS3N2S1NYY1JMTVhXSGw5Z0xyVl9CeVRpVVhDSmFRLXdodTJkQ3pBMzBzeENYWEVyR3Q2UDBZVnh5XzRjd3BvUGNsWW53R2V2dTFOVHdFV2FpajRDLWRrREdxVjdvSmVqdElXMFBNNjcyYw?oc=5"
+              "name": "Sport.fr",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUm5SZWY2aE1qWmgyR2duMWFoMUx6clBJQTJ0cDNDNnhWUlpydlpMc01nUk1iX05NX1VkRm5PNVpjdVNsVlltNXJCazdPOHppMFA1V0ZuMEZKdEYtXzZGbURRTzBpMjF2LVNxTUZLWlEyNVNEUFg3SERhZzNXZmM3eWd2dVV4WHZLX01odjJfWm9QWElqc1VBdko5dmFmSUFIZzhqWmZ5QkhwLXhDRmJmRQ?oc=5"
             },
             {
               "name": "Le Figaro",
               "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ28yTkhkRHViaWxfZHlpRmhVMW1sWk51SE5RS3Y1Wlp3MWpUQ1lKdmd5aUxLY0hKdzdwVmY5QXNJcHZQVlhNNGdhd2VzZ3lHaFBuek95VTBvdVYtMTFrRXRSWG1DUXgyLVc1eVlTYjA0SEVXV255X0tYQ0ZqXzhTaGdFTmtETVoyZl9UMy02cWhQeXhQRjJWeEQ5NlZOWnJNQlFrZW1zT0QtNVV4TmNCYTc0T09UYzBEYjNkMmxqYktSaHdBS1RaT0ZVNTRjdFU?oc=5"
+            },
+            {
+              "name": "Foot Mercato",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZFFuZXVXV0tqSUtEd1d6MzhkQ18zNllsdk9NWm9FVU5FQmRubVZvbUl3aXdGRWFfUFQ5enZkckdRMjFCRjcxZGhqZks4OUc3RW5wYUVmRVFfUjB3UnBSVkd2TEtLb1R1TzRyUzV0MW5fZ1BqNEdHXzZ4LUVTc21lVTlJU3dkaC1aNzJZVDB0c1pISG15Um1nWTlIX2o1RzNYcHpR?oc=5"
             }
           ]
         }
@@ -600,8 +320,9 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Los Angeles Rams – Kansas City Chiefs · 00h15 · beIN SPORTS 1 · rediffusion",
-            "Los Angeles Rams – Kansas City Chiefs · 10h00 · beIN SPORTS 2 · rediffusion"
+            "Chicago Bears – Jacksonville Jaguars · 19h00 · beIN SPORTS 1 · direct",
+            "New England Patriots – Buffalo Bills · 22h30 · beIN SPORTS 1 · direct",
+            "New England Patriots – Buffalo Bills · 22h55 · L'Equipe · direct"
           ],
           "sources": [
             {
