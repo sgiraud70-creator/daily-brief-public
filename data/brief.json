@@ -1,5 +1,5 @@
 {
-  "date_str": "Dimanche 6 décembre 2026",
+  "date_str": "Lundi 7 décembre 2026",
   "audio_minutes": 11,
   "read_minutes": 4,
   "rubriques": [
@@ -7,12 +7,12 @@
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Colette et Nicolas",
+          "title": "Aujourd'hui, on souhaite la fête : Ambroise et Khalid",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/6/12/2026/6-Décembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/7/12/2026/7-Décembre-2026.html"
             }
           ]
         }
@@ -22,32 +22,30 @@
       "label": "France",
       "sujets": [
         {
-          "title": "EN DIRECT, présidentielle 2027 : meetings de Raphaël Glucksmann à Paris et Fabien Roussel dans le Pas-de-Calais, Marine Le Pen attendue en Italie",
+          "title": "Guerre des archives des candidats à la présidentielle",
           "bullets": [
-            "Le candidat du Rassemblement national, Marine Le Pen, se rend en Italie aux côtés de Giorgia Meloni",
-            "Raphaël Glucksmann organise une série de meetings à Paris",
-            "Fabien Roussel intervient dans le Pas‑de‑Calais",
-            "Ces déplacements s’inscrivent dans la campagne présidentielle de 2027"
+            "Des tweets anciens de candidats, dont David Lisnard, refont surface",
+            "Les réseaux sociaux alimentent les débats sur ces archives",
+            "Le sujet suscite des polémiques en vue de l'élection de 2027"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-cette-nouvelle-journee-de-meetings-avec-raphael-glucksmann-a-paris-et-fabien-roussel-dans-le-pas-de-calais-marine-le-pen-attendue-en-italie-aux-cotes-de-giorgia-meloni_6818550_823448.html"
+              "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/un-cote-un-peu-fouille-merde-un-peu-barbouze-sur-les-reseaux-sociaux-la-guerre-des-archives-de-candidats-a-la-presidentielle_6819074_4355770.html"
             }
           ]
         },
         {
-          "title": "Marine Le Pen envisage un passage en force contre le Conseil constitutionnel",
+          "title": "En direct de la présidentielle 2027",
           "bullets": [
-            "Le RN envisage de contester les décisions du Conseil constitutionnel",
-            "Cette initiative viserait à protéger le calendrier électoral de 2027",
-            "Le parti justifie cette mesure par une prétendue ingérence institutionnelle",
-            "Le débat suscite des réactions au sein des institutions françaises"
+            "Couverture en temps réel des discours des candidats",
+            "Edouard Philippe, Dominique de Villepin, Gabriel Attal et Raphaël Glucks présents",
+            "Analyse des positions sur la liberté d'informer"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html"
+              "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-enseignements-de-notre-enquete-electorale-grand-oral-des-candidats-sur-la-liberte-d-informer-suivez-la-campagne_6818550_823448.html"
             }
           ]
         }
@@ -57,32 +55,30 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Provocations russes à Svalbard : la Norvège critiquée pour son ouverture en Arctique",
+          "title": "Avertissement sur l'interprétation du DIH",
           "bullets": [
-            "Un hélicoptère russe a survolé l’archipel du Svalbard",
-            "Des symboles orthodoxes ont été installés sur le territoire",
-            "La Norvège est accusée d’une politique trop permissive envers la Russie",
-            "Ces actions risquent de compliquer les relations nordiques"
+            "Mirjana Spoljaric, présidente du CICR, critique une lecture permissive du droit international humanitaire",
+            "Le commentaire intervient avant un sommet international prévu le 7 décembre",
+            "Elle souligne les risques pour la protection des civils"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/06/la-norvege-a-ouvert-trop-grand-les-portes-en-arctique-les-provocations-russes-dans-l-archipel-du-svalbard-mettent-a-mal-la-politique-a-bas-bruit-d-oslo_6818782_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/07/l-interpretation-permissive-du-droit-international-humanitaire-est-dangereuse-la-mise-en-garde-de-mirjana-spoljaric-presidente-du-comite-international-de-la-croix-rouge_6819075_3210.html"
             }
           ]
         },
         {
-          "title": "Venezuela : le convoi de Maria Corina Machado attaqué à coups de pierres",
+          "title": "Arrestation de 15 Français en RDC et le rôle de la sécurité privée",
           "bullets": [
-            "Le convoi de l’opposante Maria Corina Machado a été caillassé",
-            "La présidente par intérim Delcy Rodriguez a appelé à la fin des violences",
-            "Machado milite pour des élections libres",
-            "L’incident souligne la tension politique croissante au Venezuela"
+            "Quinze ressortissants français, dont d'anciens légionnaires, arrêtés en République démocratique du Congo",
+            "Le contexte révèle un marché florissant de la sécurité privée locale",
+            "L'affaire soulève des questions de légalité et de coopération judiciaire"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/06/venezuela-le-convoi-de-l-opposante-maria-corina-machado-qui-prone-des-elections-libres-caillasse_6818778_3210.html"
+              "url": "https://www.lemonde.fr/afrique/article/2026/12/07/rdc-en-arriere-plan-de-l-arrestation-de-15-francais-le-business-florissant-de-la-securite-privee_6819069_3212.html"
             }
           ]
         }
@@ -92,32 +88,29 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Haute‑Saône : ateliers d’éducation thérapeutique pour les patients cancéreux à Vesoul",
+          "title": "Dossiers du préfet de Haute‑Saône",
           "bullets": [
-            "Des ateliers sont proposés à l’hôpital de Vesoul",
-            "Ils visent à aider les patients à gérer les effets des traitements",
-            "Organisés par le service d’oncologie local",
-            "Initiative destinée à améliorer la qualité de vie des patients"
+            "Le préfet gère les enjeux agricoles, l'approvisionnement en eau et la carte scolaire",
+            "Ces dossiers affectent directement les habitants de la Haute‑Saône"
           ],
           "sources": [
             {
-              "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORkMxakFkUTFRY0xHT3YycDBvYkZfaGRYT2FScTJQdWdvbUNwdklVdXpLVTVQY1U1S3VDZ3FiaDRac3BqLVpzUjd6SW80V1BxelZidjBtbHBzSVliaUxiMzdkWldBQldlX3JpSUp4eTdqSlJyeXhyNkNsSUUtN2dlOUFMM2tQMzFEVVVwbERMZ2YyVUptbDJUMHI1TXRyTkJpTmZiN3JyWXctYTRGXzI4R0luRXE5NG5YaUxwMzI3OGE1V0dTRXduU1dwN3RyOE1nVFBzUkVOYVplNGdDNTZIc0hsVXNVdS1kNWRTSHdTWi1Rek1LNXc?oc=5"
+              "name": "Le Trois",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejd4UkRfbEdJWVhEZTgzRmFqY1lvX0RmOGVwUjMwTzhUX3NxSUxlc0VmUEdrLUoxSEFsd0RrSTVnYjBjd1RjZnlWVnNUeFRPYWVwVVNWdnViTzhsSW9hMVpBbkdyUDI1MWlVUE5DWUNWUWhUYmV4VC12VnlGaGJZQkhGUHpubzJsT0JlWmpyYWQ0V21vOEo0X2xUSzJ2TERrV01vWTNWU0ROU09aeWhhMjFodkNYSTA?oc=5"
             }
           ]
         },
         {
-          "title": "Nationale 1 : Saint‑Cyr concède le nul face à Vesoul",
+          "title": "Tour en Ferrari ou Lamborghini pour aider les enfants hospitalisés à Vesoul",
           "bullets": [
-            "Le match de Nationale 1 s’est terminé sur un score nul",
-            "Saint‑Cyr n’a pas réussi à prendre l’avantage contre Vesoul",
-            "Le résultat maintient le classement actuel des deux équipes",
-            "Les supporters ont salué la performance équilibrée"
+            "Des propriétaires de voitures de sport proposent des balades à 10 €",
+            "Les fonds récoltés sont destinés aux enfants hospitalisés de Vesoul",
+            "Initiative locale pour soutenir le secteur hospitalier"
           ],
           "sources": [
             {
-              "name": "lanouvellerepublique.fr",
-              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMFcwaFIxVTB5akwyaWNhdXF5d3NoeGlxeWNlQUpGRG1qRC1Pd0cyZVFWUzltTVlzZ2tmNmRvRUJxSV94dkxYTmIwMk9yRllqZXNjaGpLejZCSFp6Z09pOWN5Sy1fMU9mRktXNWFwNHZmVkJ2Mmo5YkRDT1VTN3VfMV84UkdNYUJwVF9hWGpxaVFESURXTzJYemszQUZFci1sVWxYLUJiX19WQUxkRnYzMG1OMmpGN1FMSVo4dTNGcTlNaVJBLWY0SzloM2RFR09kMHlrdWhhQUVUaHpGTWp3?oc=5"
+              "name": "L'Auto-Journal",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRFpGVjc0LTg0X25vMHBrSENlSUVfRDlzRUliUWRJMWxEMExqckJmM3BtaEdMcG9rNVREN3FRSkFmQ2QzR3E0TWZaMW12a3lfOTdfeWZKZnRvUVVtRkM2T2ZiWk5jeEUyMjFGaXk5bnhZZlVnMHBxbnowb3RaOVYtbjAwLXJKYzJQZWNFcThGTHNSMGVxNHJ2SXp3?oc=5"
             }
           ]
         }
@@ -127,32 +120,29 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Intermarché lance la précommande de la peluche du louveteau",
+          "title": "Résumé d'Avengers : Endgame avant la sortie d'Avengers : Doomsday",
           "bullets": [
-            "La peluche du louveteau d’Intermarché est disponible en précommande depuis le 5 décembre 2026",
-            "Les conditions de vente et les prix sont détaillés sur le site du distributeur",
-            "La date de livraison prévue est indiquée lors de la commande",
-            "Cette opération suscite un fort engouement auprès des consommateurs"
+            "Article de Numerama proposant un condensé d'Avengers : Endgame",
+            "Visé à coïncider avec la sortie en salle du 16 décembre 2026"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/pop-culture/2393095-comment-precommander-la-peluche-du-louveteau-dintermarche-prix-conditions-et-date-de-livraison.html"
+              "url": "https://www.numerama.com/pop-culture/2392291-en-attendant-avengers-doomsday-on-vous-resume-avengers-endgame.html"
             }
           ]
         },
         {
-          "title": "Comment s’inscrire pour acheter la peluche officielle du loup d’Intermarché",
+          "title": "Semaine Cyberguerre : IA, certificats HTTPS et faille Linux",
           "bullets": [
-            "Intermarché a officialisé le retour du loup « mal‑aimé »",
-            "Les modalités d’inscription sont précisées sur le site dédié",
-            "Les acheteurs doivent suivre une procédure en ligne pour réserver la peluche",
-            "Le produit est destiné aux collectionneurs et aux enfants"
+            "Cryptographes analysent les risques liés à l'IA et aux certificats HTTPS de Chrome",
+            "Une faille Linux capable de prendre le contrôle sans clic est détaillée",
+            "Synthèse des trois principales actualités cybersécurité de la semaine"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/pop-culture/2384901-loup-mal-aime-dintermarche-comment-sinscrire-pour-acheter-la-peluche-officielle.html"
+              "url": "https://www.numerama.com/cyberguerre/2392331-des-cryptographes-devinent-ce-que-lia-aurait-casse-google-chrome-va-lacher-une-partie-des-certificats-https-et-une-faille-prend-le-controle-de-linux-sans-un-clic-on-vous-raconte-la-semaine-cyberg.html"
             }
           ]
         }
@@ -160,79 +150,95 @@
     },
     {
       "label": "Applications · no-code · automatisation",
-      "sujets": [],
-      "note": "source indisponible ce matin"
-    },
-    {
-      "label": "Impression 3D",
-      "sujets": [],
-      "note": "source indisponible ce matin"
-    },
-    {
-      "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Programme économique du RN pour la présidentielle 2027 : retraites, impôts, finances publiques",
+          "title": "BlackLine et SAP renforcent l'automatisation financière avec l'IA",
           "bullets": [
-            "Le RN propose un plan d’austérité incluant la réforme des retraites",
-            "Des mesures d’allègement fiscal sont prévues pour les ménages",
-            "Le parti veut réduire les dépenses publiques",
-            "Ces propositions sont détaillées dans le programme officiel du RN"
+            "Collaboration entre BlackLine et SAP pour automatiser la clôture financière",
+            "Intégration de l'intelligence artificielle dans les processus comptables",
+            "Objectif d'accélérer les délais de clôture et réduire les erreurs"
           ],
           "sources": [
             {
-              "name": "Le Parisien",
-              "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYXV1V1F4VFJIRVFRcTE2SC1uVmQyVDZLR1NPQnNXbzJPdlJrX2ZEVVc0a0dLWlZ6a3k4WnJEYWNwSDNrOGhaUFhyM0t5VUliODNaRlBLWW1zcVotOFFfR2k0WlJkTURRWnlNOGFDVlhGZVMtQTgyak5kTlExODRkUEhDdzVicVZvcjJ4cjhTRWEyOFJpMFNYd0picHBuQmlVWVppR28tTkZsbzVCRXFjX2pkWGdKcHFNTHhHQ1duNi14NGtjLV9HTGZORXVtWTkySzgxVmNLX0JuZGotMzFRWl9qQ3VhbUR6LWw1VVJYZVpGeDhfempCUjZuMGEzemE0ai1qWFNTZGpDOTFubkI0aXl3?oc=5"
+              "name": "mesinfos",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc0x6T3FHNUtOTXVWMUlXWEJCWHFMN29ZN2hOeHJ6WURCaTBwVkxrMFdPSzFPTjBvTnZuMUZnRk1MbVRwODhGakJhalFiR0Y2UDVqVGJKUkgzYTRJZWU0UDhOZHNGUG9DVEk2Mk92elZPNU5DcXpzTmJycUdjNWVCM2J5R2w4dDBwNnNzeW13NFo4SWl3T1JKRV8xYmloNFlDWlRqOUFjVWZmbXkxYmFCell1T1RuanBMQUM5eDBHdTVMelU?oc=5"
             }
           ]
         },
         {
-          "title": "Comment payer moins d'impôts en 2026 : échéances et justificatifs avant le 31 décembre",
+          "title": "Meta envisage un smartphone IA nommé Muse",
           "bullets": [
-            "Les contribuables doivent régler leurs impôts avant le 31 décembre 2026",
-            "Des dispositifs de réduction d’impôt sont détaillés dans l’article",
-            "Il faut conserver les justificatifs pour les contrôles fiscaux",
-            "Des conseils pratiques sont fournis pour optimiser la déclaration"
+            "Meta prépare le lancement d'un smartphone équipé de l'agent IA Muse",
+            "Le dispositif viserait à concurrencer les modèles haut de gamme d'Apple et Samsung",
+            "Annonce relayée par Presse‑citron"
           ],
           "sources": [
             {
-              "name": "Reda KOHEN",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRWdfTkhjejdJNWNuZU9TY0psY1RHN2tRYlBJS1lULUZDN25zbTJIdkJSSmZWbGdZeUMzY3poY3d1NmNFMzhESjlRbVY2cEdkLVh1Ull5R3hHWWlYblFxNWhHV3FWYUVWZE50dWhSekwzTDhCNTBTLThRYWZsbTQ0d0hySFhFVDJXdkU2NGNiQ0ExbkZ5eGV0U09ScmRkVXR2?oc=5"
+              "name": "Presse-citron",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yUWlZMmxydVROSGF1RTlpVW1JYUhUZFNtMDlCalYtWmg4RWtHaDBqQUpBa0xGRm94VThSXzFCbnFhRWpnNGhCby12TDljQ3NKd0JQSUtwTm1WendIY3RvMU00RFBjb0dJdEJXNUUxS0l5SmYwYXc?oc=5"
             }
           ]
         }
       ]
     },
     {
-      "label": "Sport général",
+      "label": "Impression 3D",
       "sujets": [
         {
-          "title": "L’équipe de France de handball débute l’Euro en battant la Pologne",
+          "title": "Semaine d’impression 3D #570",
           "bullets": [
-            "La France a remporté le match contre la Pologne lors de l’Euro de handball",
-            "Le score final a confirmé la supériorité française",
-            "Cette victoire place la France en bonne position pour la suite du tournoi",
-            "Les performances individuelles ont été saluées par les entraîneurs"
+            "Récapitulatif hebdomadaire des actualités et projets 3D",
+            "Numéro 570 publié récemment"
           ],
           "sources": [
             {
-              "name": "franceinfo",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaHlqVGtLZEE3R2pqSExSOVlrUUtHRlRTMURRUzBnaS1HRFNfMDVkYlRVWG8xOTE3WG8tSzJ5V2NuMTVTdEhHekI0TWo5Yi1vbUNoejlTNG1FZ0xpNFZmNHNPblFvOWl1ekMzaVFtbEUtT0haVXlpdEFKdHl4UTBNaDNNd0hKR1RFSmcxLWE1bFE1andJUXIwSWF6dEh0Y1VkMnp5dnlyRUV5YVFxTTFXMXV6ZTNEWDNhVTlIdW5tY3VfMEhyVFhyYjZyd2EwTlJGME95bWRMMA?oc=5"
+              "name": "Les Imprimantes 3D .fr",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wVmdLUzNacVJ5dTVrZTIxSTBKR0xlOHBDNEtkM3ZsYzhhaUJNNXR4M0RBLTE1SzdFdUNuVXJ1cWVPM21fYm1qU0dCejM0NGZvbTB2c0VmcTBjYUl6cFVtYzUyVFJCZWQyV20taUI5V1ROZkxrbUE?oc=5"
             }
           ]
         },
         {
-          "title": "Coupe du monde mixte 2026 : suivi de la compétition de tennis de table",
+          "title": "L’impression 3D comme solution innovante",
           "bullets": [
-            "Le calendrier de la coupe du monde mixte 2026 de tennis de table est disponible",
-            "Les équipes nationales s’affrontent dans plusieurs phases",
-            "Les résultats sont mis à jour en temps réel sur le site officiel",
-            "L’événement attire l’attention des amateurs du sport mondial"
+            "Article présentant l’impression 3D comme technologie innovante",
+            "Mise en avant d’applications variées"
           ],
           "sources": [
             {
-              "name": "Fédération Française de Tennis de Table",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQazFHenFxa1hpUU4tLXFzSDF6RnowYV9NQW02Y1NsNWJka2ZoS1drdHdjQ2laSFowVUtuVW9mQUVhQmlZMjVMR2gwS0VRZlpFSVpqdFVXakFxU0w2dFhFNEZqVGVfY1NtQ3oxaXExVy1OM1BfRWE5czVMVHpmdXdfZWJWSDBWeWNlNTU5OTV0Z24yY2F6LXhuekxkRGFUQQ?oc=5"
+              "name": "guadeloupe.franceantilles.fr",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdGdQQzhkWGVIS0dHb3ZqU1BWbVU0clhxOWRQVFp2X01XMzdNQUE5My1wZnVLc0lVNFdsRzZOa2dfWTdYS3FUZEhCWUJKWVRLTjFTbmJmYTFUZWRrTHcxdmtaekpHVC1KVmVzLUtPRmZ5TmVERWJnS0tXWGV6T3I5SHZNMmhqT2MwS1RlVTR6ekNBdkxlUE9aSjRZNUlvTzdiUTlFeTczSkRPMXV3RDE4?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "À savoir · vie pratique",
+      "sujets": [
+        {
+          "title": "David Lisnard propose d'augmenter les impôts pour rétablir la taxe d'habitation",
+          "bullets": [
+            "Lisnard, seul libéral à soutenir l'augmentation des impôts",
+            "Il défend le rétablissement de la taxe d'habitation",
+            "Débat fiscal en cours en France"
+          ],
+          "sources": [
+            {
+              "name": "BFM",
+              "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZjZ4ZzZzOFpiWXRKaUhYNTJjWkkxX2pQV1BHek5FVXQyaDlBR3AycVEzcEQ1NkJUNk0zZktnQTVUc2dSclpkeWQxSDE4UGxsYTVJWl9fTFBTYmN0c29uSG1vUnpfemFkMllZcGxTaXhmNFdiSEc1Si1xWTQzWU1vbjVSWWFiTEVOZEYtUDJUMnNiQzVjSF9ncDVXTmMteDBlaWJ1aXl0SE5VNjFPUkRoYlVFbk5QdDZ0UkR2NTA3Y1J1aThSdHV0RlBmdnRFWi0yN3hzSDRUanFPdlJrQWdieHd2S2Jhcnd5TWZTdll0OXZMNWV4TkhtRm1BbjhOd0xaN1haa0NyWlVKY0pRcmlN?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nouvelle arnaque ciblant les voyageurs en ligne",
+          "bullets": [
+            "Une escroquerie apparaît sur Internet, visant les voyageurs",
+            "Méthodes et précautions à connaître pour éviter le piège"
+          ],
+          "sources": [
+            {
+              "name": "Noovo Info",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeEh1UTlHTnZoZEhsM25tS1N3dU8zQW5LdVZ6bzlDWVNTTWg1LXFyRnhVSkFZNzJqV1Q0Yi00RUZ0QXRnOGh3dC0yNmUxRkl4XzhoM2Q0bmxza2FfdnNoSnlSalE5R1Q3dVd3VkFFUlROa0RCbG1kaVdXRmVGR3pMdWNFWUJ4WHYwZmNiYzJMcFRoamVwR2VQSEYwdUNtZGZLTlRQTHlGdGpJTkd0YkVrakZMVFJkRHNfaFJnSmZtRzJHYUU?oc=5"
             }
           ]
         }
@@ -249,17 +255,21 @@
             "Date : lundi 7 décembre à 02h20 (heure de Paris)",
             "Stade : Acrisure Stadium",
             "Diffusion : à confirmer",
-            "Classement : 2e de l'AFC Nord (7-4)",
-            "Adversaire au classement : 2e de l'AFC Sud (5-6)",
+            "Classement : 1er de l'AFC Nord (8-4)",
+            "Adversaire au classement : 2e de l'AFC Sud (5-7)",
             "Actus du jour :",
+            "📰 Aaron Rodgers face à une possible fin de carrière en NFL après son départ des Pittsburgh Steelers selon les analystes (KarloBag.eu)",
             "📰 Pittsburgh Steelers - Buffalo Bills en direct - NFL : Football US Scores & Résultats - 19/08/2023 (Eurosport)",
-            "📰 Aaron Rodgers est libéré par les Steelers (RDS)",
-            "📰 Jacksonville Jaguars / Pittsburgh Steelers (CANAL+)"
+            "📰 Aaron Rodgers est libéré par les Steelers (RDS)"
           ],
           "sources": [
             {
               "name": "TheSportsDB",
               "url": "https://www.thesportsdb.com/team/134925"
+            },
+            {
+              "name": "KarloBag.eu",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYmZDOHZhN3Fyb2RyTHk4T0JyLU5mYWtZbkM5Q1dDc1JvbGpjUi1ieWJQSFowUFJVV2xabFlIeTFlVHNXbnd6RVZxZGpxUzFJU3hQdGNhSGYzSWpJMUQtMi0yaDNjUFFSRUtjX1dzUnVQenNLTGgzekdMUC0zRmhMb3FXX1AtOTA4cjR5WFZqeUdaN0pORnM2cFE5RnhMWkJTbWcwSXRxLW50VUFLLWtheC1PT3M1Ylk?oc=5"
             },
             {
               "name": "Eurosport",
@@ -268,10 +278,6 @@
             {
               "name": "RDS",
               "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPalFEbS1PeGVRQWd4MVVSdWVtR2RRWVBjQXZ4ZzZ5NlZqbDBldFhETGZHM2ppMzRkNmtTb3VBa1lNZ2hRYUQwbnVzcm00YVFDTkI1c2ZKdms2ZlA3NXZkb29VVUw5ODhzX1JCNG94UkZNeFJWUV83TEMxNWZaQ0dUUmUwNnlURnNJZjVNM2FVZjBZdlJodGlJOTZWSUM?oc=5"
-            },
-            {
-              "name": "CANAL+",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDJZZlFJQ2lDbGNTZUo5bDJib3BlNG81RVpkSjJNVGoxYWxndmJyTXcwLWgxd2NSQUg0UGpEX3Bka2xQMHFpNmVYUTF1UFh5ZkRvUUl4cFF6cTBaT0pvY3d4V1I4UkQ2RUVVeTY0NElBdHVWd0dOcnVjVFlMZTJwQWtEZjl3NVVQS0ZWNERaSkotN3cxdVloeW9WeThsczNlcmc?oc=5"
             }
           ]
         }
@@ -289,9 +295,9 @@
             "Classement : 1er de Ligue 1 — 32 pts en 13 matchs",
             "Ligue des champions : 2e de la phase de ligue (13 pts)",
             "Actus du jour :",
-            "📰 Cet attaquant à 50 M€ a déjà été contacté par le Paris Saint-Germain ! (Sport.fr)",
-            "📰 PSG : ambitions, mercato… Pourquoi l’éclosion de Mika Godts pourrait tout changer (Le Figaro)",
-            "📰 PSG : plus personne ne peut arrêter la fusée Mika Godts ! (Foot Mercato)"
+            "📰 Estevao au PSG, Fabrizio Romano a une grande nouvelle (Foot01)",
+            "📰 PSG : Cette pépite veut signer mais elle réclame des garanties (Sport.fr)",
+            "📰 Ligue des champions: Aston Villa-PSG, décision prise par l’UEFA (Sports.fr)"
           ],
           "sources": [
             {
@@ -299,16 +305,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
+              "name": "Foot01",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0lySEpFMjUyRlZpTWhSOXJCbGJMNlJxa3l3VWdTY0hZRTNZZWVmWG4tUy1DdHR0UXpuT3l1U3B0V0RiMVFrWWU5eFNSdFR1QzV2VktUM2p3ODhNdEE4YU01M0xMVkE3dDhFZzhtVk9CM3FQNGFaMzhIeFhWZTJNdi1mX0RUZ0pW?oc=5"
+            },
+            {
               "name": "Sport.fr",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUm5SZWY2aE1qWmgyR2duMWFoMUx6clBJQTJ0cDNDNnhWUlpydlpMc01nUk1iX05NX1VkRm5PNVpjdVNsVlltNXJCazdPOHppMFA1V0ZuMEZKdEYtXzZGbURRTzBpMjF2LVNxTUZLWlEyNVNEUFg3SERhZzNXZmM3eWd2dVV4WHZLX01odjJfWm9QWElqc1VBdko5dmFmSUFIZzhqWmZ5QkhwLXhDRmJmRQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeDl2eHFucVBGbG5yWXRnZTczMTBXem5ENGdtVk9nNVZUQ2tIc1dDTmZaZXhIT2tRbUkyLVlHUlZwcTcwM3F2QmtuM01nVlplRG9oRTl5cVY4RUNCOGRZMmJXcGNvZGllNVRUWmliYlctdng5dFZPdnNfeUxia2NLOXBoWmJ1T0xld0JyMnFfc2JiTnFZV2hfRW9uRFJBRl9OSkNHZmhB?oc=5"
             },
             {
-              "name": "Le Figaro",
-              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ28yTkhkRHViaWxfZHlpRmhVMW1sWk51SE5RS3Y1Wlp3MWpUQ1lKdmd5aUxLY0hKdzdwVmY5QXNJcHZQVlhNNGdhd2VzZ3lHaFBuek95VTBvdVYtMTFrRXRSWG1DUXgyLVc1eVlTYjA0SEVXV255X0tYQ0ZqXzhTaGdFTmtETVoyZl9UMy02cWhQeXhQRjJWeEQ5NlZOWnJNQlFrZW1zT0QtNVV4TmNCYTc0T09UYzBEYjNkMmxqYktSaHdBS1RaT0ZVNTRjdFU?oc=5"
-            },
-            {
-              "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZFFuZXVXV0tqSUtEd1d6MzhkQ18zNllsdk9NWm9FVU5FQmRubVZvbUl3aXdGRWFfUFQ5enZkckdRMjFCRjcxZGhqZks4OUc3RW5wYUVmRVFfUjB3UnBSVkd2TEtLb1R1TzRyUzV0MW5fZ1BqNEdHXzZ4LUVTc21lVTlJU3dkaC1aNzJZVDB0c1pISG15Um1nWTlIX2o1RzNYcHpR?oc=5"
+              "name": "Sports.fr",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMGluUHlpd0tMdGNIOFRFVGdaNFhWVVc5enhVeE5UMmJJMXBGN1RtZHVtY01PM3FhRllNc1A4b3NxWUk3NzB5Ti12NmpFdEtveHc1eWRGdl81WElMTkdTMWlOU2haWFd6cmJwYlZVV1RQY2xUTnA1bHIxN3RzN3UyNGhvMkVEalZwWmVPS01ZUFJ4d01EYWJfQlVVdmthR28wYUcxRHZoRQ?oc=5"
             }
           ]
         }
@@ -320,9 +326,10 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Chicago Bears – Jacksonville Jaguars · 19h00 · beIN SPORTS 1 · direct",
-            "New England Patriots – Buffalo Bills · 22h30 · beIN SPORTS 1 · direct",
-            "New England Patriots – Buffalo Bills · 22h55 · L'Equipe · direct"
+            "Pittsburgh Steelers – Houston Texans · 02h15 · beIN SPORTS 1 · direct",
+            "Chicago Bears – Jacksonville Jaguars · 13h00 · beIN SPORTS 3 · rediffusion",
+            "New England Patriots – Buffalo Bills · 15h30 · beIN SPORTS 3 · rediffusion",
+            "Pittsburgh Steelers – Houston Texans · 22h00 · beIN SPORTS 3 · rediffusion"
           ],
           "sources": [
             {
