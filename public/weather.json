@@ -1,13 +1,13 @@
 {
   "current": {
     "temp": -2,
-    "feels": -6,
+    "feels": -5,
     "code": 3,
     "is_night": true,
-    "tmax": 2,
+    "tmax": 0,
     "tmin": -2,
     "precip_prob": 0,
-    "wind": 12
+    "wind": 6
   },
   "steps": [
     {
@@ -16,15 +16,15 @@
       "is_night": false,
       "temp": -2,
       "precip": 0.0,
-      "wind": 10
+      "wind": 1
     },
     {
       "hh": "09h",
       "code": 3,
       "is_night": false,
-      "temp": -1,
+      "temp": -2,
       "precip": 0.0,
-      "wind": 11
+      "wind": 4
     },
     {
       "hh": "11h",
@@ -32,69 +32,63 @@
       "is_night": false,
       "temp": -1,
       "precip": 0.0,
-      "wind": 12
+      "wind": 3
     },
     {
       "hh": "13h",
-      "code": 2,
+      "code": 3,
       "is_night": false,
-      "temp": 1,
+      "temp": 0,
       "precip": 0.0,
-      "wind": 11
+      "wind": 4
     },
     {
       "hh": "15h",
       "code": 3,
       "is_night": false,
-      "temp": 2,
+      "temp": 0,
       "precip": 0.0,
-      "wind": 9
+      "wind": 3
     },
     {
       "hh": "17h",
-      "code": 2,
-      "is_night": false,
-      "temp": 1,
-      "precip": 0.0,
-      "wind": 6
-    },
-    {
-      "hh": "19h",
-      "code": 2,
+      "code": 3,
       "is_night": false,
       "temp": 0,
       "precip": 0.0,
-      "wind": 5
+      "wind": 2
+    },
+    {
+      "hh": "19h",
+      "code": 3,
+      "is_night": false,
+      "temp": 0,
+      "precip": 0.0,
+      "wind": 4
     },
     {
       "hh": "21h",
-      "code": 2,
+      "code": 3,
       "is_night": true,
       "temp": -1,
       "precip": 0.0,
-      "wind": 6
+      "wind": 3
     },
     {
       "hh": "23h",
-      "code": 48,
+      "code": 3,
       "is_night": true,
-      "temp": -2,
+      "temp": -1,
       "precip": 0.0,
       "wind": 6
     }
   ],
   "days": [
     {
-      "name": "Mar",
-      "code": 45,
-      "tmax": 0,
-      "tmin": -2
-    },
-    {
       "name": "Mer",
       "code": 77,
       "tmax": 4,
-      "tmin": -2
+      "tmin": -1
     },
     {
       "name": "Jeu",
@@ -106,19 +100,25 @@
       "name": "Ven",
       "code": 80,
       "tmax": 8,
-      "tmin": 6
-    },
-    {
-      "name": "Sam",
-      "code": 61,
-      "tmax": 6,
       "tmin": 1
     },
     {
+      "name": "Sam",
+      "code": 45,
+      "tmax": 5,
+      "tmin": 0
+    },
+    {
       "name": "Dim",
+      "code": 80,
+      "tmax": 8,
+      "tmin": 5
+    },
+    {
+      "name": "Lun",
       "code": 61,
-      "tmax": 4,
-      "tmin": -1
+      "tmax": 9,
+      "tmin": 7
     }
   ],
   "source": "Open-Meteo",
