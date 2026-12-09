@@ -1,18 +1,18 @@
 {
-  "date_str": "Mardi 8 décembre 2026",
+  "date_str": "Mercredi 9 décembre 2026",
   "audio_minutes": 11,
-  "read_minutes": 3,
+  "read_minutes": 5,
   "rubriques": [
     {
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Azucena, Concepción, Immacolata, Romaric, Macaire et Thibaud",
+          "title": "Aujourd'hui, on souhaite la fête : Léocadie et Gorgonie",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/8/12/2026/8-Decembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/9/12/2026/9-Decembre-2026.html"
             }
           ]
         }
@@ -22,32 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Taxer les riches les fait-il vraiment fuir à l’étranger ?",
+          "title": "Evasion fiscale : la France peut-elle instaurer un impôt universel proposé par Jean‑Luc Mélenchon ?",
           "bullets": [
-            "Analyse du risque d’exil des grandes fortunes françaises",
-            "Article publié le 8 décembre 2026",
-            "Source : le monde.fr",
-            "Lien vers l’article fourni"
+            "Le débat porte sur la mise en place d'un impôt universel visant à lutter contre l'évasion fiscale",
+            "Proposé par le leader de La France Insoumise, Jean‑Luc Mélenchon",
+            "Le dispositif serait destiné à \"attraper les évadés fiscaux\" selon le texte du journal",
+            "Le projet suscite des réactions contrastées parmi les économistes et les partis politiques"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/08/taxer-les-riches-les-fait-il-vraiment-fuir-a-l-etranger_6819424_4355770.html"
+              "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/09/evasion-fiscale-la-france-peut-elle-instaurer-un-impot-universel-comme-le-propose-jean-luc-melenchon_6819738_4355770.html"
             }
           ]
         },
         {
-          "title": "Services publics : un observatoire pour mesurer les reculs et mettre en avant les mobilisations locales",
+          "title": "Jordan Bardella maintenu à la tête du RN : inquiétudes sur l'acceptabilité de l'antisémitisme",
           "bullets": [
-            "Lancement de l’initiative « Voix locales » le 8 décembre 2026",
-            "Objectif : recenser les reculs des services publics",
-            "Mettre en lumière les mobilisations locales",
-            "Source : le monde.fr"
+            "Le parti Rassemblement National confirme Jordan Bardella comme président",
+            "Des révélations d'écrits antisémites du dirigeant ont relancé le débat public",
+            "Le maintien du leader est perçu comme un indicateur de l'acceptabilité de l'antisémitisme dans l'espace public",
+            "Le sujet alimente les tensions entre les partis de droite et les organisations de lutte contre le racisme"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/08/services-publics-un-observatoire-pour-mesurer-les-reculs-et-mettre-en-avant-les-mobilisations-locales_6819398_823448.html"
+              "url": "https://www.lemonde.fr/idees/article/2026/12/09/le-maintien-de-jordan-bardella-a-la-tete-du-rn-en-dit-long-sur-l-effarante-acceptabilite-de-l-antisemitisme-dans-l-espace-public_6819736_3232.html"
             }
           ]
         }
@@ -57,30 +57,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Philip Lane estime qu’une intervention de la BCE n’est pas justifiée sans plan budgétaire solide en France",
+          "title": "Zelensky s'émeut de ne pas être invité au G20 de Miami et interroge le rôle de Trump et Poutine",
           "bullets": [
-            "Déclaration du chef économiste de la BCE le 8 décembre 2026",
-            "Critique d’une éventuelle intervention monétaire",
-            "Lien vers l’article du monde.fr"
+            "Le président ukrainien Volodymyr Zelensky exprime sa déception de ne pas être convié au sommet du G20 à Miami",
+            "Il critique la « complaisance » perçue envers la Russie",
+            "Zelensky demande qui est le véritable « patron » entre le président américain et le président russe",
+            "Le discours intervient dans le contexte de la guerre en Ukraine et des tensions géopolitiques"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/economie/article/2026/12/08/une-intervention-de-la-banque-centrale-europeenne-ne-se-justifie-pas-en-cas-d-absence-de-plan-budgetaire-solide-en-france-estime-philip-lane-chef-economiste-de-la-bce_6819427_3234.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/09/guerre-en-ukraine-volodymyr-zelensky-s-emeut-de-ne-pas-etre-invite-au-g20-de-miami-et-demande-qui-est-le-patron-trump-ou-poutine_6819733_3210.html"
             }
           ]
         },
         {
-          "title": "Vie discrète de Bachar al‑Assad à Moscou",
+          "title": "Enrôlement forcé d'enfants soldats dans l'Est congolais",
           "bullets": [
-            "Depuis décembre 2024, l’ancien dictateur syrien réside à Moscou avec sa famille",
-            "Article publié le 8 décembre 2026",
-            "Source : le monde.fr"
+            "Des milices, djihadistes et rebelles recrutent de force des enfants dans l'est de la République démocratique du Congo",
+            "Les Nations unies ont recensé 1 397 cas d'enfants‑soldats dans la région",
+            "Le phénomène alimente la violence et les violations des droits humains",
+            "Des organisations humanitaires appellent à une intervention internationale pour protéger les mineurs"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/08/a-moscou-la-vie-discrete-et-paisible-de-bachar-al-assad_6819426_3210.html"
+              "url": "https://www.lemonde.fr/afrique/article/2026/12/09/je-ne-realisais-pas-que-j-etais-en-train-de-tuer-des-gens-dans-l-est-congolais-milices-djihadistes-et-rebelles-enrolent-de-force-des-enfants_6819729_3212.html"
             }
           ]
         }
@@ -90,30 +92,32 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Loulans‑Verchamp (70) : actualité présidentielle 2027",
+          "title": "Vigilance orange pour neige‑verglas",
           "bullets": [
-            "Informations locales sur la campagne présidentielle 2027",
-            "Source : mesinfos",
-            "Lien fourni"
+            "Le service météo de la Haute‑Saône émet une alerte orange en raison de conditions de neige et verglas",
+            "Les routes sont particulièrement dangereuses, surtout sur les axes montagneux",
+            "Les autorités recommandent prudence aux usagers et rappellent les consignes de sécurité",
+            "Des services de déneigement sont mobilisés pour assurer la circulation"
           ],
           "sources": [
             {
-              "name": "mesinfos",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdURRbEFqeXlXbWFScTlHZGdIYTMwUlVYeS1FRU52UmtxWXhEaXFpdmp4ZTRRenRnSFZSN3Nkc2hKLTV5LXc5TGtxOGVLVlFRM1MwcTh5U2RyX3NBamVIZl82My1zaHlWSlFfMVdFWWc2V0RyQ3d1dU83ZVY1WkJjSWI2WnU?oc=5"
+              "name": "haute-saone.gouv.fr",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMFZ5YTE2NUdGbExaalhReXV6czVjT1o5OUs3QWJpUzhNYkFieFEzeUdrSVZORHFhaDZhUFo0VHFnME96ZGcyVFdXMFZnZ1FHQXZhLUd5ckpHQ1RaTFgtcEtWdjVpY2pUVmtxR0FUNWVZNUpQTjVaNEd4YTJ1dDJ1N2xnRTFUNmNFenE4NTRwcVJDdFQ2bmZ4ZzNucnA1QVNWOTBwWWhFalRURHB1dTVIWDU5TmM3MURUeTFIOXRBaG5GSmw1TkE?oc=5"
             }
           ]
         },
         {
-          "title": "Couthenans en Haute‑Saône : programme de replay télévisé",
+          "title": "Ouverture d'une micro‑crèche à Saint‑Barthélémy en Haute‑Saône",
           "bullets": [
-            "Diffusion en replay d’un programme local",
-            "Source : France TV",
-            "Lien fourni"
+            "Une nouvelle micro‑crèche ouvre ses portes dans la commune de Saint‑Barthélémy",
+            "Le service vise à répondre aux besoins des familles des zones rurales",
+            "Il propose un accueil de jeunes enfants avec un encadrement professionnel",
+            "Le projet s'inscrit dans la politique locale de soutien à la petite enfance"
           ],
           "sources": [
             {
-              "name": "France TV",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWE94V3k5d09ZRV9kXzNUamFwSzVURmtzMnROTkhER1drRm9CRF9KdjlMcS1rMmxpNWUxelZHclh6UzZIV2JILW9BSDRhdmJRdVRrWmR2WDhPWXNsTzFIdXdKRERzeUdNNmpyU3FnTUNiRVpGOVFPZzNIUk85QVRnSU5DUndTSTM3RGNlVmR2dDQtdGxKZnJjQTRyYkliRGJSTGhyNVpoLUtJd29CRGNfOGdJM3RBZ3VGSWJodXJPWDNRM3M?oc=5"
+              "name": "ici.fr",
+              "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMkJVdVJEZ3dwUWFlWHJjMFhVQ0IwcnlLMmUyODNCa2o0UUtYc0pGQ1hvckk5Ti1lQUpmM0FMUXE1TVpMVFlnQW16V3V3SlZKdGo4VDEzZS1SZEMzTG9ZZ3VDNk9RenJpcnZhSFpCQUJ5NjhXTUNVMGxuUy1XQnBjRFBwYVBWMzhwVUNlWkJNdHc4aUFESGdNc2JWQ1dSaDFvVUR1Nnl0QzV2QWxBLW54S1pLeDBpU0pzd1E3X3l4cU1veEJTR3RCaHcxWlRHaEtTamJ3N2hEMWQyR0laSTY3Tm1tN1dyY0VuVWl2RDFrQnllNDZRVTM5VF9VYlNEY3VpeFJz?oc=5"
             }
           ]
         }
@@ -123,30 +127,67 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Meta lance son agent IA Muse en Europe",
+          "title": "Résumé de Shang‑Chi et la Légende des Dix Anneaux avant la sortie d’Avengers : Doomsday",
           "bullets": [
-            "Annonce du lancement de Muse, agent IA de Meta, en Europe",
-            "Publication le 8 décembre 2026",
-            "Source : next.ink"
+            "L'article propose un résumé du film Shang‑Chi et la Légende des Dix Anneaux",
+            "Il s'inscrit dans la promotion du prochain film Avengers : Doomsday prévu le 16 décembre 2026",
+            "Le texte analyse les thèmes et les personnages clés du film",
+            "Il s'adresse aux cinéphiles et aux fans de l'univers Marvel"
           ],
           "sources": [
             {
-              "name": "next.ink",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1eU12WUs3eTJFOVBFWnNUVXhHNWFyVGZmdjR0YVJPTkNkVzdnODl0U3pqM24zRjJfNVI5MjRBRmtrVnVUdHRWMXlzSUpTVGM4SEs1eEpsc0tlckw4OWZVVHJaRGNScjNNM0ZZVUsyNDY?oc=5"
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/pop-culture/2395697-en-attendant-avengers-doomsday-on-vous-resume-shang-chi-et-la-legende-des-dix-anneaux.html"
             }
           ]
         },
         {
-          "title": "Muse : l’agent IA de Meta disponible gratuitement en France",
+          "title": "Trailer final de la série HBO Harry Potter avec teasing de Voldemort",
           "bullets": [
-            "Mise à disposition gratuite de Muse sur le territoire français",
-            "Publication le 8 décembre 2026",
-            "Source : BDM"
+            "Le dernier trailer de la série HBO Harry Potter a été publié",
+            "Il dévoile des scènes clés et le personnage de Voldemort",
+            "Le lancement de la série est prévu dans un peu plus de deux semaines",
+            "Le teaser suscite l'engouement des fans de la saga"
           ],
           "sources": [
             {
-              "name": "BDM",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeGh6YTR4RmU0ZXQxaEJZUGpjTTN3VElLcGVpWTl6SEpIWW1iWG4wT3UxenlWRmVXbmRXVVAzVE5pUmVwNnVDTF84UVJTaTZTWXZROGQ2elBJcnZ3d19wZ01BWU1RMzhwQUNjTmp6NGdxbHJNQ1pxem5tVF9Qd0VOd1dONE02N3VwempR?oc=5"
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/pop-culture/2394971-harry-potter-lultime-trailer-de-la-serie-hbo-est-la.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Applications · no-code · automatisation",
+      "sujets": [
+        {
+          "title": "Muse, le nouvel agent IA de Meta, arrive en Europe",
+          "bullets": [
+            "Meta déploie son agent IA nommé Muse sur le marché européen",
+            "L'outil est destiné à automatiser diverses tâches professionnelles",
+            "Il s'appuie sur des modèles de langage avancés pour assister les utilisateurs",
+            "Le lancement soulève des questions sur la concurrence et la protection des données"
+          ],
+          "sources": [
+            {
+              "name": "Siècle Digital",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbDZjU3p5c1dRTXZOUEE5UmE1OFBQREp0MnRDWHg4c3lLT3lzMHFtN1IzQThpNi1EZjlHRk5WTmdWNTVOckszd2N5Sm1sal9KWkJiNXhSeVFfSVpYS1kzMmVnT1ppMHp3a0o4bWI5M3h6TnRtdnJvVmxuN2dZeUZBaldTaWZudUpGRFdpRnUtZUF5V3NxUnBudHhFODlfaDlYZWhhSVQ4QnJIR2YtdGtOTmdHX1RaTDg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Microsoft plaide contre l'automatisation du développement de l'IA",
+          "bullets": [
+            "Microsoft s'oppose à la généralisation de l'automatisation du développement d'IA",
+            "L'entreprise estime que cette pratique pourrait nuire à la sécurité et à l'éthique des modèles",
+            "Elle appelle à une régulation stricte du secteur",
+            "Le débat intervient alors que les outils d'IA générative se multiplient"
+          ],
+          "sources": [
+            {
+              "name": "Bourse Direct",
+              "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPeDlSTE1HNTFRRVVwY1VoRnJUVXRQek5qbFExRHJZMEMtaXFQc1duRE9QbFNpYWRheEF0NWNMb0VBN05UcmR0eVNsTEIzb1NhR3dBV0FJVWZOWEd6X3gzejh5QWxSYnJvS0YwSWR6YUhhRnVDNVF0amIwY0gtZ1dvYzZxTXJ3WllsTWQ3MmY3eFFGUVlVX0k3WXdNMDYwTWgyUHJPaXQ4TmF2Q291WUhNSTVENmxHN2pJeHU0Q21nT0lwel8wLUlvYmxFN2JBa24wQkNXWjdyeDI1SUVWMG1TanhfaUQ4dm55Mk5CTy04QlVZVS1EQTVyT1BhQ09uRDNwVGhMUHVhem9jaXBVaVhMODFZYVg1dw?oc=5"
             }
           ]
         }
@@ -156,97 +197,32 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "Un robot souple ultrarapide imprimé en une seule pièce, sans électronique",
+          "title": "Nouvelle vague d'entrepreneurs makers grâce à l'impression 3D",
           "bullets": [
-            "Développement d’un robot souple fonctionnant sans électronique",
-            "Impression 3D d’une pièce unique",
-            "Recherche de l’université de Californie à San Diego",
-            "Source : 3dnatives.com"
+            "Un article explore l'essor de l'entrepreneuriat autour de l'impression 3D",
+            "Il décrit comment les makers créent des entreprises autour de la fabrication additive",
+            "Le texte souligne les opportunités de marché et les défis techniques",
+            "Il s'inscrit dans une série dédiée à l'innovation industrielle"
           ],
           "sources": [
             {
               "name": "3dnatives.com",
-              "url": "https://www.3dnatives.com/robot-souple-impression-3d/"
+              "url": "https://www.3dnatives.com/entreprendre-avec-limpression-3d/"
             }
           ]
         },
         {
-          "title": "L’impression 3D entre dans une nouvelle dimension",
+          "title": "AMT ferme, sa technologie de lissage à la vapeur reprise par DyeMansion",
           "bullets": [
-            "Analyse des avancées récentes de l’impression 3D",
-            "Publication le 8 décembre 2026",
-            "Source : Université de Rouen Normandie"
+            "La société AMT cesse ses activités et vend sa technologie de lissage à la vapeur",
+            "Le rachat est effectué par l'entreprise DyeMansion",
+            "Cette acquisition vise à renforcer l'offre de post‑traitement en impression 3D",
+            "Le marché du traitement des pièces imprimées continue de se consolider"
           ],
           "sources": [
             {
-              "name": "Université de Rouen Normandie",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObS1lT044VVlnd09nN3BETUlzMzFaY3N4VS1kQTdKbjhKUDZ4Qm5QTWlzMHJlcDRVUTFiTUJ5NEd3VDExa0hqRzNXeGRLZ2cwbjZkeDlJUURDejg3VEMwR3RBWEF2bDBzcy13YlJmRHdvX0h5WGZoQmpiVjRDMnlHYUM2QjhPSWVxLV9PMXhDOFNxRzBwNWRV?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "À savoir · vie pratique",
-      "sujets": [
-        {
-          "title": "Impôts : démarche à effectuer avant jeudi pour éviter un remboursement en 2027",
-          "bullets": [
-            "Rappel d’une formalité fiscale à accomplir avant le jeudi suivant",
-            "Évite un remboursement du fisc en 2027",
-            "Source : Actu.fr"
-          ],
-          "sources": [
-            {
-              "name": "Actu.fr",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV2pPZWhiN3VxWERGVjJNc0RKam9pWmhtZTRtQ3RyZlVKNkttbkhud0JLZm5UeVUxV0pvTlFQSFJYbmU3cTZ2clBkc251QjNaeFVQc1VQaFFkampWYkc3TDI4OUxwai1tX29EcjJrTVYtNS1rTV9iQTJmaXl3VkpXY2RDbHVvVnhyS3BuZVEtakVUdDMwTjdLVlF0VHhBc21XbnJHVzdBaGlSZDF2VVlSa2UwZmJmSVJZMkNkeFBuZUI2RmtvOUFnSndrTmluTy0wXy1ZRTJLdTI2UUxIdkE?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Chèque énergie 2026 : jusqu’à 277 € à demander avant le 31 décembre",
-          "bullets": [
-            "Montant maximal du chèque énergie pour 2026",
-            "Date limite de demande le 31 décembre 2026",
-            "Source : MoneyVox"
-          ],
-          "sources": [
-            {
-              "name": "MoneyVox",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc3h3S2tZeDdwbGI3NGFCVmt5NVRSSlRsR1JibzBFcWZkMlJpQjdDVlNmTTlUVGxDZUNjSXp4STFSNmVGZVhzWmV1NElNYWRpc25DUERQRWdLTVhrRVZkemVPbnE1Mm14eDQyckFYOE9veElVbUZTak1IenVpdkFRZUJ6eWtJN05JeUx0ak9GMVAyY2VwRko4Qzk3U2xabldZdXk0dWhtZS1CRmdHWUUwN0lxWDJveWNrVlE?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Sport général",
-      "sujets": [
-        {
-          "title": "Handball : la France balaie les Îles Féroé et se qualifie pour le tour principal de l’Euro féminin",
-          "bullets": [
-            "Victoire de la sélection française de handball féminin contre les Îles Féroé",
-            "Qualification au tour principal de l’Euro féminin",
-            "Source : RMC Sport"
-          ],
-          "sources": [
-            {
-              "name": "RMC Sport",
-              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdC11ekJQYi1VX2oyTjdrZy04Z2dadlNyYVVBZkhURzVSR1I0MTFLVEd2ckJlcEJIeVFWMi1fcXRsRDBEOW94cEVBU1N4ZXhpLWNhQWRicWtmY1BiRDY2ODhYRVBSd29lQXlsYVRkR0M1cG9QYnozUjB5U1hBRmFwbmVVQnltWTVLMF9YclZ3c0RVX2JRalYxclYyRUdVdnk5MkRCNGVYcEpnTWN1LUhtX2RvQmFLdlJoUmFONi1sY3pjcW9rZUw4Z2hPbE5ZWm1RbjJWZHlQendCM0ZXTHRHYXM4dVZMQVhKSkd3UUxMVE5WdXc?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Les Bleues enchaînent contre les Îles Féroé et se qualifient pour le tour principal de l’Euro",
-          "bullets": [
-            "Confirmation de la qualification de l’équipe féminine de handball française",
-            "Match contre les Îles Féroé",
-            "Source : L’Équipe"
-          ],
-          "sources": [
-            {
-              "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRmJab1FGMl9IQXlJZ2lzWmE4WHFLaWtCc2Vnb0ZUQUZEWmxFSV9hU2lzV0xIbHM1M2xhYnBfWDg1VFo4N2U0UEgyT3RCQ21SRmdGS3cxQVJDcFN5SlRXX1g2Y1BmZU00czVBZDdIeE93VHhrMHlrUGV2S1BXU0ltN2ZaM1JOZ21sa1RPeE1LaklDZFRGZ2JpT3Q2bnItR3B4YVdudmdScDE4U3Zkb2dZeWh5OWNKNHU2c0I2T2NzRXF0MjlQbTNucEZ2RjhYN2Zw?oc=5"
+              "name": "3dnatives.com",
+              "url": "https://www.3dnatives.com/amt-dyemansion-post-traitement-08122026/"
             }
           ]
         }
@@ -267,8 +243,8 @@
             "Adversaire au classement : 1er de l'AFC Sud (8-4)",
             "Actus du jour :",
             "📰 Pittsburgh Steelers / Houston Texans (CANAL+)",
-            "📰 Pittsburgh Steelers - Buffalo Bills en direct - NFL : Football US Scores & Résultats - 19/08/2023 (Eurosport)",
-            "📰 Aaron Rodgers est libéré par les Steelers (RDS)"
+            "📰 Texans-Steelers (10-13) : Boswell délivre Pittsburgh au buzzer (DAZN)",
+            "📰 Pittsburgh Steelers - Buffalo Bills en direct - NFL : Football US Scores & Résultats - 19/08/2023 (Eurosport)"
           ],
           "sources": [
             {
@@ -280,12 +256,12 @@
               "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2FnalZrZk5zLTMzUXFhRnBNdTYzckN1d1BMWkt4dzFXTV9Oa2RaN2NGUVZVbVo4VFRHYzlMTkZzcUdFQUZsR3NVMFNpZ0xNdUpSQVljYWo0Rkw3eUgtWThFRExUX3lheUFBdjY2dm5QaEtMRldOWWNENS0xOUhWWDJfTW9takdEX0hV?oc=5"
             },
             {
-              "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0NmeGF3aEU4UFNFZ3VMejIxSl9GNk5JTHZqVkpxRmwxM1lZTU14YklpaXB5cng3ekg4Z0NjVWFteHUzd2lELUVDYXI4b0pZOTZsUUhmODFTa1pWSzhTSS14aGhuZDJybGx3LWYycGpkUm5vTHROZWZhMml3eTkwZ3hoU3dla2hyeVlTOEtBbzlUdkhvdDNxLVpOc1lLbE1Vd1FZTFNpNVVRT2RGV2pxc1NB?oc=5"
+              "name": "DAZN",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUxIWHRCekhEcVNBb1VzeHFkbDYxbEFXZFo3RHZtenY5RVJPdE83bDAxd2pwaUtrekVPV0RkLVZiSC1lRl9TX0xrOHRpdW5QeXBUc3k2WjE0ZWRHLTdDVkhsNjlUM2pGWDE1TnM2ZG96Q09pWDN2ZExRNkFEa2FseE1NSW5IUy1QMENwbkIxOFJIT19HNWR2Ykp2U09HWndJbEx4ZVAzZThRV2VudlE5ZDVaVmZ0dzBZUXdXZURIM1BWN1Y5?oc=5"
             },
             {
-              "name": "RDS",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPalFEbS1PeGVRQWd4MVVSdWVtR2RRWVBjQXZ4ZzZ5NlZqbDBldFhETGZHM2ppMzRkNmtTb3VBa1lNZ2hRYUQwbnVzcm00YVFDTkI1c2ZKdms2ZlA3NXZkb29VVUw5ODhzX1JCNG94UkZNeFJWUV83TEMxNWZaQ0dUUmUwNnlURnNJZjVNM2FVZjBZdlJodGlJOTZWSUM?oc=5"
+              "name": "Eurosport",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0NmeGF3aEU4UFNFZ3VMejIxSl9GNk5JTHZqVkpxRmwxM1lZTU14YklpaXB5cng3ekg4Z0NjVWFteHUzd2lELUVDYXI4b0pZOTZsUUhmODFTa1pWSzhTSS14aGhuZDJybGx3LWYycGpkUm5vTHROZWZhMml3eTkwZ3hoU3dla2hyeVlTOEtBbzlUdkhvdDNxLVpOc1lLbE1Vd1FZTFNpNVVRT2RGV2pxc1NB?oc=5"
             }
           ]
         }
@@ -295,17 +271,20 @@
       "label": "Sport — PSG",
       "sujets": [
         {
-          "title": "Prochain match : le PSG à l'extérieur contre Aston Villa",
+          "title": "Prochain match : le PSG à domicile contre Paris FC 1 er",
           "bullets": [
-            "Adversaire : Aston Villa (à l'extérieur)",
-            "Date : mardi 8 décembre à 21h00 (heure de Paris)",
-            "Diffusion : Canal+ Foot",
+            "Adversaire : Paris FC 1 er (à domicile)",
+            "Compétition : Ligue 1",
+            "Date : samedi 12 décembre à 17h15 (heure de Paris)",
+            "Stade : Parc des Princes",
+            "Diffusion : Ligue 1+",
             "Classement : 1er de Ligue 1 — 32 pts en 13 matchs",
             "Ligue des champions : 2e de la phase de ligue (13 pts)",
+            "Adversaire au classement : 1er de Ligue 1 (32 pts)",
             "Actus du jour :",
-            "📰 Mercato, AS Rome : Rodrigo Mora répond cash au PSG (Foot Mercato)",
-            "📰 Aston Villa - PSG : sur quelle chaîne et à quelle heure suivre le match de Ligue des champions ? (Sud Ouest)",
-            "📰 Aucun club français sur Canal + en C1 cette semaine : pour le PSG, Lens et Lille, il faudra aller sur... (Football365)"
+            "📰 Aston Villa 1-1 PSG, Ligue des champions : Le PSG assuré des barrages (L'Équipe)",
+            "📰 Très lourdes accusations contre Luis Enrique (Sports.fr)",
+            "📰 PSG : Le grand n'importe quoi du premier mercato d'hiver (Football.fr)"
           ],
           "sources": [
             {
@@ -313,16 +292,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVdvczlaVXJuN0otTmdhc01wODFsZS0tUWZhSEd0UlplN0JKYl9MVnU4RnNMSGFTeU9adEN0UnQ5TGtnRTMtcmN0Z2k2d3V1Nnc4WDY1MGI0NDlqWlgwNVgycy1XT3ROZEtPaTI4b1l4UlVuRWpUUWpyaEk5Z1N4aXRZb2JOYngtRWk2ZWFpUU9WMkpTa2RFSTdZOGc?oc=5"
+              "name": "L'Équipe",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUWFFQzVvbmJiNU1oYXhXNEhlUVVoUERkZXZTVmZYb282MExGY1RaT2M3bV83dm1LbVhYeFQtc01FY2I0WTR1SGRVVVhCN252aUlDeDc1UDNvV3p6S0U4N05yeTVsU1N1Qm0wcE9SM0xaR1U3OWRCeUJDa3pCNEZOeTNnT1JMRFNqYVdyRlE0dV9DZTVKNDkyeWszcFNwV2ZkOW9hRQ?oc=5"
             },
             {
-              "name": "Sud Ouest",
-              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObUF1RGJJZFZyWllZNkJyck1PQmU2aVNKamdnTHBFRDM2bHJGOGJJOFNHc0hYOHk4bkZPMWdxeUtNcUFIanlqY2lLbWktMVZlR0JXcVgza3JoU1NxdDJXOW9lS1VfSW8wOVkzcVNnSjc1dXZ3MTNtOExoN0l6VDFkRlpiV2tUTFhac1hSZXRBOWhmaFExS2RmNmxyclNwSmV4Q01nazJ1T0tDbWdWZjdwd2k4QzZtalVxcFR6clpEa2RPcjhkMHVuWGptWWpLcDU5QVRfeUhWaDhJaFVwal9SRGRqMTN3ZWk5ZWE3aG5GX2owRGtf?oc=5"
+              "name": "Sports.fr",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbGRaUHhTbTNIXzAtT2JfNUJKampXYkMyNHhSclVSZkpmekdIZllyLXNLb3N4Z3NVVUtObW9oWC01ZlRNUG9JbFZlTTBSNG1qcVhfMmgtMFVWZmk3THNiR2hwbjJISmlxcWN6cmVGWXdpWEZsOGJhUDhsdk5tYk9XYldNNTQ4SjF2aS1FdHVpbXVBY1JXVkhB?oc=5"
             },
             {
-              "name": "Football365",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbU0wd2xPcmxtel9qazJDYjFLcDE4aC05WVFGckU1UWpaaUFFQjRLTUs1ZXVlSWtZNkI1cnF6Wnp5MlgtT0pyaUFtT2lVNmtueU1UTlVOQVpVN2JhMGRVeDd4SmszZzlmcEpfWXdsWmhmVEozMkhROFlUN2FCcGJyVXVqX2Q3enh3cnhfemNTVzQxNVhYTGNTbS0yTjRlc2JEbHdYLTdTOVBJZlZ6SGV6TWZzYWRkTWJpcGEtc3ZFZ1JmNHZpbURoQWc3c0w2R19fSGc?oc=5"
+              "name": "Football.fr",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPclZRQk43WjJDX0RraUFlcHo5dVU1SjQ3RGVTamNUQ1NJYmJHcTRDNnlzaHRMbGd3b1RaVFdMWXhsZUtYOXR1WEd3UzJuMHd5UnVreERiQjJhV0RtMURiYThIY0hsRFY5MzdNcER3OHcyNzltNG8tT2RYWFdoLUtVZFRBMVU5TEdHSjVITHY1QU9oQ3hMa05r?oc=5"
             }
           ]
         }
@@ -334,8 +313,8 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Seattle Seahawks – Dallas Cowboys · 02h15 · beIN SPORTS 2 · direct",
-            "Seattle Seahawks – Dallas Cowboys · 13h30 · beIN SPORTS 3 · rediffusion"
+            "Chicago Bears – Jacksonville Jaguars · 09h30 · beIN SPORTS 3 · rediffusion",
+            "Pittsburgh Steelers – Houston Texans · 12h00 · beIN SPORTS 3 · rediffusion"
           ],
           "sources": [
             {
