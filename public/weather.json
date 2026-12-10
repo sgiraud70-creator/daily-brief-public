@@ -1,132 +1,127 @@
 {
   "current": {
-    "temp": -1,
-    "feels": -5,
-    "code": 3,
+    "temp": 6,
+    "feels": 2,
+    "code": 61,
     "is_night": true,
-    "tmax": 4,
-    "tmin": -1,
+    "tmax": 8,
+    "tmin": 5,
     "precip_prob": 100,
-    "wind": 19
+    "wind": 26
   },
   "steps": [
     {
       "hh": "07h",
-      "code": 3,
+      "code": 61,
       "is_night": false,
-      "temp": -1,
-      "precip": 0.0,
-      "wind": 11
+      "temp": 6,
+      "precip": 0.4,
+      "wind": 16
     },
     {
       "hh": "09h",
-      "code": 71,
+      "code": 61,
       "is_night": false,
-      "temp": -1,
-      "precip": 0.2,
-      "wind": 13
+      "temp": 6,
+      "precip": 0.9,
+      "wind": 17
     },
     {
       "hh": "11h",
-      "code": 71,
+      "code": 61,
       "is_night": false,
-      "temp": -1,
-      "precip": 0.9,
-      "wind": 15
+      "temp": 7,
+      "precip": 0.7,
+      "wind": 20
     },
     {
       "hh": "13h",
-      "code": 71,
+      "code": 61,
       "is_night": false,
-      "temp": 0,
-      "precip": 1.3,
-      "wind": 16
+      "temp": 7,
+      "precip": 2.2,
+      "wind": 19
     },
     {
       "hh": "15h",
       "code": 61,
       "is_night": false,
-      "temp": 1,
-      "precip": 0.9,
-      "wind": 18
+      "temp": 8,
+      "precip": 1.2,
+      "wind": 19
     },
     {
       "hh": "17h",
       "code": 61,
       "is_night": false,
-      "temp": 2,
-      "precip": 0.9,
-      "wind": 18
+      "temp": 8,
+      "precip": 3.9,
+      "wind": 21
     },
     {
       "hh": "19h",
       "code": 61,
       "is_night": false,
-      "temp": 3,
-      "precip": 1.4,
-      "wind": 18
+      "temp": 8,
+      "precip": 2.9,
+      "wind": 25
     },
     {
       "hh": "21h",
       "code": 61,
       "is_night": true,
-      "temp": 4,
-      "precip": 0.6,
-      "wind": 18
+      "temp": 8,
+      "precip": 3.0,
+      "wind": 23
     },
     {
       "hh": "23h",
       "code": 61,
       "is_night": true,
-      "temp": 4,
-      "precip": 0.3,
+      "temp": 8,
+      "precip": 1.7,
       "wind": 18
     }
   ],
   "days": [
     {
-      "name": "Jeu",
-      "code": 61,
-      "tmax": 8,
-      "tmin": 4
-    },
-    {
       "name": "Ven",
       "code": 80,
       "tmax": 8,
-      "tmin": 4
+      "tmin": 2
     },
     {
       "name": "Sam",
-      "code": 61,
-      "tmax": 5,
+      "code": 2,
+      "tmax": 4,
       "tmin": 0
     },
     {
       "name": "Dim",
       "code": 61,
-      "tmax": 8,
-      "tmin": 5
+      "tmax": 7,
+      "tmin": 0
     },
     {
       "name": "Lun",
-      "code": 80,
-      "tmax": 10,
-      "tmin": 7
+      "code": 61,
+      "tmax": 8,
+      "tmin": 6
     },
     {
       "name": "Mar",
       "code": 61,
-      "tmax": 12,
-      "tmin": 10
+      "tmax": 10,
+      "tmin": 8
+    },
+    {
+      "name": "Mer",
+      "code": 45,
+      "tmax": 9,
+      "tmin": 4
     }
   ],
   "source": "Open-Meteo",
-  "vigilance": {
-    "level": "orange",
-    "phenomenes": [
-      "neige-verglas"
-    ]
-  },
+  "vigilance": null,
   "place": "Loulans-Verchamp"
 }
