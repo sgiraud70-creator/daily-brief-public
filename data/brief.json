@@ -1,5 +1,5 @@
 {
-  "date_str": "Vendredi 11 décembre 2026",
+  "date_str": "Samedi 12 décembre 2026",
   "audio_minutes": 11,
   "read_minutes": 10,
   "rubriques": [
@@ -7,12 +7,12 @@
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Damase, Daniel, Arthur et Sabin",
+          "title": "Aujourd'hui, on souhaite la fête : Corentin, Guadalupe et Alfred",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/11/12/2026/11-Decembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/12/12/2026/12-Décembre-2026.html"
             }
           ]
         }
@@ -22,96 +22,66 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Examen des motions de censure contre le gouvernement Lecornu",
+          "title": "Budget 2027 : le gouvernement évite la censure à l'Assemblée nationale",
           "bullets": [
-            "L'Assemblée nationale examine deux motions de censure à partir de 9 heures.",
-            "Ces textes ont été déposés par la gauche après le recours à l'article 49.3 pour le budget de la Sécurité sociale.",
-            "L'adoption des motions paraît peu probable compte tenu des équilibres parlementaires.",
-            "Le gouvernement bénéficie notamment de l'abstention attendue du Rassemblement national."
+            "Deux motions de censure déposées par la gauche ont été rejetées à l'Assemblée nationale.",
+            "Le Premier ministre Sébastien Lecornu a échappé au renversement de son exécutif.",
+            "Un compromis trouvé sur l'abattement fiscal des retraités a pesé sur les équilibres politiques.",
+            "Le gouvernement poursuit ses négociations parlementaires complexes, notamment avec le RN."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-l-assemblee-nationale-a-partir-de-9-heures_6819389_823448.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-sebastien-lecornu-evite-la-censure-et-continue-son-pas-de-deux-avec-le-rn_6821038_823448.html"
             },
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-entre-sebastien-lecornu-et-le-rn-itineraire-d-une-entente-implicite_6820643_823448.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-le-gouvernement-evite-la-censure-grace-a-un-compromis-sur-l-abattement-fiscal-des-retraites_6820774_823448.html"
             }
           ]
         },
         {
-          "title": "Calendrier judiciaire fixé pour Marine Le Pen",
+          "title": "Mesures surprises du gouvernement sur le logement dans le budget 2027",
           "bullets": [
-            "La Cour de cassation annonce la date d'audience pour Marine Le Pen et ses coprévenus.",
-            "L'examen des pourvois a été fixé au 4 mars 2027.",
-            "Cette échéance judiciaire intervient peu avant le scrutin présidentiel prévu la même année.",
-            "Elle conditionne l'éligibilité et l'avenir de la campagne de la candidate d'extrême droite."
+            "Le Premier ministre a transmis un courrier aux différents acteurs de la filière du logement.",
+            "Sébastien Lecornu y annonce des évolutions inattendues intégrées au budget 2027.",
+            "Le dispositif du prêt à taux zéro (PTZ) va notamment être élargi dans le secteur de l'ancien.",
+            "Des dispositions spécifiques sur l'investissement locatif font également partie des annonces."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/11/marine-le-pen-menacee-par-le-couperet-judiciaire-avant-la-presidentielle-de-2027_6820642_823448.html"
+              "url": "https://www.lemonde.fr/societe/article/2026/12/11/pret-a-taux-zero-investissement-locatif-sebastien-lecornu-annonce-des-mesures-surprises-sur-le-logement-dans-le-budget-2027_6820775_3224.html"
             }
           ]
         },
         {
-          "title": "Tensions après la révélation de publications visant Jean-Luc Mélenchon",
+          "title": "Violences sexuelles dans le périscolaire : la Ville de Paris sous pression",
           "bullets": [
-            "Un article publié par Mediapart rapporte des messages antisémites et complotistes relayés sur le compte Facebook du candidat.",
-            "Les faits concernent directement le responsable politique en pleine course présidentielle.",
-            "Ces révélations ont suscité une vive émotion chez Les Écologistes.",
-            "Cette situation crée de nouvelles divisions au sein des formations de gauche."
+            "La municipalité parisienne fait face à une succession d'affaires de violences sexuelles.",
+            "Le bilan des signalements s'est alourdi récemment, notamment à l'école Vandrezanne.",
+            "La récurrence de ces scandales met en cause l'encadrement des activités périscolaires.",
+            "La gestion de ces dossiers suscite une vive émotion chez les familles concernées."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/11/emotion-chez-les-ecologistes-apres-les-revelations-de-messages-antisemites-sur-le-compte-facebook-de-jean-luc-melenchon_6820616_823448.html"
+              "url": "https://www.lemonde.fr/societe/article/2026/12/12/pourquoi-la-ville-de-paris-n-en-finit-pas-avec-le-scandale-des-violences-dans-le-periscolaire_6821114_3224.html"
             }
           ]
         },
         {
-          "title": "David Lisnard présente ses orientations pour 2027",
+          "title": "Récupération politique après le meurtre de Valentin à Nîmes",
           "bullets": [
-            "Le candidat du mouvement Nouvelle Énergie s'est exprimé dans l'émission « L’Heure de vérité » sur France 2.",
-            "Il s'est positionné en président du « bon sens » pour la future élection présidentielle.",
-            "Il a notamment défendu la déchéance de nationalité pour les délinquants récemment naturalisés.",
-            "Cette intervention intervient à trois jours d'un grand rassemblement politique."
+            "Une marche blanche a été organisée à Nîmes à la suite du meurtre du jeune Valentin.",
+            "Le député Rassemblement national de la circonscription, Yoann Gillet, y a pris la parole.",
+            "Cette intervention publique s'est faite en accord préalable avec le père de la victime.",
+            "L'opposition dénonce une instrumentalisation politique du drame par l'extrême droite."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-dans-l-heure-de-verite-david-lisnard-se-projette-en-president-du-bon-sens-et-defend-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises_6820646_823448.html"
-            }
-          ]
-        },
-        {
-          "title": "Plainte pour harcèlement moral contre le député Joseph Rivière",
-          "bullets": [
-            "Le député RN de La Réunion, Joseph Rivière, est mis en cause par son ancienne collaboratrice Muriel Martin.",
-            "La plaignante, âgée de 55 ans, dénonce une « mise au placard » l'ayant empêchée d'accéder à l'Assemblée nationale.",
-            "Elle réclame plus de 130 000 euros de dommages et intérêts.",
-            "Le litige a été porté devant les juridictions compétentes."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/11/a-la-reunion-le-depute-rn-joseph-riviere-accuse-de-harcelement-moral-par-une-ancienne-collaboratrice-parlementaire_6820611_823448.html"
-            }
-          ]
-        },
-        {
-          "title": "Contestation autour du retrait des panneaux directionnels à Paris",
-          "bullets": [
-            "La mairie de Paris a annoncé son intention de supprimer la signalisation directionnelle au profit des GPS.",
-            "Des voix s'élèvent pour défendre ces panneaux présentés comme robustes, universels et accessibles à tous.",
-            "Les membres du Collectif Attention mènent la contestation face à cette décision.",
-            "Le débat porte sur la dépendance accrue aux outils numériques dans l'espace public."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/idees/article/2026/12/11/fin-des-panneaux-directionnels-a-paris-notre-signaletique-n-est-pas-un-vestige-du-passe-elle-est-un-outil-robuste-universel-et-accessible-a-tous_6820609_3232.html"
+              "url": "https://www.lemonde.fr/societe/article/2026/12/12/meurtre-de-valentin-a-nimes-comment-l-extreme-droite-tente-de-recuperer-l-emotion-causee-par-le-drame_6821071_3224.html"
             }
           ]
         }
@@ -121,107 +91,111 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Déplacement du ministre des Affaires étrangères français à Pékin",
+          "title": "Ukraine : trêve controversée et frappes de drones intenses à Zaporijia",
           "bullets": [
-            "Le chef de la diplomatie française Jean-Noël Barrot s'est rendu en visite officielle en Chine.",
-            "Il a appelé Pékin à s'investir pour éviter toute escalade militaire dans le cadre de la guerre en Ukraine.",
-            "L'accent a été mis sur la responsabilité partagée des deux pays au Conseil de sécurité de l'ONU.",
-            "Les échanges diplomatiques visent à trouver un canal de négociation multilatéral."
+            "Donald Trump a annoncé un cessez-le-feu de quelques jours après un échange avec Vladimir Poutine.",
+            "Le président américain a qualifié cette annonce de geste positif de la part de Moscou.",
+            "Sur le terrain, les contours et l'application réelle de cette trêve restent très incertains.",
+            "La ville de Zaporijia, située à 20 km du front, continue de subir des attaques massives de drones."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-a-pekin-jean-noel-barrot-appelle-la-chine-a-aider-a-eviter-une-escalade_6818765_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html"
+            },
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/international/article/2026/12/12/guerre-en-ukraine-a-zaporijia-ou-le-bourdonnement-mortel-des-drones-va-croissant-on-comprend-a-quel-point-les-russes-veulent-nous-detruire_6821106_3210.html"
             }
           ]
         },
         {
-          "title": "La Crète face à l'afflux de réfugiés depuis la Libye",
+          "title": "Adoption in extremis d'un budget temporaire pour éviter le shutdown aux États-Unis",
           "bullets": [
-            "Plus de 3 000 personnes ont accosté sur le sud de l'île grecque à la fin du mois de novembre.",
-            "Les traversées s'organisent directement depuis les côtes de la Libye.",
-            "Les autorités locales se disent débordées par la prise en charge des arrivants.",
-            "Elles refusent la création d'une structure permanente de peur de créer un appel d'air."
+            "Le Sénat américain a voté un budget provisoire par 82 voix contre 14 pour financer l'État.",
+            "Ce vote parlementaire d'urgence permet d'écarter le blocage de l'administration avant Noël.",
+            "Le compromis législatif doit encore être formellement promulgué par Donald Trump.",
+            "L'accord garantit la continuité de fonctionnement des services publics fédéraux."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/11/la-crete-demunie-face-a-la-hausse-des-arrivees-de-migrants-de-libye-nous-ne-voulons-pas-d-une-structure-permanente-qui-pourrait-creer-un-appel-d-air_6820659_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/12/aux-etats-unis-le-shutdown-evite-de-justesse-avant-noel-avec-l-adoption-au-senat-d-un-budget-provisoire_6820972_3210.html"
             }
           ]
         },
         {
-          "title": "Arrestations en Colombie après l'attaque contre le président",
+          "title": "Audit fédéral américain sur les risques liés aux cyberattaques et à l'IA",
           "bullets": [
-            "Quatre personnes ont été interpellées suite à une attaque menée au moyen d'un drone.",
-            "L'incident ciblait directement le chef d'État Abelardo de la Espriella près de la frontière avec l'Équateur.",
-            "La tentative d'attentat a provoqué la mort de deux personnes.",
-            "Le président a pointé du doigt la responsabilité de factions armées dissidentes."
+            "Donald Trump a signé un ordre présidentiel imposant un audit de sécurité informatique.",
+            "L'administration fédérale dispose de trois mois pour cartographier ses vulnérabilités.",
+            "Les autorités pointent une hausse des risques liée aux récents progrès technologiques de l'IA.",
+            "L'objectif est d'empêcher les intrusions critiques au sein des réseaux de l'État."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/11/en-colombie-quatre-personnes-arretees-apres-l-attaque-au-drone-visant-le-president-abelardo-de-la-espriella_6820576_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/12/cyberattaques-et-ia-donald-trump-ordonne-un-audit-des-risques-sur-les-systemes-federaux-americains_6821005_3210.html"
             }
           ]
         },
         {
-          "title": "Texas : suspension de plusieurs projets de centres de données pour l'IA",
+          "title": "Coup de frein réglementaire sur les data centers en Europe du Nord",
           "bullets": [
-            "Le gestionnaire du réseau électrique texan gèle dix-huit projets d'infrastructures.",
-            "La mesure fait suite à un audit commandé par le gouverneur républicain Greg Abbott.",
-            "Les autorités mettent en cause la pression inédite de ces installations sur la fourniture d'électricité.",
-            "Cette décision pose un obstacle majeur au déploiement des infrastructures d'IA dans l'État."
+            "Plusieurs gouvernements nordiques ont instauré des moratoires sur les centres de données.",
+            "Les autorités cherchent à préserver la stabilité et les capacités de leurs réseaux électriques.",
+            "La forte consommation énergétique de ces infrastructures numériques inquiète les régulateurs.",
+            "Cette orientation freine les projets d'expansion des géants du cloud dans la région."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/pixels/article/2026/12/11/ia-au-texas-le-gestionnaire-du-reseau-electrique-met-un-coup-de-frein-a-dix-huit-projets-de-centres-de-donnees_6820656_4408996.html"
+              "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html"
             }
           ]
         },
         {
-          "title": "Journalistes renvoyés devant un tribunal antiterroriste en Égypte",
+          "title": "Restrictions américaines sur les data centers en Asie du Sud-Est",
           "bullets": [
-            "Six journalistes du média indépendant « Matsadaash » font l'objet d'un renvoi judiciaire d'après une ONG.",
-            "Le média est spécialisé dans le fact-checking et l'investigation sur les déclarations publiques officielles.",
-            "L'affaire a été confiée à une juridiction chargée des dossiers de terrorisme.",
-            "Les défenseurs des droits de l'homme dénoncent une criminalisation du travail de la presse indépendante."
+            "L'administration Trump a durci le 19 novembre les règles régissant les centres de données.",
+            "Les nouvelles restrictions visent la Malaisie, Singapour, la Thaïlande et l'Indonésie.",
+            "Ce durcissement s'inscrit en partie dans le cadre des répercussions de l'affaire Nvidia-Megaspeed.",
+            "Le développement des capacités informatiques avancées ralentit fortement dans la région."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/afrique/article/2026/12/11/en-egypte-les-six-journalistes-du-media-d-investigation-matsadaash-renvoyes-devant-un-tribunal-antiterroriste-alerte-une-ong_6820479_3212.html"
+              "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html"
             }
           ]
         },
         {
-          "title": "Bucarest inaugure un parc au nom de Donald Trump",
+          "title": "Espagne : retour politique de Carles Puigdemont en Catalogne",
           "bullets": [
-            "La capitale roumaine dédie un espace vert de quatre hectares à Donald Trump d'ici 2027.",
-            "L'initiative symbolise l'alignement géopolitique et l'américanophilie marquée du pays.",
-            "La Roumanie se positionne ainsi comme l'un des États membres de l'UE les plus favorables aux États-Unis.",
-            "Ce projet illustre l'importance accordée au partenariat avec Washington."
+            "Carles Puigdemont effectue son retour en Catalogne après plusieurs années d'exil.",
+            "Le dirigeant indépendantiste bénéficie d'une amnistie définitive prononcée par la justice.",
+            "Il était poursuivi depuis 2017 pour l'organisation du référendum d'autodétermination avorté.",
+            "Ce retour marque une nouvelle étape dans le rapport de force entre Madrid et les séparatistes."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/11/un-parc-donald-trump-a-bucarest-reflet-de-l-americanophilie-de-la-roumanie_6820544_3210.html"
+              "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/carles-puigdemont-le-retour-en-catalogne-d-un-independantiste-en-quete-de-revanche_6821118_4500055.html"
             }
           ]
         },
         {
-          "title": "Friedrich Merz confronté à une forte impopularité en Allemagne",
+          "title": "Épidémie de rougeole aux États-Unis sur fond de méfiance vaccinale",
           "bullets": [
-            "Le chancelier conservateur fait face à des niveaux d'impopularité particulièrement élevés.",
-            "Son mandat pâtit des difficultés à juguler la poussée de l'extrême droite.",
-            "Il avait promis en 2018 de diviser par deux les résultats de l'Alternative pour l'Allemagne (AfD).",
-            "La situation politique fragilise la coalition gouvernementale en place."
+            "Une résurgence épidémique de la rougeole frappe actuellement les États-Unis.",
+            "La maladie a entraîné une vingtaine de décès sur le territoire américain depuis 2025.",
+            "L'État de Pennsylvanie se retrouve particulièrement exposé à la flambée infectieuse.",
+            "La baisse vaccinale, alimentée par la propagande antivax chez les amish, aggrave la situation."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/11/en-allemagne-la-descente-aux-enfers-de-friedrich-merz-un-chancelier-a-l-impopularite-historique_6820617_3210.html"
+              "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/epidemie-de-rougeole-aux-etats-unis-chez-les-amish-les-ravages-du-virus-et-des-antivax_6821110_4500055.html"
             }
           ]
         }
@@ -231,62 +205,81 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Appel à la solidarité pour une brasserie artisanale à Vesoul",
+          "title": "Haute-Saône : renforcement de la protection des sapeurs-pompiers",
           "bullets": [
-            "Une brasserie artisanale vésulienne se déclare « en danger immédiat ».",
-            "L'établissement traverse de lourdes difficultés économiques mettant en péril son activité.",
-            "Les gérants ont décidé de lancer un appel public au soutien des habitants locaux.",
-            "Cette mobilisation vise à préserver ce commerce de proximité et son savoir-faire."
+            "Un protocole renforcé de sécurité est instauré dans le département de la Haute-Saône.",
+            "Le dispositif vise à mieux prévenir et sanctionner les violences contre les pompiers.",
+            "Les interventions en zone tendue feront l'objet de coordinations accrues avec les forces de l'ordre.",
+            "Cette initiative répond à une augmentation inquiétante des agressions en mission."
+          ],
+          "sources": [
+            {
+              "name": "maCommune.info",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXNYOHVaUzBZRTRVOHR5VTRTZmRWeDN3QWh5b0NkOHQ3OHFpZEVCR2FmVW51cTJjODRYZ0JvRHJEc1Y5anZFQ3prZG5qRUJ0NUdaTDJ5bWhFakdzb01ZRklpejFUWkRyWWJOV3ZJekMxLVRDS29lZW5Kc092UXNnQno5SS1lSW5yU29WTnVBaWNZWjB5TGEyek13WVdoa3hialN3cFl3REs3SDY2VzI1N1UtYmVuWmtk?oc=5"
+            },
+            {
+              "name": "haute-saone.gouv.fr",
+              "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQY256SVBPSnlEQjBxTy0yTzJzbEVtZ2xUNjVLMVo2VU1TUW5BSnJ4VzFELXpsVkRkXzVqM0tKZi1BVnRCVzFxNGJQZDEzQkY3MFdTdEpWQ2J4Z1pPLTlEWlIzYkRHU3pVSzJwOEFISjFpd2FRNzRBMHBXbW1kTEdDamhUc284eEdoOG8tZ2NRN2pxTjhqWjNNYXoxc09fNmVobThEdEJGb1BBVm9NSEpXUXlBZ18zMmN5U0hMUWdiQzNGc0lXN2hhWGNhYnhwbXZxUDU1WHlQMEF4MUtiQm1sb3VnR1h0WldfdkdfdGl6eXJGUTE5al9adW1STGpqR2pfbGppQjZwRzMyNmFLdG43X0ZrX0hDTjB0?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Vesoul : arrestation après une agression à l'arme blanche",
+          "bullets": [
+            "Une attaque à l'arme blanche s'est produite dans la commune de Vesoul.",
+            "Les forces de l'ordre ont rapidement interpellé un suspect sur les lieux de l'incident.",
+            "L'individu a été formellement placé en détention provisoire suite à sa garde à vue.",
+            "Une enquête judiciaire se poursuit pour éclaircir les motifs exacts de l'agression."
           ],
           "sources": [
             {
               "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLWFaX01PZTlDQjRCRmhha3hKemdmaUJ4S0EtdTdINUFSNFpWZEo1Qy1KUUVyM3ptVXpiVDJjRndKVW90R09obG9vNHFNT2IyUm9yQWhGdlVxZ1lWSEEybFBqajRMUXBIX0c1NjJ0OHpmNHlYV015RktfTGVqcGg0amJERFQzZFFJckhJempETlFHV05yczFSb1p2U1hxSS11YWNFaU11Q1AxMnFEUkhVbmo0aUdXTGZrOGJQcVQtaGFMbW5yNkRDZ3l1aUQzM050?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdnNnRG9EaGU3T25BUDRRUHJ2X0o3QUV0dDJrNnY0Zk1ReGItYU9Jb1lzUXF4Snc4ZE9yeVNydXRteVlCeXp2Q1pSdEI4OFQ0V2p1Z203RFZnTGtiLVFfSUV6Tm5hUHlqZk9iRFN1djh5UEV6S243anowRHc3dmFHdWZVUUc3NGhWdzQ0N1BVY2k2TzMzc1A3MmpvNVVXVDFtY2xwMEhSQ1BvU0xUWEhqZXZRbzRxd1Nnenk5a2pXRlUtMTVoWFA0dzJYWFMtRFNaN19keW5aVQ?oc=5"
             }
           ]
         },
         {
-          "title": "Consultation sur les zones humides du bassin-versant de la Lanterne",
+          "title": "Haute-Saône : réouverture temporaire de l'abattoir de Luxeuil-les-Bains",
           "bullets": [
-            "Les habitants du bassin-versant sont invités à donner leur avis sur la gestion des milieux humides.",
-            "La consultation concerne l'entretien et la préservation des marais, des forêts et des prairies locales.",
-            "Le dispositif doit permettre de mieux cibler les actions écologiques et de prévention des inondations.",
-            "Les résultats serviront aux futures politiques d'aménagement du territoire."
+            "L'abattoir de Luxeuil-les-Bains a rouvert ses portes de manière exceptionnelle.",
+            "Cette reprise d'activité ponctuelle sert de phase de test technique pour l'outil industriel.",
+            "Les éleveurs et acteurs locaux attendent des clarifications sur l'avenir du site.",
+            "Les résultats de cet essai détermineront les suites de l'exploitation de l'infrastructure."
+          ],
+          "sources": [
+            {
+              "name": "Seven Radio",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzA0Q2ZqS0FnOUN0MTZ0dTV5WlIzeWxxN0RxX0JsNmw3VEVGNWU4VXMtU1NxUENVaEVXbUs5RXlNbWFmUkk4bGJhRTU2T25tcXhoT3FjYmdHVElQT2UzelNPZF9FSFE1VFRXZWR5Tl8xallKdVU0RUxUT01DMzFvSVRtX2ZWVUdybXFVT21sRWVyN1h4bmpUbHdqVnowMGNMME9ESGdObDB2dDZzb2RURThxY0ZUZw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Sols argileux : de nombreuses maisons fissurées dans un village de Haute-Saône",
+          "bullets": [
+            "Un village du département recense des dégâts structurels majeurs sur son bâti.",
+            "Au moins un quart des habitations présentent désormais d'importantes fissures.",
+            "Les épisodes sévères de sécheresse et le retrait-gonflement des argiles sont mis en cause.",
+            "Les propriétaires sinistrés espèrent des prises en charge rapides de leurs réparations."
           ],
           "sources": [
             {
               "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWFhuNENUNDFoc29UQkNuOXA4X1Z2Vm44bnV5LTZIT29ZMEJoSjAwam81R0RFbUlRNC1PR2RWaWdrVGVwd0VkYUJ3RExmWnM5VUx0a1hZT1ZTRF8yWTlBOHltOGpNTVk1ZVNVcWhaRWdZbGgzZnhmVlFwT01IcEV4ejA5V1M5elRvUnJSWjZlQU0wR1JfSy0zOXlrNUZmRzVOWmF2MkE4VVRtOEFtaUM3MElRMTF3OE9JY0s3dFNlbS1RUFlyNFNYVW9fRFNwUTN1SkJDNGtrS1FwVFFxbFlUX1dBdEkzRTJCRDVNdVVkbw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaERlb2tIU09JYWk4XzNwOHZXQ1UyOFpPT1g0LXZKMUpsakFnZ1JNRnhVQnY0cUEzTEJPcDRiU2tGSzYzb21PdG00bEMtdWRiZk11cFlYWG85a29vWEZ3cy1VcFJzdVl3RlBKUlNTOVFvYlVFZUVmT0FrZUprQWt1QUdoYkdQenNBOXdSNVFtNzRYZ2lpWEhJMmh2WGlGM0lmT05QX0hNVThhVmswdzVrUDhiZDdSTlJfWVl1YVRJMFVhMnluVFFDWnZIMHJkWHgwZFFuOUhwSlQxSENhZmx6dU1ZajVXUQ?oc=5"
             }
           ]
         },
         {
-          "title": "Exposition consacrée aux peintres régionaux à Vesoul",
+          "title": "Haute-Saône : transition à la direction de l'UDAF 70",
           "bullets": [
-            "Jean Tisserand organise une exposition artistique au sein de la ville de Vesoul.",
-            "L'événement met à l'honneur les travaux d'artistes et peintres régionaux.",
-            "Les visiteurs peuvent découvrir les toiles exposées jusqu'au mois de janvier.",
-            "Cette initiative vise à valoriser le patrimoine culturel et pictural de la région."
-          ],
-          "sources": [
-            {
-              "name": "Les Affiches de la Haute-Saône",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUExoQXZzSUw5b0NNbzQ2b3hmMzRGdVNPZm1lX0NuYWV0cEtLbllLOUN1TVExbFB0S2xfT3dzZnpfRE9ncFBNc200R0s1QzNteDF3TGpSRm9LSzZ1ZlA1c2JVd1NnSGdiOGZLU0dYNTc1c2xTZGp3U3J1NEQ4dmx4Uks3YWxla2lXQnE1RGdVdXViQlFrWDZkQjFTOVEzbFJWUmVWaVV6QTlRUmpJ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Concert de Noël baroque à Chassey-lès-Montbozon",
-          "bullets": [
-            "La commune accueille un événement musical dédié aux célébrations de Noël.",
-            "Le concert propose un répertoire classique inspiré par les sonorités du XVIIIe siècle.",
-            "La manifestation est ouverte aux mélomanes et aux habitants du secteur.",
-            "Ce spectacle s'inscrit dans les animations de fin d'année organisées localement."
+            "Un passage de relais s'opère à la gouvernance de l'Union départementale des associations familiales.",
+            "Sébastien Dambra quitte ses fonctions de responsable au sein de l'UDAF 70.",
+            "L'institution accompagne des milliers de familles et personnes vulnérables dans le secteur.",
+            "La nouvelle gouvernance devra maintenir les missions d'action sociale et de tutelle."
           ],
           "sources": [
             {
               "name": "lapressedevesoul.com",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzctb1B5R3lBSlJWeWRManl6OXNHdHREODY1WXY3Rll3QzZuY2xWR1lpNTNVbUlaLXBNRWhvby1UbmlpNU9xdFR0NWxQbGo1UlhBbGJJUHlwa3Z4Q251NUxUX2p1Y1p5V25hTHhPOGVoT3Vfa2RGQ3lkWk1qeFlZMHpqcTBPSFZrazZpMEtCV21uUHZUOVcxckdPczdMRXVPSUdpbWczdmFRQnV2cUxPamZ1X05GM21IQmc?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXNmWmQ1YVdKNC1UVEg0X0tMNVpJY205TGhUWVU4eXJIMmpkSElmQmNQYVFvMjhQM0JRSVpRc2NleFRNNjN1MmtMRXZEdUNXdGJYVWlyVmp1ZDRQZzNjcmFaVFkzLXNqZUxoazFOOFU2cTNFR1V2UDF1dVhLNUxQZ2haS0M3Z2xaaWRzeWhpS0hIbTk5RGdia3FR?oc=5"
             }
           ]
         }
@@ -296,51 +289,47 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Piratage de systèmes de délivrance de visas via une recherche en ligne",
+          "title": "GitLab intégrait secrètement des consignes invisibles pour les agents IA",
           "bullets": [
-            "Un chercheur indépendant a découvert de graves failles de sécurité en partant d'une recherche sur Bing.",
-            "Les systèmes de délivrance de passeports et visas de six nations, dont le Nigeria et l'Éthiopie, étaient exposés.",
-            "L'expert a pu accéder à des privilèges administratifs et visualiser des demandes, dont une au nom d'Emmanuel Macron.",
-            "Les autorités des pays concernés ont été alertées pour corriger ces vulnérabilités d'accès."
+            "Un développeur a découvert par surprise du texte caché au sein des tickets de GitLab.",
+            "Ces instructions masquées étaient spécifiquement orientées vers les modèles d'IA externes.",
+            "Le mécanisme discret était en place au sein du code de la plateforme depuis juillet 2026.",
+            "La révélation a soulevé des interrogations sur la transparence des plateformes de code."
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/cyberguerre/2398003-invraisemblable-parti-dune-simple-recherche-bing-il-pirate-les-systemes-dimmigration-de-6-pays-et-tombe-entre-autres-sur-une-demande-de-visa-demmanuel-macron.html"
+              "url": "https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html"
             }
           ]
         },
         {
-          "title": "Stellantis s'associe à Huawei et JAC pour relancer Maserati",
+          "title": "La Nasa rétablit le contact avec la sonde Voyager 1 grâce à des archives de 1981",
           "bullets": [
-            "Le groupe Stellantis dévoile une alliance stratégique pour électrifier les futurs modèles Maserati.",
-            "Le plan associe le design italien aux technologies du constructeur chinois JAC et d'entités liées à Huawei.",
-            "Ce partenariat vise à accélérer la transition technologique et logicielle de la marque au trident.",
-            "Il marque une ouverture significative vers les technologies de bord développées en Chine."
+            "La sonde spatiale Voyager 1 avait cessé d'envoyer des télémesures depuis 24 jours.",
+            "L'appareil évolue actuellement à plus de 26 milliards de kilomètres de la Terre.",
+            "Les ingénieurs ont débloqué la situation en consultant de la documentation technique de 1981.",
+            "Voyager 1 parvient de nouveau à communiquer ses données scientifiques avec le centre spatial."
           ],
           "sources": [
             {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/pixels/article/2026/12/11/ia-au-texas-le-gestionnaire-du-reseau-electrique-met-un-coup-de-frein-a-dix-huit-projets-de-centres-de-donnees_6820656_4408996.html"
-            },
-            {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/vroom/2398029-design-italien-techno-huawei-letrange-plan-de-stellantis-pour-sauver-maserati.html"
+              "url": "https://www.numerama.com/sciences/2399747-a-26-milliards-de-km-la-nasa-sauve-voyager-1-en-ressortant-de-vieilles-archives-de-1981.html"
             }
           ]
         },
         {
-          "title": "Jean-Pierre Jeunet prend la défense de l'IA dans la création cinématographique",
+          "title": "Euro numérique : consensus institutionnel sur le futur cadre réglementaire",
           "bullets": [
-            "Le réalisateur du « Fabuleux Destin d’Amélie Poulain » s'est exprimé en faveur des outils d'IA au cinéma.",
-            "Il a formulé ses remarques lors de la promotion de son film « Changer l’eau des fleurs ».",
-            "Le cinéaste soutient l'intégration technique de ces nouveaux outils pour enrichir la mise en scène.",
-            "Cette prise de position tranche avec les inquiétudes dominantes dans l'industrie cinématographique."
+            "Le Parlement européen et les États membres ont trouvé un terrain d'entente législatif.",
+            "Le compromis fixe le statut et les modalités d'usage de la future monnaie électronique.",
+            "Le projet porté par la BCE vise à offrir une solution de paiement numérique souveraine.",
+            "Les discussions ont notamment porté sur la confidentialité et le plafond de détention."
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/pop-culture/2398107-le-realisateur-damelie-poulain-jean-pierre-jeunet-defend-lia-au-cinema.html"
+              "url": "https://www.numerama.com/tech/662779-euro-numerique-questions-sur-le-projet-de-la-bce-de-creer-une-monnaie-electronique-europeenne.html"
             }
           ]
         }
@@ -350,66 +339,100 @@
       "label": "Applications · no-code · automatisation",
       "sujets": [
         {
-          "title": "Standardisation de l'interopérabilité des agents IA par les géants du secteur",
+          "title": "Meta connecte son agent IA d'entreprise Muse à HubSpot, Adobe et Zendesk",
           "bullets": [
-            "OpenAI, Microsoft, Nvidia et Notion unissent leurs efforts sur la portabilité logicielle.",
-            "L'objectif est de permettre aux utilisateurs de changer d'agent IA sans devoir reconfigurer tout leur environnement.",
-            "Le projet vise à concevoir des passerelles communes pour simplifier les workflows automatisés.",
-            "Cette initiative répond aux freins actuels d'enfermement technologique pour les entreprises."
+            "Meta a développé des connecteurs officiels pour brancher son agent Muse à des logiciels tiers.",
+            "Les outils professionnels HubSpot, Adobe et Zendesk bénéficient désormais de cette intégration.",
+            "L'objectif est d'automatiser des flux de travail complexes en marketing et service client.",
+            "L'agent virtuel de Meta gagne ainsi en utilité pratique dans l'écosystème d'entreprise."
           ],
           "sources": [
             {
-              "name": "L'Usine Digitale",
-              "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOczViSTM5WDFUZnJOcWgzMnRJUlVqZGpMSGNOd0pJTlhwaml2bjNxc21ESkR3QnFRUnVCSmRIOVhCLTJSRXljalJicndiRE1fai1QdmhuT1NHaVhBRXlKZ2h6YUZuTDc4eTFMSVMxRGFuQWpsNDAwUURBQU84V3QxeW9Lbnc0VHRKY2h2bEluRDI3czBjNGVKalIzbkdieGphU25Kc2JhR21lM1dWUnN0YUQ1V1ZqNVRFc2VvSnZaNmFodGRUQ0k4X0lpVVgwcDB5Q2dCQmlhbFd5enZMaTF0RzBROE9hWlB2Nlc5ZldEZ1QwUURra2dTUEc1aXRpaFlKTmVqcUdXVXpDcExrLVU0QzNBeWNkSzFjZkxXS1pOanhuNUw1ZGc?oc=5"
+              "name": "BDM",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOU1PWUxHWUhma3NHaUM2eVlWd0tTcnUyRWtLcDhLNlQ2eTJVZjIwQkdPUDNPYmpaaG5SRVFVZGFfeUxLbHltM2Nmdmk4Qmp5d0pYYVdyRzR3UXZQdkJRSkh6bVctRTJiaHdlUXdXcnpmRlJPTGtwYzN2b3l0c0ljalE1ZXdfOTBHM1E?oc=5"
             }
           ]
         },
         {
-          "title": "Proton dévoile Lumo Code, son alternative open source pour le code",
+          "title": "Proton déploie un agent IA de développement logiciel chiffré en Suisse",
           "bullets": [
-            "La société Proton a mis en ligne Lumo Code, son propre assistant logiciel agentique.",
-            "L'application est proposée sous licence open source afin de garantir sa transparence.",
-            "Le logiciel vise à rivaliser directement avec des outils tels que Claude Code et Codex.",
-            "Cette initiative s'adresse aux développeurs cherchant des solutions indépendantes et auditables."
+            "La société suisse Proton lance son propre assistant autonome pour développeurs.",
+            "Le service met en avant un environnement hautement sécurisé et respectueux de la vie privée.",
+            "Le code source analysé est chiffré localement sur des infrastructures basées en Suisse.",
+            "Cette offre se positionne en alternative directe aux serveurs d'OpenAI et d'Anthropic."
           ],
           "sources": [
             {
-              "name": "IT-Connect",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzclVGc1lyd2Y2MlBPR09VLUpaa1lVR1daeGl4Q2IxX0NuTGdKSDdVbC16QVo5TlpaMUFNS1dKZzhJN3B3LWhlMFo1Rkh6VmlCM1hhdkF0NFFCMGg4THYxLXBjQUxOam9TQXl0MWtQNWg4UQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Canva intègre l'agent Cora pour piloter l'identité visuelle de marque",
-          "bullets": [
-            "La plateforme graphique lance un assistant nommé Cora destiné aux créateurs et entreprises.",
-            "L'agent virtuel a pour mission d'agir comme un directeur artistique automatisé.",
-            "Il aide à harmoniser les chartes graphiques et à orienter les choix de mise en page.",
-            "L'outil entend accélérer la production de contenus réguliers pour les réseaux sociaux et la publicité."
-          ],
-          "sources": [
-            {
-              "name": "Dans Ta Pub",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TaXRDSG5NdVM3SGV3WVZld3hzZkdOZF9td0RBYVFWMExmdGJrWmhJZHBnUi1lMjNBUllib2xrTEFSMEtVU3hhOVFVUFIyOUQtUWlucEtUS1p5V2l4RV9DZTM2Rkl2UQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Débat sur les risques de l'automatisation de la recherche en IA",
-          "bullets": [
-            "L'entreprise Anthropic qualifie désormais d'« incertain » le risque catastrophique lié à la recherche automatisée.",
-            "Ce repositionnement concerne l'hypothèse où les IA concevraient elles-mêmes leurs prochaines générations.",
-            "Le sujet suscite des discussions chez les spécialistes sur le contrôle de ces itérations successives.",
-            "L'évaluation de la vitesse d'auto-amélioration des modèles reste un enjeu de gouvernance critique."
-          ],
-          "sources": [
-            {
-              "name": "Boursorama",
-              "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQSDJzSERLVHlFQzZETnY3QzdEQlR0RU9RN1EwRnBiMFFsM3M4UEs0d1lrU25NRndoTWFNbE01TmZFektfbF9idU1aZTd3eWZ4R2pqMkQtTnBodlB4d25NTi1wZjNFTVRDU3FidkswbUtGMi1GUzl1ZkFhcUMxWEt0TEZENEs1aElfZzMzWHdCaFFKLThiNWhqd21GUnFDcGRuay12VzY3S3h1emVPNFpYUEVDYW9Lc1pZX1pwcGFOVlVzYy10cmlKN21XelNzYTJReG9Fd1kzSm5ob2VVcGpBNS1EQ0RhRHZQNE9jVUJ0TDYxNThxQUJhOUZKRmtCREc1OFNNdzA5TmVmd1J5TzVfR3VUQzhyaUg5V3fSAZ8CQVVfeXFMUGxfRlBlUTFLeFZUOG9rbjZxYlp4bXVXTTc2akw2eXNRU2M5bjZFWjFXSUVfb25MaEdRcVhhTUM1US1tdW9ON0JHa1JLWDRRVmFTaDdvNFlzRkdKMm1lRmIyM01fckJEejJ3TDZJNlc4cjZNRTcyVGs1VjNaRHR5Q1ZJYVE0U1A3MFE1SUpwMmkxSHMyd3FPUDRWZlZfX0N1NkxiWE1qTWh0cTdqblV1LVpNcFdwNWtGNWdWVnMwRVBESHhvbjlZVHRicWExbEduVWlSZ1RkTWFxalFGSEh6R0s0MHZUWmRldzkxdW5fTXZYaDZ2S2RzaXNKUmVlT0JtOGEwY2xSbkRGZVBVZ3JfYWNZYWlLYjM2dXpjM1BCX1U?oc=5"
+              "name": "ICTjournal",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUZhaS1vUi1XcW9Dd2MwVWxSYlFTRW1GVzFlaFJLc1dyUVV1Y3pPMG96YUJjRzg1N05QZ3Uzc2lLdUlqdC1aSVVDWXk2NmVocS04LXZXbEcxTURRUXc0UVdfcjVOdm9aX2lSbTFYU240RHczU2diVmlwdEQ4Y2lhWS1ncnZreF8xMGVEaWlnc1NfX1cyUVhIWFhEN2lGSEpYWEE?oc=5"
             },
             {
-              "name": "TradingView",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obmhFRk1URk1CNVJnV0xlbVNSSENncFEyMzVHX2lEbDB5Z1NPUWtHMnF6S0d3Vlpqa1h1Sl9XUEdjNlUwQ3F4Q202M29BcHhheFlYWFY2U1Bhek1yZWFXaGRibFlsWkhOMVJSWUM1Z3otWHhOUnE4?oc=5"
+              "name": "GoodTechInfo",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2F1X3FfU3h2ZWRZNnc5dHF2R2FFVWNzdEoyWjJlay1OX3JNODk2ZXlIeEpRQ3BnV3RpYmF2cHFBWWxPOUpsN1B6cVJIbHEtYzZ5TFhkM05xbmFhRWVJTFhRVEVwVThCeG1pSDBUcHFrSTlvM1piUllBY2hwUm9VX0tRR1BzOUIy?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic déploie son agent autonome Claude Duet mais ignore l'Europe",
+          "bullets": [
+            "Anthropic a inauguré la mise en service globale de son nouvel agent nommé Claude Duet.",
+            "Le produit est accessible aux utilisateurs de plus de 150 pays à travers le monde.",
+            "L'Union européenne reste pour le moment exclue de cette vague de déploiement.",
+            "Le respect des réglementations locales sur les données explique ce décalage géographique."
+          ],
+          "sources": [
+            {
+              "name": "Numerama",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbWptTjFiMGtyUE83am5WSzJ3TEZpNFdoTjZ1VTdid2lJelFjMkhhUkVCZ201aTRMbjhyaVFtRER2R0ZGZjVNUmhHanhmTUYweFNOdHlKeXJSaWlSa1hJck0zV2VJOHdCUnJDZU56Y2NUdjloSXVjMHBGaVlueHdpQS1Kd0VHX2RUYmxndUNDeWZoZWlSU2xvQm9idmNyc2Q4b3ZMbjNtWmJlTThMb2dXb2tR?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "L'agent Muse de Meta se hisse en tête des téléchargements en Europe",
+          "bullets": [
+            "Meta a lancé la déclinaison grand public de son application d'agent autonome Muse.",
+            "L'outil s'est positionné au sommet des classements de l'App Store à travers l'UE.",
+            "Le public français et européen montre un engouement immédiat pour cette interface.",
+            "Cette traction illustre l'adoption rapide des outils d'automatisation sur mobile."
+          ],
+          "sources": [
+            {
+              "name": "Le Revenu",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMGowRWlXX3JxSEtPZTh1d2ZlVXRhRFh6bFNBMjZCQ05TOEpHRnhOLUQ1Ym80T0wzNTI3VDhEaDFveURaRzZXcFctSXJWcnRFakgzV1k2NVpKd2FZVW9Kc2h5WDBIb0Vzb3NoRmlNM2g2NEZvRXNXbXM4ektUdHh6OEFBbEdBN2YyRmxTOUwwRDB5aFJobWFYdEtld21ZSVNldlJEeDVWSmNUUQ?oc=5"
+            },
+            {
+              "name": "lefilia.fr",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd3VTR2Q4a3lEa0xZRHo4ZnJkN1FhMXJaMFhaQjFuVHEycV9uTzhSNlNCUWEyajljT1ZOTmJpUXRva1dHemFjbVBGeWhJSVE2eDEwN1ZYNm5JWjRWN3hFdzNkRGhxa2c0QVU2c2NMbW55U01GZmNDcUZzVEt5YzZKakMtTHpIcW5XUl9wQjNvdjNLOWNLV09rWHpzdWlrV3pEVjBKdmNFbUZHTW1Ea0k0Q3otUFl2QmpINTNkWUUyLUxfbVVyRDdFT3hjNUo4bV9NeEJF?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Pentera démontre la vulnérabilité des boutiques en ligne face aux agents IA",
+          "bullets": [
+            "L'entreprise Pentera a mis à l'épreuve des systèmes de commerce en ligne via des scripts IA.",
+            "Un agent conversationnel autonome est parvenu à faire valider une commande à un centime.",
+            "L'expérimentation met en évidence de sérieuses failles de contrôle des processus automatisés.",
+            "Ces vulnérabilités obligent les marchands en ligne à repenser la gouvernance de leurs API."
+          ],
+          "sources": [
+            {
+              "name": "Brief IA",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU05yVWE4eWJoeVN5T1FOY1V6VVFiV0QzOW1CdVl6NEtNUUpWNDg3ZVlGVDRtaktGd25rMEpCNVlwUmN3aHdKbjdoSUdwTXhmaTFlZlNfVkd2VXZNVUFvUFp0a05rSjJfVzB1LWVRdFJ5eHpxUkdDR2hIUTJWVHdGTzlrdVRpMEhrM0NoRUZEVGE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Assurland automatise la souscription habitation grâce à l'IA",
+          "bullets": [
+            "Le comparateur d'assurances Assurland déploie un nouvel agent dédié au secteur de l'habitat.",
+            "L'outil permet de réaliser des calculs de devis personnalisés en temps réel.",
+            "Le processus de comparaison et de tarification des polices s'en trouve automatisé.",
+            "L'interface réduit significativement les étapes nécessaires avant la souscription."
+          ],
+          "sources": [
+            {
+              "name": "Zonebourse",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXJMMFJSZG54UXppdGZRMW9pWU9TWXlmcWFMUDdRaXppeVV1QkZJTzY4LVh3UGQySjRkTkJnNDRncDh1TmRqcmY4Y1VGZEV1SnVOeXZKcjBtcm9oZW5TTWxWQXNDcTRSUTJubVZRaWdWWW03djlDeDgtdzB1cERYX1QtbkhtWWxWOUtiQmdnM251VTVUeXZnckRRMl9TbXZfaTY1WEY5N2dFQ0piQU10bFllbVNXWU5Ka042SlNhVlMyQXRwblE?oc=5"
             }
           ]
         }
@@ -419,51 +442,47 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "Progrès industriels dans le post-traitement des impressions 3D",
+          "title": "Cinéma : Wētā Workshop fabrique un personnage en impression 3D TPU",
           "bullets": [
-            "Le secteur de l'impression 3D perfectionne ses méthodes d'ébavurage et de finition de surface.",
-            "De nouvelles approches automatisées permettent d'obtenir des pièces lisses sans défauts manuels.",
-            "Ces avancées réduisent le temps consacré aux étapes secondaires sur les lignes de fabrication.",
-            "Elles visent à fiabiliser la production pour les secteurs exigeants comme l'aéronautique ou la santé."
+            "Les équipes d'effets visuels de Wētā Workshop ont participé à la fabrication du film Wicker.",
+            "Le personnage central apparaît sous la forme d'un homme tressé comme de la vannerie.",
+            "La structure a été entièrement conçue par impression 3D à partir de matériau TPU souple.",
+            "Le résultat imite l'osier traditionnel tout en assurant flexibilité et durabilité sur le tournage."
           ],
           "sources": [
             {
-              "name": "L'Usine Nouvelle",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQa21tNnBVUnl3VHNTNnpHTmtxTVBucEI3bWhUMVpzUHV4OS11VExCUEhER3VqVlBZREZabzNjNUotSjhNTDMzcFdvX0FZdjZXdjZCMzJuRzVvMWxRUzBvVWJoX0lubHdjazNRSTdrdVEyMW8wVHBKLTQwRkV5RTdmZmJqQTNBam51SDJFb1VZRnNncVJzYkluMjg2cVQyMXVTb1UyaFRrUXI4dXFieWk1TXZNTVR0NUVwbGhrMU1BbV9NbkxSdGZxdUNIbXZXZE5HZUQtYjVQb3JVWTlzZlE?oc=5"
+              "name": "3dnatives.com",
+              "url": "https://www.3dnatives.com/impression-3d-mari-wicker-11122026/"
             }
           ]
         },
         {
-          "title": "L'impression 3D de petites séries séduit les PME face à l'usinage",
+          "title": "Optimisation des investissements en fabrication additive dans l'industrie",
           "bullets": [
-            "La fabrication additive gagne du terrain sur les méthodes traditionnelles de découpe et d'usinage.",
-            "Le seuil de rentabilité de la 3D devient favorable pour la production de petits volumes de pièces.",
-            "Les PME adoptent ce modèle pour raccourcir les délais de livraison et limiter le stockage.",
-            "Cette évolution évite l'achat d'outillages coûteux pour les fabrications personnalisées."
+            "Le spécialiste Stratasys publie une analyse sur la rentabilisation de la technologie 3D.",
+            "Le texte détaille les étapes pour intégrer efficacement l'impression en production.",
+            "L'accent est mis sur le choix pertinent des résines et polymères techniques selon les usages.",
+            "La réduction des temps d'outillage reste un levier clé de performance économique."
           ],
           "sources": [
             {
-              "name": "Economie Matin",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOemxFVGtEaTAtbGlyb2xhWGM2NmtBOUJMNlFCVTVVa2x2STR6TGllTFZVbk5XVW9rUko5aUpLdW9RX3lNdXNLdEtKd1V6NXJBMDNPYWRnbVBkTmNRd2VKR0pvc0FKQjRQRU5GWnFpeEM1bkRjNG4xVFhVdzduaFNfVTZB?oc=5"
+              "name": "primante3d",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUWt2YjRwd3Y4dUNBczJiekN0Q1M2eExJbDlwZTdHaDFWS2lLR0pPTTdBaXQ0VzFqV2xzNWVaOXdqSGhFRDBPdmVKVVJFY0VQcm9jMmVmN2dqVnFLUXM2dHg4S29DUjQ0NGVvVDFtNmRGc2MyTm1nZW15QllGeHZnV1lxLTFPcGZ6R2hLbFpTZnZLd3puTkZ3ZHIyY0ZXZjJ6eldYWmVTSzYxenZqTGZVeFlYWFp0V0swRU1wdzhqU0c2LVE?oc=5"
             }
           ]
         },
         {
-          "title": "Promotions tarifaires sur le matériel d'impression 3D grand public",
+          "title": "Berck : l'impression 3D renouvelle l'art du modélisme intergénérationnel",
           "bullets": [
-            "L'imprimante 3D Qidi Q2 avec caisson chauffé bénéficie d'un rabais de 120 euros sur le marché.",
-            "Parallèlement, un modèle Anycubic est proposé en promotion au tarif de 369 euros.",
-            "Ces ajustements de prix facilitent l'accès des particuliers et ateliers aux matériaux techniques.",
-            "Ils reflètent une concurrence soutenue sur le marché des équipements d'entrée et milieu de gamme."
+            "À Berck, les clubs de modélisme font évoluer leurs méthodes de travail traditionnelles.",
+            "Les adeptes associent désormais le bois de balsa aux pièces créées sur imprimantes 3D.",
+            "Cette modernisation permet de concevoir des maquettes plus précises et complexes.",
+            "L'intégration des nouvelles machines favorise la transmission de connaissances aux plus jeunes."
           ],
           "sources": [
             {
-              "name": "Frandroid",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUp4VEZxWjJWVG1kODBSVnYzSFZTeDhoM19qeTdqckNyWjh2d2N5TU9tdG9IZGY3V3B6NkVndEtCbHNoc2JPai02LUFRSGkyenhjblZ3MFlVX1E1Uzd1M0JvbnBKNkI5V1ZJSHJWeEtINVBkOFFSYk1CZko5NUV3NGJvbXRYSE13cXZZNE5jVnJzNDFWUk9XYUFicjJmQjRoRzZ4djBlQXBtV2Nwb1JPN3VHUXoyY20yVG9CdHdoX0FLc0RnZ2trQg?oc=5"
-            },
-            {
-              "name": "Génération NT",
-              "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWnFyNWVrdW45WXlOZXRQTkFUWFpiRTlEYkhHYWJkZzg2MENna0pDU3h6MjVMZEJSeTRXbGhpOGJCXzdJS2luOFFRMmxWMkQ4RVRrZ0Jwb1JZV0NVLWIxanVWZ20zaTc3RjR2VjdYMllxdE85aG1kS040UG03Wng3WjZZM1pMRXZCOGFHZ1B2blFmcllnSXNIZDJJaGUtS3JsNmFNWlFLUUM5bXVMRXZXMGtRblBjM0ZWWFlITFNqWVVhVUNVQVQzemFzLXg4cl81SlRrbGVuQmdNZl9FU01tS2hFQ3VibEJ6Ry1rNnFRY2FZdFE2TVZ0LV9wa2Z0dWkxbjV3NWtR0gGLAkFVX3lxTE1wY19kSFN4REhJOW1pVGdpdEJPOS1BNkNSWER6a0lNcmdvQm05QnlqZXd3TVBYTHkwRnlHZGY2MnBLckhkQlQ5Ymlud054NEF0YmV4Ti1KcnFuWnJ1V0h0NFNZZmRJTTlzWmdMcnJZUnF4bDIyVDg0QkczQUxjN3V1Rll0UVNrTmsxODM2WXpvZXdCTWxYenB2Q2Yyc2FSNDFFRk14Y2xFdGVfdUtEODFZMUl4WElJSlNLc0dkR3R4Qnl0ckNXbVFQWW1PSWE1RDVOWVVGRzMwUW5kQ256VVNzYm9jMzBJVGFYTFNvTE9IU290TFVIaXF4VWd6WHdIUTAtZW9Gamtkd3Radw?oc=5"
+              "name": "La Voix du Nord",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWWN0MzROak12T2t1MEhEazRTbHA2dlFCNWs0NHBxUjlibk9ueFRERGRmR19yUnpEWjdRTXljVzd2YzRTSlM2OEpQeDJIOGpTMXRvb2pyaFVxYkg5b0FvbGhtRVF4T2UwNndJZE9FRlE0M3JhdmQwYmZSUVpfQndocjJkMXRwN3hGYXBkaTRGZWRVSkVsSUxJZGlXQ1g0NXBKaTMtVEFXZkpVQUMycDlzSFhSTVpzRURDVC01NktvQnZVVFR5c05nbno5X0M?oc=5"
             }
           ]
         }
@@ -494,7 +513,7 @@
             },
             {
               "name": "DAZN",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUxIWHRCekhEcVNBb1VzeHFkbDYxbEFXZFo3RHZtenY5RVJPdE83bDAxd2pwaUtrekVPV0RkLVZiSC1lRl9TX0xrOHRpdW5QeXBUc3k2WjE0ZWRHLTdDVkhsNjlUM2pGWDE1TnM2ZG96Q09pWDN2ZExRNkFEa2FseE1NSW5IUy1QMENwbkIxOFJIT19HNWR2Ykp2U09HWndJbEx4ZVAzZThRV2VudlE5ZDVaVmZ0dzBZUXdXZURIM1BWN1Y5?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZUx5QUZQaHNoaGZQcUQ3Nzh1TG8wdTMtdVh3ODhTaVRYSXdFdy10S0tvRjdRYWZNdmR6aWYwSWhHRDkzRE5qdjdiOTVzUkxKdkNBQk5icmlIZTJfNDNWWU1NNjVFUkx4YlI4VE9Malg5ZFlwdlk5bnl6QUJZNlpIbkVBQVVXdmlIbkN4T1c5WW5OSVZSY2lXWXRNTGkwSWJ5cnFWYWc0N1dDTDFKUGJfMVZmaVMzVWt3MmR4UVNvTDNnaUJN?oc=5"
             },
             {
               "name": "RDS",
@@ -523,9 +542,9 @@
             "Ligue des champions : 3e de la phase de ligue (14 pts)",
             "Adversaire au classement : 1er de Ligue 1 (32 pts)",
             "Actus du jour :",
-            "📰 PSG-PFC, un parfum de rivalité ? \"Qu'on arrête de se faire des films\" (Eurosport)",
-            "📰 Le Paris Saint-Germain relance l’opération Álvarez : offre prévue fin décembre (Sport.fr)",
-            "📰 Toulouse 0-2 PSG, Ligue 1 : Le Paris-SG domine le TFC au Stadium (L'Équipe)"
+            "📰 Lionel Messi mais pas Kylian Mbappé…les croustillantes révélations autour du documentaire sur le PSG (Foot Mercato)",
+            "📰 « PSG - Changing The Game », le docu-série sur le PSG, sortira sur Disney+ à partir du 29 janvier (L'Équipe)",
+            "📰 PSG - Nom, date de sortie, plateforme... la diffusion du docu-série sur le back-to-back annoncée par le PSG (MadeInParisiens)"
           ],
           "sources": [
             {
@@ -533,16 +552,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY05YaUlURFZBWVZpbmNnWXQ2VlNYUW1VcHdkcllEVTRvRGc3aTQ2Nmota2hRMFR4WG92bWh3UGx1LWNCMDFsdlBOazBqUHRGc0p2aVpXa0ZNU2oybzM5MnUxNk9XQXhkcDl5WkZnWHZvaUxRSDZNcTdyaEN5N0Z0OGNYVmlndGRnUGZ4aTV2TkRvRjdjWV9KeUpmVzRJZDFzcTNPZVNDanlFN1J5WmJ0QXNoMTRZaHpnX1N2WHdKVkNaTVRINnRiblZ5RllQRkw2dmtVZThOc093TVRU?oc=5"
-            },
-            {
-              "name": "Sport.fr",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQzByYWdYOGZKZGswQ2Rxa25IVURUaE80OG9Sd2VoRTcwR3Q5bnU1akFWdTlyaTJLd01OY1hsVl9tNUdPVURsTFRBaVg5UkQzdGhNZnA5a0JHNUMxZ1ZMUjNvWTAwcWNxbzBpdWQwdktjOG5ZRWxrV0VTaE5leVZ6dzB2X2dtV2x1T2trcVhxNlBEbzhTZWVybmZHMFRNM21NOWo4SE1PR2VNM1ZyME1HMW9MRjBKcTkyZGc?oc=5"
+              "name": "Foot Mercato",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnEtRU1OTUZpbS02QTNqZkdWUFpNc3RvSHVyZ29wTDF1WEV0TVN0TUdnTWlad2V0XzA1a0stMC1weDFtWVRuenZJUUwwdzRRVUxNYXpRS3pTaWFMWEN6WVFIRm1EUjdxM1pxUFp1UGpvVWg5T0dfYzZkM0JPaUlKTFJId2Z3UXZPbUIwZDhvLVRMZ3hXOUNZSmlXZzREUjhJOHlVaktVRi00ZkU1OTJZSmcwR2NNZWVpR2ZWUW1aOVlfT2VUbDItdjluRGNHSG9jaHdWcmRiSWNfQ2RTTkl6S1JCMA?oc=5"
             },
             {
               "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZVA1ZnZ6OFpvSXlHWDQteXY5TzQ0Rld1REZ1c19KcXI2UFV0S291MUsyZkU2M2dOaktqbFJDOERmNEZOS3FJXzFnQ3pRc0VGcUw0Qzl0WXRGQlNlS2ZBcFljQUtIUWFHYTNXb2xpZHVHNFBVQ0p1MzVhLVl3Wlo1MXdqYkRld1NwNjNmWEJtMVk?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQ0ZDWk9xZkdPRlZxd18xUzlPbWc1SW5hc3pvX25PdlZxbFpKWUZGYm80X0NTQ3p4Nm1ObjhHQ29rZWwyRzJaajRUUDJ6Z3A4V19oZHNNZzAyR3h3MXNLNXM5dlY1LWVOVUpMcm1XUUJUQkoyQ2JxWnVQallwVVpRb190MVBWS2psMTFtYnJIQU1hUzl4eTJVWnQtWHE0cThiNDl0Q1g2Q1ZzRlRXajgtcUtRYjF5VXVuMEN2Ync3VFEyMHRpbmtPbUJSWl9WYV9PZVhzS0lFYmdHWmdOSTAxUzBVMWpRQ21rMGNKaG5B?oc=5"
+            },
+            {
+              "name": "MadeInParisiens",
+              "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVHRMWGhiQWQyNWtJd2VDTTdqcHc0NGhISlVnY2wwaGNPeWJCWFBMeFVpUzlBcmdUdFNhYVgwQXFxc0xZYW9GbFpZOEh3eFRCR2NyQnZRV2RtcUxORV85X0FkcV9XREN2WnVyNVI5ZVhyQU0tZHNwV3RtNmNKd21DNFhkVmhrRmFjd3lYOTQwNkE5bnA5ZzV1TEJoUS1WM1JuMFNYbGhKNzhaU1ZKZmI3Nm5OdXhwb1JBMDZUdEo5cmp2QmZ0UHBkNEdUb2stZmlJOXVTN0NTdjl3djN1UDRlX3NuRkMyeVU2cDUzY2hTMzBHZl9EVXNLWE9n?oc=5"
             }
           ]
         }
@@ -554,8 +573,7 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "New England Patriots – Minnesota Vikings · 02h15 · beIN SPORTS 2 · direct",
-            "New England Patriots – Minnesota Vikings · 13h30 · beIN SPORTS 3 · rediffusion"
+            "New England Patriots – Minnesota Vikings · 01h45 · beIN SPORTS 1 · rediffusion"
           ],
           "sources": [
             {
