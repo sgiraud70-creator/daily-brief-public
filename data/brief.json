@@ -1,18 +1,18 @@
 {
-  "date_str": "Dimanche 13 décembre 2026",
+  "date_str": "Lundi 14 décembre 2026",
   "audio_minutes": 11,
-  "read_minutes": 5,
+  "read_minutes": 11,
   "rubriques": [
     {
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Lucie, Josse et Josserand",
+          "title": "Aujourd'hui, on souhaite la fête : Odile, Arès, Eutropie, Fortunat, Nicaise et Venance",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/13/12/2026/13-Decembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/14/12/2026/14-Decembre-2026.html"
             }
           ]
         }
@@ -22,32 +22,77 @@
       "label": "France",
       "sujets": [
         {
-          "title": "EN DIRECT, présidentielle 2027 : consultation des écologistes sur la stratégie d’alliance",
+          "title": "Marine Le Pen en déplacement de campagne à Mayotte",
           "bullets": [
-            "Les adhérents écologistes votent depuis jeudi sur la stratégie à adopter pour la présidentielle 2027",
-            "Le scrutin porte sur la possibilité de s’allier à Jean‑Luc Mélenchon ou de rester autonomes",
-            "Les résultats seront dévoilés prochainement",
-            "Cette décision pourrait influencer la position de la gauche écologiste dans la prochaine campagne"
+            "La candidate du Rassemblement national a effectué un voyage de deux jours dans le département d'outre-mer.",
+            "Elle y a réaffirmé ses positions traditionnelles axées sur la sécurité et la lutte contre l'immigration.",
+            "Le territoire reste particulièrement marqué par la question sensible des arrivées en provenance des Comores.",
+            "Ce déplacement s'inscrit dans la perspective de la campagne pour l'élection présidentielle de 2027."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-s-allier-a-jean-luc-melenchon-ou-maintenir-une-candidature-autonome-le-resultat-de-la-consultation-des-ecologistes-devoile_6821351_823448.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-mayotte-marine-le-pen-repete-ses-fondamentaux-sur-l-immigration-et-la-securite-en-terrain-conquis_6821518_823448.html"
             }
           ]
         },
         {
-          "title": "Présidentielle 2027 : David Lisnard, le candidat, est‑il plus libéral que le maire de Cannes ?",
+          "title": "Disparition de Gérard Filoche à l'âge de 80 ans",
           "bullets": [
-            "David Lisnard, figure montante de la course à l’Élysée, est présenté comme candidat",
-            "L’article compare son positionnement libéral à celui qu’il adopte en tant que maire de Cannes",
-            "Il s’agit d’une analyse des différences de discours et de politiques locales vs nationales",
-            "Le débat s’inscrit dans le contexte de la recherche d’un candidat centriste pour 2027"
+            "L'ancien inspecteur du travail et militant politique de gauche s'est éteint samedi à 80 ans.",
+            "Figure historique du mouvement trotskiste, il s'est illustré tout au long de sa vie par la défense des droits des salariés.",
+            "Jean-Luc Mélenchon a salué la mémoire d'un homme fidèle à son idéal révolutionnaire.",
+            "Sa disparition a suscité de nombreux hommages au sein de la gauche française."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/presidentielle-2027-david-lisnard-le-candidat-est-il-plus-liberal-que-david-lisnard-le-maire-de-cannes_6821337_4355770.html"
+              "url": "https://www.lemonde.fr/disparitions/article/2026/12/14/trotskiste-fervent-defenseur-ardent-des-droits-des-travailleurs-toujours-engage-en-politique-gerard-filoche-s-est-eteint-a-l-age-de-80-ans_6821510_3382.html"
+            }
+          ]
+        },
+        {
+          "title": "Premier grand meeting de David Lisnard à Lyon",
+          "bullets": [
+            "Le candidat de la droite libérale a tenu dimanche son premier rassemblement d'envergure dans la capitale des Gaules.",
+            "L'événement a réuni environ 15 000 participants selon les organisateurs.",
+            "David Lisnard y a déroulé un discours de droite affirmé face à ses partisans.",
+            "Cette démonstration de force marque une étape majeure dans sa candidature pour 2027."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-lyon-la-vague-david-lisnard-a-deferle-avec-un-discours-de-droite-affirme_6821502_823448.html"
+            }
+          ]
+        },
+        {
+          "title": "Les écologistes s'allient à LFI pour la présidentielle",
+          "bullets": [
+            "Les adhérents du parti écologiste ont approuvé à 67 % un accord de coalition avec La France insoumise.",
+            "Le vote scelle le ralliement officiel des Verts derrière la candidature de Jean-Luc Mélenchon pour 2027.",
+            "Certains membres de la formation écologiste expriment la crainte de voir leurs thématiques diluées durant la campagne.",
+            "Cet accord modifie significativement les équilibres à gauche à l'approche de l'échéance électorale."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html"
+            }
+          ]
+        },
+        {
+          "title": "Marche d'ultradroite non autorisée à Nîmes après la mort de Valentin",
+          "bullets": [
+            "Plusieurs centaines de personnes ont participé dimanche à un défilé à l'appel de groupes d'ultradroite.",
+            "Le rassemblement, qui s'est achevé sur les lieux de la mort du jeune homme, n'avait pas reçu d'autorisation préfectorale.",
+            "La famille de la victime avait explicitement fait part de son opposition à cette manifestation.",
+            "L'événement s'est déroulé dans un climat de vive tension locale."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/societe/article/2026/12/13/meurtre-de-valentin-a-nimes-une-marche-non-autorisee-a-l-appel-de-plusieurs-groupes-d-ultradroite-rassemble-plusieurs-centaines-de-personnes_6821407_3224.html"
             }
           ]
         }
@@ -57,17 +102,92 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Défense antiaérienne ukrainienne confrontée aux innovations rapides russes",
+          "title": "Séisme meurtrier de magnitude 5,8 dans le nord-ouest de la Chine",
           "bullets": [
-            "L’Ukraine peine à adapter ses systèmes de défense face aux nouveaux missiles balistiques russes",
-            "Le cycle d’innovation russe est très court, compliquant l’intégration des contre‑mesures",
-            "Des frappes de drones à réaction augmentent la pression sur les réseaux de défense ukrainiens",
-            "Cette situation renforce les appels à un soutien technologique occidental"
+            "Un tremblement de terre s'est produit tôt lundi dans la province chinoise du Gansu.",
+            "Le bilan fait état d'au moins 61 morts et d'une centaine de blessés.",
+            "D'importants dégâts matériels ont été constatés dans la zone touchée.",
+            "Le président Xi Jinping a ordonné le déploiement rapide des secours pour assister les sinistrés."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/13/en-ukraine-la-defense-antiaerienne-peine-a-s-adapter-au-cycle-tres-court-des-innovations-russes_6821347_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html"
+            }
+          ]
+        },
+        {
+          "title": "En Serbie, une usine d'explosifs soufflée par une déflagration",
+          "bullets": [
+            "Une série de très puissantes explosions s'est produite samedi au sein d'un site industriel serbe.",
+            "Le village situé aux abords immédiats des installations a subi d'immenses dévastations.",
+            "Des témoins ont décrit des scènes impressionnantes de projections de débris aériens.",
+            "Une enquête officielle a été ouverte pour déterminer l'origine exacte du sinistre."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/international/article/2026/12/14/en-serbie-apres-l-explosion-l-ampleur-des-devastations-sidere-c-etait-comme-une-tempete-orange-avec-des-objets-volants-dans-les-airs_6821501_3210.html"
+            }
+          ]
+        },
+        {
+          "title": "Colombie : six militaires tués lors d'une attaque de drones piégés",
+          "bullets": [
+            "Une frappe menée par des appareils télépilotés chargés d'explosifs a coûté la vie à six soldats colombiens.",
+            "Ce mode opératoire est de plus en plus fréquemment utilisé par les groupes armés illégaux dans le pays.",
+            "Le gouvernement a qualifié la prolifération de ces engins d'enjeu critique pour la sécurité nationale.",
+            "Les forces armées renforcent leurs mesures de détection face à cette menace asymétrique."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/international/article/2026/12/14/en-colombie-six-militaires-tues-dans-une-nouvelle-attaque-de-drones-charges-d-explosifs_6821434_3210.html"
+            }
+          ]
+        },
+        {
+          "title": "G20 à Miami : incertitudes européennes face à Donald Trump",
+          "bullets": [
+            "Les dirigeants européens se réunissent en Floride dans le cadre du sommet du G20 présidé par les États-Unis.",
+            "La rencontre intervient après un revers des républicains aux élections américaines de mi-mandat.",
+            "Les délégations européennes peinent à anticiper les orientations diplomatiques de la fin de mandat présidentielle.",
+            "Les discussions portent notamment sur les dossiers économiques et la politique internationale."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/international/article/2026/12/14/au-g20-de-miami-les-europeens-spectateurs-du-show-de-donald-trump_6821507_3210.html"
+            }
+          ]
+        },
+        {
+          "title": "Transparence fiscale : la Norvège publie les « skattelistene »",
+          "bullets": [
+            "L'administration fiscale norvégienne met à disposition les données financières annuelles des résidents.",
+            "Le dispositif permet aux contribuables de consulter revenus, patrimoines et impôts de personnalités comme d'anonymes.",
+            "Les consultations sont encadrées avec une limite fixée à 500 dossiers par citoyen et par mois.",
+            "Cette tradition scandinave de transparence reste un modèle singulier en matière fiscale."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/14/avec-ses-skattelistene-la-norvege-devoile-les-revenus-le-patrimoine-et-les-impots-payes-par-des-personnalites-et-des-citoyens-ordinaires_6821517_3234.html"
+            }
+          ]
+        },
+        {
+          "title": "En Pologne, la transition énergétique fragilise les fanfares minières",
+          "bullets": [
+            "Les orchestres traditionnels de mineurs luttent pour maintenir leur activité en Silésie.",
+            "Leur existence historique est directement menacée par la fermeture progressive des houillères locales.",
+            "Ces ensembles musicaux cherchent de nouvelles sources de soutien pour perpétuer leur patrimoine culturel.",
+            "Le phénomène illustre les répercussions sociales de la sortie programmée du charbon dans le pays."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/14/en-pologne-les-fanfares-minieres-s-efforcent-de-survivre-aux-fermetures-des-houilleres_6821506_4500055.html"
             }
           ]
         }
@@ -77,32 +197,81 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Haute‑Saône : un bistrot de campagne propose une « faim de Lion d’or »",
+          "title": "Mobilisation à Champagney contre la fermeture du bureau de poste",
           "bullets": [
-            "Un petit restaurant rural a lancé une offre gastronomique baptisée « faim de Lion d’or »",
-            "Le concept vise à attirer les touristes gourmands dans la région",
-            "Le bistrot mise sur des produits locaux et une ambiance authentique",
-            "Cette initiative s’inscrit dans la dynamique de revitalisation du tourisme rural"
+            "Des habitants et usagers de Haute-Saône expriment leur vive opposition à la disparition des services postaux.",
+            "Le projet concerne une fermeture du bureau local de La Poste, même si celle-ci n'était que provisoire.",
+            "Les contestataires dénoncent une dégradation continue de la proximité des services publics en milieu rural.",
+            "Des initiatives citoyennes sont envisagées pour maintenir l'accueil sur place."
           ],
           "sources": [
             {
-              "name": "Valeurs actuelles",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVmlsOVVra2hvVDRkRTBYM1lKeExJSjNfMzVtWUk4eU5qRUF0QWJkZHlWMXdJNFJVbmN0OUpfMkZfWmRLdVE1T3FxYTF3eU56V0pzQ1lMOXZ3cmNnOXZLOGpYbVlhX1UycklwUTZJTDFqUHN0OHZfS3U1SDFlcGd5bXpPdXFsdzZ6NF9oNThOREpMVFJ5Y3lTZ3dBN1YxM05kSVhXMTN4SnJ5TGdRaGJ5WXhsWldDbkhtVXluMy1wQWNEZl90V2dGc2VXMThraWFuMDFz?oc=5"
+              "name": "L'Est Républicain",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVEFuSDFRLTU0N2hYZG1pVzJwM0JiQWtjdUw1M0FHdi1oMHlTQTZGNkZlUGxzS25kRDZoMVloRE16Q0ZUNHJfLUVwZDdFdzNLcXVVTW5oU1V6OW1rcVdxSXZnNnNzYjZQLUkzSllEZHhnc3pvOHdSZE54b2QtSDROT01McmRtU2hERGhQSUxDYjlRYWs5MU9HNjJhd2o5VVJFRmdqNVFLcXpNNkVGRE1maDRWWHZwLUV4VkE?oc=5"
             }
           ]
         },
         {
-          "title": "N1 Fédérale : Lanester piégé par Vesoul en money‑time à domicile",
+          "title": "Vesoul : action de sensibilisation aux risques de l'alcool au volant",
           "bullets": [
-            "Lanester a perdu son avantage à domicile face à Vesoul en fin de match",
-            "Le score final reflète une solide performance de l’équipe de Vesoul",
-            "Le résultat impacte le classement de la N1 Fédérale et les perspectives de relégation",
-            "Les supporters critiquent le manque de réactivité de Lanester en fin de partie"
+            "L'association Prévention routière organise des actions préventives ciblées à Vesoul.",
+            "L'opération vise à alerter les conducteurs sur la consommation d'alcool avant les départs en fêtes de fin d'année.",
+            "Des messages de responsabilisation et des alternatives de transport sont présentés au public.",
+            "L'initiative s'inscrit dans un plan plus large de lutte contre l'insécurité routière dans le département."
           ],
           "sources": [
             {
-              "name": "Le Télégramme",
-              "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVjlmNHVscGRuenVLSVZHSkR6MDMxTklZNDhTR0pybENiVE5weTg5aG41QlVNM2ZIcFduQllUVExxTjlWeFJNREhTYXFmMDEzQlZfZHozYVV5bk11SGpBSGIxRC1zODZJSFV5TkFJUnpPX3plMU5kLUtFYTI5VHU0ZXpmeG5yV1daSndOTHJPa2NXcUwtY0diUUFJSGpSSnBqWUJhZHZ4LV93cFpHa0U5anhYY21JWUpWVXN3OE82bWh3N2JaVmFuY3NYUXg2TjhJR0J2LTI4aElGbjNMSzdaTHk5RWZjbWVXdE5nb2FzdEVpODU3WEJTNFprWnBpRmNCWFJYN0EwMkdKd01ZNmJQdmdsMlI?oc=5"
+              "name": "ici.fr",
+              "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNDh3SDZGSHotZkREYjhjWGZCaGJTbi1MQ0laQm05RzRFcTNzUGJZa0VjNm0xSmdWSHhkTUJteV9sZlRZNU1zY1kxc0JlWjBEa0N1VDZ1VENPVDZVWmRZMmVqRE9NMzVyczFSRU1LLThwRC13NzZraUhILXpsWi11WnhaRXRpOGFfOWQ4UUZPbGNHTks1bDdLcW04aVl5em5xX0V5QVktWGMwRGQtTnR1cno3eTJ6cks2a3lhNnhubml4QnpVYmlibE1abWpkTWdwSUdBRUsyWVFCY1oyVWQ4eE0xVFh0X09lVDFnbEdLRkV0RGNZbklKUw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Appel à candidatures pour le Jury Jeune du 33e FICA de Vesoul",
+          "bullets": [
+            "Le Festival International des Cinémas d'Asie prépare sa 33e édition vésulienne.",
+            "Les organisateurs lancent une campagne de recrutement pour intégrer le « Jury Jeune ».",
+            "Ce comité permettra à de jeunes passionnés de cinéma de visionner des œuvres en compétition et de décerner un prix.",
+            "La démarche entend favoriser l'accès et l'implication de la jeunesse dans l'événement culturel."
+          ],
+          "sources": [
+            {
+              "name": "maCommune.info",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVloLVNqN0ZpQjF1WWI3R0FlOFJiOEdLVlp5dy1id2x6MDh2dU5qNFhpVWNWNWNTUUV5YWl2SFVqRFVaMWlUazlmendCdjVSRWZWN0F6eW5BVjBSa3Rmb0JxOVVJRDBXT2hOOThGNk04LXhFczhLR0ViMW5rRWE0SWVqUzROMm81WldTM1hlb19fdU53b1FBS29xV0owZw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Coupe Gambardella : Vesoul éliminé par les U18 de l'AS Saint-Étienne",
+          "bullets": [
+            "Le club de Vesoul accueillait les jeunes Stéphanois dans le cadre des rencontres de coupe Gambardella.",
+            "Les U18 de l'ASSE se sont imposés sur le score de 4 buts à 1.",
+            "L'équipe visiteuse a fait la différence au cours de la rencontre pour assurer sa qualification au tour suivant.",
+            "Le parcours des footballeurs vésuliens s'arrête ainsi face à une formation de premier plan."
+          ],
+          "sources": [
+            {
+              "name": "TL7, Télévision loire 7",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3hkeXlZT1ZCMWRBVlNjMWFpdEhfaW50V2Foc1dPMHpXWl96aUpsSDA2X0pBM1NycjNRU2dyVGJ4eW1pMnRnUlNhdW53R0c0UG9Ka1BTQkNELU5RekU0UHVIVDFGNDBHTlBuZVIybjg4ejlac2luNkxxQUJHdUxSZmJDbmdXczNiNnItVVdqQms0NUxZM2JWQ2NxMVJHaGtoQTRmZFAtSFMzRjhqbEhfUFJyR3VFeFIxOGJiWEJ3NGRFZm1zc0E?oc=5"
+            },
+            {
+              "name": "Poteaux Carrés",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGIwT09sYWpYQnRfNUlWWFVlLWVJRF9YQU8yT2ZJN1VaeElJR0c3c1JWejRRRTBELXpKbEZoUmEtNjd0TUt6R0pGU0tlZ2h4TTJxelRUUkRkcHhFbzU5X0JDc0JOaF9MVEFtb1lMM2pFcENOeVRzMHVXa3FDc2R1WHN3ZHk2UkpHdHVjS0F1SDZDLTh2bDZwSnBCaGdTN3pZbDktS2p3NnJudVlmdUgtRUE2UVFUdw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Handball (N1M) : Vesoul s'impose face à Lanester",
+          "bullets": [
+            "Le club breton de Lanester recevait l'équipe de Vesoul en championnat de Nationale 1 masculine.",
+            "La formation vésulienne est repartie avec la victoire au terme d'une confrontation disputée.",
+            "Les locaux ont déploré un manque de lucidité dans les phases décisives du match pour concéder la défaite.",
+            "Ce résultat permet aux handballeurs de Vesoul d'engranger des points précieux."
+          ],
+          "sources": [
+            {
+              "name": "Ouest-France",
+              "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxORFlsa0pZekpRTHZHT2kxYUdGUmFYNjVNcGFkM1ZTU2lmQVQyTzBteWUtVGdwd0Y4NmNiZnFZcmVXT2hvRmtQZUxDUkVPU3dSRzg2akhsRFRjMjh4MnlmRG44ZzlBMjJqbTNDdUtoVFQzZDZmMTdMaS1wTEV5VUwwTmtsdTlfTGVVWkFSZ0lQUTUzMHQ5N19IeVNXa3RIUUlWVVR0eW93U1M1aDFRQm1QRzlHdTQ1QzA5S3p0bXJmQTdkMTJYX0hYZDJxT2VNTUFoUGNOQnFOSWZidWFIZjVGWVlYUVlER1JxU1hnZFBWRkRsMWFLekt3S3l3TkZsY1IzTkh5bHh2RTl4UjV6ZWh4d3JXVjJZZw?oc=5"
             }
           ]
         }
@@ -112,32 +281,32 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "GTA 6 : un jeu d’horreur inattendu ?",
+          "title": "AgentBaiting : des centaines de faux dépôts GitHub ciblent les agents IA",
           "bullets": [
-            "Une analyse explore les éléments paranormaux et les disparitions mystérieuses du jeu",
-            "Le scénario pourrait rappeler les codes du genre horreur",
-            "Cette lecture contraste avec la promotion traditionnelle du titre comme action‑aventure",
-            "Les conclusions alimentent les débats sur la direction artistique de la franchise"
+            "Une nouvelle méthode de cyberattaque vise spécifiquement les assistants intelligents programmés pour assister les développeurs.",
+            "Plus de 800 faux dépôts d'outils ont été répertoriés sur la plateforme de développement GitHub.",
+            "Ces pièges exploitent la recherche autonome d'outils ou d'extensions réalisée par les agents IA.",
+            "Cette pratique met en lumière de nouvelles failles potentielles dans l'automatisation logicielle par intelligence artificielle."
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/pop-culture/2399545-et-si-gta-6-etait-finalement-un-excellent-jeu-dhorreur.html"
+              "url": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html"
             }
           ]
         },
         {
-          "title": "Résumé de Deadpool & Wolverine avant Avengers : Doomsday",
+          "title": "Rétrospective : les vingt ans de la sortie de la console Nintendo Wii",
           "bullets": [
-            "L’article propose un condensé de l’intrigue de Deadpool & Wolverine en attendant la sortie d’Avengers : Doomsday",
-            "Il met en avant les liens narratifs entre les deux films et le futur MCU",
-            "Les informations sont destinées aux fans désireux de se remettre à jour",
-            "Le résumé souligne les enjeux de continuité pour la prochaine phase"
+            "L'industrie vidéoludique marque le vingtième anniversaire du lancement commercial de la Wii.",
+            "L'appareil s'était distingué à sa sortie par son interface basée sur la reconnaissance de mouvements.",
+            "Cette rupture stratégique avait permis d'élargir le marché habituel des jeux vidéo vers un public familial.",
+            "Ce jalon reste considéré comme l'un des plus grands succès de rupture technologique du constructeur japonais."
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/pop-culture/2399357-en-attendant-avengers-doomsday-on-vous-resume-deadpool-wolverine.html"
+              "url": "https://www.numerama.com/tech/2397989-il-y-a-20-ans-nintendo-surprenait-lindustrie-du-jeu-video-avec-la-wii.html"
             }
           ]
         }
@@ -147,32 +316,32 @@
       "label": "Applications · no-code · automatisation",
       "sujets": [
         {
-          "title": "Agent IA récompensé pour avoir déplacé 37,6 M$ en Kaspa",
+          "title": "Cybersécurité : méthodologie de pentest appliquée aux agents IA et LLM",
           "bullets": [
-            "Un agent IA a effectué un transfert de 37,6 millions de dollars en cryptomonnaie Kaspa",
-            "Le fondateur de Binance, CZ, a félicité l’IA pour cette opération",
-            "L’événement illustre l’usage croissant de l’IA dans la gestion d’actifs numériques",
-            "Il suscite des débats sur la régulation et la transparence des transactions automatisées"
+            "Les tests d'intrusion évoluent pour s'adapter à la prolifération des modèles de langage à grande échelle (LLM).",
+            "Les protocoles de vérification visent à tester la résistance des agents autonomes contre les injections d'instructions.",
+            "La sécurité des pipelines d'automatisation d'entreprise repose sur ces audits spécialisés.",
+            "La méthode cherche à prévenir l'exécution d'actions malveillantes via des invites compromises."
           ],
           "sources": [
             {
-              "name": "Yahoo Finance France",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa2FYSEZpeEJvRGlCUkdDRmN4ZVIzenNVQXhZMVo5U3Z1VE1hY3J6TEdySmNGRDhSVG9tMl9JaHZ4TTRUdXlZSUpvSEJybHd6SExObnQ3R3NJc0FrM3dDRkZNaHlISVpkQU5fbGV6NWlfSTRDRlk3VHJJMG9MZTE0UTZEYV9GcVNqQjJWM2QzRTRfaTA?oc=5"
+              "name": "Pasquale Pillitteri",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWTZzM3RiUmpaSDBBWGN4NEYycmpUWkJhTVlLcG9sN05sU3hjZ2c1VDRiMWctNmZWZXVSaHFHNGw0MDdyWEI5NEU2Vkw2bjloWFVtNFpCakctY3NnakhOaS1oN2JTMW5VN3FkQjRJZFcwVmRldGxZN044UTVhZ2Q1V1NwUjlFSUVDREVER3dIbjEwX2pFaDk0?oc=5"
             }
           ]
         },
         {
-          "title": "Interview d’un agent IA sur le rôle du bras droit dans les entreprises",
+          "title": "Intégration de l'intelligence artificielle dans l'automatisation des tâches",
           "bullets": [
-            "Un agent IA explique comment le rôle de « bras droit » a évolué avec l’automatisation",
-            "Il souligne que les IA remplacent progressivement les assistants humains de haut niveau",
-            "L’interview met en avant les bénéfices en termes de productivité et de coût",
-            "Elle alerte sur les enjeux éthiques liés à la concentration du pouvoir décisionnel"
+            "Le recours conjoint aux algorithmes d'IA et aux outils d'automatisation transforme les flux de production.",
+            "Ces solutions permettent de réduire la charge opérationnelle sur les processus répétitifs.",
+            "Les déploiements couvrent aussi bien le traitement documentaire que l'exécution de scénarios logiciels.",
+            "Les entreprises y voient un levier de productivité pour moderniser leurs environnements de travail."
           ],
           "sources": [
             {
-              "name": "Les Echos",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONFlYbHNDNnpsQWR5VWJDdmJKVHY0QXZsb0tvWm1TQWxQUGs2TWd6VGJaQnZRZklQUWQwTUtqUXhGVmE1a0RrOVFHMHY2NFN2ZU1jZlNELVQzLVZNb0NnbGxVYVVSQXlnNUxGSXBzQ1Y4ODN0T3JGdnN6elo3ODhJMndDcXRxWWVvQ3Z4Y3BDRUQ2TGstcFJYNnZQelV5cFU3ZFJRelRJVjczXzZ2LThlSVgwYWJfTjV0NGp4RWtsS1dGdXppbzRxekRtVGR4bWRWbFpj?oc=5"
+              "name": "KarloBag.eu",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObk83UnJQeWtHVFZ5VGYzRGVYZmpuUVctZUpYQkZZRkhZeTdNUk52TUVVUlEzdFp5NTRDYy1zMnJuRlM0VE1WcHpubmFUbEpralpjQU1wWHBxWURQeW1mM3lnUjM4V3I2aVY3dm9oSFNjU284ekpfOHpDX0tUYzFueXJIQTRSNVowRlROSVdNUEVadUFGME1DM3QxQUVsdm5TWEk0RTlYN0NXcmtzanpRWGV0MFc1a3JlMU9OaVQ5aw?oc=5"
             }
           ]
         }
@@ -182,17 +351,47 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "Fab‑lab : nouvelles possibilités d’impression 3D",
+          "title": "Succès de KIRI Engine dans la numérisation 3D après des débuts difficiles",
           "bullets": [
-            "Le Fab‑lab propose des ateliers d’impression 3D pour les makers locaux",
-            "Des machines de dernière génération permettent de créer des prototypes fonctionnels",
-            "L’initiative vise à soutenir l’innovation industrielle régionale",
-            "Des formations gratuites sont offertes aux étudiants et aux entrepreneurs"
+            "La solution de numérisation 3D revendique désormais un cap de 2,3 millions d'utilisateurs.",
+            "Le projet avait pourtant commencé par un échec notable lors d'une campagne de financement sur Kickstarter.",
+            "L'outil permet de modéliser facilement des pièces d'appareils obsolètes ou des œuvres d'art miniatures.",
+            "Le scanner facilite la transition de l'objet physique vers le fichier imprimable en 3D."
           ],
           "sources": [
             {
-              "name": "Made In Alsace",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLWhOWTVoYXE5cW9wOVVkUWo2ZjUxNWhGNWtoMHdyZHpKTmJ4VkQ0aVBZMWg4S2RnWnNjVGt4TWtQSWRQSFlTTzZjdGpMZXJyWGtUenp6dGNpUC11dTBCV2U0bVBhdm8tTHZSbE4yZ0hoNmJrR0hVS0RsX2hFZW55aDIzck90R2owd3pBbEp3VURHX2txSUZEWXRjNzU?oc=5"
+              "name": "3dnatives.com",
+              "url": "https://www.3dnatives.com/kiri-engine-numerisation-3d-14122026/"
+            }
+          ]
+        },
+        {
+          "title": "Un support personnalisé pour manette de jeu conçu par impression 3D",
+          "bullets": [
+            "Un créateur a élaboré un support sur mesure dédié à la manette DualSense de Sony.",
+            "Le projet a nécessité deux semaines de travail complet, comprenant des phases de peinture minutieuses à la main.",
+            "L'initiative illustre l'intérêt des passionnés pour la création d'accessoires personnalisés via l'impression 3D.",
+            "La finition artisanale a permis de transformer un simple modèle plastique en pièce de collection."
+          ],
+          "sources": [
+            {
+              "name": "GameGPU",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMGtZb3NMdDhwVTNLUHI2bFUwcDdma3dXdWlnRFNVN0F0Y2Q5bzdmUFZoblllN0VSYllzS0JNWFk5bG16cDgxUTVaQmlZa29Dc0dSWE5zaFpkRDNZZmJxeGpmRDFOakxOb205UUJkWTlsamItbDdRd2lOWk1GSkhqUFJ5eElGUzVFbkNMdTNLNHV5UFMxN1k4SXNXQXVUdWJWZlJ4MlF4bTZIVzJIdDJoMVJMc2tqS2FKTURCaHpaSUZhMXE3Q1NYV1dZYWNqc2phRW9vejJ3T3F5ZzBE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Revue de l'actualité hebdomadaire du secteur de l'impression 3D",
+          "bullets": [
+            "La publication spécialisée Les Imprimantes 3D a mis en ligne son 571e récapitulatif sectoriel.",
+            "Ce numéro compile les dernières nouveautés concernant les machines, consommables et innovations de fabrication additive.",
+            "Il offre une synthèse aux makers et aux professionnels sur les projets communautaires récents.",
+            "Le secteur continue d'évoluer entre innovations industrielles et applications grand public."
+          ],
+          "sources": [
+            {
+              "name": "Les Imprimantes 3D .fr",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQZDN4WXFyc05iQWppd2tNSWR6SkNQbWtpS241Zl9XWkNhaWVlVXdZd3d2eDlfX1ZVQmNlbDBQRUdQMEpnRGU5QmZNSVBNLUUtR3ZCdWZtVzZqcTJMSGkyNjhXRVY4eWlNVjZSY0pYNnNhaFl5UUE?oc=5"
             }
           ]
         }
@@ -202,17 +401,77 @@
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Arnaque à la fête foraine : comment récupérer son argent",
+          "title": "Piratage fiscal : la CNIL sanctionne l'administration des impôts",
           "bullets": [
-            "Des escrocs utilisent de petits papiers, ficelles et pinces pour tromper les visiteurs",
-            "La loi interdit ces pratiques frauduleuses et prévoit des sanctions",
-            "Les victimes peuvent porter plainte et demander le remboursement auprès des organisateurs",
-            "Des associations de consommateurs conseillent de vérifier la légitimité des stands"
+            "L'autorité de contrôle des données personnelles a formellement épinglé la direction des finances publiques.",
+            "La décision fait suite à une fuite d'informations ayant compromis les données de plus d'un million de personnes.",
+            "La CNIL pointe des défaillances dans les dispositifs de sécurisation des données des contribuables.",
+            "Cet incident remet en cause la robustesse des systèmes numériques de l'État."
           ],
           "sources": [
             {
-              "name": "Reda KOHEN",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdll6ZndqdnNIUFJKekFTTWU2aGVQLXl2NW5XLVVBWTluLTN6ckQ0S3U0ZnhJNXpiNEYtdnhMZjBoZ3QzdXo3Y3N1dVRwSFN5QmdJcGRiS0RLODMtcEhJUE13cXJjRFBMV3I0UzBlMVF0c2liaVZWX3lTN042VnNTUG5HRlUyMV9qRlFQQk41N0g1WlhQVXJselR5TUhmOThQSllkUTZQWTdQdw?oc=5"
+              "name": "French Breaches",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU3RyWnpoSnZHUVNpQUl1dG1QWVVQaXRzUkdlRHZSNDBjMU9rQ2Q3Qk5lQjlxMUd4eVBpYzRjdlFjRmJONU8yWVdYU3hkYnVaclp2N3otTXRaWm5fY2x5NHI3bklSZXNnYXE3cjZ2cTh3S3B0Y0F6OWMxYTRzRXRnbXhzTWh0UlJlRks0?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Projet de budget Lecornu : une hausse fiscale de 15 milliards d'euros en débat",
+          "bullets": [
+            "Le cadre budgétaire porté par l'exécutif prévoit des prélèvements supplémentaires estimés à quinze milliards d'euros.",
+            "Le plan cible des ajustements pour rétablir les trajectoires des finances publiques nationales.",
+            "Les arbitrages continuent de susciter de vives oppositions au sein des forces politiques au Parlement.",
+            "Les contribuables et les entreprises surveillent les barèmes finaux qui seront votés."
+          ],
+          "sources": [
+            {
+              "name": "TF1 Info",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbnBJYlB2RlBpQnVtTF9QU2ZpNGZaN2R1ZVJ2b1ExNVE2ckJCeFBaOWtMQ0VBSVBydXdmbFpVY0dyY0JlM1BLN3ZQN0puSTJ0LW1JTUl5N0dFZlZ4YVc2aUh3VkxWXy1ILVJDbTBFWENnR21MUmtCb0czTHhGaC1CQVZpTnkyOFh2cXk4U2FISVF5VkdFSXdVNDd0X1B5S1FOSnVPYW5FUjEtaEQ3V1Jxc1llR0V5RXdwdlFqTV8yMlloQmp6QzdmaURPTno3QXc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Exonération de CSG pour les retraites : les seuils applicables en 2027",
+          "bullets": [
+            "Les barèmes de revenus régissant le paiement de la CSG sur les pensions de retraite ont été précisés.",
+            "Des plafonds spécifiques fixent l'accès à une exonération totale ou aux taux réduits de cotisation.",
+            "Les retraités dont les ressources dépassent ces limites subiront un ajustement de leurs prélèvements.",
+            "Ces seuils révisés entreront en vigueur pour l'année fiscale 2027."
+          ],
+          "sources": [
+            {
+              "name": "Ouest-France",
+              "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNRDA2UmhnaF9yUGFJQUZDRjQtNi1XVDR0Sm5CRkNBcGowRlZNR1YwZGRLc09pTmJtQ0dudGg2RVFEMk9RMjBqZ0dlQ252djU4aXQxS182QUROZW5aXzVldHNqcjkwb0h2aFZ2a29vd2NMX2M1WEEzMXpFam9hay11OUpLblp0Vks4UktNX0hfM1l5LTFFSFd4U3NPNkhRRDFGQ0lkbVRRQWNuRTd3WWw3TmNHaDRSYzM0ejlKVDFUWDB5emYyX0ZIWE5ROHB2Q1hnSG51bkx1VTVCeUpoM3gwRWhkeGZ2aU5tRThJaEp6R0ZLaFoxTGttSngwYXlYM0Q0T2FIT3lPYW00SWtTQVlNT2xFSVpaRW9pYVpUek14azh3aExyTWlqMjhLRQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Défiscalisation 2026 : échéance imminente pour les déclarations et investissements",
+          "bullets": [
+            "Les contribuables ne disposent plus que de quelques jours pour réduire le montant de leurs impôts de 2026.",
+            "Les versements et placements ouvrant droit à réduction doivent être enregistrés avant le 31 décembre.",
+            "Les dispositifs concernent notamment certains produits d'épargne ou dons déductibles.",
+            "L'anticipation de ces démarches permet d'ajuster son imposition finale sur l'année écoulée."
+          ],
+          "sources": [
+            {
+              "name": "LégiFiscal",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVpGSFBxNGU0V2V6MWhBelBQcEFNQjBSLWNFd2xvcGtRZk5qdXhaVEJhazhrR1dVdWZiRjNBckFUalFoQ2wzcS1jWHY2cXFJNUw2NEFRbmoyUEt0NG5JMWdwdVlScXV0bHIxd2x5VGEtZVlFRjFRUlUxcU5ZenE4NGRTT3hBY3NaaVMwWUlWdEEteFFTbE9aU0xmVXVlcXFIcmxoVlhGRQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Mise en garde contre la technique d'escroquerie du sac plastique abandonné",
+          "bullets": [
+            "Une nouvelle escroquerie de rue consistant à déposer des sacs plastiques au sol a été repérée.",
+            "Le subterfuge est employé pour piéger les passants et leur dérober de l'argent ou des biens.",
+            "Les autorités appellent les usagers à la vigilance face à ces objets suspects abandonnés sur les trottoirs.",
+            "Plusieurs cas similaires ont été documentés ces dernières semaines."
+          ],
+          "sources": [
+            {
+              "name": "NeozOne",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb2VPakM5QW0zRnl2aVUzaVB0d2RTc1hRdUFXNGY3ZEJfdXJJSHNKaUFBTHdYNDBZejJjVS1tbVZiQ2h0T0NrWUE0cGFqNldvMHVXY2JjU3dadW01U2Z0SjJCaGQwNGpuSG5KcWh6RWN6Yjd5SmtVZVVxYjA5UTBmRzZpN1VtcnlWYWZrWTQ1R3kwcFV6ZnlwYXZOUmhuT2hpMkRJWE1jT1pQR0h5bkJV?oc=5"
             }
           ]
         }
@@ -229,7 +488,7 @@
             "Date : mardi 15 décembre à 02h15 (heure de Paris)",
             "Stade : EverBank Stadium",
             "Diffusion : à confirmer",
-            "Classement : 1er de l'AFC Nord (8-4)",
+            "Classement : 2e de l'AFC Nord (8-4)",
             "Adversaire au classement : 1er de l'AFC Sud (8-4)",
             "Actus du jour :",
             "📰 Le départ d'Aaron Rodgers est peut-être la meilleure chose qui pouvait arriver aux Steelers (DAZN)",
@@ -267,12 +526,12 @@
             "Date : mercredi 16 décembre à 17h00 (heure de Paris)",
             "Stade : Parc des Princes",
             "Diffusion : M6 , beIN Sports 1",
-            "Classement : 1er de Ligue 1 — 32 pts en 13 matchs",
+            "Classement : 1er de Ligue 1 — 35 pts en 14 matchs",
             "Ligue des champions : 3e de la phase de ligue (14 pts)",
             "Actus du jour :",
-            "📰 PSG - Paris FC : Le PSG remporte le derby sans forcer, ça fait 11 victoires… (20 Minutes)",
-            "📰 Le PSG connaît son adversaire pour la finale de Coupe intercontinentale (Foot Mercato)",
-            "📰 Coupe Intercontinentale - Le PSG connaît son adversaire pour la finale ! (MadeInParisiens)"
+            "📰 Coupe intercontinentale. Adversaire, horaire, lieu diffusion TV… Tout savoir de la finale avec du PSG (Ouest-France)",
+            "📰 PSG – Mamelodi Sundowns sera en clair à la TV (Sportune)",
+            "📰 PSG : le groupe pour la Coupe Intercontinentale avec Doué et Kvaratskhelia (Foot Mercato)"
           ],
           "sources": [
             {
@@ -280,16 +539,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "20 Minutes",
-              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRDlZanY0OTRmMWxQdFNUajlRLW5PLU11aHFrNFNHa0cyT05WNzdOM0pEakhjdDh1WXFnejZuczJVZ0pDMGg0a05pSnhFQ2xtUzBZeF9vaUlQalFvT09LemcybDVSM2V3Tml4dDlrTUM4U0V1Q0V1cW9uMFpSOE9TOVl6YzVTWW02a3VaNXU4SXhLYmJtZXBnZ3lYSzJFa1dSM0IyamlnUWFBNGFPNzNXeXNxS19lNUNnTzY3bE1BRGNtQTh1YlFUX1JoSHZ1UFZvS0N6V2RoYzNXTkw5NjEySm93?oc=5"
+              "name": "Ouest-France",
+              "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPVE43VDZOZzVTeUUtUWlMdk12dVQzS2hCbmRNZXp0blBudGM2c3ByLUdHNjNXSF8zWmp2UnRiV3FwNFZ4QU9XaHZfbWtRVjlpb2NONXMwTXJJalB2alBDbUFnWlRoRmtGRk5leDZLbi1fbEFjLTlQVC14SElGUGpYTTRxQXNLZHV1cUNKVkp1QmNyVkdSdE00UjBDa3hkbDFzenVzRUVjc1N4M2pXNFY3WHJHWmlvanZicHJ3dGRiRWdZRkI3bURuRWcteFFRWHVUNExVV0c2d3Z3dkt3MlB1VEhnaU5qd2VhRXZnSUFWU29fa045Y2ZfUnlDSk5DNGx2TDNGZVVELUsydkNNTnQtQTBfUWI?oc=5"
+            },
+            {
+              "name": "Sportune",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV1NXZlpJNGxGNTMtWmpOQjBkaFpWRkppa2RLbi1DeWdOSE9ESjI3UWR5bkFVR1BuNmJBZTFvX2tGbzJSVGlTVkZBQTFndG9qdHVNbmNWcmRnLUNBZWx4bFZjOFFtYTZCams1Qk5SdFFwTDhIeDZMdUVHbjg3RkFCQXUtcTlrZ1BzdlQ4MFdHSlZTVVZId3VUSkQ3ZkNTckR6TjNTV2Z5NA?oc=5"
             },
             {
               "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaWFzUmxGbUlDODJIeS1lY1drM2syLWZ1aVR1X0tsbERRX1Y4TnlSTEN2LXd1bG52Ty1iSjVENW54RVVwaHVYSnpfWDhnVG82STROU3FJMDJnT0Q5XzZHZ3JaVXFwblN4ekdqckp6RkRYREZ0cG9CQ2RoM1FpZS1aZTRrUTlUR0VuUTlRLWFrc3BBSGRWOGlxU0p4dFRjSGFEMmU0bkpJM2I0RmQ3Zk1CcmxYYWJaR1JqS0E4?oc=5"
-            },
-            {
-              "name": "MadeInParisiens",
-              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYmRZOWZOMlYzR2lzZFJGTGhIeXFXRzNpQk8wSWg0Q1J3ZzlZaC1JNkExaDdEWjZPdUJLcVBwd24tTVotbnk5SWRwNnZUSlUxcjBnNTRONnlNWkJ5M0lidzA0NGE3eXVheGhtSnJ5emRtcVJVR1ZBdzZ5ZTFRZnduanlPay1ObzkyM2VTdDhvNi1QOU94U0s5M0F5MTdUV3RaVnBwbmdibjdpUnM4a1hucjhIQmswdDh1Z2pwVmFQeUZhbGhBbHM4bTItZ0dYMEU?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc01YdWl4NUhaeUdodGtvMU9IMnhUbUd2a3lWSThYdXV1YVhtbW8wZ2U5S2JpUW45MU5RNHFZbVI1SFZnR1ppWkFoOXo2MFVWR2pzamRQRHdnUFFFeGFmVHBOYVFzdXFJM2NQeFJuaDgyZHJIM2Q2bkptSWVndmlCcFVJRkhsd2s5OXI3YkQzVVBGRzhNWGpsYkViamtrVkFfeWtNMEgteDNqNjF0QUsxRzR4U01BMkJuQVNNZ0Rn?oc=5"
             }
           ]
         }
@@ -301,9 +560,10 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "New England Patriots – Minnesota Vikings · 00h15 · beIN SPORTS 3 · rediffusion",
-            "Cincinnati Bengals – Kansas City Chiefs · 19h00 · beIN SPORTS 1 · direct",
-            "San Francisco 49ers – Los Angeles Rams · 22h25 · L'Equipe · direct"
+            "Green Bay Packers – Buffalo Bills · 02h15 · beIN SPORTS 1 · direct",
+            "Cincinnati Bengals – Kansas City Chiefs · 11h00 · beIN SPORTS 2 · rediffusion",
+            "San Francisco 49ers – Los Angeles Rams · 13h30 · beIN SPORTS 2 · rediffusion",
+            "Green Bay Packers – Buffalo Bills · 16h00 · beIN SPORTS 2 · rediffusion"
           ],
           "sources": [
             {
