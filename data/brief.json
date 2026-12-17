@@ -1,5 +1,5 @@
 {
-  "date_str": "Mardi 15 décembre 2026",
+  "date_str": "Jeudi 17 décembre 2026",
   "audio_minutes": 11,
   "read_minutes": 4,
   "rubriques": [
@@ -7,12 +7,12 @@
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Nino, Victoire et Virginie",
+          "title": "Aujourd'hui, on souhaite la fête : Gaël, Judicaël, Briac et Daniel",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/15/12/2026/15-Décembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/17/12/2026/17-Decembre-2026.html"
             }
           ]
         }
@@ -22,32 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Présidentielle 2027 : Gabriel Attal abandonne la primaire et justifie son maintien",
+          "title": "Présidentielle 2027 : la Constitution de 1958 jugée insuffisante face à un possible virage autoritaire",
           "bullets": [
-            "Le candidat de Renaissance Gabriel Attal renonce à organiser une primaire",
-            "Il explique les raisons de son maintien dans la course",
-            "Cette décision intervient alors que la campagne s'intensifie",
-            "Impact potentiel sur l'unité du parti et les alliances futures"
+            "Analyse comparative avec la Loi fondamentale allemande",
+            "Met en lumière les limites perçues du texte constitutionnel français",
+            "Interroge la capacité du cadre juridique à prévenir des dérives autoritaires",
+            "Suscite le débat parmi les juristes et les acteurs politiques"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-gabriel-attal-enterre-sa-primaire-et-justifie-son-maintien_6821787_6205049.html"
+              "url": "https://www.lemonde.fr/idees/article/2026/12/17/presidentielle-2027-la-constitution-de-1958-manque-de-remparts-contre-un-virage-autoritaire_6822500_3232.html"
             }
           ]
         },
         {
-          "title": "Présidentielle 2027 : Laurent Nuñez reçoit les formations politiques pour fixer les dates du scrutin",
+          "title": "EN DIRECT : Jean‑Luc Mélenchon surpris par le calendrier judiciaire après le rejet de la QPC de Marine Le Pen",
           "bullets": [
-            "Laurent Nuñez, ministre de l'Intérieur, organise une consultation le mardi 15 décembre",
-            "Les partis politiques sont invités à proposer les dates du premier et second tour",
-            "Le premier tour est prévu le 18 avril 2027 et le second le 2 mai 2027",
-            "Cette concertation vise à assurer la légitimité du calendrier électoral"
+            "La Cour de cassation a refusé de transmettre la question prioritaire de constitutionnalité de Marine Le Pen",
+            "Mélanchon qualifie la décision de « très surprenante »",
+            "Cette décision intervient dans le contexte de la campagne présidentielle 2027",
+            "Le calendrier judiciaire pourrait impacter la dynamique des candidats"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-laurent-nunez-recoit-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-presidentiel_6821351_823448.html"
+              "url": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-apres-la-decision-de-la-cour-de-cassation-de-rejeter-la-qpc-de-marine-le-pen_6821351_823448.html"
             }
           ]
         }
@@ -57,33 +57,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Royaume‑Uni : appel aux armes face à la menace russe malgré une défense affaiblie",
+          "title": "Donald Trump bloque à la dernière minute un veto contre une loi de transparence sur l’affaire Epstein",
           "bullets": [
-            "Le chef d’État‑major britannique a prononcé un discours le 14 décembre",
-            "Il a appelé à renforcer les capacités militaires contre la Russie",
-            "La défense du Royaume‑Uni est jugée affaiblie par les analystes",
-            "Cette prise de parole intervient dans le contexte des tensions en Europe de l'Est"
+            "Le texte visait à renforcer la transparence pour les victimes de Jeffrey Epstein",
+            "Trump a exercé son pouvoir de veto peu avant la promulgation",
+            "La mesure aurait modifié le cadre juridique américain sur les enquêtes de grande ampleur",
+            "Le blocage suscite des critiques de la part des organisations de défense des droits"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/15/au-royaume-uni-face-a-la-menace-russe-l-appel-aux-armes-d-une-defense-britannique-affaiblie_6821788_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html"
             }
           ]
         },
         {
-          "title": "Algérie : multiplication des demandes d’extradition à la France",
+          "title": "Mines de cobalt en RDC : des zones dangereusement radioactives",
           "bullets": [
-            "L’Algérie a intensifié ses requêtes d’extradition auprès de la France",
-            "Les demandes concernent plusieurs affaires judiciaires en cours",
-            "Le dialogue judiciaire entre les deux pays reprend de façon timide",
-            "Ces échanges pourraient influencer les relations bilatérales",
-            "Le contexte juridique reste sensible pour les deux États"
+            "Des documents confidentiels obtenus par Le Monde révèlent des niveaux élevés de radioactivité autour des mines",
+            "Le problème touche les travailleurs et les communautés locales",
+            "Le cobalt, essentiel aux batteries, est extrait dans des conditions sanitaires précaires",
+            "Cette situation alimente le débat sur la responsabilité des multinationales dans les chaînes d’approvisionnement"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/15/l-algerie-multiplie-les-demandes-d-extradition-a-la-france-alors-que-le-dialogue-judiciaire-reprend-timidement_6821779_3210.html"
+              "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html"
             }
           ]
         }
@@ -93,32 +92,17 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Haute‑Saône : perturbations de la circulation du 14 au 20 décembre",
+          "title": "Les procureurs demandent une réforme de leur statut pour éviter les suspicions de conflits d’intérêts",
           "bullets": [
-            "Des travaux et incidents affectent la circulation dans le département",
-            "Les gênes concernent plusieurs routes principales",
-            "Les autorités locales ont publié un planning des fermetures",
-            "Les usagers sont invités à prévoir des détours"
+            "Le texte propose de clarifier les missions et l’indépendance des procureurs",
+            "Il répond à des critiques récentes sur la gestion de dossiers sensibles",
+            "Le projet est débattu au sein du Conseil supérieur de la magistrature",
+            "Une réforme pourrait modifier le cadre juridique des autorités judiciaires"
           ],
           "sources": [
             {
-              "name": "les affiches de la haute saone",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMzRpLXdIRkg2VVlCcjBWby15MjlZa0VBWkxLUFBRUjN0SmpuQmRwMlV1c29jSVlFdXdiZXVoUzFEcTlVbTRqeUZGZ2pKdzVuSHFBcUFLTG1QOTk5Q3hYX3FNOVVuMnVmZ05hYnpNSnFDNVFJWl9GYXhkcUwwZ3ZESFFMWkhjYzNxMmVvaXNDWGtRVVpYeTV6aGd4T3RwRzU0NDdoUEt1aEdYQWVISTFWTEdHU3otc2tN?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Lilian Renaud à Rioz 2027 – Billets et programme",
-          "bullets": [
-            "Lilian Renaud se produit à Rioz en 2027",
-            "Les billets sont en vente via le site officiel",
-            "L'événement fait partie de la tournée \"de l'Essentiel Tour\"",
-            "Les informations détaillées sont disponibles sur la page d'achat"
-          ],
-          "sources": [
-            {
-              "name": "JDS.fr",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV0VSTDFlemhYNmZzbXppRW51clZGQUs3WHFscm5xdWtwMXZIa2kwU0d6WnVlWkNmMDcyczgtSzhtc1NON0p4ekxsRzk0Wk91MlNKTXJiQnk0WHJERTF3ZjVJYXB6RzdpeG1PM1NneUFTQS1EeWpHV1pEN1hDa0pZaDREeVBYaVBpZjZobm02eGJsNXhfS291NA?oc=5"
+              "name": "L'Est Républicain",
+              "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQdjZWUk1mTTlaa25lVVhMMHVlM0dpZTV5S19iUS1zcTA5NmNhbmhYUWQxS2N6MHBuMTQzUUUtcXJIUzJZTDNPWjV3T3NiN2NJRlp2dkNDX3JsZ2FfVG14R2ZwSjh5Q3FrOVN3U25SbjkxYTFiY1NDVVNsenFWclRsR0trakZ6cml3cmdPaVdMUTk2NTlBMmlQODljZGJUbHlPQ0FOZU1MZHk4M0hMMG8zdEZwSlpleEk5NmhlNU54RDJ3QkV0Qnh6NXdUU0YzQ1g4YWN0QUFhVmFTZVVoVjF1VmJwRjVmRzgwbm9qQ2IxMUR1Q1A3cnZ3eFh1cll3Z0VNSjMyMUd2TUNDWTUxRFhDbHY3Q25yOG1XWWlDSWZwdWdMYUtNejV0U1lTektEQQ?oc=5"
             }
           ]
         }
@@ -128,32 +112,17 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "iOS 27.3 disponible : nouveautés pour iPhone",
+          "title": "Volkswagen adapte son électronique chinois aux voitures européennes tout en conservant Rivian",
           "bullets": [
-            "Apple a publié la version iOS 27.3 sept semaines après iOS 27.2",
-            "Cette mise à jour apporte plusieurs améliorations système",
-            "Elle corrige des bugs signalés par les utilisateurs",
-            "Les iPhone compatibles peuvent la télécharger immédiatement"
+            "Le directoire décide d’ajuster l’architecture électronique développée pour le marché chinois",
+            "L’adaptation vise à répondre aux exigences réglementaires européennes",
+            "Volkswagen maintient son partenariat avec Rivian pour les véhicules électriques",
+            "Cette stratégie reflète la complexité des chaînes d’approvisionnement mondiales"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/tech/2401449-ios-27-3-est-disponible-quelles-sont-les-nouveautes-sur-iphone.html"
-            }
-          ]
-        },
-        {
-          "title": "Euro 2027 : les prochains billets ornés d’oiseaux",
-          "bullets": [
-            "La BCE a annoncé les nouvelles séries de billets en euros",
-            "Les dessins incluent le martin‑pêcheur et la cigogne blanche",
-            "Ces motifs seront introduits à partir de 2027",
-            "L’initiative vise à valoriser la biodiversité européenne"
-          ],
-          "sources": [
-            {
-              "name": "numerama.com",
-              "url": "https://www.numerama.com/politique/2401607-martin-pecheur-cigogne-blanche-decouvrez-les-oiseaux-qui-orneront-les-prochains-billets-en-euros.html"
+              "url": "https://www.numerama.com/vroom/2402997-volkswagen-va-adapter-son-electronique-chinoise-a-ses-voitures-europeennes-mais-garde-quand-meme-rivian.html"
             }
           ]
         }
@@ -163,32 +132,17 @@
       "label": "Applications · no-code · automatisation",
       "sujets": [
         {
-          "title": "Floride enquête sur l’agent IA « Muse » de Meta",
+          "title": "Meta déploie l’agent IA Muse sur Windows pour automatiser les tâches quotidiennes",
           "bullets": [
-            "L’État de Floride rejoint d’autres États à enquêter sur Muse",
-            "Les autorités craignent des risques liés à la vie privée et à la désinformation",
-            "L’enquête porte sur la collecte de données et les algorithmes de l’outil",
-            "Meta devra répondre aux exigences réglementaires locales"
+            "Muse est intégré aux systèmes Windows pour assister les utilisateurs",
+            "Il propose des fonctions d’automatisation de la rédaction, de la planification et de la recherche d’information",
+            "Le lancement s’inscrit dans la stratégie de Meta d’étendre l’IA générative aux plateformes grand public",
+            "Les premières réactions soulignent le potentiel d’efficacité mais aussi les questions de confidentialité"
           ],
           "sources": [
             {
-              "name": "Boursorama",
-              "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQWGxCVDlpREs5c3Z5VExoUEhEaE4zckJYS3J0bFI0Nmp4OEx6dmVRc0FOc3Z1aWxpOVhBTktKQXhQbVRPUHpBZ2JqcWRCcm1pYV9kaVZldDViVjVrRTItc0FLbVYtLUI5aWJ2RVdlaGZVNXRZalQ1MUdEeFRGdWhOa3RIaHNma2s4czZFcVpMRFpDQjZHS3VaeWhCcnlkUTd5cGw5TFYwY1RicEJUSFd5X0ZIN3VHUGlkRGtNazF4OHRyaXViTFJJZDZRenVtU3FCVlNpeVlZUThZLU1EaEhUVTllNkdxTnhzME9UdWRSWGFHQVAxVDBrRnNzN2dYVUZOQ3Fqa0RHVGN6ZTZ4VTRKYUdpRkFycmdrV2wxRU1PbFlRbGN60gGqAkFVX3lxTE44SlluQUFfOHBUWnhrNEE3T1hhSkF5VkVLRV9zVjdjQldrVDBMSEw1cVhXOGt2SjhNZ0ZmRWJLOTVUZ1pKdU5JNV84MndaREdkV051VEwtWXZwbEdRSjRhbllLa0VIUmp6NmVDcmFsTXMzbE5MX2l4bkVkNldQRkE1N2FLZG4wV1ZfXzZoT3BtYjRuU3hkMTJ2RHFOWHV5bkhxdl85TTFJSDd3UnNRRC1DeXJibXBBbTFrVng3d1I3VFM0emhRM0RWN1VwcGFGZG9acEllWGZOcFlURWthTmNpV2kyelp5UHBKdndVMkpqTUhLNUF2Y3MycDNRWUgyV3JyNjE1WUdKa0Y1X1RmVXhzMGtOTDRJVE1FYWNLa18zUjJpX1MtQmp2Z3c?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Google lance Gemini, agent IA pour automatiser les tâches quotidiennes",
-          "bullets": [
-            "Google a présenté Gemini, un agent d’intelligence artificielle",
-            "Il est conçu pour automatiser des tâches courantes comme la rédaction ou la planification",
-            "Le service sera intégré aux produits Google existants",
-            "Lancement annoncé via un communiqué sur le site officiel"
-          ],
-          "sources": [
-            {
-              "name": "Investing.com France",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUzUxWHdWQXRFaUFZVlp3a1VlRFFRc00yRW5OZ2xiV295Nmw2UE54ZXpyZ3VIdUxZb3IyOFlwRS1QOWRZazRUMkg1Qy1sV25oZmNROFRWZkZqd25nT204LTQ1WE95OWM1bmhydTZ0ckxxcUU3NGt0OXI0YU1zLWJ2MHJCU3VSZE9CSXJCbVg1TVBsTVFSYnJjclRHRFFHNnB4azdGMy1TcWEyZ3Z6TjBLZHJLbVFLYm0yUmxNZUtKTnFUMWR4VHh3?oc=5"
+              "name": "Siècle Digital",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQXzlFa2N3SlZldUNIN1lqTmVMTnBMdzdVTTI1XzRRZ29fM1hwcjBSZXJVRDEzdnF6cXVqU0dwVVZzNW9hRnhJSWptTS1sTzF2TG5GUXJ1dF9zaGhJbm0zVmc4OGFQZHYwNXI0eXFyWmFubGhxYWFsMjlzTllEZXk1Zm5yR3Z3ZFUtckFCRDR6MGhFT2VzZ0JJemtUY3hDMUI4SjdXVFdpWjg3VjNRc2toY01vWkZSb0FHeHZvOGVVcDJmZmho?oc=5"
             }
           ]
         }
@@ -198,17 +152,57 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "LEGO imprime en 3D le mécanisme de sa nouvelle horloge",
+          "title": "NeVA : un module de 50 m² imprimé en 3D en 25 heures",
           "bullets": [
-            "LEGO a développé une pièce imprimée en 3D pour une horloge nouvelle génération",
-            "Cette technologie permet de créer des mécanismes plus complexes",
-            "Le prototype a été présenté lors d’un événement dédié aux innovations LEGO",
-            "L’initiative montre l’intégration croissante de la fabrication additive dans le jouet"
+            "Le projet démontre la rapidité de construction additive à grande échelle",
+            "Le module a été réalisé en moins d’un jour grâce à une imprimante industrielle",
+            "Cette prouesse ouvre des perspectives pour le logement d’urgence et les structures temporaires",
+            "Le succès du prototype suscite l’intérêt des acteurs du bâtiment durable"
           ],
           "sources": [
             {
               "name": "3dnatives.com",
-              "url": "https://www.3dnatives.com/lego-piece-impression-3d-15122026/"
+              "url": "https://www.3dnatives.com/neva-impression-3d-construction-17122026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "À savoir · vie pratique",
+      "sujets": [
+        {
+          "title": "Condamnation d’un père de famille près de Lyon pour préjudice de 750 000 €",
+          "bullets": [
+            "L’accusé visait à devenir inspecteur des impôts avant d’être jugé coupable",
+            "Le préjudice estimé à 750 000 € concerne une escroquerie financière",
+            "Le tribunal a prononcé une peine de prison ferme et une restitution partielle",
+            "L’affaire illustre les risques de fraudes dans les démarches administratives"
+          ],
+          "sources": [
+            {
+              "name": "Midi Libre",
+              "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOb3hvM0MtU0E0X3Nkd3dENW9CR3c1NVFmME9oTWJwbFJZbWI0X0xLYmVEbkRQNE90Q0k0VExDU0Jnd2xXekdvV2p6d2U0dmJDRWt0UzhSay1RWHZtaUo3MUxrbE9EeVByYTNLRm90aU9JUzJ3Uk11R1RRMHpsSUwwVFU2cVR2U2ZDTllBV1kxUThBa3BKcXJiYkFMaGxWSWpwVDFFYWpPeC01bVhKY1RzNUY1Q29UZlNUYS1mY1JNRVFHMkFsSFhGYmNJVV93VUJaZi1lMGFLMzRiLTBsMjFkTWdiTGZoSjhyRFU3YmE3SEtMOTBkcmNQVktkcjFOUTg?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sport général",
+      "sujets": [
+        {
+          "title": "Euro de handball : la France se qualifie pour les demi-finales après la victoire contre la Croatie",
+          "bullets": [
+            "Match décisif du tournoi européen de handball masculin",
+            "La France a battu la Croatie pour accéder aux demi-finales",
+            "Cette performance renforce les espoirs de médaille pour la France",
+            "Le résultat impacte le classement final du championnat"
+          ],
+          "sources": [
+            {
+              "name": "Le Monde.fr",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ1RBckszXy1uZWpuTHItS3RZdWV0R3VmN3JkemVGN0ItZ3NkTGRpWFJPNzFqWDM5NXkxUkh6d25lYXluS3FmWV9sdHdKRVU5cklpaWtleTh2RTlITW5yNWxEWEoyQmxiRDYzMjBBZUFCdktkNkU3Vkp5d3FpeVdqMmYtMm9HMEZkdnlSbU9pV29xSmFSdEw2OEM1TXhPQjV5YjhYMVEwUFdnRDJGdG55X3ZNSm16RkdGM0RkUS1BUEc3NjZKWWdjcEJGSFJaNTV3MUtoTVVvTS14WGlRSEltSEJtc0VPYkU?oc=5"
             }
           ]
         }
@@ -218,19 +212,19 @@
       "label": "Sport — Pittsburgh Steelers",
       "sujets": [
         {
-          "title": "Prochain match : les Steelers à l'extérieur contre Jacksonville Jaguars",
+          "title": "Prochain match : les Steelers à domicile contre Baltimore Ravens",
           "bullets": [
-            "Adversaire : Jacksonville Jaguars (à l'extérieur)",
+            "Adversaire : Baltimore Ravens (à domicile)",
             "Compétition : NFL",
-            "Date : mardi 15 décembre à 02h15 (heure de Paris)",
-            "Stade : EverBank Stadium",
+            "Date : dimanche 20 décembre à 19h00 (heure de Paris)",
+            "Stade : Acrisure Stadium",
             "Diffusion : à confirmer",
             "Classement : 3e de l'AFC Nord (8-5)",
-            "Adversaire au classement : 1er de l'AFC Sud (9-4)",
+            "Adversaire au classement : 4e de l'AFC Nord (4-9)",
             "Actus du jour :",
-            "📰 McCarthy : la pluie sera un facteur décisif dans le match face aux Jaguars (DAZN)",
-            "📰 Colts vs Steelers score : statistiques et résumé | NFL Semaine 5 (懂球帝)",
-            "📰 Aaron Rodgers viré par les Pittsburgh Steelers en NFL après avoir critiqué son entraîneur (L'Équipe)"
+            "📰 Le résumé de Jacksonville Jaguars - Pittsburgh Steelers | Foot US - NFL (L'Équipe)",
+            "📰 Jacksonville-Pittsburgh (27-9) : les Jaguars étouffent les Steelers sous la pluie (DAZN)",
+            "📰 Aaron Rodgers est libéré par les Steelers (RDS)"
           ],
           "sources": [
             {
@@ -238,16 +232,16 @@
               "url": "https://www.thesportsdb.com/team/134925"
             },
             {
-              "name": "DAZN",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMjRFUXdldWpINWJQWTZhbzktU2EzZk5DNFZmcGo0eDBBdXcxM2VoQjg3clJxejUwXzhsNXN3ak9aLWtQaDFOd1RjbDFJVHFEeGpVV3d1ZUlacnJkMEtxSVNweGU4UkE1SHVmaWpsTGpVY0NpQnhNTUhObDYyekdmWTgtMXhIbGhCd0JLQW9rMEFVZFhmUnJTY2FCbHhmSnZXeDJTN29TRm9keGlIM2VJNmdGZ29ZdV9XcElTbmdSaGtoUlBFc1VJOVRnVF9KUQ?oc=5"
-            },
-            {
-              "name": "懂球帝",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPZFBYZHQzYVpIbzhRelRJYWJneTFaeC11MWFGbk5LaDhpcTdDdFRKRlNLT3hsQlRMRG0yYXBReHdFRk9BczhYaUpjNmpfZmRkQWU4NGs4eVJpTnFUVDk4N1pYanB0WWh6VUhaQ2ExU3k?oc=5"
-            },
-            {
               "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdkZicy04c2FXclJ5Q3E4QVRtdFppaENLc0NzbmZQOVJNQVhsNEJ1MW02NnN6b2xvZ3hkWE5iUlN6bmlxTXlvbTRpV19HY3BLUTFxdlo0dmJvdWJPLWM2MW4yVVVuUGoyTzh1alpqX3R1MmoxN3UyRExOeEdIdmNjVC1Od1k5aVlUTUo1RUdMSFJaWnljRFkwMWxpeXJKS0RIWGJkRzcxSFdJV0ZVMUozcWRiQnNvWGhhZ3dtdkRGbjVkX25EMDdJUlQtSm1vRW9kendoclE5R3JnR093eFpqRVdvUE0?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOUluRUlQR1Bra2F2QXlyeFlGTktSUDZRcGo1ODVOdWZzdWprYTV1bnNsT09ua2J3ZWtjd0RSR2JXNzJSLU1XRERHS1hNdkg5cm5hZ01scVBXUk40bnVNcXZBYW9jRW9aM2w2dGFNeWxGelVoVXpsdUFwSzJLRTQ0NC1mNGNSblV0ZHRtTjkyTzhtSHhQSks4ZXg1QjY0N0ZYNm5uQ01sY01JNGQxOVNmUWVhN1c?oc=5"
+            },
+            {
+              "name": "DAZN",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVXlsSWZONUpraG4yc2FRcHBFZmtOSk9VVlg2ZHJuNlk3LUNFOUYzM29wQUVjRXplLUlSQjBsaWhxbkNNQTZidE1tNzZvMU8zbEZxT2hOSDl2MjhVak9hcmJSbE42ZkNkU29RcUtqVHlCN1hvUEd6SjlzNllsX3FrNlRTbUdDclJaX0hmMERqMThWLUZJRm01S0hkd0F5UkFYZFloTXFKbWd0YlJRS09uXw?oc=5"
+            },
+            {
+              "name": "RDS",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPalFEbS1PeGVRQWd4MVVSdWVtR2RRWVBjQXZ4ZzZ5NlZqbDBldFhETGZHM2ppMzRkNmtTb3VBa1lNZ2hRYUQwbnVzcm00YVFDTkI1c2ZKdms2ZlA3NXZkb29VVUw5ODhzX1JCNG94UkZNeFJWUV83TEMxNWZaQ0dUUmUwNnlURnNJZjVNM2FVZjBZdlJodGlJOTZWSUM?oc=5"
             }
           ]
         }
@@ -257,18 +251,18 @@
       "label": "Sport — PSG",
       "sujets": [
         {
-          "title": "Prochain match : le PSG à domicile contre Mamelodi Sundowns —",
+          "title": "Prochain match : le PSG à l'extérieur contre Saint-Pierre de Milizac",
           "bullets": [
-            "Adversaire : Mamelodi Sundowns — (à domicile)",
-            "Date : mercredi 16 décembre à 17h00 (heure de Paris)",
-            "Stade : Parc des Princes",
-            "Diffusion : M6 , beIN Sports 1",
+            "Adversaire : Saint-Pierre de Milizac (à l'extérieur)",
+            "Date : samedi 19 décembre à 21h00 (heure de Paris)",
+            "Diffusion : beIN Sports 1",
             "Classement : 1er de Ligue 1 — 35 pts en 14 matchs",
             "Ligue des champions : 3e de la phase de ligue (14 pts)",
+            "Adversaire au classement : 1er de Ligue 1 (35 pts)",
             "Actus du jour :",
-            "📰 PSG : Nusa parmi les priorités (Maxifoot)",
-            "📰 PSG : La piste Antonio Nusa confirmée au plus haut niveau (Foot01)",
-            "📰 Le PSG a choisi son prochain renfort offensif ! (Foot Mercato)"
+            "📰 Suivez PSG - Mamelodi Sundowns En direct - Coupe Intercontinentale - Finale (Eurosport)",
+            "📰 Layvin Kurzawa, revient avec émotion sur sa fin d'aventure au PSG : «Ils m'ont enlevé ce que j'étais» (L'Équipe)",
+            "📰 PSG, Kurzawa : « j’ai joué derrière Ney à son prime pendant des années, mais ça m’a desservi » (Foot Mercato)"
           ],
           "sources": [
             {
@@ -276,16 +270,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "Maxifoot",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GU1JHUG1US3lkSWxJTDJ1d1g5M1Nla1Y5N3pSVG1CTlk5SHZ4YUVETjJqOTNCTFBhRlNnRVJZeHdSQ29kOWE1TXFpYmlaQ29kTjEzOWFDb0lMUm9VN3JqaG55b25BSTQzMkM3a1lCZGl0UTZEcVlkcQ?oc=5"
+              "name": "Eurosport",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdDVqbkFoVjA3b1JjUjlPZmFEaHdRX2o4WWlEVXpCY0RKbDhQOUhDUWlBbFpjVUFud1Jzd0dtYVA3Wm00X2kyZi1ER0xCWEpMRHRzWVk0eU4tVGhGOGtzOXVqZzBDb0lrVEJsYVlBMTVodjBXQTd1RDV5Y3AzbnN3anRWMWRPcFJLT2dLalNidGN6QnpLRF9yN0ZaRUFneU1UU2RGTVo0Ml9mblYxb2dpX1otR2ZudWZuSElkWmRveFJDVGgwWWxoVkpjR1BnaGt5WkhVLUtrQUd6OXozVnc?oc=5"
             },
             {
-              "name": "Foot01",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX3hKSkR0cFRBeDI0dDVMRG5nUEpqUlJsakNqU19SUXFSdV9QQ2F0clN1ZmJFNF9BTFF1WDRYaF9oS1JTSGp6TXJkeXdnSFFKaFVpem1Eb25aM3A4WGFCN1hxU25VSnhXOFJWZVV1dDdLTGt4blNoM1Y2ZjRNd3B4NThieDNDWUR2VVE0OA?oc=5"
+              "name": "L'Équipe",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRHdUY3ZwS0gyd0dEa1F2U2tOYWt1SV9YeG4tWVVFekkwMHBHa2NlMUZXLU5tZFM0aEhERnNPNU5UWmtSOEhKSTdQM2xRRlJXU1FHbkVubExBYjZoZDNaSUFVbTNNdjA2c0RmWVpDLW1VMjAxWTJvQnZmUEk0b2hLeFE5MFotZGJmMmJ5QkFwVkNMUVRsa1JUaE9SdHhqeWNiZjFPTnhPQk9xSjlKaHVtRUNVeUp2bTlwTWlhWnZOYW9ubkZEQ3MwMjh4QlJRbzJ4M0FTOEZZd0NsVmprbjFIQQ?oc=5"
             },
             {
               "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZnVPZk5LS3g3TW1MVjdWc1A3YmRvdzgzU1RMMTdEMGJiZDJBUWZaUlUyMm9QUWp6aXlrSUVkeGgwZUZhZlBFWEVuQ3JPZUFUS2ZDNHZvYWR0d1I0VDUtTFBxV3dSX3RvanR2MnRERFNuMHlkcTI4N1JtUWdnd3VtZkFEa25jcjA4cHJWSTl3eXo1ZTdBMzdLdmotOVNoUE9G?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVjRBcEVESlhuQ0Y5OXhmN19OMHFLbjFvVW02M2trQ1JNWHFRX3c5YldUSWZtcjhvZFM0TFN3Y2xHc1M5b2haNHpjQWlzUUE5OUZTRUJkTFNTRW9ZdUxZX0wyWkpKcTlHMG52SVYwQWh6RVBhWVRDY0twMGR4RlZJSzJnb2ZMal81WlVEb3o0bmFsME1OWm5MVU5QN29CWmg0R0MtRE5tNTllVzF1SWRhV2lXSElXLUt6eUlHOTc5SHRvSlFwZXd0a2JVWHFHQQ?oc=5"
             }
           ]
         }
@@ -297,9 +291,7 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Jacksonville Jaguars – Pittsburgh Steelers · 02h15 · beIN SPORTS 2 · direct",
-            "Green Bay Packers – Buffalo Bills · 11h00 · beIN SPORTS 3 · rediffusion",
-            "Jacksonville Jaguars – Pittsburgh Steelers · 13h30 · beIN SPORTS 3 · rediffusion"
+            "Jacksonville Jaguars – Pittsburgh Steelers · 08h00 · beIN SPORTS 3 · rediffusion"
           ],
           "sources": [
             {
