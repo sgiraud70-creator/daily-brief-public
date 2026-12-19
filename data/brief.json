@@ -1,5 +1,5 @@
 {
-  "date_str": "Jeudi 17 décembre 2026",
+  "date_str": "Samedi 19 décembre 2026",
   "audio_minutes": 11,
   "read_minutes": 4,
   "rubriques": [
@@ -7,12 +7,12 @@
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Gaël, Judicaël, Briac et Daniel",
+          "title": "Aujourd'hui, on souhaite la fête : Urbain, Anastase, Darius et Théa",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/17/12/2026/17-Decembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/19/12/2026/19-Décembre-2026.html"
             }
           ]
         }
@@ -22,32 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Présidentielle 2027 : la Constitution de 1958 jugée insuffisante face à un possible virage autoritaire",
+          "title": "Patrimoine d’Emmanuel Macron : 975 000 € de revenus depuis le début de son second mandat",
           "bullets": [
-            "Analyse comparative avec la Loi fondamentale allemande",
-            "Met en lumière les limites perçues du texte constitutionnel français",
-            "Interroge la capacité du cadre juridique à prévenir des dérives autoritaires",
-            "Suscite le débat parmi les juristes et les acteurs politiques"
+            "Déclaration de situation patrimoniale du président",
+            "Revenus déclarés s'élèvent à près de 975 000 euros",
+            "Période concernée : depuis le début du second mandat",
+            "Information publiée par le Monde"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/idees/article/2026/12/17/presidentielle-2027-la-constitution-de-1958-manque-de-remparts-contre-un-virage-autoritaire_6822500_3232.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html"
             }
           ]
         },
         {
-          "title": "EN DIRECT : Jean‑Luc Mélenchon surpris par le calendrier judiciaire après le rejet de la QPC de Marine Le Pen",
+          "title": "« Sois jeune et tais‑toi ! » : la voix des jeunes souvent marginalisée dans le débat politique",
           "bullets": [
-            "La Cour de cassation a refusé de transmettre la question prioritaire de constitutionnalité de Marine Le Pen",
-            "Mélanchon qualifie la décision de « très surprenante »",
-            "Cette décision intervient dans le contexte de la campagne présidentielle 2027",
-            "Le calendrier judiciaire pourrait impacter la dynamique des candidats"
+            "Analyse de l'expression démocratique des jeunes",
+            "Référence à la Convention internationale des droits de l'enfant",
+            "Constat de désqualification fréquente des jeunes",
+            "Article d'opinion du Monde"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-apres-la-decision-de-la-cour-de-cassation-de-rejeter-la-qpc-de-marine-le-pen_6821351_823448.html"
+              "url": "https://www.lemonde.fr/idees/article/2026/12/19/sois-jeune-et-tais-toi-pourquoi-l-expression-democratique-des-jeunes-est-trop-souvent-disqualifiee-dans-le-debat-politique_6823382_3232.html"
             }
           ]
         }
@@ -57,32 +57,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Donald Trump bloque à la dernière minute un veto contre une loi de transparence sur l’affaire Epstein",
+          "title": "Situation en Ukraine : point de situation en direct",
           "bullets": [
-            "Le texte visait à renforcer la transparence pour les victimes de Jeffrey Epstein",
-            "Trump a exercé son pouvoir de veto peu avant la promulgation",
-            "La mesure aurait modifié le cadre juridique américain sur les enquêtes de grande ampleur",
-            "Le blocage suscite des critiques de la part des organisations de défense des droits"
+            "Mise à jour en temps réel sur le conflit ukrainien",
+            "Intervention de Valeri Zaloujny, ancien commandant en chef",
+            "Analyse des développements militaires et diplomatiques",
+            "Diffusion en direct sur le site du Monde"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html"
+              "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-le-point-sur-la-situation_6821338_3210.html"
             }
           ]
         },
         {
-          "title": "Mines de cobalt en RDC : des zones dangereusement radioactives",
+          "title": "Dégel diplomatique entre la France et Israël",
           "bullets": [
-            "Des documents confidentiels obtenus par Le Monde révèlent des niveaux élevés de radioactivité autour des mines",
-            "Le problème touche les travailleurs et les communautés locales",
-            "Le cobalt, essentiel aux batteries, est extrait dans des conditions sanitaires précaires",
-            "Cette situation alimente le débat sur la responsabilité des multinationales dans les chaînes d’approvisionnement"
+            "Rencontre du ministre français des Affaires étrangères, Jean‑Noël Barrot, avec ses homologues israéliens",
+            "Premiers signes d'une amélioration des relations bilatérales",
+            "Contexte de tensions récentes dans la région",
+            "Article du Monde"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/19/entre-la-france-et-israel-l-amorce-d-un-degel-diplomatique_6823352_3210.html"
             }
           ]
         }
@@ -92,17 +92,32 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Les procureurs demandent une réforme de leur statut pour éviter les suspicions de conflits d’intérêts",
+          "title": "Restauration universitaire rétablie à mi‑janvier grâce à un agrément du CROUS",
           "bullets": [
-            "Le texte propose de clarifier les missions et l’indépendance des procureurs",
-            "Il répond à des critiques récentes sur la gestion de dossiers sensibles",
-            "Le projet est débattu au sein du Conseil supérieur de la magistrature",
-            "Une réforme pourrait modifier le cadre juridique des autorités judiciaires"
+            "Seuls établissements en France à obtenir cet agrément",
+            "Service de restauration remis en place sur le pôle universitaire",
+            "Impact positif pour les étudiants locaux",
+            "Source : L'Est Républicain"
           ],
           "sources": [
             {
               "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQdjZWUk1mTTlaa25lVVhMMHVlM0dpZTV5S19iUS1zcTA5NmNhbmhYUWQxS2N6MHBuMTQzUUUtcXJIUzJZTDNPWjV3T3NiN2NJRlp2dkNDX3JsZ2FfVG14R2ZwSjh5Q3FrOVN3U25SbjkxYTFiY1NDVVNsenFWclRsR0trakZ6cml3cmdPaVdMUTk2NTlBMmlQODljZGJUbHlPQ0FOZU1MZHk4M0hMMG8zdEZwSlpleEk5NmhlNU54RDJ3QkV0Qnh6NXdUU0YzQ1g4YWN0QUFhVmFTZVVoVjF1VmJwRjVmRzgwbm9qQ2IxMUR1Q1A3cnZ3eFh1cll3Z0VNSjMyMUd2TUNDWTUxRFhDbHY3Q25yOG1XWWlDSWZwdWdMYUtNejV0U1lTektEQQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZFVYUG9UekxPUnUzbGFVclQycWt3MUV0cjBnSGVnOWNWMEUxNUR4RDltbEV5dHgyUEtBM3YxZ0t4TGZaalJ4NnlnaGpQZ2hIZHVXVTRnc3prS05ZaDlfbEZ3dFlXTHJBQl9sb2hsMzJhS2RVQzRPUWc1TzlHM0JVWE14dEY1VXJWSXZZVG1sbkY4WnhOSnBaZW85ZE1ITHdQS2g1Qi1UaDdIWS1FZjN5bGJLdndST0ZSMENEcFVhanB0UkpsNGVGWGNtS1c4MjlBdDNDd2p2UjF5a1V3c1NRQ1NsdDVWY1FhbEpkQXZEeFBjSUo5cVFxMnB3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Usko, nouvelle star sportive de la Haute‑Saône",
+          "bullets": [
+            "Usko se distingue dans le sport local",
+            "Reconnaissance médiatique croissante",
+            "Impact sur la visibilité de la Haute‑Saône",
+            "Source : ici.fr"
+          ],
+          "sources": [
+            {
+              "name": "ici.fr",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT1Q0MnhpQXJ1TUpjNFBROF9pRWt2b013d3VJcmRpNHZLaGFmbUd5WWlEaWlTZ1NGQ2psWTBaT29jOGk4UktxdEYzaTlXQTBYcVQ2NC1tQmlxcm1uNVVHTzZxUndvRTdZSmpPVHNtVEVtd1VvOV9hVzV3WUtWOTN2d2tmQXpITVhubDFPZmpzRVU3RV9KTWN6MGJTUExyRDI1dHYxNGdfeTVLUDZLczFydXRHdHlrRjBYUkVZYUlOVTMxajJ2OU9TYQ?oc=5"
             }
           ]
         }
@@ -112,17 +127,32 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Volkswagen adapte son électronique chinois aux voitures européennes tout en conservant Rivian",
+          "title": "SpaceX prépare le 16e vol de Starship avec récupération des deux étages",
           "bullets": [
-            "Le directoire décide d’ajuster l’architecture électronique développée pour le marché chinois",
-            "L’adaptation vise à répondre aux exigences réglementaires européennes",
-            "Volkswagen maintient son partenariat avec Rivian pour les véhicules électriques",
-            "Cette stratégie reflète la complexité des chaînes d’approvisionnement mondiales"
+            "Diffusion en direct prévue pour le dimanche",
+            "Objectif : attraper les deux étages de la fusée",
+            "Programme de vols récurrents de Starship",
+            "Source : Numerama"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/vroom/2402997-volkswagen-va-adapter-son-electronique-chinoise-a-ses-voitures-europeennes-mais-garde-quand-meme-rivian.html"
+              "url": "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-dimanche-voici-comment-suivre-ce-16e-vol-en-direct.html"
+            }
+          ]
+        },
+        {
+          "title": "NES en 3D grâce à GPT‑6.3 Astra, 40 ans après sa sortie",
+          "bullets": [
+            "Utilisation de l'IA GPT‑6.3 Astra pour émuler la console NES en 3D",
+            "Projet commémoratif marquant le 40e anniversaire de la NES",
+            "Développement présenté par Numerama",
+            "Innovation dans le rétro‑gaming"
+          ],
+          "sources": [
+            {
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/tech/2404121-40-ans-apres-sa-sortie-la-nes-fait-tourner-un-jeu-en-3d-avec-laide-de-gpt-6-3-astra.html"
             }
           ]
         }
@@ -132,17 +162,32 @@
       "label": "Applications · no-code · automatisation",
       "sujets": [
         {
-          "title": "Meta déploie l’agent IA Muse sur Windows pour automatiser les tâches quotidiennes",
+          "title": "Guide d’installation de n8n pour héberger ses propres automatisations",
           "bullets": [
-            "Muse est intégré aux systèmes Windows pour assister les utilisateurs",
-            "Il propose des fonctions d’automatisation de la rédaction, de la planification et de la recherche d’information",
-            "Le lancement s’inscrit dans la stratégie de Meta d’étendre l’IA générative aux plateformes grand public",
-            "Les premières réactions soulignent le potentiel d’efficacité mais aussi les questions de confidentialité"
+            "Tutoriel détaillé pour déployer n8n",
+            "Cible les utilisateurs souhaitant auto‑héberger leurs workflows",
+            "Inclut étapes de configuration et bonnes pratiques",
+            "Source : Hostinger"
           ],
           "sources": [
             {
-              "name": "Siècle Digital",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQXzlFa2N3SlZldUNIN1lqTmVMTnBMdzdVTTI1XzRRZ29fM1hwcjBSZXJVRDEzdnF6cXVqU0dwVVZzNW9hRnhJSWptTS1sTzF2TG5GUXJ1dF9zaGhJbm0zVmc4OGFQZHYwNXI0eXFyWmFubGhxYWFsMjlzTllEZXk1Zm5yR3Z3ZFUtckFCRDR6MGhFT2VzZ0JJemtUY3hDMUI4SjdXVFdpWjg3VjNRc2toY01vWkZSb0FHeHZvOGVVcDJmZmho?oc=5"
+              "name": "Hostinger",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIa3NoMzQwVS0xN2N0WDgxaVBYWW8zdVM4SVhncGYtVlZ3YkpYbXFRTktOeDA0QmpldXhiWG5FQ1dTWXA3U0pDbE5ZZGJ2bEFEb2thMlFZeE1ES0VQQXhiTEdrdw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "n8n Agents : premiers garde‑fous en version préliminaire",
+          "bullets": [
+            "Introduction de mécanismes de sécurité pour les agents n8n",
+            "Version bêta destinée aux développeurs",
+            "Objectif de limiter les risques d’exécution non contrôlée",
+            "Source : remio"
+          ],
+          "sources": [
+            {
+              "name": "remio",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XQnI2TGY4Z2ktOThJc1RrNlRWcUJibTBjT09sbUZOdWg2bzhJV3pnNTQ4T2FINzhmc0FEbEg0M0o0RHRzZi10aGFJYllZUzIyQ0dTTWtXVmpuVUZldzZ4YTZtR2RyUERIXzZxcG0wR1E0Q2RBUk54SDRn?oc=5"
             }
           ]
         }
@@ -152,17 +197,32 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "NeVA : un module de 50 m² imprimé en 3D en 25 heures",
+          "title": "Impression 3D : détecter la dengue en 15 minutes",
           "bullets": [
-            "Le projet démontre la rapidité de construction additive à grande échelle",
-            "Le module a été réalisé en moins d’un jour grâce à une imprimante industrielle",
-            "Cette prouesse ouvre des perspectives pour le logement d’urgence et les structures temporaires",
-            "Le succès du prototype suscite l’intérêt des acteurs du bâtiment durable"
+            "Proposition d’un dispositif d’analyse rapide via impression 3D",
+            "Temps de détection estimé à 15 minutes",
+            "Application potentielle dans les zones à risque",
+            "Source : 3dnatives.com"
           ],
           "sources": [
             {
               "name": "3dnatives.com",
-              "url": "https://www.3dnatives.com/neva-impression-3d-construction-17122026/"
+              "url": "https://www.3dnatives.com/impression-3d-detecter-dengue-18122026/"
+            }
+          ]
+        },
+        {
+          "title": "CECIMO : transformer l’excellence européenne en fabrication additive en succès industriel",
+          "bullets": [
+            "Analyse des opportunités pour l’Europe dans l’impression 3D",
+            "Focus sur la compétitivité industrielle et la recherche",
+            "Appel à soutenir la chaîne de valeur additive",
+            "Source : primante3d"
+          ],
+          "sources": [
+            {
+              "name": "primante3d",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fdXZjQ3RQOEdRZmpjdGNpZS12Qkh2OWJLZTV1RXZjWWlNcnB0bDY3WGpPakFtNUwtdHY0cHF3LW8wa0VjMkR3YjY3ZXFINEdIblF2SmdwU3kzZDE2Y3U0TXljaWVWYUN5QzBwUm9TYkk2UWs3VGNEUDlKRQ?oc=5"
             }
           ]
         }
@@ -172,37 +232,32 @@
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Condamnation d’un père de famille près de Lyon pour préjudice de 750 000 €",
+          "title": "Impôts 2027 : stratégies pour réduire sa fiscalité",
           "bullets": [
-            "L’accusé visait à devenir inspecteur des impôts avant d’être jugé coupable",
-            "Le préjudice estimé à 750 000 € concerne une escroquerie financière",
-            "Le tribunal a prononcé une peine de prison ferme et une restitution partielle",
-            "L’affaire illustre les risques de fraudes dans les démarches administratives"
+            "Conseils pour optimiser les impôts à l’horizon 2027",
+            "Analyse des dispositifs de réduction d’impôt",
+            "Ciblé aux particuliers et aux ménages",
+            "Source : Que Choisir"
           ],
           "sources": [
             {
-              "name": "Midi Libre",
-              "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOb3hvM0MtU0E0X3Nkd3dENW9CR3c1NVFmME9oTWJwbFJZbWI0X0xLYmVEbkRQNE90Q0k0VExDU0Jnd2xXekdvV2p6d2U0dmJDRWt0UzhSay1RWHZtaUo3MUxrbE9EeVByYTNLRm90aU9JUzJ3Uk11R1RRMHpsSUwwVFU2cVR2U2ZDTllBV1kxUThBa3BKcXJiYkFMaGxWSWpwVDFFYWpPeC01bVhKY1RzNUY1Q29UZlNUYS1mY1JNRVFHMkFsSFhGYmNJVV93VUJaZi1lMGFLMzRiLTBsMjFkTWdiTGZoSjhyRFU3YmE3SEtMOTBkcmNQVktkcjFOUTg?oc=5"
+              "name": "Que Choisir",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2l2Ri1qbG9QSVJpM29EWmtCSXBCVzhCWDc2Szl3c0tBOGdxUEo4TXpPbUU1WnpyNGRDZEZaVHRESmp4UndjYXJIMkhTVEIzcU50UFpUTEw5SEVmLVNYM3R4OEpYck52bDN4d295azRULXJNMGZvdkRFTzdJclp2SEhwbURUWGVYRC0xeWtraFY1ak1yd09lMVJR?oc=5"
             }
           ]
-        }
-      ]
-    },
-    {
-      "label": "Sport général",
-      "sujets": [
+        },
         {
-          "title": "Euro de handball : la France se qualifie pour les demi-finales après la victoire contre la Croatie",
+          "title": "Budget 2027 : évolution des impôts pour les particuliers",
           "bullets": [
-            "Match décisif du tournoi européen de handball masculin",
-            "La France a battu la Croatie pour accéder aux demi-finales",
-            "Cette performance renforce les espoirs de médaille pour la France",
-            "Le résultat impacte le classement final du championnat"
+            "Présentation des hausses et baisses d’impôts prévues pour 2027",
+            "Impact sur les ménages français",
+            "Détails des mesures fiscales annoncées",
+            "Source : Le Parisien"
           ],
           "sources": [
             {
-              "name": "Le Monde.fr",
-              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ1RBckszXy1uZWpuTHItS3RZdWV0R3VmN3JkemVGN0ItZ3NkTGRpWFJPNzFqWDM5NXkxUkh6d25lYXluS3FmWV9sdHdKRVU5cklpaWtleTh2RTlITW5yNWxEWEoyQmxiRDYzMjBBZUFCdktkNkU3Vkp5d3FpeVdqMmYtMm9HMEZkdnlSbU9pV29xSmFSdEw2OEM1TXhPQjV5YjhYMVEwUFdnRDJGdG55X3ZNSm16RkdGM0RkUS1BUEc3NjZKWWdjcEJGSFJaNTV3MUtoTVVvTS14WGlRSEltSEJtc0VPYkU?oc=5"
+              "name": "Le Parisien",
+              "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQb0xzd3QwTzJXVXdmdzBZNXpoYzdick8yb2FHTk4wd2V4R3VQb0c3T2lsV20yeXNxcVFmNS1FREFEdGlfRW1weWthUzhtTzBLYkFkcXJzTlBzaTdHZU5tdmtZNDVhdFhmSklCX2xWekNTQXdSRFNBelZTODRCNTQ4d0JLT1BHb1U1TlpUa3o5bEJQYVRlWlF3QkRUWkptZlZDQzJPaWFUQWdQc011blZIdW9CTzlGLWpvM3MwbmhfNFh0Y0RuaHAwbmp6RU9uWmxwZWMxM0d6cEhVcmd5UXhXeTYxbDU2UWs1NF9ZTHNNaGNvVVl1aDRNNzd1TUcyY0kxU1M0VDJ3?oc=5"
             }
           ]
         }
@@ -237,7 +292,7 @@
             },
             {
               "name": "DAZN",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVXlsSWZONUpraG4yc2FRcHBFZmtOSk9VVlg2ZHJuNlk3LUNFOUYzM29wQUVjRXplLUlSQjBsaWhxbkNNQTZidE1tNzZvMU8zbEZxT2hOSDl2MjhVak9hcmJSbE42ZkNkU29RcUtqVHlCN1hvUEd6SjlzNllsX3FrNlRTbUdDclJaX0hmMERqMThWLUZJRm01S0hkd0F5UkFYZFloTXFKbWd0YlJRS09uXw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUFUYVVYb1dHTEpBQ1JLM1k0ZEdlZ0ZDb1BERkJDRlFxX2lPRkI1MVNjbUlIXy1JY1dGblFNNHRhemh3c042aHQ3dFVsbUo2c2M1bzluLURnMVBEeXp3XzdCM3hJblRaYmltUjFsWWF5T3dSbzc0ejVVZ1hOX0IxSGp5YkhCbHdsU1daaFc0WkYwQW9XYUZ5UTlvVlJ1NXc2NGl4SjJuaHZNaWpVOS1Mdg?oc=5"
             },
             {
               "name": "RDS",
@@ -260,9 +315,9 @@
             "Ligue des champions : 3e de la phase de ligue (14 pts)",
             "Adversaire au classement : 1er de Ligue 1 (35 pts)",
             "Actus du jour :",
-            "📰 Suivez PSG - Mamelodi Sundowns En direct - Coupe Intercontinentale - Finale (Eurosport)",
-            "📰 Layvin Kurzawa, revient avec émotion sur sa fin d'aventure au PSG : «Ils m'ont enlevé ce que j'étais» (L'Équipe)",
-            "📰 PSG, Kurzawa : « j’ai joué derrière Ney à son prime pendant des années, mais ça m’a desservi » (Foot Mercato)"
+            "📰 Futur stade et villes candidates : le PSG va bien reporter sa décision (L'Équipe)",
+            "📰 Le PSG a pris une décision forte pour son futur stade (Foot Mercato)",
+            "📰 PSG : le futur stade, un report qui veut dire beaucoup... (Maxifoot)"
           ],
           "sources": [
             {
@@ -270,16 +325,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdDVqbkFoVjA3b1JjUjlPZmFEaHdRX2o4WWlEVXpCY0RKbDhQOUhDUWlBbFpjVUFud1Jzd0dtYVA3Wm00X2kyZi1ER0xCWEpMRHRzWVk0eU4tVGhGOGtzOXVqZzBDb0lrVEJsYVlBMTVodjBXQTd1RDV5Y3AzbnN3anRWMWRPcFJLT2dLalNidGN6QnpLRF9yN0ZaRUFneU1UU2RGTVo0Ml9mblYxb2dpX1otR2ZudWZuSElkWmRveFJDVGgwWWxoVkpjR1BnaGt5WkhVLUtrQUd6OXozVnc?oc=5"
-            },
-            {
               "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRHdUY3ZwS0gyd0dEa1F2U2tOYWt1SV9YeG4tWVVFekkwMHBHa2NlMUZXLU5tZFM0aEhERnNPNU5UWmtSOEhKSTdQM2xRRlJXU1FHbkVubExBYjZoZDNaSUFVbTNNdjA2c0RmWVpDLW1VMjAxWTJvQnZmUEk0b2hLeFE5MFotZGJmMmJ5QkFwVkNMUVRsa1JUaE9SdHhqeWNiZjFPTnhPQk9xSjlKaHVtRUNVeUp2bTlwTWlhWnZOYW9ubkZEQ3MwMjh4QlJRbzJ4M0FTOEZZd0NsVmprbjFIQQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZmhqalgyemJBUGZfb2tvZlEtY2RZYnY2NUJCZlhlRWVLWEo2VkttSlhrZ1k0NFVrOEpsUFlEMy1IU0NEQlRIU2pobjBPYzRqTkJWTDh3RFFhNnpOUHFka1pEaHVwem5sUVE3OC1NSGk5SExHMVV3RWtKSTUtWXVRZ0RqQlk3SThqUnRMelVIYnR4bG12a3Z6bmQ1Q2VsQlF0LWFmaW9JeEk5OEV1U3gwNDY4d2FjS0Q1QTFz?oc=5"
             },
             {
               "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVjRBcEVESlhuQ0Y5OXhmN19OMHFLbjFvVW02M2trQ1JNWHFRX3c5YldUSWZtcjhvZFM0TFN3Y2xHc1M5b2haNHpjQWlzUUE5OUZTRUJkTFNTRW9ZdUxZX0wyWkpKcTlHMG52SVYwQWh6RVBhWVRDY0twMGR4RlZJSzJnb2ZMal81WlVEb3o0bmFsME1OWm5MVU5QN29CWmg0R0MtRE5tNTllVzF1SWRhV2lXSElXLUt6eUlHOTc5SHRvSlFwZXd0a2JVWHFHQQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTm1YQkgya2hscmR3c0pEVzFOWjNjZ3NQTk1tRXEtbE5BRC1nWXJTbl9lSkdFdVE4ZTBlMUJtakJfQU5FLVM2T09WUmMzbFRQZXMtZHYtN3BCdWdUUXNIcEJ0czBQQUhUM3FzQ3h1OE5XWjFfenhNajA5VzNvMVhsTGlTVjJfREpTWDJRS1VLSU9XVTBKWi0wWnBGdW9mOXZPcEoxeA?oc=5"
+            },
+            {
+              "name": "Maxifoot",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lM3lxWHBZV3o1czJaZjB5MEFGYnNDaEI1WWdyaHlpd3RyYnBWUVpZeEpldS00T1diTThNaTZNeUpJT3JDUVRhUWJBYjNwR1RvS1dqZjhnMXBOWkFLWUZR?oc=5"
             }
           ]
         }
@@ -291,7 +346,9 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Jacksonville Jaguars – Pittsburgh Steelers · 08h00 · beIN SPORTS 3 · rediffusion"
+            "Los Angeles Chargers – San Francisco 49ers · 01h30 · beIN SPORTS 1 · rediffusion",
+            "Los Angeles Chargers – San Francisco 49ers · 08h00 · beIN SPORTS 3 · rediffusion",
+            "Philadelphia Eagles – Seattle Seahawks · 23h00 · beIN SPORTS 2 · direct"
           ],
           "sources": [
             {

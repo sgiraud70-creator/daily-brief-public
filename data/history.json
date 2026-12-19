@@ -1,263 +1,5 @@
 [
   {
-    "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-budget-2027-suivez-la-journee-politique-en-france-a-la-veille-de-l-examen-a-l-assemblee-des-motions-de-censure-deposees-contre-le-gouvernement_6819389_823448.html",
-    "title": "Budget 2027 : séance politique en vue de l'examen des motions de censure",
-    "rubrique": "France",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.lemonde.fr/idees/article/2026/12/10/patrick-weil-historien-les-francais-ne-veulent-plus-que-leur-vote-donne-lieu-a-un-abus-de-mandat-n-avons-nous-le-choix-qu-entre-un-coup-d-etat-et-un-cheque-en-blanc_6820246_3232.html",
-    "title": "Patrick Weil : les Français face à un possible abus de mandat",
-    "rubrique": "France",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.lemonde.fr/economie/article/2026/12/10/en-belgique-la-mise-en-sommeil-du-geant-europeen-du-pvc_6820247_3234.html",
-    "title": "Mise en sommeil du géant européen du PVC en Belgique",
-    "rubrique": "International",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.lemonde.fr/afrique/article/2026/12/10/en-afrique-du-sud-le-terrible-scientifique-dr-death-un-fantome-de-l-apartheid-qui-ravive-les-blessures-du-passe_6820220_3212.html",
-    "title": "Wouter Basson, le « Dr Death », figure controversée d'Afrique du Sud",
-    "rubrique": "International",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNamhpWlJ6Z3JGT1dqT1BvczdIODRucW00Y1ZuSG9HMzg3d05RMVNPM0VmLUdaMlFpbnFsRjlVYlZGSk1sX3lTZUJmMGNwLXFOeDFIVmlFeG1hYmhxWWdDOHhhclVpRi0zTk5KX09lME1Scm5Sd3pUcV9vN0JXMFU4WEs3dVpYZnRJZ3JNOFZmNkc2NHlHbkhiMXk4cld1X01UQk0ySGZjODFjUkRuZ09kOTZnczJzd3htZm1qMlNmZHJqM3BBMTZuZUFNU3FGY2FmeGsyQllXVkZ1SUcwc3dUQ3F1aVB5MmVPcEk1UExxbGZEMUpOc2w1a3NLZDFlc3B2SDdod1NXQ293TngzTHpvTGZ6WFl3TFkzc2RTbmlYV0RyempQZlBzY1Q0VUpacjU5TDl5enFNa0ktTEZRZTludnUtTXNSLW16YnFvMkVnWVBVWXRFeF9IYUp0Rm5kNzZSbnExb3pTQWhIQ09Denc?oc=5",
-    "title": "Festival international des cinémas d’Asie de Vesoul lance un appel aux dons",
-    "rubrique": "Actualité locale",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUnN4cjc3SG5JZVFENUlyMTAtSlVCMzgxQmg1M2VaOGdjM0l2QUtVX2x0QzZfWkhlazE5bWx2U3d4STNSU0dzSms4N2x0WlZVVkczNnVORUd3VUxNNUpwX2lmbjJDaXpLQnJBQ0JDQllyaVlneS0zQmRNeFk2T3BJZlFCUzlUQnNYMXN2c2ZXeTBpSkE1MXRvbTYzWldWZGpIank1QnE1NGFrYzlv?oc=5",
-    "title": "Premier bilan du préfet de la Haute‑Saône après 15 mois",
-    "rubrique": "Actualité locale",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.numerama.com/tech/2396625-pres-dun-million-detudes-mises-en-ligne-sans-relecture-en-un-an-la-science-croule-sous-les-prepublications.html",
-    "title": "Science : près d’un million d’études publiées sans relecture",
-    "rubrique": "IA & nouvelles technologies",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNFVpa1AtTzZhMFNIWmpzQmRYMFI5XzZpRUtBejJoREpKdmEzdG9Mc3BVUHl6RXdueGxJOTRtM0xGM0FsREpHNHh3a1FyLUZ2TW9iM0xOUkp3TGVVd05OUncwZmM5WXAxRk1vUHltZjhiZXlBWTRnY0t2NGRibGF3SlBDYURaZld1R3ZVd0VnbVVoRGxkNkc5MXlDQnV3aGJVbE9SVjRGMjJyS2I4YldxaVBna3FQQU1LaEFSbTlXVDdSd0k?oc=5",
-    "title": "Meta teste Muse, son agent IA conversationnel",
-    "rubrique": "IA & nouvelles technologies",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSlpGM0NsX2I2aG1iZ0pyY1o1NVg5dHRJd051dFk4czNsR0ZYQjc2V1JDNlp0UzgtWlpDTTBZTmUtMVRJN3dxc1JFNks1eTZNMVplbjlkekdMNUJqX2VQR3Y1UW5tUW90dmI4QVE0SkozVGNjOThMLWFiZWdxcVJiUE01dmZyXzlRZ3pHUWRqNTlYeDdzZ2xVUS1VU1h4YnlKWnFSUWZWVFlIN3otUXpnUUQ2dzFqaERvQUg5cVNOeDBXdXM?oc=5",
-    "title": "OpenAI teste les appels sortants avec l'agent IA Dots",
-    "rubrique": "IA & nouvelles technologies",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNFVpa1AtTzZhMFNIWmpzQmRYMFI5XzZpRUtBejJoREpKdmEzdG9Mc3BVUHl6RXdueGxJOTRtM0xGM0FsREpHNHh3a1FyLUZ2TW9iM0xOUkp3TGVVd05OUncwZmM5WXAxRk1vUHltZjhiZXlBWTRnY0t2NGRibGF3SlBDYURaZld1R3ZVd0VnbVVoRGxkNkc5MXlDQnV3aGJVbE9SVjRGMjJyS2I4YldxaVBna3FQQU1LaEFSbTlXVDdSd0k?oc=5",
-    "title": "Test de Muse, l'agent IA de Meta",
-    "rubrique": "Applications · no-code · automatisation",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSlpGM0NsX2I2aG1iZ0pyY1o1NVg5dHRJd051dFk4czNsR0ZYQjc2V1JDNlp0UzgtWlpDTTBZTmUtMVRJN3dxc1JFNks1eTZNMVplbjlkekdMNUJqX2VQR3Y1UW5tUW90dmI4QVE0SkozVGNjOThMLWFiZWdxcVJiUE01dmZyXzlRZ3pHUWRqNTlYeDdzZ2xVUS1VU1h4YnlKWnFSUWZWVFlIN3otUXpnUUQ2dzFqaERvQUg5cVNOeDBXdXM?oc=5",
-    "title": "OpenAI expérimente les appels téléphoniques sortants avec Dots",
-    "rubrique": "Applications · no-code · automatisation",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.3dnatives.com/recap-startup-de-lannee-2026/",
-    "title": "Vote pour la startup de l’année 2026 sur 3Dnatives",
-    "rubrique": "Impression 3D",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-l-assemblee-nationale-a-partir-de-9-heures_6819389_823448.html",
-    "title": "Examen des motions de censure contre le gouvernement Lecornu",
-    "rubrique": "France",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-entre-sebastien-lecornu-et-le-rn-itineraire-d-une-entente-implicite_6820643_823448.html",
-    "title": "Examen des motions de censure contre le gouvernement Lecornu",
-    "rubrique": "France",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.lemonde.fr/politique/article/2026/12/11/marine-le-pen-menacee-par-le-couperet-judiciaire-avant-la-presidentielle-de-2027_6820642_823448.html",
-    "title": "Calendrier judiciaire fixé pour Marine Le Pen",
-    "rubrique": "France",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.lemonde.fr/politique/article/2026/12/11/emotion-chez-les-ecologistes-apres-les-revelations-de-messages-antisemites-sur-le-compte-facebook-de-jean-luc-melenchon_6820616_823448.html",
-    "title": "Tensions après la révélation de publications visant Jean-Luc Mélenchon",
-    "rubrique": "France",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-dans-l-heure-de-verite-david-lisnard-se-projette-en-president-du-bon-sens-et-defend-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises_6820646_823448.html",
-    "title": "David Lisnard présente ses orientations pour 2027",
-    "rubrique": "France",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.lemonde.fr/politique/article/2026/12/11/a-la-reunion-le-depute-rn-joseph-riviere-accuse-de-harcelement-moral-par-une-ancienne-collaboratrice-parlementaire_6820611_823448.html",
-    "title": "Plainte pour harcèlement moral contre le député Joseph Rivière",
-    "rubrique": "France",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.lemonde.fr/idees/article/2026/12/11/fin-des-panneaux-directionnels-a-paris-notre-signaletique-n-est-pas-un-vestige-du-passe-elle-est-un-outil-robuste-universel-et-accessible-a-tous_6820609_3232.html",
-    "title": "Contestation autour du retrait des panneaux directionnels à Paris",
-    "rubrique": "France",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-a-pekin-jean-noel-barrot-appelle-la-chine-a-aider-a-eviter-une-escalade_6818765_3210.html",
-    "title": "Déplacement du ministre des Affaires étrangères français à Pékin",
-    "rubrique": "International",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.lemonde.fr/international/article/2026/12/11/la-crete-demunie-face-a-la-hausse-des-arrivees-de-migrants-de-libye-nous-ne-voulons-pas-d-une-structure-permanente-qui-pourrait-creer-un-appel-d-air_6820659_3210.html",
-    "title": "La Crète face à l'afflux de réfugiés depuis la Libye",
-    "rubrique": "International",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.lemonde.fr/international/article/2026/12/11/en-colombie-quatre-personnes-arretees-apres-l-attaque-au-drone-visant-le-president-abelardo-de-la-espriella_6820576_3210.html",
-    "title": "Arrestations en Colombie après l'attaque contre le président",
-    "rubrique": "International",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.lemonde.fr/pixels/article/2026/12/11/ia-au-texas-le-gestionnaire-du-reseau-electrique-met-un-coup-de-frein-a-dix-huit-projets-de-centres-de-donnees_6820656_4408996.html",
-    "title": "Texas : suspension de plusieurs projets de centres de données pour l'IA",
-    "rubrique": "International",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.lemonde.fr/afrique/article/2026/12/11/en-egypte-les-six-journalistes-du-media-d-investigation-matsadaash-renvoyes-devant-un-tribunal-antiterroriste-alerte-une-ong_6820479_3212.html",
-    "title": "Journalistes renvoyés devant un tribunal antiterroriste en Égypte",
-    "rubrique": "International",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.lemonde.fr/international/article/2026/12/11/un-parc-donald-trump-a-bucarest-reflet-de-l-americanophilie-de-la-roumanie_6820544_3210.html",
-    "title": "Bucarest inaugure un parc au nom de Donald Trump",
-    "rubrique": "International",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.lemonde.fr/international/article/2026/12/11/en-allemagne-la-descente-aux-enfers-de-friedrich-merz-un-chancelier-a-l-impopularite-historique_6820617_3210.html",
-    "title": "Friedrich Merz confronté à une forte impopularité en Allemagne",
-    "rubrique": "International",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLWFaX01PZTlDQjRCRmhha3hKemdmaUJ4S0EtdTdINUFSNFpWZEo1Qy1KUUVyM3ptVXpiVDJjRndKVW90R09obG9vNHFNT2IyUm9yQWhGdlVxZ1lWSEEybFBqajRMUXBIX0c1NjJ0OHpmNHlYV015RktfTGVqcGg0amJERFQzZFFJckhJempETlFHV05yczFSb1p2U1hxSS11YWNFaU11Q1AxMnFEUkhVbmo0aUdXTGZrOGJQcVQtaGFMbW5yNkRDZ3l1aUQzM050?oc=5",
-    "title": "Appel à la solidarité pour une brasserie artisanale à Vesoul",
-    "rubrique": "Actualité locale",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWFhuNENUNDFoc29UQkNuOXA4X1Z2Vm44bnV5LTZIT29ZMEJoSjAwam81R0RFbUlRNC1PR2RWaWdrVGVwd0VkYUJ3RExmWnM5VUx0a1hZT1ZTRF8yWTlBOHltOGpNTVk1ZVNVcWhaRWdZbGgzZnhmVlFwT01IcEV4ejA5V1M5elRvUnJSWjZlQU0wR1JfSy0zOXlrNUZmRzVOWmF2MkE4VVRtOEFtaUM3MElRMTF3OE9JY0s3dFNlbS1RUFlyNFNYVW9fRFNwUTN1SkJDNGtrS1FwVFFxbFlUX1dBdEkzRTJCRDVNdVVkbw?oc=5",
-    "title": "Consultation sur les zones humides du bassin-versant de la Lanterne",
-    "rubrique": "Actualité locale",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUExoQXZzSUw5b0NNbzQ2b3hmMzRGdVNPZm1lX0NuYWV0cEtLbllLOUN1TVExbFB0S2xfT3dzZnpfRE9ncFBNc200R0s1QzNteDF3TGpSRm9LSzZ1ZlA1c2JVd1NnSGdiOGZLU0dYNTc1c2xTZGp3U3J1NEQ4dmx4Uks3YWxla2lXQnE1RGdVdXViQlFrWDZkQjFTOVEzbFJWUmVWaVV6QTlRUmpJ?oc=5",
-    "title": "Exposition consacrée aux peintres régionaux à Vesoul",
-    "rubrique": "Actualité locale",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzctb1B5R3lBSlJWeWRManl6OXNHdHREODY1WXY3Rll3QzZuY2xWR1lpNTNVbUlaLXBNRWhvby1UbmlpNU9xdFR0NWxQbGo1UlhBbGJJUHlwa3Z4Q251NUxUX2p1Y1p5V25hTHhPOGVoT3Vfa2RGQ3lkWk1qeFlZMHpqcTBPSFZrazZpMEtCV21uUHZUOVcxckdPczdMRXVPSUdpbWczdmFRQnV2cUxPamZ1X05GM21IQmc?oc=5",
-    "title": "Concert de Noël baroque à Chassey-lès-Montbozon",
-    "rubrique": "Actualité locale",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.numerama.com/cyberguerre/2398003-invraisemblable-parti-dune-simple-recherche-bing-il-pirate-les-systemes-dimmigration-de-6-pays-et-tombe-entre-autres-sur-une-demande-de-visa-demmanuel-macron.html",
-    "title": "Piratage de systèmes de délivrance de visas via une recherche en ligne",
-    "rubrique": "IA & nouvelles technologies",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.lemonde.fr/pixels/article/2026/12/11/ia-au-texas-le-gestionnaire-du-reseau-electrique-met-un-coup-de-frein-a-dix-huit-projets-de-centres-de-donnees_6820656_4408996.html",
-    "title": "Stellantis s'associe à Huawei et JAC pour relancer Maserati",
-    "rubrique": "IA & nouvelles technologies",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.numerama.com/vroom/2398029-design-italien-techno-huawei-letrange-plan-de-stellantis-pour-sauver-maserati.html",
-    "title": "Stellantis s'associe à Huawei et JAC pour relancer Maserati",
-    "rubrique": "IA & nouvelles technologies",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.numerama.com/pop-culture/2398107-le-realisateur-damelie-poulain-jean-pierre-jeunet-defend-lia-au-cinema.html",
-    "title": "Jean-Pierre Jeunet prend la défense de l'IA dans la création cinématographique",
-    "rubrique": "IA & nouvelles technologies",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOczViSTM5WDFUZnJOcWgzMnRJUlVqZGpMSGNOd0pJTlhwaml2bjNxc21ESkR3QnFRUnVCSmRIOVhCLTJSRXljalJicndiRE1fai1QdmhuT1NHaVhBRXlKZ2h6YUZuTDc4eTFMSVMxRGFuQWpsNDAwUURBQU84V3QxeW9Lbnc0VHRKY2h2bEluRDI3czBjNGVKalIzbkdieGphU25Kc2JhR21lM1dWUnN0YUQ1V1ZqNVRFc2VvSnZaNmFodGRUQ0k4X0lpVVgwcDB5Q2dCQmlhbFd5enZMaTF0RzBROE9hWlB2Nlc5ZldEZ1QwUURra2dTUEc1aXRpaFlKTmVqcUdXVXpDcExrLVU0QzNBeWNkSzFjZkxXS1pOanhuNUw1ZGc?oc=5",
-    "title": "Standardisation de l'interopérabilité des agents IA par les géants du secteur",
-    "rubrique": "Applications · no-code · automatisation",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzclVGc1lyd2Y2MlBPR09VLUpaa1lVR1daeGl4Q2IxX0NuTGdKSDdVbC16QVo5TlpaMUFNS1dKZzhJN3B3LWhlMFo1Rkh6VmlCM1hhdkF0NFFCMGg4THYxLXBjQUxOam9TQXl0MWtQNWg4UQ?oc=5",
-    "title": "Proton dévoile Lumo Code, son alternative open source pour le code",
-    "rubrique": "Applications · no-code · automatisation",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TaXRDSG5NdVM3SGV3WVZld3hzZkdOZF9td0RBYVFWMExmdGJrWmhJZHBnUi1lMjNBUllib2xrTEFSMEtVU3hhOVFVUFIyOUQtUWlucEtUS1p5V2l4RV9DZTM2Rkl2UQ?oc=5",
-    "title": "Canva intègre l'agent Cora pour piloter l'identité visuelle de marque",
-    "rubrique": "Applications · no-code · automatisation",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQSDJzSERLVHlFQzZETnY3QzdEQlR0RU9RN1EwRnBiMFFsM3M4UEs0d1lrU25NRndoTWFNbE01TmZFektfbF9idU1aZTd3eWZ4R2pqMkQtTnBodlB4d25NTi1wZjNFTVRDU3FidkswbUtGMi1GUzl1ZkFhcUMxWEt0TEZENEs1aElfZzMzWHdCaFFKLThiNWhqd21GUnFDcGRuay12VzY3S3h1emVPNFpYUEVDYW9Lc1pZX1pwcGFOVlVzYy10cmlKN21XelNzYTJReG9Fd1kzSm5ob2VVcGpBNS1EQ0RhRHZQNE9jVUJ0TDYxNThxQUJhOUZKRmtCREc1OFNNdzA5TmVmd1J5TzVfR3VUQzhyaUg5V3fSAZ8CQVVfeXFMUGxfRlBlUTFLeFZUOG9rbjZxYlp4bXVXTTc2akw2eXNRU2M5bjZFWjFXSUVfb25MaEdRcVhhTUM1US1tdW9ON0JHa1JLWDRRVmFTaDdvNFlzRkdKMm1lRmIyM01fckJEejJ3TDZJNlc4cjZNRTcyVGs1VjNaRHR5Q1ZJYVE0U1A3MFE1SUpwMmkxSHMyd3FPUDRWZlZfX0N1NkxiWE1qTWh0cTdqblV1LVpNcFdwNWtGNWdWVnMwRVBESHhvbjlZVHRicWExbEduVWlSZ1RkTWFxalFGSEh6R0s0MHZUWmRldzkxdW5fTXZYaDZ2S2RzaXNKUmVlT0JtOGEwY2xSbkRGZVBVZ3JfYWNZYWlLYjM2dXpjM1BCX1U?oc=5",
-    "title": "Débat sur les risques de l'automatisation de la recherche en IA",
-    "rubrique": "Applications · no-code · automatisation",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obmhFRk1URk1CNVJnV0xlbVNSSENncFEyMzVHX2lEbDB5Z1NPUWtHMnF6S0d3Vlpqa1h1Sl9XUEdjNlUwQ3F4Q202M29BcHhheFlYWFY2U1Bhek1yZWFXaGRibFlsWkhOMVJSWUM1Z3otWHhOUnE4?oc=5",
-    "title": "Débat sur les risques de l'automatisation de la recherche en IA",
-    "rubrique": "Applications · no-code · automatisation",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQa21tNnBVUnl3VHNTNnpHTmtxTVBucEI3bWhUMVpzUHV4OS11VExCUEhER3VqVlBZREZabzNjNUotSjhNTDMzcFdvX0FZdjZXdjZCMzJuRzVvMWxRUzBvVWJoX0lubHdjazNRSTdrdVEyMW8wVHBKLTQwRkV5RTdmZmJqQTNBam51SDJFb1VZRnNncVJzYkluMjg2cVQyMXVTb1UyaFRrUXI4dXFieWk1TXZNTVR0NUVwbGhrMU1BbV9NbkxSdGZxdUNIbXZXZE5HZUQtYjVQb3JVWTlzZlE?oc=5",
-    "title": "Progrès industriels dans le post-traitement des impressions 3D",
-    "rubrique": "Impression 3D",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOemxFVGtEaTAtbGlyb2xhWGM2NmtBOUJMNlFCVTVVa2x2STR6TGllTFZVbk5XVW9rUko5aUpLdW9RX3lNdXNLdEtKd1V6NXJBMDNPYWRnbVBkTmNRd2VKR0pvc0FKQjRQRU5GWnFpeEM1bkRjNG4xVFhVdzduaFNfVTZB?oc=5",
-    "title": "L'impression 3D de petites séries séduit les PME face à l'usinage",
-    "rubrique": "Impression 3D",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUp4VEZxWjJWVG1kODBSVnYzSFZTeDhoM19qeTdqckNyWjh2d2N5TU9tdG9IZGY3V3B6NkVndEtCbHNoc2JPai02LUFRSGkyenhjblZ3MFlVX1E1Uzd1M0JvbnBKNkI5V1ZJSHJWeEtINVBkOFFSYk1CZko5NUV3NGJvbXRYSE13cXZZNE5jVnJzNDFWUk9XYUFicjJmQjRoRzZ4djBlQXBtV2Nwb1JPN3VHUXoyY20yVG9CdHdoX0FLc0RnZ2trQg?oc=5",
-    "title": "Promotions tarifaires sur le matériel d'impression 3D grand public",
-    "rubrique": "Impression 3D",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWnFyNWVrdW45WXlOZXRQTkFUWFpiRTlEYkhHYWJkZzg2MENna0pDU3h6MjVMZEJSeTRXbGhpOGJCXzdJS2luOFFRMmxWMkQ4RVRrZ0Jwb1JZV0NVLWIxanVWZ20zaTc3RjR2VjdYMllxdE85aG1kS040UG03Wng3WjZZM1pMRXZCOGFHZ1B2blFmcllnSXNIZDJJaGUtS3JsNmFNWlFLUUM5bXVMRXZXMGtRblBjM0ZWWFlITFNqWVVhVUNVQVQzemFzLXg4cl81SlRrbGVuQmdNZl9FU01tS2hFQ3VibEJ6Ry1rNnFRY2FZdFE2TVZ0LV9wa2Z0dWkxbjV3NWtR0gGLAkFVX3lxTE1wY19kSFN4REhJOW1pVGdpdEJPOS1BNkNSWER6a0lNcmdvQm05QnlqZXd3TVBYTHkwRnlHZGY2MnBLckhkQlQ5Ymlud054NEF0YmV4Ti1KcnFuWnJ1V0h0NFNZZmRJTTlzWmdMcnJZUnF4bDIyVDg0QkczQUxjN3V1Rll0UVNrTmsxODM2WXpvZXdCTWxYenB2Q2Yyc2FSNDFFRk14Y2xFdGVfdUtEODFZMUl4WElJSlNLc0dkR3R4Qnl0ckNXbVFQWW1PSWE1RDVOWVVGRzMwUW5kQ256VVNzYm9jMzBJVGFYTFNvTE9IU290TFVIaXF4VWd6WHdIUTAtZW9Gamtkd3Radw?oc=5",
-    "title": "Promotions tarifaires sur le matériel d'impression 3D grand public",
-    "rubrique": "Impression 3D",
-    "date": "2026-12-11"
-  },
-  {
     "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-sebastien-lecornu-evite-la-censure-et-continue-son-pas-de-deux-avec-le-rn_6821038_823448.html",
     "title": "Budget 2027 : le gouvernement évite la censure à l'Assemblée nationale",
     "rubrique": "France",
@@ -820,5 +562,89 @@
     "title": "Euro de handball : la France se qualifie pour les demi-finales après la victoire contre la Croatie",
     "rubrique": "Sport général",
     "date": "2026-12-17"
+  },
+  {
+    "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
+    "title": "Patrimoine d’Emmanuel Macron : 975 000 € de revenus depuis le début de son second mandat",
+    "rubrique": "France",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.lemonde.fr/idees/article/2026/12/19/sois-jeune-et-tais-toi-pourquoi-l-expression-democratique-des-jeunes-est-trop-souvent-disqualifiee-dans-le-debat-politique_6823382_3232.html",
+    "title": "« Sois jeune et tais‑toi ! » : la voix des jeunes souvent marginalisée dans le débat politique",
+    "rubrique": "France",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-le-point-sur-la-situation_6821338_3210.html",
+    "title": "Situation en Ukraine : point de situation en direct",
+    "rubrique": "International",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.lemonde.fr/international/article/2026/12/19/entre-la-france-et-israel-l-amorce-d-un-degel-diplomatique_6823352_3210.html",
+    "title": "Dégel diplomatique entre la France et Israël",
+    "rubrique": "International",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZFVYUG9UekxPUnUzbGFVclQycWt3MUV0cjBnSGVnOWNWMEUxNUR4RDltbEV5dHgyUEtBM3YxZ0t4TGZaalJ4NnlnaGpQZ2hIZHVXVTRnc3prS05ZaDlfbEZ3dFlXTHJBQl9sb2hsMzJhS2RVQzRPUWc1TzlHM0JVWE14dEY1VXJWSXZZVG1sbkY4WnhOSnBaZW85ZE1ITHdQS2g1Qi1UaDdIWS1FZjN5bGJLdndST0ZSMENEcFVhanB0UkpsNGVGWGNtS1c4MjlBdDNDd2p2UjF5a1V3c1NRQ1NsdDVWY1FhbEpkQXZEeFBjSUo5cVFxMnB3?oc=5",
+    "title": "Restauration universitaire rétablie à mi‑janvier grâce à un agrément du CROUS",
+    "rubrique": "Actualité locale",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT1Q0MnhpQXJ1TUpjNFBROF9pRWt2b013d3VJcmRpNHZLaGFmbUd5WWlEaWlTZ1NGQ2psWTBaT29jOGk4UktxdEYzaTlXQTBYcVQ2NC1tQmlxcm1uNVVHTzZxUndvRTdZSmpPVHNtVEVtd1VvOV9hVzV3WUtWOTN2d2tmQXpITVhubDFPZmpzRVU3RV9KTWN6MGJTUExyRDI1dHYxNGdfeTVLUDZLczFydXRHdHlrRjBYUkVZYUlOVTMxajJ2OU9TYQ?oc=5",
+    "title": "Usko, nouvelle star sportive de la Haute‑Saône",
+    "rubrique": "Actualité locale",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-dimanche-voici-comment-suivre-ce-16e-vol-en-direct.html",
+    "title": "SpaceX prépare le 16e vol de Starship avec récupération des deux étages",
+    "rubrique": "IA & nouvelles technologies",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.numerama.com/tech/2404121-40-ans-apres-sa-sortie-la-nes-fait-tourner-un-jeu-en-3d-avec-laide-de-gpt-6-3-astra.html",
+    "title": "NES en 3D grâce à GPT‑6.3 Astra, 40 ans après sa sortie",
+    "rubrique": "IA & nouvelles technologies",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIa3NoMzQwVS0xN2N0WDgxaVBYWW8zdVM4SVhncGYtVlZ3YkpYbXFRTktOeDA0QmpldXhiWG5FQ1dTWXA3U0pDbE5ZZGJ2bEFEb2thMlFZeE1ES0VQQXhiTEdrdw?oc=5",
+    "title": "Guide d’installation de n8n pour héberger ses propres automatisations",
+    "rubrique": "Applications · no-code · automatisation",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XQnI2TGY4Z2ktOThJc1RrNlRWcUJibTBjT09sbUZOdWg2bzhJV3pnNTQ4T2FINzhmc0FEbEg0M0o0RHRzZi10aGFJYllZUzIyQ0dTTWtXVmpuVUZldzZ4YTZtR2RyUERIXzZxcG0wR1E0Q2RBUk54SDRn?oc=5",
+    "title": "n8n Agents : premiers garde‑fous en version préliminaire",
+    "rubrique": "Applications · no-code · automatisation",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.3dnatives.com/impression-3d-detecter-dengue-18122026/",
+    "title": "Impression 3D : détecter la dengue en 15 minutes",
+    "rubrique": "Impression 3D",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fdXZjQ3RQOEdRZmpjdGNpZS12Qkh2OWJLZTV1RXZjWWlNcnB0bDY3WGpPakFtNUwtdHY0cHF3LW8wa0VjMkR3YjY3ZXFINEdIblF2SmdwU3kzZDE2Y3U0TXljaWVWYUN5QzBwUm9TYkk2UWs3VGNEUDlKRQ?oc=5",
+    "title": "CECIMO : transformer l’excellence européenne en fabrication additive en succès industriel",
+    "rubrique": "Impression 3D",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2l2Ri1qbG9QSVJpM29EWmtCSXBCVzhCWDc2Szl3c0tBOGdxUEo4TXpPbUU1WnpyNGRDZEZaVHRESmp4UndjYXJIMkhTVEIzcU50UFpUTEw5SEVmLVNYM3R4OEpYck52bDN4d295azRULXJNMGZvdkRFTzdJclp2SEhwbURUWGVYRC0xeWtraFY1ak1yd09lMVJR?oc=5",
+    "title": "Impôts 2027 : stratégies pour réduire sa fiscalité",
+    "rubrique": "À savoir · vie pratique",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQb0xzd3QwTzJXVXdmdzBZNXpoYzdick8yb2FHTk4wd2V4R3VQb0c3T2lsV20yeXNxcVFmNS1FREFEdGlfRW1weWthUzhtTzBLYkFkcXJzTlBzaTdHZU5tdmtZNDVhdFhmSklCX2xWekNTQXdSRFNBelZTODRCNTQ4d0JLT1BHb1U1TlpUa3o5bEJQYVRlWlF3QkRUWkptZlZDQzJPaWFUQWdQc011blZIdW9CTzlGLWpvM3MwbmhfNFh0Y0RuaHAwbmp6RU9uWmxwZWMxM0d6cEhVcmd5UXhXeTYxbDU2UWs1NF9ZTHNNaGNvVVl1aDRNNzd1TUcyY0kxU1M0VDJ3?oc=5",
+    "title": "Budget 2027 : évolution des impôts pour les particuliers",
+    "rubrique": "À savoir · vie pratique",
+    "date": "2026-12-19"
   }
 ]
