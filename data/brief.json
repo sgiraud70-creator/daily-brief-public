@@ -1,53 +1,83 @@
 {
-  "date_str": "Samedi 19 décembre 2026",
+  "date_str": "Dimanche 20 décembre 2026",
   "audio_minutes": 11,
-  "read_minutes": 4,
+  "read_minutes": 7,
   "rubriques": [
-    {
-      "label": "Fête du jour",
-      "sujets": [
-        {
-          "title": "Aujourd'hui, on souhaite la fête : Urbain, Anastase, Darius et Théa",
-          "bullets": [],
-          "sources": [
-            {
-              "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/19/12/2026/19-Décembre-2026.html"
-            }
-          ]
-        }
-      ]
-    },
     {
       "label": "France",
       "sujets": [
         {
-          "title": "Patrimoine d’Emmanuel Macron : 975 000 € de revenus depuis le début de son second mandat",
+          "title": "Examen prochain du projet de loi « casseurs-payeurs » à l'Assemblée",
           "bullets": [
-            "Déclaration de situation patrimoniale du président",
-            "Revenus déclarés s'élèvent à près de 975 000 euros",
-            "Période concernée : depuis le début du second mandat",
-            "Information publiée par le Monde"
+            "Le texte a déjà été adopté par le Sénat avant son arrivée à l'Assemblée nationale.",
+            "Les débats au sein de l'hémicycle sont programmés pour le mois de février.",
+            "Le dispositif initial met l'accent sur la responsabilité solidaire des auteurs de dégradations.",
+            "Il prévoit également la possibilité de saisir les prestations sociales des fauteurs de troubles."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/20/le-projet-de-loi-casseurs-payeurs-deja-vote-au-senat-sera-debattu-a-l-assemblee-nationale-en-fevrier_6823513_823448.html"
             }
           ]
         },
         {
-          "title": "« Sois jeune et tais‑toi ! » : la voix des jeunes souvent marginalisée dans le débat politique",
+          "title": "Mobilisations contre la vie chère à travers le territoire",
           "bullets": [
-            "Analyse de l'expression démocratique des jeunes",
-            "Référence à la Convention internationale des droits de l'enfant",
-            "Constat de désqualification fréquente des jeunes",
-            "Article d'opinion du Monde"
+            "Une dixième journée nationale d'action s'est déroulée le samedi 19 décembre.",
+            "Les rassemblements ont été fortement encadrés par un dispositif policier important.",
+            "Dans plusieurs villes, les cortèges ont été bloqués puis scindés en défilés spontanés.",
+            "Les autorités redoutaient des dérapages mais aucun incident majeur n'a été signalé."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/idees/article/2026/12/19/sois-jeune-et-tais-toi-pourquoi-l-expression-democratique-des-jeunes-est-trop-souvent-disqualifiee-dans-le-debat-politique_6823382_3232.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html"
+            },
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/videos/video/2026/12/19/les-images-de-l-acte-x-des-mobilisations-contre-la-vie-chere-a-travers-la-france_6823445_1669088.html"
+            }
+          ]
+        },
+        {
+          "title": "Positionnement de François Hollande en vue de la présidentielle de 2027",
+          "bullets": [
+            "L'ancien chef de l'État accentue sa présence politique sans officialiser sa candidature.",
+            "Sa ligne stratégique s'oriente vers le centre pour tenter d'évincer Raphaël Glucksmann.",
+            "Il affirme la nécessité de convaincre un électorat clé estimé à 30 % des voix."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-francois-hollande-la-strategie-du-centre-pour-esperer-evincer-raphael-glucksmann_6823645_823448.html"
+            }
+          ]
+        },
+        {
+          "title": "Recherche d'une alternative libérale par le patronat pour 2027",
+          "bullets": [
+            "Les dirigeants du CAC 40 explorent différentes options politiques depuis un an.",
+            "L'objectif recherché est d'éviter une affiche Marine Le Pen contre Jean-Luc Mélenchon.",
+            "Les réflexions et arbitrages hésitent entre des figures comme Édouard Philippe et David Lisnard."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html"
+            }
+          ]
+        },
+        {
+          "title": "Analyse de l'exercice du pouvoir d'Emmanuel Macron à l'Élysée",
+          "bullets": [
+            "Un documentaire se penche sur la gestion présidentielle depuis l'élection de 2017.",
+            "L'ouverture promise à la société civile a laissé place à une pratique verticale du pouvoir."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/politique/video/2026/12/20/l-exercice-du-pouvoir-selon-emmanuel-macron-le-documentaire-du-monde-dans-les-coulisses-de-l-elysee_6823683_823448.html"
             }
           ]
         }
@@ -57,32 +87,89 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Situation en Ukraine : point de situation en direct",
+          "title": "Tensions en mer Noire et réactions européennes après des tirs de drones",
           "bullets": [
-            "Mise à jour en temps réel sur le conflit ukrainien",
-            "Intervention de Valeri Zaloujny, ancien commandant en chef",
-            "Analyse des développements militaires et diplomatiques",
-            "Diffusion en direct sur le site du Monde"
+            "Trois navires marchands ont été ciblés par des frappes de drones attribuées à Moscou.",
+            "L'Union européenne élabore un protocole d'urgence face aux actes hostiles contre ses membres.",
+            "Les forces armées roumaines ont abattu un drone au cours de la journée de samedi."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-le-point-sur-la-situation_6821338_3210.html"
+              "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continue-de-susciter-des-reactions_6823647_3210.html"
             }
           ]
         },
         {
-          "title": "Dégel diplomatique entre la France et Israël",
+          "title": "Mises en cause russes dans des explosions survenues en Serbie",
           "bullets": [
-            "Rencontre du ministre français des Affaires étrangères, Jean‑Noël Barrot, avec ses homologues israéliens",
-            "Premiers signes d'une amélioration des relations bilatérales",
-            "Contexte de tensions récentes dans la région",
-            "Article du Monde"
+            "Les services secrets russes sont pointés du doigt par le renseignement américain.",
+            "L'affaire concerne des déflagrations mortelles survenues sur un site industriel serbe.",
+            "Le président par intérim Aleksandar Cupic a réuni ses responsables de sécurité."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/19/entre-la-france-et-israel-l-amorce-d-un-degel-diplomatique_6823352_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html"
+            }
+          ]
+        },
+        {
+          "title": "Vives contestations à Tel-Aviv menées par Benyamin Nétanyahou",
+          "bullets": [
+            "Des milliers de militants de droite manifestent contre l'exécutif dirigé par Eisenkot.",
+            "Les rassemblements ont donné lieu à des blocages routiers majeurs dans la métropole.",
+            "Des heurts avec les forces de l'ordre ont débouché sur plus de vingt interpellations."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html"
+            },
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html"
+            }
+          ]
+        },
+        {
+          "title": "Exécution de neuf condamnés à mort en Jordanie",
+          "bullets": [
+            "Les autorités judiciaires jordaniennes ont procédé à des exécutions par pendaison.",
+            "Les neuf personnes exécutées avaient été condamnées pour des faits de terrorisme.",
+            "Trois des condamnés étaient impliqués dans l'attaque d'une église grecque orthodoxe."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/international/article/2026/12/20/la-jordanie-execute-neuf-condamnes-a-mort-pour-terrorisme_6823714_3210.html"
+            }
+          ]
+        },
+        {
+          "title": "Mise en garde de Cuba face aux déclarations américaines",
+          "bullets": [
+            "La Havane menace d'infliger « l'enfer sur terre » en cas d'intervention militaire étrangère.",
+            "Les autorités cubaines réagissent à des propos de Donald Trump prédisant des bouleversements.",
+            "Le pouvoir en place accuse Washington de mener une guerre multidimensionnelle."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html"
+            }
+          ]
+        },
+        {
+          "title": "Montée des rivalités militaires dans le domaine spatial",
+          "bullets": [
+            "Les grandes puissances accélèrent le passage à une logique d'arsenalisation de l'espace.",
+            "Les développements technologiques s'orientent vers des engins conçus pour le combat orbital."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/international/article/2026/12/20/dans-l-espace-l-acceleration-de-la-guerre-des-etoiles-tout-le-monde-montre-ses-muscles_6823687_3210.html"
             }
           ]
         }
@@ -92,32 +179,15 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Restauration universitaire rétablie à mi‑janvier grâce à un agrément du CROUS",
+          "title": "Organisation d'une compétition de grappling à Rioz",
           "bullets": [
-            "Seuls établissements en France à obtenir cet agrément",
-            "Service de restauration remis en place sur le pôle universitaire",
-            "Impact positif pour les étudiants locaux",
-            "Source : L'Est Républicain"
+            "Une rencontre sportive pédagogique s'est déroulée sur le territoire de Rioz.",
+            "D'autres échéances compétitives sont programmées à la suite de cet événement."
           ],
           "sources": [
             {
               "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZFVYUG9UekxPUnUzbGFVclQycWt3MUV0cjBnSGVnOWNWMEUxNUR4RDltbEV5dHgyUEtBM3YxZ0t4TGZaalJ4NnlnaGpQZ2hIZHVXVTRnc3prS05ZaDlfbEZ3dFlXTHJBQl9sb2hsMzJhS2RVQzRPUWc1TzlHM0JVWE14dEY1VXJWSXZZVG1sbkY4WnhOSnBaZW85ZE1ITHdQS2g1Qi1UaDdIWS1FZjN5bGJLdndST0ZSMENEcFVhanB0UkpsNGVGWGNtS1c4MjlBdDNDd2p2UjF5a1V3c1NRQ1NsdDVWY1FhbEpkQXZEeFBjSUo5cVFxMnB3?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Usko, nouvelle star sportive de la Haute‑Saône",
-          "bullets": [
-            "Usko se distingue dans le sport local",
-            "Reconnaissance médiatique croissante",
-            "Impact sur la visibilité de la Haute‑Saône",
-            "Source : ici.fr"
-          ],
-          "sources": [
-            {
-              "name": "ici.fr",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT1Q0MnhpQXJ1TUpjNFBROF9pRWt2b013d3VJcmRpNHZLaGFmbUd5WWlEaWlTZ1NGQ2psWTBaT29jOGk4UktxdEYzaTlXQTBYcVQ2NC1tQmlxcm1uNVVHTzZxUndvRTdZSmpPVHNtVEVtd1VvOV9hVzV3WUtWOTN2d2tmQXpITVhubDFPZmpzRVU3RV9KTWN6MGJTUExyRDI1dHYxNGdfeTVLUDZLczFydXRHdHlrRjBYUkVZYUlOVTMxajJ2OU9TYQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVW5FOVdvVkRYUnE5OWZMZzVUX2V6dnREYVNacVhrWThBOWd4NzA1OGY5WU1PWk9VcVM5WkY4emtWZkxzamY1MGdOaU1qVzJDQlkwd0JoeDIzZFc1WTVHUDhOSndnNHFLVXRoUlJ5ZDRXX3pPMFBSV0RjUFFJampUNjd1aDU0UDZtVnBSNUJadHdCSERBZlUzMmNodHRSM1FPS1FTMGNCSlhoZw?oc=5"
             }
           ]
         }
@@ -127,32 +197,43 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "SpaceX prépare le 16e vol de Starship avec récupération des deux étages",
+          "title": "Controverse scientifique et appel au boycott chez Anthropic",
           "bullets": [
-            "Diffusion en direct prévue pour le dimanche",
-            "Objectif : attraper les deux étages de la fusée",
-            "Programme de vols récurrents de Starship",
-            "Source : Numerama"
+            "Plus de 300 spécialistes demandent le boycott des travaux de Levent Alpöge.",
+            "Le mathématicien visé par cette initiative est actuellement rattaché à l'entreprise Anthropic.",
+            "Anthropic formule en parallèle des propositions d'incitations financières sur ses projets."
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-dimanche-voici-comment-suivre-ce-16e-vol-en-direct.html"
+              "url": "https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html"
             }
           ]
         },
         {
-          "title": "NES en 3D grâce à GPT‑6.3 Astra, 40 ans après sa sortie",
+          "title": "Actualité de la cybersécurité et des agents d'intelligence artificielle",
           "bullets": [
-            "Utilisation de l'IA GPT‑6.3 Astra pour émuler la console NES en 3D",
-            "Projet commémoratif marquant le 40e anniversaire de la NES",
-            "Développement présenté par Numerama",
-            "Innovation dans le rétro‑gaming"
+            "Des agents IA déployés pour des attaques ont été neutralisés par un jeu de donjon piégé.",
+            "Des vulnérabilités sur des téléviseurs Samsung et LG permettent d'intercepter des flux Netflix.",
+            "Le portail de partage de documents en ligne Anna’s Archive a annoncé sa fermeture définitive."
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/tech/2404121-40-ans-apres-sa-sortie-la-nes-fait-tourner-un-jeu-en-3d-avec-laide-de-gpt-6-3-astra.html"
+              "url": "https://www.numerama.com/cyberguerre/2404737-des-agents-ia-ratent-leur-piratage-a-cause-dun-jeu-de-donjon-des-ecrans-samsung-et-lg-laissent-trainer-de-quoi-intercepter-netflix-annas-archive-annonce-sa-fermeture-on-vous-raconte-la-semaine.html"
+            }
+          ]
+        },
+        {
+          "title": "Gestion de l'indépendance des données face aux assistants IA",
+          "bullets": [
+            "L'accumulation de données personnelles au sein des assistants connectés s'accroît.",
+            "Des méthodes émergent pour dissocier sa mémoire numérique d'un écosystème unique."
+          ],
+          "sources": [
+            {
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/tech/2404417-memoire-des-ia-comment-jai-rendu-mes-souvenirs-independants-de-mes-assistants.html"
             }
           ]
         }
@@ -162,32 +243,28 @@
       "label": "Applications · no-code · automatisation",
       "sujets": [
         {
-          "title": "Guide d’installation de n8n pour héberger ses propres automatisations",
+          "title": "Arrivée de Grok Bot au sein de l'environnement Apple CarPlay",
           "bullets": [
-            "Tutoriel détaillé pour déployer n8n",
-            "Cible les utilisateurs souhaitant auto‑héberger leurs workflows",
-            "Inclut étapes de configuration et bonnes pratiques",
-            "Source : Hostinger"
+            "L'agent d'intelligence artificielle Grok Bot est désormais accessible dans l'interface auto.",
+            "Le dispositif permet aux conducteurs de piloter les fonctionnalités par commande vocale."
           ],
           "sources": [
             {
-              "name": "Hostinger",
-              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIa3NoMzQwVS0xN2N0WDgxaVBYWW8zdVM4SVhncGYtVlZ3YkpYbXFRTktOeDA0QmpldXhiWG5FQ1dTWXA3U0pDbE5ZZGJ2bEFEb2thMlFZeE1ES0VQQXhiTEdrdw?oc=5"
+              "name": "iPhoneSoft",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeTNmV1kyVFk1RHVMaU5Pd2NHQ3Y5eTlLS01WNm9laW9LYi0xOXJfbnRPRll3S3FtTXN2ZlVKcE0xdGpGaXhvbUpBOUFZT3poVk1BRVRxNmZZZ21zZ2dlXzZveHFyQzR2TUdoMG5HMnFrVFgydXhaT1E2R2E3alhuYXhLd1d2NHBCaEVjSkVhVQ?oc=5"
             }
           ]
         },
         {
-          "title": "n8n Agents : premiers garde‑fous en version préliminaire",
+          "title": "Développement des services d'automatisation IA pour les PME",
           "bullets": [
-            "Introduction de mécanismes de sécurité pour les agents n8n",
-            "Version bêta destinée aux développeurs",
-            "Objectif de limiter les risques d’exécution non contrôlée",
-            "Source : remio"
+            "L'agence Odile AI expose ses prestations destinées aux petites et moyennes entreprises.",
+            "L'offre s'articule autour du déploiement d'outils d'automatisation opérationnelle."
           ],
           "sources": [
             {
-              "name": "remio",
-              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XQnI2TGY4Z2ktOThJc1RrNlRWcUJibTBjT09sbUZOdWg2bzhJV3pnNTQ4T2FINzhmc0FEbEg0M0o0RHRzZi10aGFJYllZUzIyQ0dTTWtXVmpuVUZldzZ4YTZtR2RyUERIXzZxcG0wR1E0Q2RBUk54SDRn?oc=5"
+              "name": "Orange Actualités",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY0hfaWhqSFMyUk4zYWxUcmkwV0Vja0tKaGlaUmVpYy1IX0Yza0hIdEg2N0tqLTd1YkNfNmVBb2hMOU9RcWJtcnhDNEdxcERtbUFBVW43VW1KeWU5SlZuc1NLTGhCalh2UFZWZ1hULThXdmhJM2Jsd2dWcEJNWkJtM3dkWUhWTzlwMTVkVkhIMjNsRnlIMURpYkZtUmloemZ1cFZyVGlpQnA1azFIWU40S2VKZ21WSDdaTXJfbzVuV2R1U0ZCbzBXQ3dTaGJ6UURY?oc=5"
             }
           ]
         }
@@ -197,32 +274,54 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "Impression 3D : détecter la dengue en 15 minutes",
+          "title": "Lancement sur Kickstarter de l'imprimante 3D métal Norvale StarForm",
           "bullets": [
-            "Proposition d’un dispositif d’analyse rapide via impression 3D",
-            "Temps de détection estimé à 15 minutes",
-            "Application potentielle dans les zones à risque",
-            "Source : 3dnatives.com"
+            "La machine industrielle intègre un laser à fibre d'une puissance de 300 W.",
+            "La campagne de financement participatif propose l'appareil à partir de 3 999 dollars."
           ],
           "sources": [
             {
-              "name": "3dnatives.com",
-              "url": "https://www.3dnatives.com/impression-3d-detecter-dengue-18122026/"
+              "name": "3Druck.com",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLTlNUzRPd2VQb1hfLWFDc3NOZUFxY2RSRVM0OGE1U1ZlV2w1dThwV2E4cjlhSG53YlRkNVAxRFFQclppSXVkcTQ1dExCZHB1d2R6NGF5eENPMGJ5TXdtb2h6bmxFNlZUOUNydWxUSU5zZXlaaWxWYmVLR19LY0JzZDRjRWUtLU0tM3Y5TklDRG54Z2lxUUhN?oc=5"
             }
           ]
         },
         {
-          "title": "CECIMO : transformer l’excellence européenne en fabrication additive en succès industriel",
+          "title": "Utilisation de trompes de moustiques pour l'impression 3D",
           "bullets": [
-            "Analyse des opportunités pour l’Europe dans l’impression 3D",
-            "Focus sur la compétitivité industrielle et la recherche",
-            "Appel à soutenir la chaîne de valeur additive",
-            "Source : primante3d"
+            "Des chercheurs québécois ont développé une technique de fabrication novatrice.",
+            "Le procédé repose sur l'intégration biologique de structures de trompes d'insectes."
           ],
           "sources": [
             {
-              "name": "primante3d",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fdXZjQ3RQOEdRZmpjdGNpZS12Qkh2OWJLZTV1RXZjWWlNcnB0bDY3WGpPakFtNUwtdHY0cHF3LW8wa0VjMkR3YjY3ZXFINEdIblF2SmdwU3kzZDE2Y3U0TXljaWVWYUN5QzBwUm9TYkk2UWs3VGNEUDlKRQ?oc=5"
+              "name": "Journal de Québec",
+              "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRUlUcEphYkFncWQ4ZG01U0JVeG5xcnlJVlpwOWI4YVlRUktMcnZXbWtMbU1XenlmOGlZY3gyVkNzTDhHNEJOTlVIdEFtMTcyX2JRN05VXzRPYmF2OGJ1OG1aVWo2MlFkNWJpaDdUcFV4b2FSMzFoSVlfNm9ic21vY1E4bW9EeTRyRWpMTjN0YnllY0dKWXBxalhNVzYyX3VEd0V2YlV4TUVnYVlaMnhnR2hqd2dpZ0F3Slh0bUVCaWZWa0ZuWDY4eGpSSlM0dnJYZWlTMEVMNXdqYmhLcjBBZUtwMzVjSjI1UGJhWkdBeFE5bmFjQ2c?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Perspectives de croissance pour les poudres polymères au carbone d'ici 2035",
+          "bullets": [
+            "Le marché des matériaux composites chargés de particules de carbone est orienté à la hausse.",
+            "Cette dynamique commerciale est principalement stimulée par l'essor de la fabrication additive."
+          ],
+          "sources": [
+            {
+              "name": "IndexBox",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORjNfWUhwanZLbW91b1VkQmVDOHVuV2x4QkpMVkhld2RZVVFCVldTVzJhYm8tZGtCVGFpQmllYmlEcjlGTmlBNmJXdkNLbk96YXY3eEExOEtBRmJUVHl4T0l2WFdYcDk5OGlXWmplajNUM2YwTnBkT29wOEtaVHRGZUptTS1HWEZZRW9lbWZIV2JMaHJpeDhfRkVfTThJV2Q5c2U2MmJjQnJnMFhpbVEwdUlnalpPNnUtMHBqV0g2LXVGal84T2JJdA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Création d'une entreprise d'impression 3D dans le Morbihan",
+          "bullets": [
+            "Une artisane lance une activité de conception d'objets tridimensionnels.",
+            "L'initiative s'implante localement au cœur du territoire morbihannais."
+          ],
+          "sources": [
+            {
+              "name": "Actu.fr",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOWs2dW5EdDlJMmRBQkdwRlJHM3JTYXh5VzdrdHcxUGtFakVSaUZfNkxuekVqUlk4UVp4c0RqRlBDSi1zd2Y3Rk1sTXAyX0Z3NXVMdGJXWURFb1pYdFFiaVlPcHlkMGV0dnFzaVRNNUg3NDZSXzdnVUpoZW1Sd1dCSnhqVDVtMjgtNHJEYkxCd0FCWGpOTTJadjQ0TzBwQkFlbElVdGRCQWw4Tm5qdWhDazE0QWd1YnZIMmw3RExtajVqYlZjMTNCalM3UjFHeW4tMlE?oc=5"
             }
           ]
         }
@@ -232,32 +331,121 @@
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Impôts 2027 : stratégies pour réduire sa fiscalité",
+          "title": "Remboursement bancaire renforcé face aux faux conseillers",
           "bullets": [
-            "Conseils pour optimiser les impôts à l’horizon 2027",
-            "Analyse des dispositifs de réduction d’impôt",
-            "Ciblé aux particuliers et aux ménages",
-            "Source : Que Choisir"
+            "Les victimes d'escroqueries au faux conseiller bancaire bénéficient d'un cadre protecteur.",
+            "Les établissements bancaires seront tenus d'indemniser intégralement les clients floués.",
+            "Cette prise en charge financière reste toutefois subordonnée à des critères réglementaires précis."
           ],
           "sources": [
             {
-              "name": "Que Choisir",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2l2Ri1qbG9QSVJpM29EWmtCSXBCVzhCWDc2Szl3c0tBOGdxUEo4TXpPbUU1WnpyNGRDZEZaVHRESmp4UndjYXJIMkhTVEIzcU50UFpUTEw5SEVmLVNYM3R4OEpYck52bDN4d295azRULXJNMGZvdkRFTzdJclp2SEhwbURUWGVYRC0xeWtraFY1ak1yd09lMVJR?oc=5"
+              "name": "NextPlz",
+              "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYW9mV1N0MmU5Y3dGVERmYWtKaVpqbUcycG5kbG5FTmF4ZE4wTmU0ZnFINkYyXzhFLVREa0RTd0xCZ3JoNmswTS1zaEhzZjA2VFNhaGJjTnlPSjhvQ3VRbVhwMGQ5WHVHdkZGLWt0TEtIQi1BWlN0SHNjNUEzVmhwbXpQeGtFOWRDeEJjZlM3N1U4cWhveWFkdGtnUmdjaWRyVGEtTEwtaFNTc0VmZkFIQnc0MWFBeFNUSnAyeEpNU1BKU1AzdWZtQlVqRlY5b2FNWlZ0dExYTkJ6a25YQzZmb0xaU25BWHo0VjdPVUhLREFaUWVVLWlUNWVlMXU5d0ZaWEE?oc=5"
             }
           ]
         },
         {
-          "title": "Budget 2027 : évolution des impôts pour les particuliers",
+          "title": "Alerte sur une escroquerie ciblant les vacanciers à Pattaya",
           "bullets": [
-            "Présentation des hausses et baisses d’impôts prévues pour 2027",
-            "Impact sur les ménages français",
-            "Détails des mesures fiscales annoncées",
-            "Source : Le Parisien"
+            "Deux touristes de nationalité française ont été piégés en Thaïlande.",
+            "L'arnaque signalée repose sur une méthode d'extorsion rodée à l'encontre des étrangers."
           ],
           "sources": [
             {
-              "name": "Le Parisien",
-              "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQb0xzd3QwTzJXVXdmdzBZNXpoYzdick8yb2FHTk4wd2V4R3VQb0c3T2lsV20yeXNxcVFmNS1FREFEdGlfRW1weWthUzhtTzBLYkFkcXJzTlBzaTdHZU5tdmtZNDVhdFhmSklCX2xWekNTQXdSRFNBelZTODRCNTQ4d0JLT1BHb1U1TlpUa3o5bEJQYVRlWlF3QkRUWkptZlZDQzJPaWFUQWdQc011blZIdW9CTzlGLWpvM3MwbmhfNFh0Y0RuaHAwbmp6RU9uWmxwZWMxM0d6cEhVcmd5UXhXeTYxbDU2UWs1NF9ZTHNNaGNvVVl1aDRNNzd1TUcyY0kxU1M0VDJ3?oc=5"
+              "name": "Toute la Thaïlande",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNDJFc0xkWm8zYl9ieHc3OF9jcGtyaWVOZE9oWW5xakZoU1dXenhFM1BRRTJQdTNlX3VuaTlrS0RncExKYVB4ZzI4elg5eUpOMlpWZzVjcDhRazhOdnVrZGxtNlhPZFVhcEl2RGdNbU5FQ1NJbzBGWnRHT2xDLTNYaFpDNHpFMWt4UGhnSA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Arbitrages budgétaires nationaux prévoyant hausses d'impôts et économies",
+          "bullets": [
+            "Le gouvernement prépare la finalisation du budget avant les congés de fin d'année.",
+            "Les mesures intègrent un renforcement des prélèvements et des coupes de dépenses."
+          ],
+          "sources": [
+            {
+              "name": "TF1+",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUW9oM0hFZTZrTGVhSHRXMDJkMGRhMFZ0eEk4X2dKWDl1MmRiUFE1M3Y4S2wtZENxaGhnOXRlYUdVbExabmlOb1kzYTNLbG9HX3l2ajd4X1JabG92VUF0Mnp2dmlEOEN5UE51Y1BvTl9rNWtqdm9jaDVxbktXMGZFOTJTd2Y2VllDYVJJWVhCdi10Yk1CV2RFSk8wNVdKalR4Z21oZkE3MkYzcDQ?oc=5"
+            },
+            {
+              "name": "JHM",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oR3dhc1lhV3RmT0libG1GejBRNjcxZ2czdDJtYUdoZVVzQUlJUHZoZ29HSXFJS2xPLVdWYW1zQTkwRldiVjlVekthOW9KSzJwLXo1LVdnSk5jQmlKa2RFSWdldDY?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sport général",
+      "sujets": [
+        {
+          "title": "Qualification de l'équipe de France féminine en finale de l'Euro de handball",
+          "bullets": [
+            "Les Françaises ont remporté leur demi-finale disputée face à la sélection norvégienne.",
+            "L'affiche de la finale européenne opposera l'équipe de France à la formation allemande.",
+            "Cinq joueuses évoluant au sein du club de Brest font partie de l'effectif tricolore."
+          ],
+          "sources": [
+            {
+              "name": "RTL",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQVY5VHlDOXZxX2RVVEdoSXpua19QMVhlTnV6dlllZkxhc082QUJibTVVV0tCLV9CeFpaMGllM2JhTXNIU3h2VmtadUcyRDRmQm85NnhjQVFabFZrZDhJVngxaWJNYm5GZ2lvNHp6VGJ4RWZyNlF4alFkM0dpNGpFNjJxdWpSbmxQbDl4XzBCQWdwTzJmcDBXMTVpOTlIVEtOekdqMnhCanpuNi10bF80am5vSk9KZzNpajgzYlY0WDFlMHB1bUtHLXlDeVdzZGp6YXp0QzJ0T2gxY1dGMktQa1hkOA?oc=5"
+            },
+            {
+              "name": "France 3 Régions",
+              "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPeHh0NmhDLVhxSkhKVFhiUDhHTWJMaWlnZ2ZkRDhKRllDU2JqM3BRaFhMY2NQbTRLdFFVNzkzaHFjcmZ2cjVFakE0X1hERTZ1TXFGU01mWEtIRGxheVFoNnBiM21HMTdxMUp5ZEpLNXVrenkxcmdTMjROanJVMjJVbG9CRkV5RktWa2ZmaTJrNVZrbllEVkdockpIdjJHRlV3UFNKWWlOSXhLOVQ4OThHbklxQnJQazZfRjJtbXlMb3JMLXdyUTlXcE1ZOGFNd0IwRENBNjEyd2ZoRzhMVTlkZFNpRVZzSzg1Umd3dXZUaVV0TnJfRVhGSEhsZXR1YWk2bEE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Exploit de Pau Billère en quart de finale de la Coupe de France de handball",
+          "bullets": [
+            "Le club de Pau Billère s'est qualifié en éliminant l'équipe de Chartres.",
+            "La décision s'est faite au terme d'une séance décisive de jets de 7 mètres."
+          ],
+          "sources": [
+            {
+              "name": "ici.fr",
+              "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWE51ZmJMRy1uaWotVDY4SkpYTU16akotQVRDWTJNUXlBeWdjdVl0UWdnWUREVmk5M0RMYTFtVXk5NFN6ZEFmUzd0cVZ6R2dwLUNYV1g5dERURVZFMHJWcFdVWFhWenpxZk5fNG1xbmRuSzVYdGlxSFEzUG5YNmNNT3B2RldmVVh4QTltWWZWQTdYbDlETy16R2lkY0ZURGF6dHNGQllHTlZUdXMxRHVwT2FzU0Q1ODJKYnh1VmhKN0E5VXBHMkZDZWt0TlU2ZWthZ1ZIMldhaDlsM2RGejYtSngwdlIyNy1VWjJvanlQS1ZBWHpqallQbjJ3MVA4XzQ3OU84LXZ6WlpfbjF2aDRPaHdkM0w3MzRab0twc3E1OA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Inquiétude médicale pour Tanginoa Halaifonua lors de Toulouse - Stade Français",
+          "bullets": [
+            "Le joueur parisien a dû être évacué sur une civière au cours de la rencontre.",
+            "L'état de santé du rugbyman suscite de vives préoccupations au sein de son encadrement."
+          ],
+          "sources": [
+            {
+              "name": "L'Équipe",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVFlmdDRiS2lDWHpiaDEzc0wyRUJKUDZKRnVYM2I1ekxlRGFrLUdHOEkzVUZTUWxxT1cxdlZYVWhudTlUQV9ZVlRQUEJCRlAyOHhuWFBCUnV1V1ZtWnA3T2tnWl90dHA5SHdpSWxBWDI1RU02OFUzSDI3bDNwczFnVTRyOTcyNm1sdXJ2cWxHWHI2aHJqVF8wVFYzNkgyaFFMUnBiQjdveXdRTjZBaEI4SDluZDBiSkpsSXFjSHhSdnI0czlVeFE3OW1UUzlLSXhrMkwtSkVzMmgweGxqV2xwUjUxUXpvZ1FiQkJYUzJtRjhDNG10SG9wNWdFQktCNmFtUTdPNmtJckE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Victoire bonifiée de l'ASM Romagnat rugby féminin en Élite 1",
+          "bullets": [
+            "L'équipe féminine auvergnate a disposé de Montpellier avec le bonus offensif.",
+            "Ce succès permet au club de clore l'année civile sur une série de six victoires consécutives."
+          ],
+          "sources": [
+            {
+              "name": "La Montagne",
+              "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcURFOVRBaWNCVXNmRnU1NDJ0VWlER3RyWF9VeElBRFR3MmdIYml1V1RCamkyNk41c1Jsam0zZHZ5eFRkd2lqRW1xcENiRS0wQ0Z3aDZhVzRGSEhEb2N1QnBFaUhRMEhxdkFOdFp0RFI3NEJYMk5KQmd1RHVsZF92SHhWWGlRY2hCbEtBQ3liakMwb25hR09ZSlRHU3dySGp6blZCUVhTZEJzZnhBUVZrc21RTUc3UmtsSGxwQVpuRjRXTVdnODFsUlRIREFiRkdvNmxTaEdaVGlicjRleXlGMmlkamppVFhhSG10aU9iT2k4S193bTA4YXBWZzhiUms?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Succès du Champagne Basket Féminin face à Mondeville",
+          "bullets": [
+            "Le club rémois a célébré son 80e anniversaire lors de cette rencontre de championnat.",
+            "La victoire face aux Normandes a été décrochée à l'issue de prolongations."
+          ],
+          "sources": [
+            {
+              "name": "Sport Club Reims",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUXhCR1pWMTFvVjhiNzlMSTNQRXAxT2FoNmFMTGh4clVBVS1DdkVZakd4TlZ4aXpfXzA2cEg4VEFJOXVXbjc2eG1YQ3NSWVRwYTRNTThGbmtnd0pCMm1xYnQ2ZnlMeVYzNkxVUl9BUkVHTnRWd05yazlLZWFDWU5kLVVpemcxbTFJR1NQUHFfbk11azIzRHdHSmVrdWNHWDRCOVE?oc=5"
             }
           ]
         }
@@ -277,9 +465,9 @@
             "Classement : 3e de l'AFC Nord (8-5)",
             "Adversaire au classement : 4e de l'AFC Nord (4-9)",
             "Actus du jour :",
-            "📰 Le résumé de Jacksonville Jaguars - Pittsburgh Steelers | Foot US - NFL (L'Équipe)",
-            "📰 Jacksonville-Pittsburgh (27-9) : les Jaguars étouffent les Steelers sous la pluie (DAZN)",
-            "📰 Aaron Rodgers est libéré par les Steelers (RDS)"
+            "📰 Tampa Bay Buccaneers - Pittsburgh Steelers Statistiques: Football US Scores & Résultats (Eurosport)",
+            "📰 Atlanta Falcons - Pittsburgh Steelers en direct - NFL : Football US Scores & Résultats - 24/08/2023 (Eurosport)",
+            "📰 Le résumé de Jacksonville Jaguars - Pittsburgh Steelers | Foot US - NFL (L'Équipe)"
           ],
           "sources": [
             {
@@ -287,16 +475,16 @@
               "url": "https://www.thesportsdb.com/team/134925"
             },
             {
+              "name": "Eurosport",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0hWZU5YOWZPcUE5cG0yNjNFQjFpaEhNNGRBRW82bm9zQUFaVTdKaXJpTTFIQXJBbmFIWmViRjE4TXZ5YjVSOWRneU13LU40RkJQU1FUdWh2TzI3MFdGTmxIODhULVpkUjVWM0FZaWhEamhicXBaZHNvNkIxZkFhQjljZWJFWk9RdE80U0Zxazg2T1JLTHRaUFZmMFdzNjRHXzBHVjY1ZmJGN3YtcXh2eDVDVjFPazhTZTNKWA?oc=5"
+            },
+            {
+              "name": "Eurosport",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPemNOQV9nVm00TzhNZEhfT21SdmV3b01oRTAxMEJBLTFEckJvNGg5ZERudTdYLTVrNDVpZWdDYnRmcTJhWkZiQXVSWExJbVM1TFNwR0wwZFZLZWl0aXdZZElZUVBhdHBUblV4WjJieFhyT1VyOV8zbE42ZHEwN3loZy13YnJta3Q3Y0pwZWRHSDZZTm1NQWt5OU9nUG9pRjNzeFRPRm10RnlzWWRqcnZITjd2NmQ?oc=5"
+            },
+            {
               "name": "L'Équipe",
               "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOUluRUlQR1Bra2F2QXlyeFlGTktSUDZRcGo1ODVOdWZzdWprYTV1bnNsT09ua2J3ZWtjd0RSR2JXNzJSLU1XRERHS1hNdkg5cm5hZ01scVBXUk40bnVNcXZBYW9jRW9aM2w2dGFNeWxGelVoVXpsdUFwSzJLRTQ0NC1mNGNSblV0ZHRtTjkyTzhtSHhQSks4ZXg1QjY0N0ZYNm5uQ01sY01JNGQxOVNmUWVhN1c?oc=5"
-            },
-            {
-              "name": "DAZN",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUFUYVVYb1dHTEpBQ1JLM1k0ZEdlZ0ZDb1BERkJDRlFxX2lPRkI1MVNjbUlIXy1JY1dGblFNNHRhemh3c042aHQ3dFVsbUo2c2M1bzluLURnMVBEeXp3XzdCM3hJblRaYmltUjFsWWF5T3dSbzc0ejVVZ1hOX0IxSGp5YkhCbHdsU1daaFc0WkYwQW9XYUZ5UTlvVlJ1NXc2NGl4SjJuaHZNaWpVOS1Mdg?oc=5"
-            },
-            {
-              "name": "RDS",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPalFEbS1PeGVRQWd4MVVSdWVtR2RRWVBjQXZ4ZzZ5NlZqbDBldFhETGZHM2ppMzRkNmtTb3VBa1lNZ2hRYUQwbnVzcm00YVFDTkI1c2ZKdms2ZlA3NXZkb29VVUw5ODhzX1JCNG94UkZNeFJWUV83TEMxNWZaQ0dUUmUwNnlURnNJZjVNM2FVZjBZdlJodGlJOTZWSUM?oc=5"
             }
           ]
         }
@@ -306,18 +494,19 @@
       "label": "Sport — PSG",
       "sujets": [
         {
-          "title": "Prochain match : le PSG à l'extérieur contre Saint-Pierre de Milizac",
+          "title": "Prochain match : le PSG à l'extérieur contre RC Lens",
           "bullets": [
-            "Adversaire : Saint-Pierre de Milizac (à l'extérieur)",
-            "Date : samedi 19 décembre à 21h00 (heure de Paris)",
-            "Diffusion : beIN Sports 1",
+            "Adversaire : RC Lens (à l'extérieur)",
+            "Compétition : Ligue 1",
+            "Date : dimanche 3 janvier à 20h45 (heure de Paris)",
+            "Diffusion : Ligue 1+",
             "Classement : 1er de Ligue 1 — 35 pts en 14 matchs",
             "Ligue des champions : 3e de la phase de ligue (14 pts)",
-            "Adversaire au classement : 1er de Ligue 1 (35 pts)",
+            "Adversaire au classement : 10e de Ligue 1 (20 pts)",
             "Actus du jour :",
-            "📰 Futur stade et villes candidates : le PSG va bien reporter sa décision (L'Équipe)",
-            "📰 Le PSG a pris une décision forte pour son futur stade (Foot Mercato)",
-            "📰 PSG : le futur stade, un report qui veut dire beaucoup... (Maxifoot)"
+            "📰 Suivez Saint-Pierre-Milizac - PSG En direct - Coupe de France - 32e de finale (Eurosport)",
+            "📰 Résultat PSG - Sundowns (2-0) Finale de Coupe intercontinentale de la FIFA 2026 16/12 (Foot Mercato)",
+            "📰 Lucas Chevalier, déclassé au PSG, retrouve la cage parisienne pour la parenthèse de la Coupe de France (Le Monde.fr)"
           ],
           "sources": [
             {
@@ -325,16 +514,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZmhqalgyemJBUGZfb2tvZlEtY2RZYnY2NUJCZlhlRWVLWEo2VkttSlhrZ1k0NFVrOEpsUFlEMy1IU0NEQlRIU2pobjBPYzRqTkJWTDh3RFFhNnpOUHFka1pEaHVwem5sUVE3OC1NSGk5SExHMVV3RWtKSTUtWXVRZ0RqQlk3SThqUnRMelVIYnR4bG12a3Z6bmQ1Q2VsQlF0LWFmaW9JeEk5OEV1U3gwNDY4d2FjS0Q1QTFz?oc=5"
+              "name": "Eurosport",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWXgtYl94eS1ybGZyUTlBS19zTWxBUU5JRGVGSWMxdGVIZHlWak1RemctLS0yMHZIQ3Q4RlZLRzZtWENRLW9CaUF5ejdLeW5TUGxlSldSU3NrYUwydDkwaGdrRmtUVTZ4ZVRYQTFCZ19PNmFIOWlCb2ZvNHRDSEtEMU5mNjRrMU5sa3NCWU5PUlg2QS1uMkhvRFRNTGJrZDFJRVZfSDFzWWZNVVZVNjJBRlhzNGZNOWotSExmNjZ4R1B4cTZZMUpIRlpxOA?oc=5"
             },
             {
               "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTm1YQkgya2hscmR3c0pEVzFOWjNjZ3NQTk1tRXEtbE5BRC1nWXJTbl9lSkdFdVE4ZTBlMUJtakJfQU5FLVM2T09WUmMzbFRQZXMtZHYtN3BCdWdUUXNIcEJ0czBQQUhUM3FzQ3h1OE5XWjFfenhNajA5VzNvMVhsTGlTVjJfREpTWDJRS1VLSU9XVTBKWi0wWnBGdW9mOXZPcEoxeA?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUzBya0xLNTdCeXhoc0xQelRQSmROUm1qVW00RVc5UEx0bWRHT2t4NHNUemZGOHhTRnFqQ1NQc3VVQTlOX1RlbXJzYjNMRUYtM2duVHVWaVlzLVNBSExoal9rX2JvN0lpTnZLSzRmSld0bGZxYU90Vm1KN3BDYkY0eDhhZ1hFNmI2ZkxaQllVbi1xUmFUSWxCcA?oc=5"
             },
             {
-              "name": "Maxifoot",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lM3lxWHBZV3o1czJaZjB5MEFGYnNDaEI1WWdyaHlpd3RyYnBWUVpZeEpldS00T1diTThNaTZNeUpJT3JDUVRhUWJBYjNwR1RvS1dqZjhnMXBOWkFLWUZR?oc=5"
+              "name": "Le Monde.fr",
+              "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSDlOMlo5SjVGVGJsZVN4dU9oRFh3OVpJU1RaRzNLakhVQzVKclM3X0kzZjgwcVpwdmV4bGRnTG55Q3hlV3g5QzhSRHNDWHhLelNQb0p5SFNwU25LbEpOZ2x0RUg4V25JVmFrMWhmWlRmUjVuRjVrejFoZGJWdHd3VnlYRDJFRl9VSE1tUTI2MC1qWnBsZmJXNXNDWW9iTXNFa0tJX001TURGcVdhTkVtc1J1SGo4c1Y0U2tzd3d0b1RDWnFjaG9GMEd6TXRvTl9TcURMUFVuei1sLVpIaGN2ZHhKWGhaZ05Ndkw3eUNwZlhXVWM4VEY3S19R?oc=5"
             }
           ]
         }
@@ -346,9 +535,10 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Los Angeles Chargers – San Francisco 49ers · 01h30 · beIN SPORTS 1 · rediffusion",
+            "Los Angeles Chargers – San Francisco 49ers · 03h00 · beIN SPORTS 2 · rediffusion",
             "Los Angeles Chargers – San Francisco 49ers · 08h00 · beIN SPORTS 3 · rediffusion",
-            "Philadelphia Eagles – Seattle Seahawks · 23h00 · beIN SPORTS 2 · direct"
+            "New York Giants – Cleveland Browns · 19h00 · beIN SPORTS 2 · direct",
+            "Las Vegas Raiders – Denver Broncos · 22h30 · beIN SPORTS 2 · direct"
           ],
           "sources": [
             {
