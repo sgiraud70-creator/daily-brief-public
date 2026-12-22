@@ -1,18 +1,18 @@
 {
-  "date_str": "Lundi 21 décembre 2026",
+  "date_str": "Mardi 22 décembre 2026",
   "audio_minutes": 11,
-  "read_minutes": 5,
+  "read_minutes": 4,
   "rubriques": [
     {
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Pierre",
+          "title": "Aujourd'hui, on souhaite la fête : Françoise Xavière, Xavière et Adam",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/21/12/2026/21-Décembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/22/12/2026/22-Decembre-2026.html"
             }
           ]
         }
@@ -22,32 +22,17 @@
       "label": "France",
       "sujets": [
         {
-          "title": "« Mettre à poil » les syndicats et « virer le Planning familial » : propos d’un ex‑référent RN",
+          "title": "Emmanuel Macron et la politique de l’offre, de la « grande transformation » au sentiment de gâchis",
           "bullets": [
-            "Le 11 décembre, l’ex‑référent éducation du RN s’est exprimé lors d’une rencontre privée avec des spécialistes de l’éducation",
-            "Il a déclaré vouloir réduire le pouvoir des syndicats et supprimer le Planning familial s’il était ministre",
-            "Ces propos ont été relayés par Le Monde dans un article dédié",
-            "Ils suscitent des réactions au sein du parti et chez les organisations syndicales"
+            "Le chef de l’État français est critiqué pour sa politique de l’offre",
+            "Il évoque une grande transformation économique",
+            "Le sentiment général est celui du gâchis",
+            "Le débat intervient en fin d’année 2026"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/societe/article/2026/12/21/mettre-a-poil-les-syndicats-et-virer-le-planning-familial-lorsque-l-ex-referent-education-du-rn-parlait-sans-filtre-de-ce-qu-il-ferait-s-il-etait-ministre_6823977_3224.html"
-            }
-          ]
-        },
-        {
-          "title": "A Marseille, la longue mise au ban de l’insoumis Sébastien Delogu",
-          "bullets": [
-            "Sébastien Delogu, député des Bouches‑du‑Rhône, a fait appel d’une condamnation à deux ans de prison",
-            "L’affaire concerne des faits jugés graves par la justice française",
-            "Le député a été exclu de son groupe parlementaire et fait l’objet d’une polémique locale",
-            "Le Monde a publié un article détaillant le déroulement de la procédure"
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/21/a-marseille-la-longue-mise-au-ban-de-l-insoumis-sebastien-delogu-depute-du-peuple_6823976_823448.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/22/emmanuel-macron-et-la-politique-de-l-offre-de-la-grande-transformation-au-sentiment-de-gachis_6824409_823448.html"
             }
           ]
         }
@@ -57,32 +42,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Paris et Berlin visent une IPO de KNDS en 2027 malgré le recul du secteur défense",
+          "title": "Le futur musée Trump en passe d’acquérir le siège de la Croix-Rouge, selon le « Washington Post »",
           "bullets": [
-            "Les gouvernements français et allemand prévoient d’introduire en bourse le groupe KNDS d’ici 2027",
-            "Cette décision intervient alors que la « bulle de la défense » montre des signes de dégonflement",
-            "L’Allemagne prévoit d’investir 50 % du capital lors de l’entrée en bourse officielle le 18 décembre",
-            "Le projet vise à soutenir l’industrie de défense européenne"
+            "Un projet de musée dédié à Donald Trump envisagé",
+            "Il viserait à acheter le siège de la Croix-Rouge",
+            "Le Washington Post qualifie la vente d’illégale",
+            "L’affaire suscite des réactions internationales"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/22/le-futur-musee-trump-en-passe-d-acquerir-le-siege-de-la-croix-rouge-selon-le-washington-post_6824437_3210.html"
             }
           ]
         },
         {
-          "title": "Guerre en Ukraine : circulation toujours suspendue sur le pont de Kertch en Crimée",
+          "title": "Garry Kasparov : « Marine Le Pen et Jean‑Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
           "bullets": [
-            "Des bombardements ukrainiens ont visé le pont de Kertch, interrompant le trafic ferroviaire",
-            "Seuls les trains circulaient encore après les précédentes attaques",
-            "Le point de situation a été suivi en direct par Le Monde",
-            "La suspension du trafic affecte les liaisons logistiques entre la Crimée et le continent"
+            "L’ancien champion d’échecs Garry Kasparov commente la politique russe",
+            "Il affirme que Poutine favorise Le Pen et Mélenchon",
+            "Ces propos concernent la présidentielle française",
+            "Ils relèvent d’une analyse géopolitique"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-en-crimee-la-circulation-toujours-suspendue-sur-le-pont-de-kertch-vise-par-des-bombardements-ukrainiens_6823647_3210.html"
+              "url": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html"
             }
           ]
         }
@@ -90,69 +75,71 @@
     },
     {
       "label": "Actualité locale",
-      "sujets": [],
-      "note": "source indisponible ce matin"
-    },
-    {
-      "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "SpaceX prépare le 16e vol de Starship, suivi en direct",
+          "title": "“Demandez Angela” : le dispositif d’aide aux personnes victimes de harcèlement ou de violences arrive en Haute‑Saône",
           "bullets": [
-            "SpaceX diffusera en direct le sixteenth vol de la fusée Starship",
-            "L’objectif est de récupérer les deux étages en vol",
-            "Le lancement est prévu pour ce soir selon Numerama",
-            "Le suivi en direct sera accessible via le site du média"
+            "Lancement d’un dispositif d’aide nommé “Demandez Angela”",
+            "Ciblé sur les victimes de harcèlement et de violences",
+            "Déploiement dans le département de la Haute‑Saône",
+            "Visé à renforcer la protection locale"
           ],
           "sources": [
             {
-              "name": "numerama.com",
-              "url": "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-soir-voici-comment-suivre-ce-16e-vol-en-direct.html"
+              "name": "L'Est Républicain",
+              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMlZtVC1IdUJ0bWhFTkVOajZYMmFMMlQxUGlsWDZLVXlHc1U4enVyaUIwY3pweWFYdDZnLUItenhRczJ4OE5oOE5CZDRPdzZmNEc2TE50RE50VGFpSXdoRlhQeEpJa0o1Zi11WmFINGRWZGZrSUJVNl9oMTF2UWpqcjBaYk5jMUtndUJ3dmdSQXVENnVEMVJwVWY4TnhRYXcxc05BTGUxZlA1RHdPNXlxTTZnMU5sbTd4aXk2WTF3UG9nckcydXZlRUhKb0RVRnlnZHktMlNYc3l5clNKQ284bDYxUEtOWHZ1RUZPYjVtY0o?oc=5"
             }
           ]
         },
         {
-          "title": "Collisionneur franco‑suisse pour élucider l’origine de la masse de l’électron",
+          "title": "Haute‑Saône : les gênes à la circulation pour la semaine du 21 au 27 décembre",
           "bullets": [
-            "Un projet de collisionneur franco‑suisse est proposé pour étudier la masse de l’électron",
-            "L’électron, bien que très étudié, reste mystérieux quant à l’origine de sa masse",
-            "Le dispositif pourrait combler une lacune majeure en physique des particules",
-            "L’article de Numerama détaille les enjeux scientifiques du projet"
+            "Des perturbations de circulation annoncées en Haute‑Saône",
+            "Période concernée du 21 au 27 décembre 2026",
+            "Impact sur les déplacements locaux",
+            "Informations diffusées par Les Affiches de la Haute‑Saône"
           ],
           "sources": [
             {
-              "name": "numerama.com",
-              "url": "https://www.numerama.com/sciences/2404513-on-ignore-comment-lelectron-lune-des-particules-les-plus-etudiees-au-monde-acquiert-sa-masse-un-collisionneur-franco-suisse-pourrait-y-remedier.html"
+              "name": "Les Affiches de la Haute‑Saône",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjM1dV9UbHdDTXgwNXQzN3p0WVVYbVNObG1WSHNSS0x5Q3hSMDZYMzc0RkJVUDE1dnV2R04zclI5RXZRZWgzWVFxem5FdXpmQW1HclBLU29WLTk5VVpnV0I2SWowLVh2eU9FMGxoS1ZrcnYxUUZtOW5PMDUxOGltTGg0MmprNlNpZ2tzTW82MFdiUndqRFJmejRIai1yMTdHQ1pwUm1iaVZZTUR5NHpvSDVCMDJGd2ky?oc=5"
             }
           ]
         }
       ]
     },
     {
-      "label": "Applications · no-code · automatisation",
+      "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "64 % des Français refusent de payer via un agent IA à Noël",
+          "title": "64 % des Français refusent de confier leur paiement à un agent IA",
           "bullets": [
-            "Une enquête publiée par Viuz indique que 64 % des Français ne souhaitent pas régler leurs achats avec un agent IA pendant les fêtes",
-            "Le sondage reflète une méfiance persistante envers les technologies d’automatisation des paiements",
-            "Les résultats sont présentés dans un article diffusé via Google News RSS"
+            "Une enquête révèle que 64 % des Français sont réticents à l’usage d’agents IA pour les paiements",
+            "Le sondage porte sur la confiance en l’IA dans les transactions financières",
+            "Résultat publié par The Media Leader",
+            "Implications pour les services financiers et l’adoption de l’IA"
           ],
           "sources": [
             {
-              "name": "viuz",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUU9seVhxNEpxa2E5SmFLbnV5N1Ezejh2Qlp6dmdGZm5wc0dKeU51TnV2VW9vZlQ2VTN5UmMyeTlQeDJxbTJhSWNzVlZWRFN4WkJBd1ZaMDY3SDY3aEJkZmdUY0s1eVJEVFR5WG96UFVXbXBHMWtSZnBfc0U2MENlSU40QWtkQnc?oc=5"
+              "name": "The Media Leader",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHlhSjhYUFNyV2RWVlJfTHFMcW9NWmV6TWVFcnZfdWtvWUU2TTdXbHk0d0J1QnBrZnhSMktLc2VNTEhHY2VqY1NJUFRtM05MWUpsZGtyMVRQU0hCQ1VoNDhvcWRpZXNyUlB5RlUyVWQyUEl2OXFHMENtLVRJM2lSZkROcFE2cTBJSjlaTGc0SVRLNlBRVDd5UERn?oc=5"
             }
           ]
         },
         {
-          "title": "Odile AI, agence IA et automatisation pour PME – interview du 19/12",
+          "title": "Agent IA et RGPD : l'incident OpenAI EIM1 du 20 décembre 2026 révèle le risque d'un mauvais paramétrage",
           "bullets": [
-            "Alexis Duquenoy présente Odile AI, une agence spécialisée en IA et automatisation destinée aux petites et moyennes entreprises",
-            "L’interview a été diffusée le 19 décembre sur BFM",
-            "L’agence propose des solutions pour optimiser les processus internes des PME"
+            "Un incident lié à l’agent IA OpenAI EIM1 a eu lieu le 20 décembre 2026",
+            "Il expose des failles de conformité au RGPD",
+            "Le problème provient d’un mauvais paramétrage de l’outil",
+            "Signalé par dpo partage, il souligne les risques juridiques"
           ],
-          "sources": []
+          "sources": [
+            {
+              "name": "dpo partage",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVFNCclZvRWlLV0ZPdGVDRGJIbURhOXhSM2lHNk94Zk1LNFBkbUc3c3N0eTBjUS1kXzU0cndoTmt0OEtxQ0laOE1POEFHR2NwQkdxWFQ2NW4xeVMxZWJ0RFZQWHBwNlZkcGJqUVNYaW44cDFtNElEU1l3VHZBaEs3OFZjVQ?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -160,30 +147,32 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "Tripo AI : IA générative au service de la création de fichiers 3D",
+          "title": "De la grappe à la bobine : OENOFIL, le filament 3D au marc de raisin",
           "bullets": [
-            "Tripo AI utilise l’intelligence artificielle pour générer des modèles 3D à partir d’idées",
-            "Le service vise à réduire l’écart entre conception et impression 3D",
-            "L’article de 3Dnatives décrit les fonctionnalités et les cas d’usage du produit"
+            "OENOFIL développe un filament 3D à base de marc de raisin",
+            "Produit fabriqué à Soussans, dans le Médoc",
+            "Valorise les déchets viticoles en matière d’impression 3D",
+            "Innovation éco‑responsable annoncée en 2026"
           ],
           "sources": [
             {
               "name": "3dnatives.com",
-              "url": "https://www.3dnatives.com/tripo-ai-generation-fichiers-3d-21122026/"
+              "url": "https://www.3dnatives.com/filament-oenofil-marc-vin-22122026/"
             }
           ]
         },
         {
-          "title": "Semaine d’impression 3D #572 – actualités et projets",
+          "title": "Une imprimante 3D en Lego qui fonctionne, et le coût reste bluffant",
           "bullets": [
-            "Une newsletter hebdomadaire recense les nouveautés et projets liés à l’impression 3D",
-            "Le numéro #572 a été publié récemment",
-            "Le contenu est diffusé via le flux RSS de Les Imprimantes 3D .fr"
+            "Une imprimante 3D construite entièrement en Lego a été présentée",
+            "Elle est fonctionnelle malgré un coût très bas",
+            "Projet partagé par Servicesmobiles.fr",
+            "Suscite l’intérêt des makers et éducateurs"
           ],
           "sources": [
             {
-              "name": "Les Imprimantes 3D .fr",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uY1pIYkF5OVpmOHQwcUhud0x3QkZhM0YtTG9EWHdmMEI1VmNHOGhPSlpEVTNnV2trVnl2NmdoaGF3bzIyTEZZR2lRblFlbXR6Z04wVGptVFc5OUdEYlo2MFFjT19TRVcxNWRJUmh0VVoyQkpjcWc?oc=5"
+              "name": "Servicesmobiles.fr",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaUlEMGJMQThSRmFDMVdJcEZkYjF6dE5NaElBQW0yUjFRc3pKSUhxY3A5VU9pcks2Mm5YR3gtd3BZZ0dlTm91NlBSWEc4YWx5WDRBWm9YdFRYWWxldXdjRGM5SHF3TXdMWmI0YXV2Y3V1b1lmZkhMRk9ibmJhd2g4U1dFRGxObjMxdnV3aXIzUnFlcktOWlViUXBheW0xQXo5Xy1MRGdRWQ?oc=5"
             }
           ]
         }
@@ -193,25 +182,32 @@
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Changements budgétaires en janvier 2027 : retraites, chèque énergie, etc.",
+          "title": "Chèque énergie 2026 : la marche à suivre pour demander l'aide avant le 31 décembre",
           "bullets": [
-            "MoneyVox recense 18 évolutions fiscales et sociales prévues pour janvier 2027",
-            "Parmi les mesures : hausse des retraites et nouveau chèque énergie",
-            "Ces changements impacteront le budget des ménages français"
-          ],
-          "sources": []
-        },
-        {
-          "title": "Impôts et charges : la facture qui pèse sur les entreprises",
-          "bullets": [
-            "Les Echos détaillent l’augmentation des impôts, taxes et cotisations pour les entreprises françaises",
-            "Le poids fiscal croissant affecte la compétitivité et les marges des sociétés",
-            "L’article analyse les différents postes de dépenses à venir"
+            "Le chèque énergie 2026 reste disponible jusqu’au 31 décembre",
+            "Les démarches pour en faire la demande sont détaillées",
+            "Info diffusée par MoneyVox",
+            "Aide destinée aux ménages aux revenus modestes"
           ],
           "sources": [
             {
-              "name": "Les Echos",
-              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNckxVYlQwVjVsWGJLRi1IUmtreWg3RFdQUFI3OTJyWGI3LW55ZDhKUjZwWEQ3NzNmN1pHWDA4YzNEZE5pbnlYNnQzQU9LU0ZVTm10cXRDT3FsOFhTdWRHSzBWZnRBMVVXeGJsSFFzbnZId0RaVm9od1FOLVR0YUhRbUV4Y1BwNUlickNuNF9KM3JRY2haekthblRzQnhtR2haaFpFVllPSE1ObHloVWZmbU9XU3lxdm9YanlBMHVoenBnZ1lrY2NsODRScmhhUFRTRE5ob2Y5SU4?oc=5"
+              "name": "MoneyVox",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVnVFVjZRdXRocU5MQUdNR1VMTGF3N1JVelM4LURIV2QySmlCWnRIQ0ZCcFlPV3QzSVUxeXYyczQwU3BpRmpwODltTlVlODZFVl9MenZrYmtwR0tOcjV6VFFtNGxtRDJwTEJCXzdLSTRuVnItMXRCYWpBSGI5NnJfb1ZvSl9EX1RKRERZS0Y5dktoYnpQcjdMSUJRQ25rMi16UjBCVHh1WVd3emxPSWZsWG94Mm40aEZudDM2eTMzSm9lQlZRbkdN?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Impôts : les indemnités de licenciement et rupture conventionnelle taxées à cause du budget 2027 ? On démêle le vrai du faux",
+          "bullets": [
+            "Des rumeurs circulent sur la taxation des indemnités de licenciement pour le budget 2027",
+            "RMC analyse les faits et démêle le vrai du faux",
+            "Le débat porte sur l’impact fiscal des ruptures de contrat",
+            "Clarifications apportées aux contribuables"
+          ],
+          "sources": [
+            {
+              "name": "RMC",
+              "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZVpkdXJwMjhyX3BwdjhKcUJnODNzcGRWRncwTkN0cU9fNjFFN3hRWjJkeVZWZnpzWnNmYllNaG8yTGpYT3Y3Zm0zeTJuTnNPWmVKWlA1RDY3SWFkcG93Ykk4TlBXSU1rZHRkMjFSeG8wTkRoakRya0doMTBTR2ZvbzNIOVFWQk0tUnlOdVFQU0FtdzVTc2l6UGZzR0d6ajBCR1VZQ3dZR3FOQ1FNRDdhaENoVmxrODYtRTFwazlxVUUzVVdmMjBTelJyOG40aHdpNnVkLXJEYi13clRJbWZvTmtZd1QwWkFvNDBwdENhTWhVVUNSZER5T3NCdjdjNHE1Uzl3SUVGZw?oc=5"
             }
           ]
         }
@@ -231,9 +227,9 @@
             "Classement : 2e de l'AFC Nord (8-5-1)",
             "Adversaire au classement : 1er de l'NFC Sud (8-6)",
             "Actus du jour :",
-            "📰 Las Vegas Raiders - Pittsburgh Steelers autres matches : direct Football US mises à jour (Eurosport)",
-            "📰 Le résumé de Jacksonville Jaguars - Pittsburgh Steelers | Foot US - NFL (L'Équipe)",
-            "📰 Après avoir été libéré par les Pittsburgh Steelers, quelle est la suite pour Aaron Rodgers ? (DAZN)"
+            "📰 Baltimore Ravens - Pittsburgh Steelers Statistiques: Football US Scores & Résultats (Eurosport)",
+            "📰 Will Howard devient titulaire chez les Pittsburgh Steelers (KarloBag.eu)",
+            "📰 Aaron Rodgers viré par les Pittsburgh Steelers en NFL après avoir critiqué son entraîneur (L'Équipe)"
           ],
           "sources": [
             {
@@ -242,15 +238,15 @@
             },
             {
               "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHZRUS13UEc0bHFlRTltNUZDSUpLMHB4MDhzSGZzVXBMWjAtbEgyNEszZnRHc0tzMHlxcllubWxnLUJKdUJZZjVseW5LcU5Qa1h0cThkLTM5V083VWFjbkdmeENzSDItQWJyb2pwbF91S2NmTUM4cGdRMkJSOUNuelNzQWxTdjgxQ1ZtdFc2U0MxSG16ZkpNN3pHQXRkMWNIc01IUjFtZGRib1RkOUNMazdLekJRT2tFYlE?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaW0yc0dQRERfRjEtUnVlOFhZVnl2b2w0WTJoYmN3MEdUbThWRC10OVBBbktKYy1SRDhnRldsWUZ1aVd3ZkhxaUdXMjI0cWNOY2h1SFJac3l4eTFIWUJqY21HQk9Ja0hwallDMVMxbHNocWo1c2ItX0o2V1RVYmI2MXpKQk5YZXh1M1VfMGQycldjbWsyT1l5NUFTejdzenZEVGVBUXNmV2V3anlDLXQ0dw?oc=5"
+            },
+            {
+              "name": "KarloBag.eu",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2l4YUp0ODM2cnZVN25FRmdZUkJmbTNCNjN5clRsck52NTZJVXRxQjVtdGdwZy1zY29yTWxGcDBxSHgxTE5HbDBSX0pnZHRHejVBN2pPZ1RSTmpldzRDbDlTcjRqbndsTnllOWw5WWFaZE9Ca3ZzN1Q5cmFucjdCSVQ0RDItQnRLeHJRZlQtblVycmUtZDVUS1VDNWFHWWRJV20zZ1ZYTi11UHdpaG1fOXFoTUdUanc?oc=5"
             },
             {
               "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOUluRUlQR1Bra2F2QXlyeFlGTktSUDZRcGo1ODVOdWZzdWprYTV1bnNsT09ua2J3ZWtjd0RSR2JXNzJSLU1XRERHS1hNdkg5cm5hZ01scVBXUk40bnVNcXZBYW9jRW9aM2w2dGFNeWxGelVoVXpsdUFwSzJLRTQ0NC1mNGNSblV0ZHRtTjkyTzhtSHhQSks4ZXg1QjY0N0ZYNm5uQ01sY01JNGQxOVNmUWVhN1c?oc=5"
-            },
-            {
-              "name": "DAZN",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ2l5ckJNZ1QxeTkwOFBoSUZ3dVotYzI2LVdSZTN2bVJrVE45ZEN5UzJWMmx3clY3QmtnQXM5Ty1KWTNmVTRTOWxVajdfYTlObXE5QktBYnZpVG1hMzRfWGV2OEtld3lSbnc3Q0FxTTJuU09TeldiTzJXMm9OVVB2TGM5Z2lER1RPMVdkSjJybnFjc25lS1MzVHJMbVFCbU5HaUtjYkJOc0s1MjJKenp4OENNYjdWYzNSNkkwUE9tQUEyZU45RVRnZkJVT3N4Tm1lNlZleHRBWVFZS2Vmbi12aHRLeXA0ejlpMFE3Tw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdkZicy04c2FXclJ5Q3E4QVRtdFppaENLc0NzbmZQOVJNQVhsNEJ1MW02NnN6b2xvZ3hkWE5iUlN6bmlxTXlvbTRpV19HY3BLUTFxdlo0dmJvdWJPLWM2MW4yVVVuUGoyTzh1alpqX3R1MmoxN3UyRExOeEdIdmNjVC1Od1k5aVlUTUo1RUdMSFJaWnljRFkwMWxpeXJKS0RIWGJkRzcxSFdJV0ZVMUozcWRiQnNvWGhhZ3dtdkRGbjVkX25EMDdJUlQtSm1vRW9kendoclE5R3JnR093eFpqRVdvUE0?oc=5"
             }
           ]
         }
@@ -270,9 +266,9 @@
             "Ligue des champions : 3e de la phase de ligue (14 pts)",
             "Adversaire au classement : 10e de Ligue 1 (20 pts)",
             "Actus du jour :",
-            "📰 Tirage au sort : Le PSG et l'OM bien lotis, quatre chocs 100% Ligue 1 (Eurosport)",
-            "📰 Le PSG connaît son adversaire pour les 16es de finale de Coupe de France (Canal Supporters PSG 24-7)",
-            "📰 Coupe de France. Où se jouera Concarneau - Paris Saint-Germain en 16es de finale ? « Je suis partagé », répond le président Jacques Piriou (Ouest-France)"
+            "📰 Le PSG pris pour un pigeon, Luis Campos en a ras-le-bol (Foot01)",
+            "📰 Mercato PSG : Luis Campos pourrait revoir ses ambitions à la baisse cet hiver (TOP Mercato)",
+            "📰 Nusa ou un autre ? Dénicher le bon profil et ne pas le surpayer, la difficile quête d'un ailier gauche pour Luis Campos et le PSG (L'Équipe)"
           ],
           "sources": [
             {
@@ -280,16 +276,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPT0JQUC00YTdHdkJCU0hERHJ0UmJLUVI0R1hJekNMYXVFTVNQVHl4V2RnMkJoWjVOQUt1REh3UW5yZHBRc2RyNTNJT2lVb3VnbmV2c0xoN3MtSXA3QS02VDFXNm1tZXlhaWw0TW9haHdVZnUwS0tnYmxsQjRLZG9XdTFRc0Zja0tKVGdDbldsUE5BU1VmMEJxSjN6T1dtN0RWVUpYRVhNc0VvUGdSYV9CSDBkMVZ1WTJva1ZvaThaYW51dk1fS1FSQmg5LVdvQm1zckRtWkV2NTRPYi11NXdZQ3JRMy1IeDFHRkdNMkZSTExldHZNNjdjR2NsOURJUDRWalZMR2E3LW9JNFgwV0J5dUN2bw?oc=5"
+              "name": "Foot01",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVg5WGZ4Tm5wQ1JGcE1LUkh2eDlzdTZQbUcxcWNQY1RIaDVQQmpwUlRnb0NjSXZKcTJDd1JqQjJoZDBia0Nxc0NDMlJGc0VuTVR2M25mTnJlQkZiOTVYa0Z2U0EyQ2hES2FqWU44WWlrVXhIa1hQdzZMdS1GT1hRMWg0MlBaTXFiT193?oc=5"
             },
             {
-              "name": "Canal Supporters PSG 24-7",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORFYzQm9WYnNObElvUlNBblp4MDM5VFYxdmlVOWluM2pmZXBxdnlzWHlKVUd2a3VDNFJXQkpnWHcwWHJTdWo0MFZGMWFfX0F0aE9XTWVTSUdUY0FLVnRuVFNJQ19EYmpnOVdQc0JJRUpRQnhHNUdRYXpBaFpUOXppblJVSmxSdkk4WDlfWjh4S0JqMHFSN0M5VW8zcVN0QUNYZVp4ZGgzRdIBrAFBVV95cUxOcF9uQUNVVEswNjNYcEtrdGpxbjFNakNDWjFRTmQ0cG1Ib3BDX0t6VWtURWQ3V3ZBWkJoSXpKcUV5Rk1EbnJzcVJlYWwxZHdoVzVNSnhHVlZETFJsdlY3YVFIbUpWX3N5UkZkTUlQRllwaTN2c0o5YmRTVk5xOTQyZ0h3QWJoTDMyaURaU3RidDRkeEsxbUpiU0lubk5MSkZQVEl2WU11Z1RjZ3dl?oc=5"
+              "name": "TOP Mercato",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlJtQkhuT0lVOV9JMDJnczNFdktSUXVCSTNRVU9VbXNmU1ROX01GXzJMUVBWbEhHbUROdE1PTGpFTGZRUm5yMTUwNWZIcEQxb2RZSjRlcWZXV3M0OWo4RFM5a3FONmdZV2JIcG1MaXJtdjlNQzhraVJ0em9RN0ctcUZpSmcxWGhsS1hHQkM2bkZzS2xOLUpPa1UycVR5TzdCNFBaRC03LTRyWXAzNjJmZw?oc=5"
             },
             {
-              "name": "Ouest-France",
-              "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOZFN1ZzhSSUhHLTNVRk9NbFJoZUUwZ3hlOW1OakR2UFp0d0ZRb1pFTndqTW16N2Z2bGJlY0duMlMzc3pjWHdyMFlhdnhNVDluUnBsMHgtTmxQRTl3ZkxuUTB4aDdJSU5vVnQ0SFJIMjI5OHRaOFUxLTFlQmtXTjNaeGFtVmdIWjJ0dHBsU0VlVVExRzQ4XzNZQnRYZVFmaEYxcEVNSFdIWXMwRTM0dVBKU1d6S0xXajI0bUVvY1Zld2sydEh0WWtUa1BUTHRka1JjSVllQzhlUlFhU2ptYUhVX2kwd0lqd05tVTFUeEFvZUZodTRqRjRXMjAtNE1WV05qQnNEUGVwcjU4MndIeVA4dUdybzNxRU9mQTVZSmc2UEVMM3YybHlITG1Ub1l2dmplWHowMHVKWFRRTmpMMXE4R25CSm8?oc=5"
+              "name": "L'Équipe",
+              "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNNDFWTE5IazJFeVVVR3JtQ0xEZ1EwX2hPQU95Ty1GWTZBMmo0WkhuNTNleWNqN0ZxcFdXTm5ScTI4NDFHbGlFOXhodjdBanZzSkNXcVhVdy1xWFN2UDROQ1hBc0tvOUk4bGRwSF9vMFdzY3d5bGwxZTUyMmRwU0lQVWRQbUo3Ty1LVE9VaGVaRElGX2RqQ0x4WWtMbm1OVmV5Qk1vam1DUTVERkF3MUFQUDVzdjNhV3I2TllxcXdSa1duUEZleW5IWktJWnJnRTVITnhUSWp6eHJ1bFhWdS1LRkhTeUJXbU9wZVA5SUlobm1RRFVOdzhJUlhKOEtBbldrS29iRnJyUGhOdl9IOUdSRHJHSQ?oc=5"
             }
           ]
         }
@@ -301,10 +297,9 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Minnesota Vikings – Detroit Lions · 02h15 · beIN SPORTS 2 · direct",
-            "New York Giants – Cleveland Browns · 12h45 · beIN SPORTS 2 · rediffusion",
-            "Las Vegas Raiders – Denver Broncos · 15h15 · beIN SPORTS 2 · rediffusion",
-            "Minnesota Vikings – Detroit Lions · 23h45 · beIN SPORTS 2 · rediffusion"
+            "Kansas City Chiefs – New England Patriots · 02h15 · beIN SPORTS 2 · direct",
+            "Kansas City Chiefs – New England Patriots · 11h00 · beIN SPORTS 2 · rediffusion",
+            "Kansas City Chiefs – New England Patriots · 22h30 · beIN SPORTS 3 · rediffusion"
           ],
           "sources": [
             {
