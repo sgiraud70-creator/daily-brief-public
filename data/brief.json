@@ -1,5 +1,5 @@
 {
-  "date_str": "Mardi 22 décembre 2026",
+  "date_str": "Mercredi 23 décembre 2026",
   "audio_minutes": 11,
   "read_minutes": 4,
   "rubriques": [
@@ -7,12 +7,12 @@
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Françoise Xavière, Xavière et Adam",
+          "title": "Aujourd'hui, on souhaite la fête : Armand et Thorlak",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/22/12/2026/22-Decembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/23/12/2026/23-Décembre-2026.html"
             }
           ]
         }
@@ -22,17 +22,17 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Emmanuel Macron et la politique de l’offre, de la « grande transformation » au sentiment de gâchis",
+          "title": "Reçu à l’Élysée, Hamza « la douane » repart sans stage au palais, la présidence invoquant un manque d’exemplarité",
           "bullets": [
-            "Le chef de l’État français est critiqué pour sa politique de l’offre",
-            "Il évoque une grande transformation économique",
-            "Le sentiment général est celui du gâchis",
-            "Le débat intervient en fin d’année 2026"
+            "Un adolescent de 14 ans, surnommé « la douane », a été reçu à l’Élysée",
+            "La présidence a décidé de mettre fin à son stage au palais",
+            "Motif invoqué : manque d’exemplarité",
+            "Aucun autre détail fourni dans le résumé"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/22/emmanuel-macron-et-la-politique-de-l-offre-de-la-grande-transformation-au-sentiment-de-gachis_6824409_823448.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/23/recu-a-l-elysee-hamza-la-douane-repart-sans-stage-au-palais-la-presidence-invoquant-un-manque-d-exemplarite_6824636_823448.html"
             }
           ]
         }
@@ -42,32 +42,47 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Le futur musée Trump en passe d’acquérir le siège de la Croix-Rouge, selon le « Washington Post »",
+          "title": "Donald Trump nomme un nouveau directeur de la communication de la Maison Blanche",
           "bullets": [
-            "Un projet de musée dédié à Donald Trump envisagé",
-            "Il viserait à acheter le siège de la Croix-Rouge",
-            "Le Washington Post qualifie la vente d’illégale",
-            "L’affaire suscite des réactions internationales"
+            "Jarrod Agen, spécialiste des questions énergétiques, nommé directeur de la communication",
+            "Nomination annoncée par l’administration Trump",
+            "Le poste implique la gestion de la stratégie de communication de la Maison Blanche",
+            "Aucun autre détail fourni dans le résumé"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/22/le-futur-musee-trump-en-passe-d-acquerir-le-siege-de-la-croix-rouge-selon-le-washington-post_6824437_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html"
             }
           ]
         },
         {
-          "title": "Garry Kasparov : « Marine Le Pen et Jean‑Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
+          "title": "Entre Gadi Eisenkot, le chef du gouvernement israélien, et Donald Trump, un premier terrain d’entente",
           "bullets": [
-            "L’ancien champion d’échecs Garry Kasparov commente la politique russe",
-            "Il affirme que Poutine favorise Le Pen et Mélenchon",
-            "Ces propos concernent la présidentielle française",
-            "Ils relèvent d’une analyse géopolitique"
+            "Le nouveau Premier ministre israélien, Gadi Eisenkot, reçu par le président américain Donald Trump",
+            "Discussion centrée sur des sujets de coopération bilatérale",
+            "Première rencontre officielle entre les deux dirigeants",
+            "Aucun autre détail fourni dans le résumé"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html"
+            }
+          ]
+        },
+        {
+          "title": "A Eilat, sur les traces de Gadi Eisenkot, l’enfant des périphéries d’Israël devenu premier ministre",
+          "bullets": [
+            "Portrait du parcours du Premier ministre israélien issu de l’immigration marocaine",
+            "Mise en avant de son origine modeste et de son ascension politique",
+            "Focus sur la ville d’Eilat comme cadre symbolique",
+            "Aucun autre détail fourni dans le résumé"
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/international/article/2026/12/23/a-eilat-sur-les-traces-de-gadi-eisenkot-l-enfant-des-peripheries-d-israel-devenu-premier-ministre_6824806_3210.html"
             }
           ]
         }
@@ -77,32 +92,32 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "“Demandez Angela” : le dispositif d’aide aux personnes victimes de harcèlement ou de violences arrive en Haute‑Saône",
+          "title": "Braquage manqué au Burger King de Vesoul : cinq salariés sous le choc",
           "bullets": [
-            "Lancement d’un dispositif d’aide nommé “Demandez Angela”",
-            "Ciblé sur les victimes de harcèlement et de violences",
-            "Déploiement dans le département de la Haute‑Saône",
-            "Visé à renforcer la protection locale"
+            "Tentative de braquage avortée dans un Burger King à Vesoul",
+            "Cinq employés témoins de l’incident",
+            "Aucun vol signalé, les salariés restent sous le choc",
+            "Aucun autre détail fourni dans le résumé"
           ],
           "sources": [
             {
-              "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMlZtVC1IdUJ0bWhFTkVOajZYMmFMMlQxUGlsWDZLVXlHc1U4enVyaUIwY3pweWFYdDZnLUItenhRczJ4OE5oOE5CZDRPdzZmNEc2TE50RE50VGFpSXdoRlhQeEpJa0o1Zi11WmFINGRWZGZrSUJVNl9oMTF2UWpqcjBaYk5jMUtndUJ3dmdSQXVENnVEMVJwVWY4TnhRYXcxc05BTGUxZlA1RHdPNXlxTTZnMU5sbTd4aXk2WTF3UG9nckcydXZlRUhKb0RVRnlnZHktMlNYc3l5clNKQ284bDYxUEtOWHZ1RUZPYjVtY0o?oc=5"
+              "name": "lapressedevesoul.com",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONjFVLUhmd1VuWlhIWkhsSXhTa1ZOSGlPWU8wR0NpQ3pzLWtPSmNXSGM4VmtNMXNlWFFuR0xkdzktSkdIeW1aaTZ6RG44VHN2RWlfT2tZdjBhNklobi01U3pjY0NGLUtZbTV1TDExUlhSSmJRdWt2UFRyRTRmMjZUZlBrSmdsakpEMVNQT2VPQXZremNablJXSVR4TlZ4YV9oOFg1RmdrcTNBZHJCdWs5Nmo0SUxLSjVvYnNweXVB?oc=5"
             }
           ]
         },
         {
-          "title": "Haute‑Saône : les gênes à la circulation pour la semaine du 21 au 27 décembre",
+          "title": "La FDSEA 70 et les Jeunes agriculteurs de Haute‑Saône mènent une action coup de poing dans la grande distribution",
           "bullets": [
-            "Des perturbations de circulation annoncées en Haute‑Saône",
-            "Période concernée du 21 au 27 décembre 2026",
-            "Impact sur les déplacements locaux",
-            "Informations diffusées par Les Affiches de la Haute‑Saône"
+            "Action organisée par la FDSEA 70 et les jeunes agriculteurs locaux",
+            "Visée contre les pratiques de la grande distribution",
+            "Manifestation visant à défendre les intérêts des producteurs",
+            "Aucun autre détail fourni dans le résumé"
           ],
           "sources": [
             {
-              "name": "Les Affiches de la Haute‑Saône",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjM1dV9UbHdDTXgwNXQzN3p0WVVYbVNObG1WSHNSS0x5Q3hSMDZYMzc0RkJVUDE1dnV2R04zclI5RXZRZWgzWVFxem5FdXpmQW1HclBLU29WLTk5VVpnV0I2SWowLVh2eU9FMGxoS1ZrcnYxUUZtOW5PMDUxOGltTGg0MmprNlNpZ2tzTW82MFdiUndqRFJmejRIai1yMTdHQ1pwUm1iaVZZTUR5NHpvSDVCMDJGd2ky?oc=5"
+              "name": "L'Est Républicain",
+              "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZzgzRU1nUFgzRHBVUGlLY2wyNlg5Ykh4VW5IYi1JZ240cTcxcVpuVlhlZ0R2dTdxa1FLdmJodkFOajg5TzFNMXNGUnVIaV9jWk9VV1dCWG1QX1hTSU0yelpfV1FZWi11elhHcXJ0S1NtSm9Fd0NYN2FKZTg4d2dIWGhnMTNYcWtqMmdTVEloM3dQRnF0ZWR1eVFwdjlpT280Smw5Y2VsZXJNeVIxaUp0RDNxVlhEdzFqd0tHZ2t0dnFYaUVVY0Rmb2hrdHZlek1jVllxQ0dQOU5aM25ROXBGYUpmSUhuYWJBeXp0VGpxNlQ2RloyQ2c?oc=5"
             }
           ]
         }
@@ -112,32 +127,68 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "64 % des Français refusent de confier leur paiement à un agent IA",
+          "title": "Tesla lance Powershare (V2L) en France : pourquoi votre Model 3 ou Model Y n’y aura pas droit",
           "bullets": [
-            "Une enquête révèle que 64 % des Français sont réticents à l’usage d’agents IA pour les paiements",
-            "Le sondage porte sur la confiance en l’IA dans les transactions financières",
-            "Résultat publié par The Media Leader",
-            "Implications pour les services financiers et l’adoption de l’IA"
+            "Tesla a déployé la fonction Powershare (Vehicle‑to‑Load) en France le 22 décembre",
+            "Cette fonctionnalité n’est pas disponible sur les modèles 3 et Y",
+            "Annonce détaillée par Numerama",
+            "Aucun autre détail fourni dans le résumé"
           ],
           "sources": [
             {
-              "name": "The Media Leader",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHlhSjhYUFNyV2RWVlJfTHFMcW9NWmV6TWVFcnZfdWtvWUU2TTdXbHk0d0J1QnBrZnhSMktLc2VNTEhHY2VqY1NJUFRtM05MWUpsZGtyMVRQU0hCQ1VoNDhvcWRpZXNyUlB5RlUyVWQyUEl2OXFHMENtLVRJM2lSZkROcFE2cTBJSjlaTGc0SVRLNlBRVDd5UERn?oc=5"
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/vroom/2406863-tesla-lance-powershare-v2l-en-france-pourquoi-votre-model-3-ou-model-y-ny-aura-pas-droit.html"
             }
           ]
         },
         {
-          "title": "Agent IA et RGPD : l'incident OpenAI EIM1 du 20 décembre 2026 révèle le risque d'un mauvais paramétrage",
+          "title": "Starship vol 16 : SpaceX réussit la récupération du vaisseau au lendemain de celle du Super Heavy, le premier doublé orbital de l’histoire",
           "bullets": [
-            "Un incident lié à l’agent IA OpenAI EIM1 a eu lieu le 20 décembre 2026",
-            "Il expose des failles de conformité au RGPD",
-            "Le problème provient d’un mauvais paramétrage de l’outil",
-            "Signalé par dpo partage, il souligne les risques juridiques"
+            "SpaceX a récupéré le vaisseau Starship lors du vol 16",
+            "Opération réalisée le lendemain de la récupération du Super Heavy",
+            "Premier double orbital réussi dans l’histoire du programme",
+            "Annonce détaillée par Numerama",
+            "Aucun autre détail fourni dans le résumé"
           ],
           "sources": [
             {
-              "name": "dpo partage",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVFNCclZvRWlLV0ZPdGVDRGJIbURhOXhSM2lHNk94Zk1LNFBkbUc3c3N0eTBjUS1kXzU0cndoTmt0OEtxQ0laOE1POEFHR2NwQkdxWFQ2NW4xeVMxZWJ0RFZQWHBwNlZkcGJqUVNYaW44cDFtNElEU1l3VHZBaEs3OFZjVQ?oc=5"
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/sciences/2406797-starship-vol-16-spacex-reussit-la-recuperation-du-vaisseau-au-lendemain-de-celle-du-super-heavy-le-premier-double-orbital-de-lhistoire.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Applications · no-code · automatisation",
+      "sujets": [
+        {
+          "title": "Oubliez l'agent IA qui travaille pendant votre sommeil, Mistral réfléchit déjà à l'étape suivante",
+          "bullets": [
+            "Mistral développe une nouvelle génération d’agents IA autonomes",
+            "Objectif : dépasser les assistants qui fonctionnent uniquement pendant le sommeil de l’utilisateur",
+            "Article publié par Frandroid",
+            "Aucun autre détail fourni dans le résumé"
+          ],
+          "sources": [
+            {
+              "name": "Frandroid",
+              "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNX3g1VjdTa1d4c1lGZXBTZGM3aUozcFR4a0ZUNElvLXVLdFZRVWNtdHREY01fT3g5eVpYWi05dkJkU203cmpiTVRnamhtbjVxT2lIUUJzc0tTREZBc19RQzZYNkh3bUlLUGp4dzVpVmFwaTRBLWRqaTF4TjRZdnR3bkl4RExMX1VYRU9Wa1JsLWUzT3RYTzd2Zk1qSXpOQkxIRVV2Sk03WGh0RnRRblpoUU5MLU9lTk43WjE5cTR0ZHJ5MVRkYWNEb21qa2l0NzdPWjVoVWF6dVluZER0RUlCSTJNSElNeklVX3Q4WjNoWXJCYlFaVWJuQ09JOA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Comment créer une automatisation Google Home en la décrivant à Gemini",
+          "bullets": [
+            "Guide pour concevoir une automatisation Google Home via Gemini",
+            "Processus basé sur la description en langage naturel",
+            "Article publié par Android MT",
+            "Aucun autre détail fourni dans le résumé"
+          ],
+          "sources": [
+            {
+              "name": "Android MT",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLXdhbjdFRmdPSG55MTg2Y0VQV1AxVmdtTVBkS0dyai00NVB0blIzemcxeDkzWlBwRzZybDJISmM2NVNZNDJrTkstU0FqRnZndXp1NnRrLTVIUUFNWlJlZ0N4ZElsUGRadjV2RktaSUxEVEpxQ0JaQUhKNmpQVXU1RWVEM2hyUHJRVEF0VEg1emlwc01BUC10T3hWZTFtb05RN05BTDFXcjlXYjNUeWFkYkxFNm0ySHRfeXROQU5B?oc=5"
             }
           ]
         }
@@ -147,32 +198,33 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "De la grappe à la bobine : OENOFIL, le filament 3D au marc de raisin",
+          "title": "Des chercheurs du MIT impriment en 3D un implant contrôlé par Bluetooth pour combattre les tumeurs cérébrales",
           "bullets": [
-            "OENOFIL développe un filament 3D à base de marc de raisin",
-            "Produit fabriqué à Soussans, dans le Médoc",
-            "Valorise les déchets viticoles en matière d’impression 3D",
-            "Innovation éco‑responsable annoncée en 2026"
+            "Équipe du MIT a développé un implant cérébral imprimé en 3D",
+            "L’appareil est contrôlé via Bluetooth",
+            "Visé à traiter les tumeurs cérébrales",
+            "Article publié sur 3dnatives.com",
+            "Aucun autre détail fourni dans le résumé"
           ],
           "sources": [
             {
               "name": "3dnatives.com",
-              "url": "https://www.3dnatives.com/filament-oenofil-marc-vin-22122026/"
+              "url": "https://www.3dnatives.com/implant-3d-bluetooth-mit-23122026/"
             }
           ]
         },
         {
-          "title": "Une imprimante 3D en Lego qui fonctionne, et le coût reste bluffant",
+          "title": "Passer à l’échelle en fabrication additive métallique, c’est comme faire des cookies",
           "bullets": [
-            "Une imprimante 3D construite entièrement en Lego a été présentée",
-            "Elle est fonctionnelle malgré un coût très bas",
-            "Projet partagé par Servicesmobiles.fr",
-            "Suscite l’intérêt des makers et éducateurs"
+            "Analyse des défis de l’industrialisation de l’impression métallique",
+            "Métaphore culinaire pour expliquer la complexité du processus",
+            "Article publié sur 3dnatives.com",
+            "Aucun autre détail fourni dans le résumé"
           ],
           "sources": [
             {
-              "name": "Servicesmobiles.fr",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaUlEMGJMQThSRmFDMVdJcEZkYjF6dE5NaElBQW0yUjFRc3pKSUhxY3A5VU9pcks2Mm5YR3gtd3BZZ0dlTm91NlBSWEc4YWx5WDRBWm9YdFRYWWxldXdjRGM5SHF3TXdMWmI0YXV2Y3V1b1lmZkhMRk9ibmJhd2g4U1dFRGxObjMxdnV3aXIzUnFlcktOWlViUXBheW0xQXo5Xy1MRGdRWQ?oc=5"
+              "name": "3dnatives.com",
+              "url": "https://www.3dnatives.com/aminsider-garrett-hawkins-22122026/"
             }
           ]
         }
@@ -182,32 +234,17 @@
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Chèque énergie 2026 : la marche à suivre pour demander l'aide avant le 31 décembre",
+          "title": "La directrice d’une agence bancaire en Sarthe fait échouer une arnaque au faux coursier visant des personnes âgées",
           "bullets": [
-            "Le chèque énergie 2026 reste disponible jusqu’au 31 décembre",
-            "Les démarches pour en faire la demande sont détaillées",
-            "Info diffusée par MoneyVox",
-            "Aide destinée aux ménages aux revenus modestes"
+            "Une directrice bancaire a déjoué une escroquerie au faux coursier",
+            "Cible principale : personnes âgées en Sarthe",
+            "Action menée par Actu.fr",
+            "Aucun autre détail fourni dans le résumé"
           ],
           "sources": [
             {
-              "name": "MoneyVox",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVnVFVjZRdXRocU5MQUdNR1VMTGF3N1JVelM4LURIV2QySmlCWnRIQ0ZCcFlPV3QzSVUxeXYyczQwU3BpRmpwODltTlVlODZFVl9MenZrYmtwR0tOcjV6VFFtNGxtRDJwTEJCXzdLSTRuVnItMXRCYWpBSGI5NnJfb1ZvSl9EX1RKRERZS0Y5dktoYnpQcjdMSUJRQ25rMi16UjBCVHh1WVd3emxPSWZsWG94Mm40aEZudDM2eTMzSm9lQlZRbkdN?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Impôts : les indemnités de licenciement et rupture conventionnelle taxées à cause du budget 2027 ? On démêle le vrai du faux",
-          "bullets": [
-            "Des rumeurs circulent sur la taxation des indemnités de licenciement pour le budget 2027",
-            "RMC analyse les faits et démêle le vrai du faux",
-            "Le débat porte sur l’impact fiscal des ruptures de contrat",
-            "Clarifications apportées aux contribuables"
-          ],
-          "sources": [
-            {
-              "name": "RMC",
-              "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZVpkdXJwMjhyX3BwdjhKcUJnODNzcGRWRncwTkN0cU9fNjFFN3hRWjJkeVZWZnpzWnNmYllNaG8yTGpYT3Y3Zm0zeTJuTnNPWmVKWlA1RDY3SWFkcG93Ykk4TlBXSU1rZHRkMjFSeG8wTkRoakRya0doMTBTR2ZvbzNIOVFWQk0tUnlOdVFQU0FtdzVTc2l6UGZzR0d6ajBCR1VZQ3dZR3FOQ1FNRDdhaENoVmxrODYtRTFwazlxVUUzVVdmMjBTelJyOG40aHdpNnVkLXJEYi13clRJbWZvTmtZd1QwWkFvNDBwdENhTWhVVUNSZER5T3NCdjdjNHE1Uzl3SUVGZw?oc=5"
+              "name": "Actu.fr",
+              "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNY2thc1oxRmtNZ0VrbU1RXzd1dFlBX0lWZ3BhVVotSUZuMjFsMjJXc3ZNU1UxWHM1cl9nMGp5WF9JQ1IxVnhGVzRuRXROR3Z4SEVMeF9ONmVGanRFaDh5UlRIVkp2ZUdwdDNLQmQtRFQ0UU00RExBakRGRkZ4YnZBZEdiUUY1b2t4Z0tjRWhlM04xZVRPUEpCTENnQUpGNWRfZ01fcENGY2RNbWtIYndhUWtMaFhSUnY0aFVGc3p6SHJJOE1SdUJNYWtYRTRicW9qVzJsVG5EZUdTZUI3Rmc5VmZJTzFxQnhkd21JUXI1b1hBRnR3TEc5UnlRamdxY3VIcmRYbzQ0bmRXTTZ1N0otQU04U1JlM0E5aHc?oc=5"
             }
           ]
         }
@@ -228,8 +265,8 @@
             "Adversaire au classement : 1er de l'NFC Sud (8-6)",
             "Actus du jour :",
             "📰 Baltimore Ravens - Pittsburgh Steelers Statistiques: Football US Scores & Résultats (Eurosport)",
-            "📰 Will Howard devient titulaire chez les Pittsburgh Steelers (KarloBag.eu)",
-            "📰 Aaron Rodgers viré par les Pittsburgh Steelers en NFL après avoir critiqué son entraîneur (L'Équipe)"
+            "📰 Aaron Rodgers viré par les Pittsburgh Steelers en NFL après avoir critiqué son entraîneur (L'Équipe)",
+            "📰 Après avoir été libéré par les Pittsburgh Steelers, quelle est la suite pour Aaron Rodgers ? (DAZN)"
           ],
           "sources": [
             {
@@ -241,12 +278,12 @@
               "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaW0yc0dQRERfRjEtUnVlOFhZVnl2b2w0WTJoYmN3MEdUbThWRC10OVBBbktKYy1SRDhnRldsWUZ1aVd3ZkhxaUdXMjI0cWNOY2h1SFJac3l4eTFIWUJqY21HQk9Ja0hwallDMVMxbHNocWo1c2ItX0o2V1RVYmI2MXpKQk5YZXh1M1VfMGQycldjbWsyT1l5NUFTejdzenZEVGVBUXNmV2V3anlDLXQ0dw?oc=5"
             },
             {
-              "name": "KarloBag.eu",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2l4YUp0ODM2cnZVN25FRmdZUkJmbTNCNjN5clRsck52NTZJVXRxQjVtdGdwZy1zY29yTWxGcDBxSHgxTE5HbDBSX0pnZHRHejVBN2pPZ1RSTmpldzRDbDlTcjRqbndsTnllOWw5WWFaZE9Ca3ZzN1Q5cmFucjdCSVQ0RDItQnRLeHJRZlQtblVycmUtZDVUS1VDNWFHWWRJV20zZ1ZYTi11UHdpaG1fOXFoTUdUanc?oc=5"
-            },
-            {
               "name": "L'Équipe",
               "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdkZicy04c2FXclJ5Q3E4QVRtdFppaENLc0NzbmZQOVJNQVhsNEJ1MW02NnN6b2xvZ3hkWE5iUlN6bmlxTXlvbTRpV19HY3BLUTFxdlo0dmJvdWJPLWM2MW4yVVVuUGoyTzh1alpqX3R1MmoxN3UyRExOeEdIdmNjVC1Od1k5aVlUTUo1RUdMSFJaWnljRFkwMWxpeXJKS0RIWGJkRzcxSFdJV0ZVMUozcWRiQnNvWGhhZ3dtdkRGbjVkX25EMDdJUlQtSm1vRW9kendoclE5R3JnR093eFpqRVdvUE0?oc=5"
+            },
+            {
+              "name": "DAZN",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ2l5ckJNZ1QxeTkwOFBoSUZ3dVotYzI2LVdSZTN2bVJrVE45ZEN5UzJWMmx3clY3QmtnQXM5Ty1KWTNmVTRTOWxVajdfYTlObXE5QktBYnZpVG1hMzRfWGV2OEtld3lSbnc3Q0FxTTJuU09TeldiTzJXMm9OVVB2TGM5Z2lER1RPMVdkSjJybnFjc25lS1MzVHJMbVFCbU5HaUtjYkJOc0s1MjJKenp4OENNYjdWYzNSNkkwUE9tQUEyZU45RVRnZkJVT3N4Tm1lNlZleHRBWVFZS2Vmbi12aHRLeXA0ejlpMFE3Tw?oc=5"
             }
           ]
         }
@@ -266,9 +303,9 @@
             "Ligue des champions : 3e de la phase de ligue (14 pts)",
             "Adversaire au classement : 10e de Ligue 1 (20 pts)",
             "Actus du jour :",
-            "📰 Le PSG pris pour un pigeon, Luis Campos en a ras-le-bol (Foot01)",
-            "📰 Mercato PSG : Luis Campos pourrait revoir ses ambitions à la baisse cet hiver (TOP Mercato)",
-            "📰 Nusa ou un autre ? Dénicher le bon profil et ne pas le surpayer, la difficile quête d'un ailier gauche pour Luis Campos et le PSG (L'Équipe)"
+            "📰 PSG : un record historique vieux de plus de 50 ans vient de tomber ! (Football365)",
+            "📰 Le PSG se déplace à Londres, coup de foudre à 65 ME (Foot01)",
+            "📰 Mercato PSG : Revirement spectaculaire pour Michael Olise (Foot Sur 7)"
           ],
           "sources": [
             {
@@ -276,35 +313,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
+              "name": "Football365",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmp5aUVUMlNyT2daWk1MRU9fek9BSjM2d0NvaVc3Q2V0UzNGUGVySXZVRzR0X3Bxem9IUlRiSC1LUC1jTVZ2ZVBHbVY3RlRfZ0tjZ0hNRHlxTjBiRHJJNU1QVWNoeWNab2VmUkY1Uy1ZX18yblp3LTJlSEItZXVsQ09GZkVGZjJzTkxmeHo3ZVBHX1Q3NmRQYVk3d281aUd3SmZiTG5nSk0?oc=5"
+            },
+            {
               "name": "Foot01",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVg5WGZ4Tm5wQ1JGcE1LUkh2eDlzdTZQbUcxcWNQY1RIaDVQQmpwUlRnb0NjSXZKcTJDd1JqQjJoZDBia0Nxc0NDMlJGc0VuTVR2M25mTnJlQkZiOTVYa0Z2U0EyQ2hES2FqWU44WWlrVXhIa1hQdzZMdS1GT1hRMWg0MlBaTXFiT193?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkNWY1phdHo0NFNCSVBPRFNpdHVOOFNSVlowM2NiWDRKVGNHLVV0bmlfUVota0xXbUk5aUFfVGFMSUxpZlpRVUVITFdYc2lvNEtxT295Yl9BbTdYNmtpZTFMVURHZHk1dE5xRW1PMkh6ek9NVXNFbXZwRWNFTGpfX2gzTmtQZw?oc=5"
             },
             {
-              "name": "TOP Mercato",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlJtQkhuT0lVOV9JMDJnczNFdktSUXVCSTNRVU9VbXNmU1ROX01GXzJMUVBWbEhHbUROdE1PTGpFTGZRUm5yMTUwNWZIcEQxb2RZSjRlcWZXV3M0OWo4RFM5a3FONmdZV2JIcG1MaXJtdjlNQzhraVJ0em9RN0ctcUZpSmcxWGhsS1hHQkM2bkZzS2xOLUpPa1UycVR5TzdCNFBaRC03LTRyWXAzNjJmZw?oc=5"
-            },
-            {
-              "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNNDFWTE5IazJFeVVVR3JtQ0xEZ1EwX2hPQU95Ty1GWTZBMmo0WkhuNTNleWNqN0ZxcFdXTm5ScTI4NDFHbGlFOXhodjdBanZzSkNXcVhVdy1xWFN2UDROQ1hBc0tvOUk4bGRwSF9vMFdzY3d5bGwxZTUyMmRwU0lQVWRQbUo3Ty1LVE9VaGVaRElGX2RqQ0x4WWtMbm1OVmV5Qk1vam1DUTVERkF3MUFQUDVzdjNhV3I2TllxcXdSa1duUEZleW5IWktJWnJnRTVITnhUSWp6eHJ1bFhWdS1LRkhTeUJXbU9wZVA5SUlobm1RRFVOdzhJUlhKOEtBbldrS29iRnJyUGhOdl9IOUdSRHJHSQ?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Sport — NFL à la TV aujourd'hui",
-      "sujets": [
-        {
-          "title": "Football américain à la télévision (heures de Paris)",
-          "bullets": [
-            "Kansas City Chiefs – New England Patriots · 02h15 · beIN SPORTS 2 · direct",
-            "Kansas City Chiefs – New England Patriots · 11h00 · beIN SPORTS 2 · rediffusion",
-            "Kansas City Chiefs – New England Patriots · 22h30 · beIN SPORTS 3 · rediffusion"
-          ],
-          "sources": [
-            {
-              "name": "tv-sports.fr",
-              "url": "https://tv-sports.fr/football-americain/nfl"
+              "name": "Foot Sur 7",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZEdham9xNUZhVkNlVzBtT0NZaHF2TXZfMWx5YXV3ZlA0VEhPcjVnSC1NcDBFdngyOHBIdXdLRjk4TTVqbUljeW5EcmJXTENnNmNabW9oa0p0MkVfaDNBcGpRR2xUamk1NDNrUG1nQ0c5X1RkY09Oa1lBZF9TTThXUTRHcWQyTnZodmUybmV1VXU?oc=5"
             }
           ]
         }
