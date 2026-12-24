@@ -1,122 +1,122 @@
 {
   "current": {
-    "temp": 4,
+    "temp": 6,
     "feels": 2,
-    "code": 3,
+    "code": 80,
     "is_night": true,
-    "tmax": 6,
-    "tmin": 4,
-    "precip_prob": 93,
-    "wind": 16
+    "tmax": 8,
+    "tmin": 5,
+    "precip_prob": 45,
+    "wind": 22
   },
   "steps": [
     {
       "hh": "07h",
-      "code": 3,
+      "code": 80,
       "is_night": false,
-      "temp": 4,
-      "precip": 0.0,
-      "wind": 8
+      "temp": 6,
+      "precip": 0.1,
+      "wind": 17
     },
     {
       "hh": "09h",
-      "code": 3,
+      "code": 51,
       "is_night": false,
-      "temp": 4,
+      "temp": 6,
       "precip": 0.0,
-      "wind": 7
+      "wind": 19
     },
     {
       "hh": "11h",
       "code": 3,
       "is_night": false,
-      "temp": 4,
+      "temp": 7,
       "precip": 0.0,
-      "wind": 10
+      "wind": 20
     },
     {
       "hh": "13h",
       "code": 3,
       "is_night": false,
-      "temp": 5,
+      "temp": 8,
       "precip": 0.0,
-      "wind": 12
+      "wind": 20
     },
     {
       "hh": "15h",
       "code": 3,
       "is_night": false,
-      "temp": 6,
+      "temp": 8,
       "precip": 0.0,
-      "wind": 12
+      "wind": 18
     },
     {
       "hh": "17h",
       "code": 3,
       "is_night": false,
-      "temp": 5,
+      "temp": 7,
       "precip": 0.0,
-      "wind": 12
+      "wind": 18
     },
     {
       "hh": "19h",
       "code": 3,
       "is_night": false,
-      "temp": 5,
+      "temp": 6,
       "precip": 0.0,
-      "wind": 13
+      "wind": 16
     },
     {
       "hh": "21h",
       "code": 3,
       "is_night": true,
-      "temp": 4,
+      "temp": 6,
       "precip": 0.0,
-      "wind": 13
+      "wind": 18
     },
     {
       "hh": "23h",
-      "code": 61,
+      "code": 3,
       "is_night": true,
-      "temp": 4,
+      "temp": 6,
       "precip": 0.0,
-      "wind": 16
+      "wind": 14
     }
   ],
   "days": [
     {
-      "name": "Jeu",
+      "name": "Ven",
       "code": 61,
       "tmax": 7,
-      "tmin": 5
-    },
-    {
-      "name": "Ven",
-      "code": 45,
-      "tmax": 7,
-      "tmin": 5
+      "tmin": 6
     },
     {
       "name": "Sam",
       "code": 45,
-      "tmax": 8,
-      "tmin": 7
+      "tmax": 9,
+      "tmin": 6
     },
     {
       "name": "Dim",
-      "code": 80,
+      "code": 61,
       "tmax": 7,
-      "tmin": 0
+      "tmin": 1
     },
     {
       "name": "Lun",
-      "code": 61,
+      "code": 45,
       "tmax": 5,
-      "tmin": -1
+      "tmin": -2
     },
     {
       "name": "Mar",
-      "code": 51,
+      "code": 61,
+      "tmax": 7,
+      "tmin": 5
+    },
+    {
+      "name": "Mer",
+      "code": 61,
       "tmax": 7,
       "tmin": 5
     }
