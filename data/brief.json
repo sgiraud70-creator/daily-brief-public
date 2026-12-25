@@ -1,5 +1,5 @@
 {
-  "date_str": "Jeudi 24 décembre 2026",
+  "date_str": "Vendredi 25 décembre 2026",
   "audio_minutes": 11,
   "read_minutes": 5,
   "rubriques": [
@@ -7,12 +7,12 @@
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Adèle et Noémie",
+          "title": "Aujourd'hui, on souhaite la fête : Belén, Emmanuel, Jesús et Noël",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/24/12/2026/24-Décembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/25/12/2026/25-Decembre-2026.html"
             }
           ]
         }
@@ -22,32 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Jean-Luc Mélenchon veut instaurer la VIᵉ République en contournant le Conseil constitutionnel",
+          "title": "Violences sexuelles dans le périscolaire à Paris : un animateur poursuivi pour viol sur mineur remis en liberté sous bracelet électronique",
           "bullets": [
-            "Le leader de La France Insoumise propose de passer outre l'avis du Conseil constitutionnel",
-            "Il affirme que la VIᵉ République est nécessaire pour répondre aux crises actuelles",
-            "Cette proposition suscite des débats juridiques et politiques",
-            "Elle pourrait entraîner une réforme constitutionnelle majeure"
+            "Un animateur d’activités périscolaires à Paris est mis en examen pour viol sur mineur",
+            "Il a été placé sous contrôle judiciaire avec bracelet électronique",
+            "Les familles des victimes ont porté plainte",
+            "L’affaire relance le débat sur la sécurité dans les établissements scolaires"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html"
+              "url": "https://www.lemonde.fr/societe/article/2026/12/24/violences-sexuelles-dans-le-periscolaire-a-paris-un-animateur-poursuivi-pour-viol-sur-mineur-remis-en-liberte-sous-bracelet-electronique_6825117_3224.html"
             }
           ]
         },
         {
-          "title": "Tribune : « Le vote des vieux n’est pas une opinion à combattre, c’est une erreur à corriger »",
+          "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour un accès accéléré au médicament Rasonque en France",
           "bullets": [
-            "Francis Carrier, fondateur du média TéléVioc, s’exprime dans Le Monde",
-            "Il critique le poids démographique des seniors dans les élections",
-            "Il appelle à des réformes du système électoral pour limiter leur influence",
-            "Le propos alimente le débat sur la représentativité et l’équité du vote"
+            "Le président a présenté un accord visant à accélérer l’accès au traitement Rasonque pour le cancer du pancréas",
+            "Le médicament, à base de daraxonrasib, était autorisé depuis mi-novembre",
+            "L’accord prévoit un remboursement anticipé et une distribution rapide aux patients",
+            "Cette mesure s’inscrit dans la stratégie de santé publique pour les cancers rares"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/idees/article/2026/12/24/le-vote-des-vieux-n-est-pas-une-opinion-qu-on-combat-c-est-une-erreur-qu-on-corrige-le-cri-indigne-de-trois-membres-de-televioc_6825044_3232.html"
+              "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html"
             }
           ]
         }
@@ -57,32 +57,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Première trêve de Noël en Ukraine saluée par Donald Trump comme étape vers la paix",
+          "title": "Inondations meurtrières à Kinshasa : au moins 115 morts",
           "bullets": [
-            "Un cessez-le-feu de 24 à 26 décembre est mis en place dans le conflit ukrainien",
-            "Donald Trump, ancien président américain, qualifie cet arrêt des hostilités d’« étape importante »",
-            "La trêve vise à permettre l’évacuation de civils et l’échange de prisonniers",
-            "Elle est perçue comme un premier pas vers des négociations plus larges"
+            "Des pluies torrentielles ont provoqué des inondations dans la capitale congolaise",
+            "Le bilan officiel s’élève à 115 décès, avec de nombreux sinistrés",
+            "Le système de drainage urbain est jugé défaillant",
+            "Les autorités appellent à l’aide internationale pour les secours"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-une-premiere-nuit-de-treve-de-noel-saluee-par-donald-trump-comme-une-etape-importante-vers-la-paix_6823647_3210.html"
+              "url": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html"
             }
           ]
         },
         {
-          "title": "Enquête sur les affaires financières de la famille Trump à la veille de Noël",
+          "title": "Correspondant à Jérusalem : la difficulté émotionnelle du journaliste",
           "bullets": [
-            "Des investigations américaines examinent les conflits d’intérêts et l’enrichissement personnel de la famille Trump",
-            "Les rapports évoquent des opérations immobilières, des contrats gouvernementaux et des transferts de fonds",
-            "Ces enquêtes surviennent alors que la famille est sous le feu des médias pendant les fêtes",
-            "Elles pourraient entraîner des poursuites ou des sanctions financières"
+            "Un journaliste décrit les contraintes émotionnelles de couvrir les conflits à Jérusalem",
+            "Il évoque la nécessité de rester objectif malgré les tensions",
+            "Le témoignage souligne les risques psychologiques liés au reportage de guerre",
+            "L’article interroge la formation et le soutien des correspondants à l’étranger"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/economie/article/2026/12/24/melange-des-genres-conflit-d-interets-enrichissement-personnel-les-bonnes-affaires-de-la-famille-trump-sous-surveillance-a-la-veille-de-noel_6825043_3234.html"
+              "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/etre-correspondant-a-jerusalem-un-journaliste-ne-devrait-pas-ressentir-cela_6825230_4500055.html"
             }
           ]
         }
@@ -92,32 +92,32 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Vesoul : un braquage au Burger King déclenche la mise en place d’un soutien psychologique pour le personnel",
+          "title": "Vesoul : un pingouin en peluche réconforte les enfants hospitalisés",
           "bullets": [
-            "Une tentative de vol à main armée a eu lieu dans un Burger King de Vesoul",
-            "Le personnel a été exposé à un choc psychologique important",
-            "Une cellule de soutien psychologique a été créée pour accompagner les employés",
-            "L’incident relance le débat sur la sécurité dans les établissements de restauration"
+            "Depuis vingt ans, une peluche en forme de pingouin accompagne les jeunes patients du service pédiatrique",
+            "Elle est devenue un symbole de réconfort et d’espoir pour les familles",
+            "Le projet est soutenu par des associations locales",
+            "L’initiative inspire d’autres hôpitaux à créer des objets similaires"
           ],
           "sources": [
             {
               "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcTJzcjdKcVIxTzdlSXlHbHh3NVp4YVVINkJxSkl0eUo2bmcyT3dXZXhQUGxwclQ0Y2Q4WXFTU29DVnJaSXI0ZFFLR1pZNE1BR3YzS0pRSzhxamFMaUlPRzUzOTg5Z1FhREpoeDMyc1c3X0VJanVpb3hUWXlYYl9SdFFTOGNZRUNwVDJKdnhmVjRGQUk4Z3FaZHlRbU1YR3BPT3lsVFItSHE5SmozZV8wVEdEdVhWdlFMajI1WFRFb2o4LV9GaTY0Q1c1M0MtRTdGQXNkR3JsSXJtQzNNMTF2TExxX3Jtcl9sT2NnTVUxV3pnUml6clBmcmpWQQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOXIwQS1pRTE2eF82YVpzMWJNNXBQWDdyMWZFd3VBbVZ6ZmZpeFFvUUhFRlh5d2U3ODBnaldJVTRUc2pWMGRLZUVGWFNaZEhKYkV6WFFOeEZDa2VQaGdpMmdHeXZVdHYzb0hwQVhBZGtrd3VzVXhacndqNHZ4WUxOcXZES0FKTlpZT1Y3SjBTOERHVVRXT1BtNDBJTWxjeGN0NE9UdGZua1M0M1VYLWZEbndmZTFDVHlDemtkRkFkU0trSVowbjlGeVFKakhDRUpNOGJYUFA3TUR0c0pGZy16V1JR?oc=5"
             }
           ]
         },
         {
-          "title": "Haute‑Saône : des familles renoncent à fêter Noël faute de budget insuffisant",
+          "title": "Sécheresse : 16 communes du Territoire de Belfort et 31 de Haute‑Saône déclarées catastrophes naturelles",
           "bullets": [
-            "Des ménages de la Haute‑Saône annoncent qu’ils ne pourront pas célébrer Noël",
-            "Le manque de moyens financiers les contraint à réduire les dépenses liées aux fêtes",
-            "Cette situation reflète les difficultés économiques locales",
-            "Les associations locales envisagent des actions de solidarité pour soutenir les familles"
+            "Les autorités ont reconnu l’état de catastrophe naturelle dans 47 communes affectées par la sécheresse",
+            "Cette mesure permet le déclenchement d’aides d’urgence et de subventions",
+            "Les agriculteurs et les collectivités locales sont les principaux bénéficiaires",
+            "Le phénomène s’inscrit dans une tendance de sécheresses accrues en Europe"
           ],
           "sources": [
             {
-              "name": "Les Affiches de la Haute‑Saône",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcnlmM1ZjUVM5emIxY1VsTm40MnNVQnlCVTFvczJPYURJMy1rM1lOemJpcy1mUG50cENsMlc4bUlJQl9fbUl1RzR3YnFPcjNaR0tlZC05ckRLTHR6TG1rckUtVkpCNC14TUN1aXVNRjc0V0JRZzdvaHZwX1g5bjhQb0VkcWthaEFsVGpEWm5WemxaYnkxTmowMG9yZGRiUkxRZUQ1ZWJobzhBa1ZWMGE0NVV4eC11dw?oc=5"
+              "name": "ici.fr",
+              "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNTzExSWc1Sy01aFhUek1Hem4ycWxrdGk0bWY2SHJXblVMdFlDeGluQ0NGdnFuVGRpSWxOc2N1WUxTQ2Q3clB2dzZLZ3RRRWxNYVZSRGpIa0tOMnh3cHF1amdDTTROclBBLXhEcVBaMzEzQTF1U1E3dm93U2ZDUVpIbFBmRXNKOEtOeVBwUW9pSUxPaDNkMmIzaG1lM3ZydzNQLWl2R0x5aTNXNWd2Z0VSblRMSm9QOGJtakZ3YkpramdQZkxsR3ZZTjdTQ19kY0tNRkxBSW5OZWM4cy1rdXdwTDNGQVhYSWFKS2JRRG1QZ0hSai1WY3pPVWRMLTIxbElqZGhVWldiSE02OHhjcU9tX3RXb3EyUQ?oc=5"
             }
           ]
         }
@@ -127,32 +127,32 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Tesla livre son premier Cybercab à un particulier à Austin",
+          "title": "Transférer ses données vers un nouvel iPhone ou un smartphone Android",
           "bullets": [
-            "Le constructeur a remis le premier Cybercab à un client sélectionné",
-            "Le contrat d’achat est verrouillé et la livraison a été filmée pour une diffusion virale",
-            "Le véhicule autonome vise à tester le modèle de mobilité partagée",
-            "Cette première commercialisation marque une étape clé pour le marché des taxis autonomes"
+            "Le guide détaille les étapes pour migrer contacts, photos et applications entre iOS et Android",
+            "Il recommande l’utilisation d’applications natives et de services cloud",
+            "Des précautions sont données pour sécuriser les données avant le transfert",
+            "Le texte s’adresse aux utilisateurs qui changent de téléphone pendant les fêtes"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/vroom/2407779-le-premier-cybercab-livre-a-un-particulier-un-client-choisi-un-contrat-verrouille-et-une-video-virale-planifiee.html"
+              "url": "https://www.numerama.com/tech/792570-comment-transferer-ses-donnees-vers-son-nouvel-iphone-ou-smartphone-android.html"
             }
           ]
         },
         {
-          "title": "Kevin Feige alerte sur les risques de l’IA dans les prochains films Marvel",
+          "title": "Comparaison des plateformes d’automatisation n8n, Make, Zapier et Activepieces",
           "bullets": [
-            "Le producteur de Marvel évoque l’intégration croissante de l’intelligence artificielle dans la création cinématographique",
-            "Il qualifie cette évolution d’inévitable mais potentiellement dangereuse pour la créativité",
-            "Des scénaristes et réalisateurs expriment leurs inquiétudes face à l’automatisation du processus artistique",
-            "Le débat s’inscrit dans une polémique plus large sur l’usage de l’IA dans l’industrie du divertissement"
+            "L’article analyse les tarifs, les fonctionnalités IA et l’ergonomie de chaque outil",
+            "Il met en avant les forces de n8n pour les développeurs et la simplicité de Zapier pour les novices",
+            "Des cas d’usage sont présentés pour illustrer les différences",
+            "La comparaison aide les entreprises à choisir la solution la plus adaptée"
           ],
           "sources": [
             {
-              "name": "numerama.com",
-              "url": "https://www.numerama.com/pop-culture/2407211-cest-inevitable-kevin-feige-ouvre-la-porte-a-lia-dans-les-prochains-films-marvel.html"
+              "name": "Linformatique.org",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ0p5ZXEyMzc4QkFwU19CRGJJVlVjODdsTnh6ZWxCT1BRNUgwMS1mUDlmZVd5Ym9iSHVSWjF3M012RndKcFF2Z09NSmRWbUIzUlJXYUpXYW1Fb1RWUG5PSlVwMjZTNmtHci1zWHpmTzRpTkdETTZoSnJfZkVERmlIWU53?oc=5"
             }
           ]
         }
@@ -162,32 +162,17 @@
       "label": "Applications · no-code · automatisation",
       "sujets": [
         {
-          "title": "Muse, nouvel agent IA disponible sur macOS, suscite l’attention des utilisateurs",
+          "title": "Adopter un agent IA : enjeux et bonnes pratiques",
           "bullets": [
-            "Le logiciel d’assistance IA Muse est désormais compatible avec les Mac",
-            "Il propose des réponses contextuelles et des suggestions d’automatisation",
-            "Les développeurs recommandent de surveiller son usage pour éviter les dérives",
-            "Cette sortie s’inscrit dans la multiplication des assistants IA grand public"
+            "L’article explore les bénéfices de l’intégration d’assistants IA dans les workflows",
+            "Il décrit les critères de sélection et les risques de dépendance",
+            "Des retours d’expérience d’entreprises sont présentés",
+            "Des recommandations sont données pour piloter un projet IA efficace"
           ],
           "sources": [
             {
               "name": "MacGeneration",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLUdNQ3Bmb3NfcHEyOGpOLVB6RjRKdWdiSE93VllHVUR2OVRib3BGRGR5a2xBdXZIY3B2OEtBZEUwRTVFbkM2eUFNb04tbWlGMjdPRVZNcHVHd3VXTjRHTXAwZTlOTk10Q3p6YXlSeUh1a2hwV2xRRmtpd0NjYnNMRFdpOWt1Mkxka3YzNkRiOUpnVmxhSHR5WE01YzlvV1Q1azR1bF9NVU1DUkU3LW5KYTMxSnE1U2NWU3UzVWVjQWFfYTZMc25UNQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Test METR du 22 décembre 2026 : nouvelles exigences pour les organisations déployant l’IA",
-          "bullets": [
-            "Le test METR a été publié le 22 décembre 2026 pour évaluer les risques IA",
-            "Il impose des contrôles renforcés sur la gouvernance et la transparence des systèmes IA",
-            "Les entreprises doivent adapter leurs processus de déploiement pour se conformer",
-            "Le dispositif vise à prévenir les dérives et à protéger les données sensibles"
-          ],
-          "sources": [
-            {
-              "name": "dpo partage",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qYjJFWmtNclFHQVlvNmlOXzRFWG03WUNidGlIUGNzbXhNanRhRlpjVjA5M2lZYnVxNWtQV3h5OEJIWWNZRTNZZkx6RTFGdG5VN3JnTHllNWlWUmhWSHdIdk5vaTlrWTdIV1hPM21lUlpFdGkwaE85LXNVUmlhcUU?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcHozWGtCemFFQUc3b1FwUEFTMlJzSk82ck52M2kwajI5OTduS2hhQUNsemFfMjhQcE00NWk3U0xLUm1TZWFXczcxTURrczNyUVlWcDg2R3pBVWg0UkFONVZ0RGRid3VhcV9fVDVEeGhWQkY3QzNsc21SMlpud3VlQTJR?oc=5"
             }
           ]
         }
@@ -197,32 +182,52 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "Comparatif de stylos 3D pour enfants, ados et artistes",
+          "title": "Bambu Lab P2S : promotion de l’imprimante 3D multicolore grand public",
           "bullets": [
-            "Le guide présente plusieurs modèles de stylos 3D selon les publics cibles",
-            "Il évalue la précision, la facilité d’usage et le prix de chaque appareil",
-            "Les recommandations aident les acheteurs à choisir l’outil adapté à leurs projets créatifs",
-            "Le marché du stylo 3D continue de se diversifier avec de nouvelles fonctionnalités"
+            "La marque Bambu Lab propose une remise sur son modèle P2S, destiné aux amateurs",
+            "L’imprimante offre l’impression en plusieurs couleurs sans post‑traitement",
+            "Elle se positionne comme une solution accessible pour les créateurs domestiques",
+            "La promotion vise à élargir la base d’utilisateurs avant la fin de l’année"
           ],
           "sources": [
             {
-              "name": "3dnatives.com",
-              "url": "https://www.3dnatives.com/stylo-3d-16082018/"
+              "name": "Frandroid",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQUhNeGZueFl2aUxXWmRva1F0ZEI2MUp6djR5SmttaXhVWHVRMHBjMnZiRl9uSVhOUlUtU0VNeE5ZYXhrd0ZkYkRCUFhTQU51c3NCNWUzQTRQdVhVVXRzVEpfZTRMUU5Xb1dvbDVqX2xwR2JXUnBuanFUN3JkTUNzSmhMTEVqcWhjYmVaX05TZXk1d1I0V2NXWFF2eGM2d0RJeEZEeWpXLXBaX0JHYnVWVUtfRVpWS3d2OFYxVw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "À savoir · vie pratique",
+      "sujets": [
+        {
+          "title": "Campagne du chèque énergie 2027 : lancement en janvier",
+          "bullets": [
+            "Le dispositif du chèque énergie 2027 démarre dès le mois de janvier",
+            "Il vise à aider les ménages modestes à payer leurs factures d’énergie",
+            "Les critères d’éligibilité et le montant du chèque sont précisés par le gouvernement",
+            "Une campagne d’information sera déployée pour informer les bénéficiaires"
+          ],
+          "sources": [
+            {
+              "name": "Éditions WEKA",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQazczM0k2bmttQjBkdDdLWUtpRlFuLUN3cndNMnVzZUM1eldPUmk5U2VWV0NIejdzMW5KUXdoNTV2QlpfM05NVFJpQnpfcUQxOXRiZ2RIdHgwSjBtN0huZjBrTlVZOVU3cEM3bTlHa2lCSFp0TGFxMzNlWjZ1eUpTbUJNeVFTRlo0cXEtbmpuUFJVNXI1bExtR0ZBY05SY24tX3lPc25QM0tEcE4tZEYw?oc=5"
             }
           ]
         },
         {
-          "title": "Creality K3 : présentation du nouveau Toolchanger",
+          "title": "Chèque énergie 2027 : trois dates clés à retenir",
           "bullets": [
-            "Creality dévoile le modèle K3 équipé d’un système d’échange d’outils automatisé",
-            "Le Toolchanger permet de changer rapidement les têtes d’impression pour différents matériaux",
-            "Cette innovation vise à améliorer la productivité des imprimantes 3D professionnelles",
-            "Le dispositif suscite l’intérêt des fabricants et des makers"
+            "Le guide indique les dates d’envoi, d’utilisation et de fin de validité du chèque énergie 2027",
+            "Il rappelle les démarches à suivre pour les bénéficiaires",
+            "Des conseils sont donnés pour optimiser l’usage du chèque auprès des fournisseurs",
+            "L’article vise à éviter les pertes de droits liés à des oublis"
           ],
           "sources": [
             {
-              "name": "Les Imprimantes 3D .fr",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMjJpbnVqU0FPT0k5ckZOWWd0RHVpMUpKSjBpMHZzblh1TEJ3QzhNdGZwdU9IdC1FR190TmFibzlvdzRoajZ6UjhKcnRpaWtxczVvVDVWUEQtbEo5dlpOMThlRzlvWTZjalJISEFaOHFrNXhXelB4Tlk2Y2RScVRnUl9fNHI?oc=5"
+              "name": "Le Revenu",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ1VZcmpYbnRrZUl0OXB1aHFKRnNrYUxxUUpGUWRSaFZlUDJoWkFJNFRXRmd0N2xUckdrRXdET25XdnBnV1ZtZm1oaDhpV3ZTN1psSmR2VkVtYmJnNk41cjhxUmZLY2p6bW9PTUxOSzJsdHVfNWR2RVFwd21lRGZCWngtYVF4S2pFdHR4Yk5iQ3V6blIzQXRMTldZMWJzYVcyTi1OMHcxX1VzeThOdllraGw2MEpuT2hqcFZMNFVB?oc=5"
             }
           ]
         }
@@ -243,8 +248,8 @@
             "Adversaire au classement : 1er de l'NFC Sud (8-6)",
             "Actus du jour :",
             "📰 Baltimore Ravens - Pittsburgh Steelers Statistiques: Football US Scores & Résultats (Eurosport)",
-            "📰 Pronostic Pittsburgh Steelers Carolina Panthers : analyse et cotes (27/12/2026) | Analyse IA (Paris Sportifs LeFigaro)",
-            "📰 Pittsburgh Steelers / Houston Texans (CANAL+)"
+            "📰 Aaron Rodgers viré par les Pittsburgh Steelers en NFL après avoir critiqué son entraîneur (L'Équipe)",
+            "📰 Après avoir été libéré par les Pittsburgh Steelers, quelle est la suite pour Aaron Rodgers ? (DAZN)"
           ],
           "sources": [
             {
@@ -256,12 +261,12 @@
               "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaW0yc0dQRERfRjEtUnVlOFhZVnl2b2w0WTJoYmN3MEdUbThWRC10OVBBbktKYy1SRDhnRldsWUZ1aVd3ZkhxaUdXMjI0cWNOY2h1SFJac3l4eTFIWUJqY21HQk9Ja0hwallDMVMxbHNocWo1c2ItX0o2V1RVYmI2MXpKQk5YZXh1M1VfMGQycldjbWsyT1l5NUFTejdzenZEVGVBUXNmV2V3anlDLXQ0dw?oc=5"
             },
             {
-              "name": "Paris Sportifs LeFigaro",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbno5OEp6TjZTb1NEQVdmWE5iNFhxUVNsUlJOdm41bU5MYlJwTTlRUGsxc1Fzc2pfdHFIWGdDeVBjSUduaE1PSmtpQUZ2N0M2aEItMXRFNEhwSFdET2JpTlVLTXI0V2kxNDdFR0VJc0JkU3hWTkhGN0FOaHJ5V2ZrWVRKV3RKNi1INm9VLWpfU1FIVFlWVTd4VDQyOEFLRjBmdnE2NWY4WDk?oc=5"
+              "name": "L'Équipe",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdkZicy04c2FXclJ5Q3E4QVRtdFppaENLc0NzbmZQOVJNQVhsNEJ1MW02NnN6b2xvZ3hkWE5iUlN6bmlxTXlvbTRpV19HY3BLUTFxdlo0dmJvdWJPLWM2MW4yVVVuUGoyTzh1alpqX3R1MmoxN3UyRExOeEdIdmNjVC1Od1k5aVlUTUo1RUdMSFJaWnljRFkwMWxpeXJKS0RIWGJkRzcxSFdJV0ZVMUozcWRiQnNvWGhhZ3dtdkRGbjVkX25EMDdJUlQtSm1vRW9kendoclE5R3JnR093eFpqRVdvUE0?oc=5"
             },
             {
-              "name": "CANAL+",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2FnalZrZk5zLTMzUXFhRnBNdTYzckN1d1BMWkt4dzFXTV9Oa2RaN2NGUVZVbVo4VFRHYzlMTkZzcUdFQUZsR3NVMFNpZ0xNdUpSQVljYWo0Rkw3eUgtWThFRExUX3lheUFBdjY2dm5QaEtMRldOWWNENS0xOUhWWDJfTW9takdEX0hV?oc=5"
+              "name": "DAZN",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ2l5ckJNZ1QxeTkwOFBoSUZ3dVotYzI2LVdSZTN2bVJrVE45ZEN5UzJWMmx3clY3QmtnQXM5Ty1KWTNmVTRTOWxVajdfYTlObXE5QktBYnZpVG1hMzRfWGV2OEtld3lSbnc3Q0FxTTJuU09TeldiTzJXMm9OVVB2TGM5Z2lER1RPMVdkSjJybnFjc25lS1MzVHJMbVFCbU5HaUtjYkJOc0s1MjJKenp4OENNYjdWYzNSNkkwUE9tQUEyZU45RVRnZkJVT3N4Tm1lNlZleHRBWVFZS2Vmbi12aHRLeXA0ejlpMFE3Tw?oc=5"
             }
           ]
         }
@@ -281,9 +286,9 @@
             "Ligue des champions : 3e de la phase de ligue (14 pts)",
             "Adversaire au classement : 10e de Ligue 1 (20 pts)",
             "Actus du jour :",
-            "📰 Luis Enrique ne se voit pas entraîner un autre club pour le moment : « Le PSG est le club où je passerai le plus grand nombre d'années. Je me sens comme chez moi » (L'Équipe)",
-            "📰 PSG Mercato : Paris fonce sur un ancien de Ligue 1 qui fait rêver le Stade Rennais (But! Football Club)",
-            "📰 Revivez PSG - Paris FC - Ligue 1 - 14e journée : le Paris Saint-Germain remporte le derby parisien 2-0 grâce à Vitinha et Ndjantou (Eurosport)"
+            "📰 Ca sera finalement au Roudourou, le lieu du match US Concarneau (L3) - Paris Saint-Germain (L1) (NewsOuest)",
+            "📰 Coupe de France : le match du PSG contre Concarneau déclenche une grosse polémique (Foot Mercato)",
+            "📰 Le PSG et Concarneau s'affronteront finalement à Guingamp en 16es de finale de la Coupe de France (L'Équipe)"
           ],
           "sources": [
             {
@@ -291,16 +296,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
+              "name": "NewsOuest",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQW80X2x4UkktaGN4bmt2dU9zVFRxMkhVT0lFSkJFc2FBS2hNRUZmRGJtTHB2TmVZVzdFRi1BbnU5Tzd5M05vTTIzREZnSl9EN1l0M0FhSEtBTThOM1V3MmQ4ZUtLRU9YaklDaXVEQWI4RTZDTEc3ek9OLVhhek1kY2tpRjhTdEVxSFpLX3dnZWE5cU9nLWtIeXZ2Qi1UVjdfMlc5UFNCU2p0OVlzVV91cXE4azJWeERu?oc=5"
+            },
+            {
+              "name": "Foot Mercato",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdWdIdlhJMzN3SnVPNDlxckU5MUJ3YUEtNGZwWFFnUmJIRHg3emg2OUE3VUZsYldQZEFKVC1sbFlGWURMdFdiaGJGNThuenhlZ24wZUJqRjdUaV9kVnI3dVZfbG0zOFZvQVJiazVkZDFWcTdVSUstVnNYbnd4aDlLQU1kRWxVWEhxNEI4bnhfWkltSkVOOEZmeE5sM25zZFE1dUpYMElqWWQ3YjIyTzBsVHB2MEwtRWFIOEd1ZHVLVHR1aGVOWERLUWFfMTRET0cxeW1MVHpvYjBuZw?oc=5"
+            },
+            {
               "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRkllT0NRYlBlZUJZZEhuU3JiMDhLUktaeWc3U044S014TUtaRDB1NWVyVndZNzVjT3hfTkl6VTNGTXhsUUZPdWJySVlLQ0ZWa05zRUhqOGRKdDVoZjFqb0dsMmZoaDhHSnBYRHFMYWdWN2ljR0xWNzA0eEh6NDVXXzBiRGF2NXhzWVVFMjI3VlAwZ3U4eDg1VHhEek9JUDFOb0FsanRfaGpOZXhGNkNEOFg3OTlOOU9Wa3RIWV91Wl9abmxPV2I2N0phTTh4THhWUTJCYldobWJIcXhQREx4ZldkZWdjR0R4THBRU0V4cVhwTlZtN1NHZzhzaFhodVQtcF9zSUZteGNTVmtZNGc?oc=5"
-            },
-            {
-              "name": "But! Football Club",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaWktMmVhTHRSSXl1RWpsREFvNHFORUJYUUJDT3BrQzJxNlpHN3AyalM2d0lqVzh2SDE5S2tCWm1WdlJPazRhczZ1S2dVSk1CZk42SnR2WDJGdHdGQ1ljLWZxUXFVQ3NReFFCdFBiQTJYTDdrbEZjN1ZfN2VMX3RPMFd3MGdqQnBkeHlZMDJRVnZsM090NkZrb1FRR3FRNDFTdGxWcGVoRml5eU1VVkkySF8tbkhnM1NGbUpYMg?oc=5"
-            },
-            {
-              "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWFoZXdSdlhJSlBhc3lMM3AwY2F6WHRuN3REVmlURklmSHpTaFNJeVNqUk0tUEJlWU50R2VMQmswcjhJSWlhRGZiTy1MU245aFY3VGZocGQ2a1Bhc0FHV29pVldkdUlHaFdhVXRoOTlpcG5FRWxuOVdsam93N0RZcWdHeUVYNXF1UkFwNV8tU181VVA2cmliSm5SUll3S2hqTHZYRmdxUURWS1NKUTNlcTFwOVY?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeVh1cS16cFBKeDNScUFhMmFGdlYteTN1OGJ3dVlSNFRwX05WdHNHczVIZW5fRTRZenhVY0R2M2lITDkyNjhOZ3JYdzg5NG9acVRmcEJDLUs4WHZyLUVlTE51cVVuS2I3c2QyXzdScWlnaGtQYzhSRUx1OG85ckp6MDlid1lqaExfdW5EdDRyTDlENUxaUWVtNkQxczNQSm9LZUFINUxOV1Q0cDdMUGdTdzNoajdXeTBFSTlzVnFUaWc2bS1ERHVMdmozbVktbFdOeWNyM0Nqb2twamIzRmhRLWtB?oc=5"
             }
           ]
         }
@@ -312,8 +317,8 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Minnesota Vikings – Detroit Lions · 02h30 · beIN SPORTS 2 · rediffusion",
-            "Kansas City Chiefs – New England Patriots · 23h00 · beIN SPORTS 1 · rediffusion"
+            "Philadelphia Eagles – Houston Texans · 02h15 · beIN SPORTS 1 · direct",
+            "Philadelphia Eagles – Houston Texans · 11h00 · beIN SPORTS 2 · rediffusion"
           ],
           "sources": [
             {
