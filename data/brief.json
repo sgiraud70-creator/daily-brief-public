@@ -1,18 +1,18 @@
 {
-  "date_str": "Vendredi 25 décembre 2026",
+  "date_str": "Samedi 26 décembre 2026",
   "audio_minutes": 11,
-  "read_minutes": 5,
+  "read_minutes": 4,
   "rubriques": [
     {
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Belén, Emmanuel, Jesús et Noël",
+          "title": "Aujourd'hui, on souhaite la fête : Etienne",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/25/12/2026/25-Decembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/26/12/2026/26-Decembre-2026.html"
             }
           ]
         }
@@ -22,32 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Violences sexuelles dans le périscolaire à Paris : un animateur poursuivi pour viol sur mineur remis en liberté sous bracelet électronique",
+          "title": "Présidentielle 2027 : l’avenir incertain d’Ambroise de Rancourt, artisan de la « normalisation » de Marine Le Pen",
           "bullets": [
-            "Un animateur d’activités périscolaires à Paris est mis en examen pour viol sur mineur",
-            "Il a été placé sous contrôle judiciaire avec bracelet électronique",
-            "Les familles des victimes ont porté plainte",
-            "L’affaire relance le débat sur la sécurité dans les établissements scolaires"
+            "L'énarque passé par la gauche radicale est dépossédé de son rôle de co‑responsable",
+            "Ambroise de Rancourt était considéré comme un stratège de la campagne de Marine Le Pen",
+            "Sa position devient incertaine à l'approche de l'élection présidentielle de 2027",
+            "Le Monde analyse les conséquences pour la droite nationaliste"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/societe/article/2026/12/24/violences-sexuelles-dans-le-periscolaire-a-paris-un-animateur-poursuivi-pour-viol-sur-mineur-remis-en-liberte-sous-bracelet-electronique_6825117_3224.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/26/presidentielle-2027-l-avenir-incertain-d-ambroise-de-rancourt-artisan-de-la-normalisation-de-marine-le-pen_6825464_823448.html"
             }
           ]
         },
         {
-          "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour un accès accéléré au médicament Rasonque en France",
+          "title": "Opération « Boléro‑Paprika » : la France expulsait des réfugiés espagnols vers l’URSS en 1950",
           "bullets": [
-            "Le président a présenté un accord visant à accélérer l’accès au traitement Rasonque pour le cancer du pancréas",
-            "Le médicament, à base de daraxonrasib, était autorisé depuis mi-novembre",
-            "L’accord prévoit un remboursement anticipé et une distribution rapide aux patients",
-            "Cette mesure s’inscrit dans la stratégie de santé publique pour les cancers rares"
+            "En septembre 1950, la police française a lancé l'opération Boléro‑Paprika",
+            "Des centaines de réfugiés espagnols ont été expulsés vers l'Union soviétique",
+            "L'événement s'inscrit dans le contexte de la guerre froide",
+            "Le Monde retrace les motivations et les retombées diplomatiques"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html"
+              "url": "https://www.lemonde.fr/histoire/article/2026/12/26/operation-bolero-paprika-quand-la-france-expulsait-des-refugies-espagnols-vers-l-urss-en-pleine-guerre-froide_6825462_4655323.html"
             }
           ]
         }
@@ -57,32 +57,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Inondations meurtrières à Kinshasa : au moins 115 morts",
+          "title": "Guerre en Ukraine : la Russie reprend les frappes après l’expiration de la première trêve",
           "bullets": [
-            "Des pluies torrentielles ont provoqué des inondations dans la capitale congolaise",
-            "Le bilan officiel s’élève à 115 décès, avec de nombreux sinistrés",
-            "Le système de drainage urbain est jugé défaillant",
-            "Les autorités appellent à l’aide internationale pour les secours"
+            "La première des trois trêves négociées a expiré",
+            "Les forces russes ont repris les frappes contre l’Ukraine",
+            "L’administration militaire de Kiev a publié un premier bilan de victimes",
+            "Le suivi en direct est assuré par Le Monde"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html"
+              "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html"
             }
           ]
         },
         {
-          "title": "Correspondant à Jérusalem : la difficulté émotionnelle du journaliste",
+          "title": "Syrie : marché noir des pièces de l’État islamique deux ans après la chute du régime d’Al‑Assad",
           "bullets": [
-            "Un journaliste décrit les contraintes émotionnelles de couvrir les conflits à Jérusalem",
-            "Il évoque la nécessité de rester objectif malgré les tensions",
-            "Le témoignage souligne les risques psychologiques liés au reportage de guerre",
-            "L’article interroge la formation et le soutien des correspondants à l’étranger"
+            "Deux ans après la fin du régime d’Al‑Assad, un marché clandestin persiste",
+            "Des pièces de l’organisation État islamique sont vendues à prix d’or",
+            "Le phénomène alimente le financement d’activités illicites",
+            "Le Monde analyse les réseaux et les enjeux sécuritaires"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/etre-correspondant-a-jerusalem-un-journaliste-ne-devrait-pas-ressentir-cela_6825230_4500055.html"
+              "url": "https://www.lemonde.fr/m-perso/article/2026/12/26/en-syrie-deux-ans-apres-la-fin-du-regime-al-assad-le-brumeux-marche-des-pieces-de-l-organisation-etat-islamique-vendues-a-prix-d-or_6825467_4497916.html"
             }
           ]
         }
@@ -92,32 +92,17 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Vesoul : un pingouin en peluche réconforte les enfants hospitalisés",
+          "title": "Vesoul : l’association ECS France – Haute‑Saône mise sur l’inscription électorale",
           "bullets": [
-            "Depuis vingt ans, une peluche en forme de pingouin accompagne les jeunes patients du service pédiatrique",
-            "Elle est devenue un symbole de réconfort et d’espoir pour les familles",
-            "Le projet est soutenu par des associations locales",
-            "L’initiative inspire d’autres hôpitaux à créer des objets similaires"
+            "Une nouvelle association locale se focalise sur l’inscription des habitants sur les listes électorales",
+            "L’objectif est d’accroître la participation citoyenne aux élections",
+            "L’initiative est portée par des bénévoles de la Haute‑Saône",
+            "L’Est Républicain rapporte les premières actions menées"
           ],
           "sources": [
             {
               "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOXIwQS1pRTE2eF82YVpzMWJNNXBQWDdyMWZFd3VBbVZ6ZmZpeFFvUUhFRlh5d2U3ODBnaldJVTRUc2pWMGRLZUVGWFNaZEhKYkV6WFFOeEZDa2VQaGdpMmdHeXZVdHYzb0hwQVhBZGtrd3VzVXhacndqNHZ4WUxOcXZES0FKTlpZT1Y3SjBTOERHVVRXT1BtNDBJTWxjeGN0NE9UdGZua1M0M1VYLWZEbndmZTFDVHlDemtkRkFkU0trSVowbjlGeVFKakhDRUpNOGJYUFA3TUR0c0pGZy16V1JR?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Sécheresse : 16 communes du Territoire de Belfort et 31 de Haute‑Saône déclarées catastrophes naturelles",
-          "bullets": [
-            "Les autorités ont reconnu l’état de catastrophe naturelle dans 47 communes affectées par la sécheresse",
-            "Cette mesure permet le déclenchement d’aides d’urgence et de subventions",
-            "Les agriculteurs et les collectivités locales sont les principaux bénéficiaires",
-            "Le phénomène s’inscrit dans une tendance de sécheresses accrues en Europe"
-          ],
-          "sources": [
-            {
-              "name": "ici.fr",
-              "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNTzExSWc1Sy01aFhUek1Hem4ycWxrdGk0bWY2SHJXblVMdFlDeGluQ0NGdnFuVGRpSWxOc2N1WUxTQ2Q3clB2dzZLZ3RRRWxNYVZSRGpIa0tOMnh3cHF1amdDTTROclBBLXhEcVBaMzEzQTF1U1E3dm93U2ZDUVpIbFBmRXNKOEtOeVBwUW9pSUxPaDNkMmIzaG1lM3ZydzNQLWl2R0x5aTNXNWd2Z0VSblRMSm9QOGJtakZ3YkpramdQZkxsR3ZZTjdTQ19kY0tNRkxBSW5OZWM4cy1rdXdwTDNGQVhYSWFKS2JRRG1QZ0hSai1WY3pPVWRMLTIxbElqZGhVWldiSE02OHhjcU9tX3RXb3EyUQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbHV0bzBmZFRsYUJVR1V5N1hwcm1MNWt2MnZkZUQwUGdoVHdCeENQcVhMOFBHTVp2bVVRcm5qSEhwd05HVnpBN2VlS1RLSVAyWW4yalBoS1FjQUhlZGdlUDYzNDlqVHlzVlpsemRWX2lPVW5TQVhCNmE3QlJpeG9yUG14dVZoYUNnNnc4dGR4dVBKVkxVZGVTVUF3ZlRzaWhSSXpKeHJJX1BpTjRVTE44djBPZVlPVkVfWWZxY05jdGZFbkRmeFBMT2tFSnRRNUdRNllNRlJGa0w1TmVPS3NVRDZJWWFISnFaOVVqOFAxTFduTlZ0SkdnMg?oc=5"
             }
           ]
         }
@@ -127,32 +112,32 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Transférer ses données vers un nouvel iPhone ou un smartphone Android",
+          "title": "Alpine demande l’arrêt immédiat des A390 pour risque d’incendie en période de Noël",
           "bullets": [
-            "Le guide détaille les étapes pour migrer contacts, photos et applications entre iOS et Android",
-            "Il recommande l’utilisation d’applications natives et de services cloud",
-            "Des précautions sont données pour sécuriser les données avant le transfert",
-            "Le texte s’adresse aux utilisateurs qui changent de téléphone pendant les fêtes"
+            "Alpine a émis une consigne d’arrêt pour les modèles A390",
+            "Le risque identifié concerne un potentiel d’incendie du moteur",
+            "Les propriétaires sont invités à cesser l’utilisation du véhicule",
+            "Numerama détaille les mesures de précaution prises"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/tech/792570-comment-transferer-ses-donnees-vers-son-nouvel-iphone-ou-smartphone-android.html"
+              "url": "https://www.numerama.com/vroom/2408357-en-plein-noel-alpine-demande-larret-immediat-de-ses-a390-pour-un-risque-dincendie.html"
             }
           ]
         },
         {
-          "title": "Comparaison des plateformes d’automatisation n8n, Make, Zapier et Activepieces",
+          "title": "Test de la conduite assistée de Volkswagen en Chine : une expérience locale",
           "bullets": [
-            "L’article analyse les tarifs, les fonctionnalités IA et l’ergonomie de chaque outil",
-            "Il met en avant les forces de n8n pour les développeurs et la simplicité de Zapier pour les novices",
-            "Des cas d’usage sont présentés pour illustrer les différences",
-            "La comparaison aide les entreprises à choisir la solution la plus adaptée"
+            "Un journaliste a testé la conduite assistée de Volkswagen à Xiamen",
+            "Le système a montré une capacité à s’adapter aux comportements locaux",
+            "L’essai révèle des différences avec les versions européennes",
+            "Numerama partage les impressions et les limites observées"
           ],
           "sources": [
             {
-              "name": "Linformatique.org",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ0p5ZXEyMzc4QkFwU19CRGJJVlVjODdsTnh6ZWxCT1BRNUgwMS1mUDlmZVd5Ym9iSHVSWjF3M012RndKcFF2Z09NSmRWbUIzUlJXYUpXYW1Fb1RWUG5PSlVwMjZTNmtHci1zWHpmTzRpTkdETTZoSnJfZkVERmlIWU53?oc=5"
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/vroom/2406879-jai-teste-la-conduite-assistee-de-volkswagen-en-chine-loin-detre-larguee-elle-ose-meme-forcer-le-passage-comme-un-local.html"
             }
           ]
         }
@@ -162,17 +147,17 @@
       "label": "Applications · no-code · automatisation",
       "sujets": [
         {
-          "title": "Adopter un agent IA : enjeux et bonnes pratiques",
+          "title": "Feel IT Services : l’IA au service de l’automatisation des entreprises",
           "bullets": [
-            "L’article explore les bénéfices de l’intégration d’assistants IA dans les workflows",
-            "Il décrit les critères de sélection et les risques de dépendance",
-            "Des retours d’expérience d’entreprises sont présentés",
-            "Des recommandations sont données pour piloter un projet IA efficace"
+            "Feel IT Services propose des solutions d’automatisation basées sur l’IA",
+            "L’offre cible les PME souhaitant optimiser leurs processus",
+            "Le service combine no‑code et intelligence artificielle",
+            "Presse Agence décrit les cas d’usage et les bénéfices attendus"
           ],
           "sources": [
             {
-              "name": "MacGeneration",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcHozWGtCemFFQUc3b1FwUEFTMlJzSk82ck52M2kwajI5OTduS2hhQUNsemFfMjhQcE00NWk3U0xLUm1TZWFXczcxTURrczNyUVlWcDg2R3pBVWg0UkFONVZ0RGRid3VhcV9fVDVEeGhWQkY3QzNsc21SMlpud3VlQTJR?oc=5"
+              "name": "Presse Agence",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGJBSGVlSU5kMDlrQnBveGNDRFBGQl9qX21nMVl6RGtYYzVza2Y5NzBlUEJVVTVDdklHVmNEc0RCc0VtdGh6UkxOdnpseDUwWm1UMTNRYk55cnFuMFRWc28yMENPR0VXak50d2l3bzdBekJjYVJ1N1lnUVBrVkxsZzdhckN2MUs0UmFEam5WU2JEMzY5VzNfNDBnUFYyLTV3QmdHUzNpUUQzd3FO?oc=5"
             }
           ]
         }
@@ -180,54 +165,74 @@
     },
     {
       "label": "Impression 3D",
+      "sujets": [],
+      "note": "source indisponible ce matin"
+    },
+    {
+      "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Bambu Lab P2S : promotion de l’imprimante 3D multicolore grand public",
+          "title": "Escroquerie au « shimming » : comment se protéger ?",
           "bullets": [
-            "La marque Bambu Lab propose une remise sur son modèle P2S, destiné aux amateurs",
-            "L’imprimante offre l’impression en plusieurs couleurs sans post‑traitement",
-            "Elle se positionne comme une solution accessible pour les créateurs domestiques",
-            "La promotion vise à élargir la base d’utilisateurs avant la fin de l’année"
+            "Le shimming est une technique d’arnaque à la carte bancaire",
+            "Il consiste à insérer un dispositif frauduleux dans le lecteur de carte",
+            "Les consommateurs sont invités à vérifier l’état des lecteurs et à signaler toute anomalie",
+            "Ici.fr propose des conseils de prévention"
           ],
           "sources": [
             {
-              "name": "Frandroid",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQUhNeGZueFl2aUxXWmRva1F0ZEI2MUp6djR5SmttaXhVWHVRMHBjMnZiRl9uSVhOUlUtU0VNeE5ZYXhrd0ZkYkRCUFhTQU51c3NCNWUzQTRQdVhVVXRzVEpfZTRMUU5Xb1dvbDVqX2xwR2JXUnBuanFUN3JkTUNzSmhMTEVqcWhjYmVaX05TZXk1d1I0V2NXWFF2eGM2d0RJeEZEeWpXLXBaX0JHYnVWVUtfRVpWS3d2OFYxVw?oc=5"
+              "name": "ici.fr",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaTRPbUl4SVhYRlBVUUpiTGNISGN1dm85MHJiSWlTdmFMX2Z0VllwNXdkdkFzNklJcDBLRS1Bc05lcWZxRFlrMUFLbzhfT29tSHdLSEtkbUV5ajV3VnlUSVJTNW9MdXNfWjdMN3RzZElmQ1hJZDA2V2g2WWRwdzc4RTdOVUhRVEw2NE9mSnE2bUtuXzhIVlRSZG03aEFnSkVabXRDRlJZVWhKbm50eGtuRlJNRlNjNW5KT2VLaGJlMGdpSnM?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Oubli d’impôt : cellule de régularisation ouverte le 1er janvier",
+          "bullets": [
+            "Une nouvelle cellule de régularisation fiscale ouvrira ses portes le 1er janvier",
+            "Elle vise les contribuables ayant omis de déclarer certains revenus",
+            "Le dispositif précise les modalités de déclaration et les éventuelles pénalités",
+            "Capital.fr détaille les critères d’éligibilité et les démarches à suivre"
+          ],
+          "sources": [
+            {
+              "name": "Capital.fr",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNWpwS0NkMlpaOXo0OVZTTGRtZ0taVGE4Z2hZZGotSXRHSDA1eEFsTWc1eWdDTWFCbDBzbC00NE5yUGVyeVdOMi1QNE5GcXFHZDJ6NXR5ZFZIM1JncURDeDFoNzhJb3hHMXB0b2hQejAzdEQ5NmZLX2pEVXNrMkhxVW5URkhRUVpZTjJiSHFBN0ZmbWhOOTdDYldHMGpLMVFTZjItb0FYc1dXNXpRT1VoYzM3V0o3UzJvZmIzc3Y4SmJ5RTFxeVJhOU9uVVhkcUZXVm9QdXZYYkd0X1dGQWZnREVBN244UQ?oc=5"
             }
           ]
         }
       ]
     },
     {
-      "label": "À savoir · vie pratique",
+      "label": "Sport général",
       "sujets": [
         {
-          "title": "Campagne du chèque énergie 2027 : lancement en janvier",
+          "title": "The Six : tournoi d’exhibition féminin en Corée du Sud",
           "bullets": [
-            "Le dispositif du chèque énergie 2027 démarre dès le mois de janvier",
-            "Il vise à aider les ménages modestes à payer leurs factures d’énergie",
-            "Les critères d’éligibilité et le montant du chèque sont précisés par le gouvernement",
-            "Une campagne d’information sera déployée pour informer les bénéficiaires"
+            "Le tournoi The Six réunit six joueuses de tennis au niveau international",
+            "Il se déroule en Corée du Sud et attire l’attention sur le tennis féminin",
+            "L’Équipe présente le format, les participantes et les enjeux sportifs",
+            "L’événement vise à promouvoir la visibilité des joueuses"
           ],
           "sources": [
             {
-              "name": "Éditions WEKA",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQazczM0k2bmttQjBkdDdLWUtpRlFuLUN3cndNMnVzZUM1eldPUmk5U2VWV0NIejdzMW5KUXdoNTV2QlpfM05NVFJpQnpfcUQxOXRiZ2RIdHgwSjBtN0huZjBrTlVZOVU3cEM3bTlHa2lCSFp0TGFxMzNlWjZ1eUpTbUJNeVFTRlo0cXEtbmpuUFJVNXI1bExtR0ZBY05SY24tX3lPc25QM0tEcE4tZEYw?oc=5"
+              "name": "L'Équipe",
+              "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaUhJM1FnemFRb0lqaUNHZkhkcEdIR2NMS0I3Vk9SZHJtY29LaDRObF9CSDQ3UDlKbk9JaFh0ZDJDcEN3SldENUFmc2R1YVpvNlkxZjJDaldGRHRVVmtfeGpjb2JxMDNCU0daUnIxTVUxQmlFRDlVb3JXaVJ5VU01NjB4NVhCUnJ0SURWYWlQNWFCOUdwdDZpNVFKemNKRUp1ck5fREVKbkUxTFJFR19pVlNSNk93aTJrX1lfS0ctXzRpR3NJNTBicTdCeGR3TGRLSm9XMjdNLU9KVm5WMGFTNDlMTVFYYlhnZzdfcldEVXhQRm9aZFlHRA?oc=5"
             }
           ]
         },
         {
-          "title": "Chèque énergie 2027 : trois dates clés à retenir",
+          "title": "Rugby Régionale 3 : vivre ou survivre",
           "bullets": [
-            "Le guide indique les dates d’envoi, d’utilisation et de fin de validité du chèque énergie 2027",
-            "Il rappelle les démarches à suivre pour les bénéficiaires",
-            "Des conseils sont donnés pour optimiser l’usage du chèque auprès des fournisseurs",
-            "L’article vise à éviter les pertes de droits liés à des oublis"
+            "Le championnat Rugby Régionale 3 fait face à des difficultés financières",
+            "Les clubs doivent concilier compétitivité et contraintes budgétaires",
+            "7 Jours à Clermont analyse les enjeux pour les équipes et les joueurs",
+            "Le reportage met en lumière les stratégies d’adaptation"
           ],
           "sources": [
             {
-              "name": "Le Revenu",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ1VZcmpYbnRrZUl0OXB1aHFKRnNrYUxxUUpGUWRSaFZlUDJoWkFJNFRXRmd0N2xUckdrRXdET25XdnBnV1ZtZm1oaDhpV3ZTN1psSmR2VkVtYmJnNk41cjhxUmZLY2p6bW9PTUxOSzJsdHVfNWR2RVFwd21lRGZCWngtYVF4S2pFdHR4Yk5iQ3V6blIzQXRMTldZMWJzYVcyTi1OMHcxX1VzeThOdllraGw2MEpuT2hqcFZMNFVB?oc=5"
+              "name": "7 Jours à Clermont",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CWUFmNnBaMXlIMGY4c0pLZG80SExKUms3RURTYV85SGdqYkowcjFaT0Zsb3hKTDlhV0JWMTdMNG15TktBZ2F1RnF3X1Npdw?oc=5"
             }
           ]
         }
@@ -247,9 +252,9 @@
             "Classement : 2e de l'AFC Nord (8-5-1)",
             "Adversaire au classement : 1er de l'NFC Sud (8-6)",
             "Actus du jour :",
-            "📰 Baltimore Ravens - Pittsburgh Steelers Statistiques: Football US Scores & Résultats (Eurosport)",
-            "📰 Aaron Rodgers viré par les Pittsburgh Steelers en NFL après avoir critiqué son entraîneur (L'Équipe)",
-            "📰 Après avoir été libéré par les Pittsburgh Steelers, quelle est la suite pour Aaron Rodgers ? (DAZN)"
+            "📰 Pittsburgh Steelers - Carolina Panthers Statistiques: Football US Scores & Résultats (Eurosport)",
+            "📰 Pronostic Pittsburgh Steelers - Carolina Panthers, NFL - 27/12/2026 (SportyTrader)",
+            "📰 Aaron Rodgers viré par les Pittsburgh Steelers en NFL après avoir critiqué son entraîneur (L'Équipe)"
           ],
           "sources": [
             {
@@ -258,15 +263,15 @@
             },
             {
               "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaW0yc0dQRERfRjEtUnVlOFhZVnl2b2w0WTJoYmN3MEdUbThWRC10OVBBbktKYy1SRDhnRldsWUZ1aVd3ZkhxaUdXMjI0cWNOY2h1SFJac3l4eTFIWUJqY21HQk9Ja0hwallDMVMxbHNocWo1c2ItX0o2V1RVYmI2MXpKQk5YZXh1M1VfMGQycldjbWsyT1l5NUFTejdzenZEVGVBUXNmV2V3anlDLXQ0dw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYnN2VGtsVkNfYWsxLWhBNXRTWVJ2VjM2eEZpLXdTQ18wN2ExY3hKMkJieUxHYUU5SllYVkdSUW0zTXc0cFQzUnl3aGxSODg4Y2JvMWs2OFpJRnlQb20wQzNxRU9mWjRtSzlPWjIySGZ3WFktQlEtTGJsb1JFQjdDckxwVHFTZTdqa0FOUWpxUGFUVFNta3NBOWo4elVoZGZYUGJ1RzdDVW1sbkRsZ2dXaFlB?oc=5"
+            },
+            {
+              "name": "SportyTrader",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbGo1ejhtLXNiTmdRakEyRlRUbks1UjFiVzREVkt1UlhIN3J0amN5NW0wRzRmTlp1alF2ampad2JZWG1OTEtfaXJka1NjZWpxdzJ3dFlyN2VDbnNJeE1ld3FYSnpoQ3FMYVZLWl9RbUNZb1lGOHBvRy1wQ2FjRGZXVHl1MnVQZGNwTXM4NGJB?oc=5"
             },
             {
               "name": "L'Équipe",
               "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdkZicy04c2FXclJ5Q3E4QVRtdFppaENLc0NzbmZQOVJNQVhsNEJ1MW02NnN6b2xvZ3hkWE5iUlN6bmlxTXlvbTRpV19HY3BLUTFxdlo0dmJvdWJPLWM2MW4yVVVuUGoyTzh1alpqX3R1MmoxN3UyRExOeEdIdmNjVC1Od1k5aVlUTUo1RUdMSFJaWnljRFkwMWxpeXJKS0RIWGJkRzcxSFdJV0ZVMUozcWRiQnNvWGhhZ3dtdkRGbjVkX25EMDdJUlQtSm1vRW9kendoclE5R3JnR093eFpqRVdvUE0?oc=5"
-            },
-            {
-              "name": "DAZN",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ2l5ckJNZ1QxeTkwOFBoSUZ3dVotYzI2LVdSZTN2bVJrVE45ZEN5UzJWMmx3clY3QmtnQXM5Ty1KWTNmVTRTOWxVajdfYTlObXE5QktBYnZpVG1hMzRfWGV2OEtld3lSbnc3Q0FxTTJuU09TeldiTzJXMm9OVVB2TGM5Z2lER1RPMVdkSjJybnFjc25lS1MzVHJMbVFCbU5HaUtjYkJOc0s1MjJKenp4OENNYjdWYzNSNkkwUE9tQUEyZU45RVRnZkJVT3N4Tm1lNlZleHRBWVFZS2Vmbi12aHRLeXA0ejlpMFE3Tw?oc=5"
             }
           ]
         }
@@ -286,9 +291,9 @@
             "Ligue des champions : 3e de la phase de ligue (14 pts)",
             "Adversaire au classement : 10e de Ligue 1 (20 pts)",
             "Actus du jour :",
-            "📰 Ca sera finalement au Roudourou, le lieu du match US Concarneau (L3) - Paris Saint-Germain (L1) (NewsOuest)",
-            "📰 Coupe de France : le match du PSG contre Concarneau déclenche une grosse polémique (Foot Mercato)",
-            "📰 Le PSG et Concarneau s'affronteront finalement à Guingamp en 16es de finale de la Coupe de France (L'Équipe)"
+            "📰 Ferran Torres a fait un choix clair pour son avenir au PSG ! (Foot Mercato)",
+            "📰 PSG : La sale rumeur sur Ferran Torres est « absurde » (Foot01)",
+            "📰 Mercato : Torres et le PSG sur la même longueur d'onde (Maxifoot)"
           ],
           "sources": [
             {
@@ -296,16 +301,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "NewsOuest",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQW80X2x4UkktaGN4bmt2dU9zVFRxMkhVT0lFSkJFc2FBS2hNRUZmRGJtTHB2TmVZVzdFRi1BbnU5Tzd5M05vTTIzREZnSl9EN1l0M0FhSEtBTThOM1V3MmQ4ZUtLRU9YaklDaXVEQWI4RTZDTEc3ek9OLVhhek1kY2tpRjhTdEVxSFpLX3dnZWE5cU9nLWtIeXZ2Qi1UVjdfMlc5UFNCU2p0OVlzVV91cXE4azJWeERu?oc=5"
-            },
-            {
               "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdWdIdlhJMzN3SnVPNDlxckU5MUJ3YUEtNGZwWFFnUmJIRHg3emg2OUE3VUZsYldQZEFKVC1sbFlGWURMdFdiaGJGNThuenhlZ24wZUJqRjdUaV9kVnI3dVZfbG0zOFZvQVJiazVkZDFWcTdVSUstVnNYbnd4aDlLQU1kRWxVWEhxNEI4bnhfWkltSkVOOEZmeE5sM25zZFE1dUpYMElqWWQ3YjIyTzBsVHB2MEwtRWFIOEd1ZHVLVHR1aGVOWERLUWFfMTRET0cxeW1MVHpvYjBuZw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ0NnWkI5R3J6TUdiakVXVURkSTBiSkx1VVRRcmIzNzZzNzhpS28xNkxzOWhlaDFPb2VqR0VrV3RfU2YxbmQyQVJ4a3JzbVgwdUFDaGVZVDdFQU5WRlZtZGhRdGtTYlhtOF85ZjZpQURQQjliNml2TEszRHRmRkxicU0zQXR5ZFJDSW1qb1llaGpTQjJyNnVRS2tDQXBvYllOZk1xWFg3cDFVbmM?oc=5"
             },
             {
-              "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeVh1cS16cFBKeDNScUFhMmFGdlYteTN1OGJ3dVlSNFRwX05WdHNHczVIZW5fRTRZenhVY0R2M2lITDkyNjhOZ3JYdzg5NG9acVRmcEJDLUs4WHZyLUVlTE51cVVuS2I3c2QyXzdScWlnaGtQYzhSRUx1OG85ckp6MDlid1lqaExfdW5EdDRyTDlENUxaUWVtNkQxczNQSm9LZUFINUxOV1Q0cDdMUGdTdzNoajdXeTBFSTlzVnFUaWc2bS1ERHVMdmozbVktbFdOeWNyM0Nqb2twamIzRmhRLWtB?oc=5"
+              "name": "Foot01",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaE5nRnA5UWcxdTBqWHFFb3MwVHFPcGRzTDBRNmpvTGtMOFZSTGhGLTBNU1g2M3hNWktyX2RZMExlWjJsRXJ5NXAybTBCQjR3TV9rY2FSS0RYdDR6ODVMU0pLZS16OVZ3Q1locVczNUxDYU5nTVpRaV9BRy1lS19aR1VEVQ?oc=5"
+            },
+            {
+              "name": "Maxifoot",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zWGxCeGQ0WEUxXzFRZFJCZl9LUktqNG9XTGF2V1BBaXRqcUs1ZmcwM1RqX0J5UFdSeHB4WUw0c3pra203cG9JdEZyTG10YlpDQlVLb2E2Zl93Ukh5UWVn?oc=5"
             }
           ]
         }
@@ -317,8 +322,8 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Philadelphia Eagles – Houston Texans · 02h15 · beIN SPORTS 1 · direct",
-            "Philadelphia Eagles – Houston Texans · 11h00 · beIN SPORTS 2 · rediffusion"
+            "Philadelphia Eagles – Houston Texans · 13h30 · beIN SPORTS 2 · rediffusion",
+            "Philadelphia Eagles – Houston Texans · 20h00 · beIN SPORTS 3 · rediffusion"
           ],
           "sources": [
             {
