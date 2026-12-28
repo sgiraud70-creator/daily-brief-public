@@ -1,18 +1,18 @@
 {
-  "date_str": "Dimanche 27 décembre 2026",
+  "date_str": "Lundi 28 décembre 2026",
   "audio_minutes": 11,
-  "read_minutes": 4,
+  "read_minutes": 5,
   "rubriques": [
     {
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Jean et Fabiola",
+          "title": "Aujourd'hui, on souhaite la fête : Innocent et Gaspard",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/27/12/2026/27-Decembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/28/12/2026/28-Décembre-2026.html"
             }
           ]
         }
@@ -22,32 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Transcriptrice des débats de l'Assemblée de Corse remplacée par une IA",
+          "title": "Guillaume Letourneur analyse la composition du RN",
           "bullets": [
-            "Une sténotypiste, dernière en poste depuis les années 1980, sera remplacée",
-            "La décision prise à l'Assemblée de Corse",
-            "Le remplacement sera effectué par une intelligence artificielle",
-            "Cette mesure suscite des débats sur la préservation du métier"
+            "Le politologue Guillaume Letourneur publie un livre intitulé « A la conquête de la “France des oubliés” »",
+            "Il estime que le Rassemblement National ne reflète pas entièrement la diversité sociale des zones rurales françaises",
+            "Cette observation intervient dans le contexte d’un débat sur l’évolution du parti",
+            "L’ouvrage propose une réflexion sur les enjeux sociopolitiques des territoires périphériques"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html"
+              "url": "https://www.lemonde.fr/idees/article/2026/12/28/guillaume-letourneur-politiste-dans-sa-composition-sociale-le-rn-ne-reflete-pas-completement-la-diversite-de-la-france-rurale_6826032_3232.html"
             }
           ]
         },
         {
-          "title": "Interview de Catherine Nay, journaliste indépendante",
+          "title": "Enquête sur le déclassement économique de la France",
           "bullets": [
-            "Catherine Nay explique son choix de devenir journaliste pour gagner en liberté",
-            "Elle évoque son parcours au sein du journal Le Monde",
-            "L'interview fait partie d'une série hebdomadaire",
-            "Elle souligne l'importance de l'indépendance éditoriale"
+            "Le quotidien Le Monde publie une enquête intitulée « La France à l’heure du déclassement »",
+            "Elle décrit la peur du déclassement français et la désindustrialisation du pays",
+            "L’étude analyse les conséquences sociales et économiques de ce phénomène",
+            "Elle met en lumière les défis auxquels le modèle français est confronté aujourd’hui"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/27/catherine-nay-j-avais-juste-envie-d-etre-journaliste-pour-partir-seule-et-etre-libre_6825592_3236.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html"
             }
           ]
         }
@@ -57,32 +57,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Drone présumé russe écrasé en Pologne",
+          "title": "L’UE prépare un embargo sur le GNL russe",
           "bullets": [
-            "Un drone s'est écrasé dans un champ du sud-est de la Pologne",
-            "Les autorités suspectent une origine russe",
-            "L'incident intervient dans le contexte de la guerre en Ukraine",
-            "Aucune victime signalée"
+            "L’Union européenne prévoit d’interdire les importations de gaz naturel liquéfié russe à partir du 1er janvier",
+            "Cette mesure vise à réduire la dépendance énergétique de l’UE vis‑à‑vis de la Russie",
+            "L’embargo aura des répercussions économiques pour les pays fournisseurs et pour les consommateurs européens",
+            "Il s’inscrit dans le cadre d’une politique de sanctions plus large contre Moscou"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html"
+              "url": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html"
             }
           ]
         },
         {
-          "title": "Activiste anti-Kremlin Pavel Krisevitch à Paris",
+          "title": "Racisme croissant envers les citoyens arabes en Israël",
           "bullets": [
-            "Pavel Krisevitch, militant opposé au régime de Vladimir Poutine, se produit dans les rues de Paris",
-            "Il était auparavant actif à Moscou",
-            "Ses performances visent à dénoncer le régime russe",
-            "L'événement attire l'attention des médias français"
+            "Des citoyens arabes en Israël font face à une recrudescence de violences racistes",
+            "Le reportage cite des témoignages évoquant la peur de voir des personnes mourir dans la rue",
+            "Cette situation s’est aggravée depuis l’arrivée du nouveau gouvernement israélien",
+            "Le phénomène soulève des inquiétudes quant à la cohésion sociale et aux droits des minorités"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/27/le-militant-anti-kremlin-pavel-krisevitch-poursuit-ses-performances-politiques-dans-les-rues-de-paris_6825693_4500055.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/28/en-israel-les-citoyens-arabes-confrontes-a-un-deferlement-de-racisme-nous-nous-attendons-a-voir-des-gens-mourir-dans-les-rues_6826030_3210.html"
             }
           ]
         }
@@ -90,39 +90,69 @@
     },
     {
       "label": "Actualité locale",
-      "sujets": [],
-      "note": "source indisponible ce matin"
+      "sujets": [
+        {
+          "title": "Incendie d’une habitation en Haute‑Saône",
+          "bullets": [
+            "Un feu s’est déclaré dans une maison située en Haute‑Saône",
+            "Les secours ont été mobilisés pour maîtriser l’incendie",
+            "Aucun détail supplémentaire n’est fourni dans le résumé disponible",
+            "L’incident a été relayé par Les Affiches de la Haute‑Saône"
+          ],
+          "sources": [
+            {
+              "name": "Les Affiches de la Haute-Saône",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTWp5c2JWMXdidzhCb2JBT01DX2drQWd5UXNqTWFGT1o4YVdtekFqX09PZlVIZ2Utci02UVhNQ0FjLUxHbzJoZlJoLWVGQ0EzTUZFTDNsVVRYeFJhNjAzMXkwVFhid3RjVFlTTk9BZ0R4dC1WQ09MNmkzbElVX1JNbnhoZEx5SS0tTFln?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Décès de Raymond Brenet, figure du sport local à Vesoul",
+          "bullets": [
+            "Raymond Brenet, acteur emblématique du paysage sportif vesoulois, est décédé",
+            "Sa mort a été annoncée dans une nécrologie publiée par L’Est Républicain",
+            "Il était reconnu pour ses contributions au sport régional",
+            "L’article ne précise pas les circonstances du décès"
+          ],
+          "sources": [
+            {
+              "name": "L'Est Républicain",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbFJvV0l4WXpmUEdVbUpudTBjWUxYbXdnN0pBbW5XMkJleC1qZmkzTnBKa0wtNF9faVJCRW4waVdWNUt1M2stcHRhUmg2M0J5Mlk2Z1hzdnpXc2NqaTE2UmpEaFlsQlNOc3Q2QlFjUHpvVlB3VVBScTM4UVpDUTRyNm1oWjVwOUlFWURCUHlzZDIyUmhmNzhvdW5NLXBoVXZFcjhhT05NMDlmYWY4a0tKWFFOVQ?oc=5"
+            }
+          ]
+        }
+      ]
     },
     {
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Récapitulatif scientifique de la semaine : SpaceX, Mistral et une énigme mathématique",
+          "title": "L’inférence, indicateur clé pour les géants de l’IA",
           "bullets": [
-            "SpaceX a récupéré le booster du Starship",
-            "Mistral met ses IA au service des chercheurs",
-            "OpenAI affirme que son IA a résolu une vieille énigme mathématique",
-            "Le résumé couvre plusieurs avancées scientifiques de la semaine"
+            "L’inférence désigne le coût énergétique de chaque réponse générée par les IA comme ChatGPT ou Claude",
+            "Les grands acteurs de l’intelligence artificielle surveillent cet indicateur pour optimiser leurs modèles",
+            "Le sujet est développé dans un article de Numerama",
+            "Il souligne l’importance de la maîtrise des dépenses liées à l’inférence"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/sciences/2407587-une-enigme-mathematique-vacille-spacex-recupere-le-booster-du-starship-mistral-met-ses-ia-au-service-des-chercheurs-le-recap-sciences-de-la-semaine.html"
+              "url": "https://www.numerama.com/tech/2407275-son-cout-obsede-les-geants-de-lia-cest-quoi-linference.html"
             }
           ]
         },
         {
-          "title": "Date limite d'inscription sur les listes électorales pour la présidentielle 2027",
+          "title": "Essai du Jaecoo 5 et du Tesla FSD sous le sapin",
           "bullets": [
-            "Les échéances d'inscription varient selon les catégories d'électeurs",
-            "Des précisions sont données sur les dates limites pour chaque groupe",
-            "L'information vise à éviter les surprises le jour du vote",
-            "Elle rappelle l'importance de s'inscrire à temps"
+            "Le site Vroom de Numerama propose un récapitulatif des essais du véhicule Jaecoo 5 et du système Full Self‑Driving de Tesla",
+            "Les tests sont présentés comme des cadeaux de Noël pour plusieurs pays",
+            "L’article donne un aperçu des performances et des retours d’expérience",
+            "Il s’adresse aux passionnés d’automobile et de technologies embarquées"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/politique/2406181-election-presidentielle-2027-la-date-limite-pour-sinscrire-sur-les-listes-electorales-et-pourquoi-elle-pourrait-encore-changer.html"
+              "url": "https://www.numerama.com/vroom/2407855-lessai-du-jaecoo-5-et-du-tesla-fsd-sous-le-sapin-pour-plusieurs-pays-le-recap-vroom-de-la-semaine.html"
             }
           ]
         }
@@ -132,32 +162,32 @@
       "label": "Applications · no-code · automatisation",
       "sujets": [
         {
-          "title": "Agent IA français perçu comme une menace par Meta",
+          "title": "Amazon ouvre son site à un agent IA externe",
           "bullets": [
-            "Un agent d'intelligence artificielle développé en France suscite l'inquiétude de Meta",
-            "Il est décrit comme très efficace dans ses tâches",
-            "La situation reflète la concurrence croissante dans le secteur IA",
-            "L'article provient d'une source BFM"
+            "Amazon autorise pour la première fois un agent d’intelligence artificielle externe à accéder à son site",
+            "Cette initiative est annoncée par CB News via un flux RSS",
+            "Elle ouvre la voie à de nouvelles intégrations et services automatisés",
+            "Aucun détail supplémentaire n’est fourni dans le résumé"
           ],
           "sources": [
             {
-              "name": "BFM",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObTJ5MDRkbWF0X0lNRDFjdjdKZXZuZkJuZks1SHhoVXVGMXFlZm0tQWlaSXg2WkRERGxKNy1IbHdJZThXbC1pb2laUkxlRHYyaW9xZTNvZE9LVlVLU1QycDhCeFlMZy1IcGdqTEx3UGdRYzYzS0N4c3pTVFFZNE83akVRRUdPX29iUmZwZ2V2ZTQwaXJaNGE4cWdjbnpOSE1haVZVSXkxSjNsdnQtRjB0THJOUHotTmc5SHZsTkh3SnRYa0t5UWtkOFYzRUY?oc=5"
+              "name": "CB News",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMGE2OHJIeS04Y3ZpVExTVjdsek5JVjVvRTdTaDFFdVNRQWhFV1N6UFpyY1NJX3JEeUpsT0lTc2x0ZzB6VGJZeUs0cC02UHV6dWMzSHRCaVB2ajBwVXFlYnVxX2lHZUd3S3RQbG1IbFpNekdkdXA3U2tPTE5EVHZBUDlzaFpvWDhYOVJKWU4tcEIzQQ?oc=5"
             }
           ]
         },
         {
-          "title": "Mise en garde irlandaise sur l'usage d'agents IA en entreprise",
+          "title": "Zapier et la conformité RGPD pour les connecteurs no‑code",
           "bullets": [
-            "La DPC irlandaise a publié une mise en garde le 4 décembre 2026",
-            "Elle concerne les structures utilisant des agents IA",
-            "Les recommandations portent sur la protection des données et la conformité",
-            "L'article est diffusé par dpo partage"
+            "Zapier propose des solutions pour encadrer les flux automatisés et les jetons OAuth dans le respect du RGPD",
+            "L’article, publié par dpo partage, détaille les bonnes pratiques à adopter",
+            "Il vise à sécuriser les échanges de données entre applications no‑code",
+            "Le sujet concerne les professionnels de la conformité et de l’automatisation"
           ],
           "sources": [
             {
               "name": "dpo partage",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc0hwN0VaRWNYT0tSUG9nV29EU0pPd0M3UjM1VmpPbEY3NnROWkZ6S0VHblVvdjcydkhzZUI0RGJKRS1sVG1qcDNfT0JFTnRmem5NZ3F5MmtKVW0yRDYyQy00ZjJ3bFlPSm9ldmtfLUgtNGJRRk1SWGlNTjg3OFlBRGpfRjU1RFBSRFZMTjE1b1RrT2hP?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GTEQ5UUl2a21nSTFjWHp5NnJiMUt5LURLYWVBQm9vWGNJNEpOdUtWS1Z6Z1N6aHhOakdzdzRkZVhELTBvYmNaMzkzVG5USnRtWk1pVV9Ub2UyQ2Y1b2tvUUZUMFh6enVCalh4UTJkbVZJSDRKaFlBWXRZTHlnbUU?oc=5"
             }
           ]
         }
@@ -167,17 +197,32 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "Firmware Fluid U1 pour imprimer Doom 3 en 3D",
+          "title": "ETH Zurich explore l’impression 3D de matériaux de construction à base de bactéries",
           "bullets": [
-            "Le firmware Fluid U1 permet d'imprimer le jeu Doom 3 sur une imprimante 3D",
-            "Le projet est présenté par KarloBag.eu",
-            "Il montre les possibilités de l'impression 3D pour les jeux vidéo",
-            "Le texte provient d'un flux RSS"
+            "Des chercheurs de l’ETH Zurich, dirigés par un architecte, étudient la fabrication de matériaux de construction via des bactéries et l’impression 3D",
+            "Le projet vise à créer des solutions durables pour le secteur du bâtiment",
+            "L’article est publié sur 3dnatives.com",
+            "Il s’inscrit dans la recherche de nouvelles méthodes de construction écologiques"
           ],
           "sources": [
             {
-              "name": "KarloBag.eu",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNi1FNWhBZ2xYQXVHdjBEanZZQXNLa3kyLU9OcVVTSThiaFBQNWVYY1E1enhHRnRHU2JZRG1VXzZBUUMwVkk0N1B0OGtKeXpraUZjQko2dHRoLXlHVllVeVNPVGZSN2w2NWl4QVJjcl9vM05QQXhCX3U1d1BBUkVBUlp5QWhHNGg0M0VxSTMzbWpuUk54MjJTN0owUTdSU3dEQkhmSE1QenpEY1pVbGpoOUwxSmNpcUFz?oc=5"
+              "name": "3dnatives.com",
+              "url": "https://www.3dnatives.com/impression-3d-construction-bacteries-28122026/"
+            }
+          ]
+        },
+        {
+          "title": "Semaine d’impression 3D #573",
+          "bullets": [
+            "Une compilation d’actualités et de projets d’impression 3D est présentée dans la semaine #573",
+            "Le récapitulatif est diffusé par Les Imprimantes 3D .fr via un flux RSS",
+            "Il couvre divers développements et innovations du secteur",
+            "Le contenu exact n’est pas détaillé dans le résumé fourni"
+          ],
+          "sources": [
+            {
+              "name": "Les Imprimantes 3D .fr",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYUUwtR3JjbGV4dHE0SnRtN2lTSzdnVURVU2VoSUV1M08xQmZqVTUtYzd4d2JoRnJCWnZrUk5vZlNwTjRYbUlLREdianFGTnRGblRaOVRWQU9lUXRfRV9PZnVFYjhVYUR3NWxOOEZNV2pMRjg5SVE?oc=5"
             }
           ]
         }
@@ -187,52 +232,17 @@
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Arnaque aux faux calendriers : comment s'en prémunir",
+          "title": "Changements prévus en France pour 2027",
           "bullets": [
-            "Des escrocs se font passer pour des pompiers ou éboueurs avec de faux calendriers",
-            "L'article explique les méthodes de prévention",
-            "Il détaille les signes d'une arnaque",
-            "La source est ici.fr"
+            "Le Parisien détaille les évolutions attendues en matière d’impôts, de retraites et d’énergie à l’horizon 2027",
+            "Ces réformes toucheront l’ensemble des contribuables français",
+            "L’article propose un aperçu des mesures envisagées et de leurs impacts",
+            "Il s’adresse aux citoyens souhaitant anticiper les changements législatifs"
           ],
           "sources": [
             {
-              "name": "ici.fr",
-              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaWVrRHhVOFlXMGpJNTJ1SE1mVmNaSVF2TTJWZkt1ZDBfclZLQnMtS044dTYzdklPTXNkN1JxMWRuUnBJZFlNOG5IWTc2TW82dU44TFVZTFRpQUF3bmlqcURUaHRsdFVwVmNoXzczRVFhMTVLeHc2VUZnTWVsYk50YXRFNjhPQ2QtajJOT2ZRVTlTMTdLM3U2VVZuMWhRY2pRSWpjb3BTSmdhWEk4MnpvMHpDWW5XUzdmZmNqTnpabk5PSmo5cWZ3a0ljMHRTUDNZMEpRN3hxaHBKMWVzWWNOZHpfNmhJbVRNWDVF?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Chèque énergie 2026 : site fermé jusqu'au 28 décembre",
-          "bullets": [
-            "Le site du chèque énergie est fermé jusqu'au 28 décembre 2026",
-            "Il reste trois jours et demi pour effectuer les démarches",
-            "Les bénéficiaires sont invités à vérifier leur dossier rapidement",
-            "L'information provient de Capital.fr"
-          ],
-          "sources": [
-            {
-              "name": "Capital.fr",
-              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdnJ1OUF0TUN1aU0wN0RJcFVVWFRjRi05cW93YzdsLTB4MFZQZmVTcHNCa1F4cHpVOHlxOVg3YmZpRmF4TmVzMWk0UktmOHdtY0ZwdTE4d3JMaUZXNkZXQmNrRDZjUlBLMzVITENiVjhrejhlcFdyUEVvaEpxdnpERlN1bWJCZEVCb2o4NU5qQWRKcXBORURlZ1ZnSHlfZU9NZVo0T0lsbV84R3NZR0JOWWo1MEQ4aU1FTjhFMzRhNjgyOVFYendpaEd0NG42Um1sQ013dmtSQVNrUC01V2RvT2luMFNYTHVwckVWT0RsWVY?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Sport général",
-      "sujets": [
-        {
-          "title": "Exhibition Sabalenka vs Andreeva avec 500 000 $ de prize",
-          "bullets": [
-            "Une rencontre d'exhibition entre Sabalenka et Andreeva offre un prize de 500 000 dollars",
-            "L'événement attire l'attention des fans de tennis",
-            "Il se déroule en dehors du circuit officiel",
-            "L'article est publié par Eurosport"
-          ],
-          "sources": [
-            {
-              "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYnV1Z1BkaC1EX3ppd1NrbXRuTUxwQnUtYnBLanRZTGRyRndieVJQWmgwNUpjeERWOV83SEZXT3Bma0pjUVVrQXdxRGRjUXZ5bUZ5SWYwUDZDLXBZZU42Z2F2NXM5LW1oaUtuUnZ3eFVZTnl1WlkwRGcwclEyXzNDZnE0ejJ0b3AzeVRXSEdzdG1NTHp4WjI3S2RUYTJHOTUwOXc5RWpDV3VjNlNucmU2N29XWnN6R2g1d0hCYTUtLXBRWlNGMlVHVXBZWHRqT3oxMTgwWS1ORlJRS1UzbkE?oc=5"
+              "name": "Le Parisien",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY0hsQ2FQQnhRU2ROclFGQmtxa1dwNjJmR0RZbFQya0hURlhMSTY0YzZ2V3h3VkctLXhyWVd2ZnptR3RySFJYUlk2TUZZQWI3ek92Y2oyZWpQbXFKMTh4YW5neEs2dm45S1Nrc2xLVVJqWE5HaGo0MnJVUUk1YWJQWmMycVB5dDVfbTVpdnJKVUZvdWNzWkNvVGY3aktSY0RlNl9EYzNTeFB0eHNPNUc1VGZLYl96cXpQWTdsTG9wamdfM3FGN2dF?oc=5"
             }
           ]
         }
@@ -242,19 +252,19 @@
       "label": "Sport — Pittsburgh Steelers",
       "sujets": [
         {
-          "title": "Prochain match : les Steelers à domicile contre Carolina Panthers",
+          "title": "Prochain match : les Steelers à l'extérieur contre Tennessee Titans",
           "bullets": [
-            "Adversaire : Carolina Panthers (à domicile)",
+            "Adversaire : Tennessee Titans (à l'extérieur)",
             "Compétition : NFL",
-            "Date : dimanche 27 décembre à 19h00 (heure de Paris)",
-            "Stade : Acrisure Stadium",
+            "Date : dimanche 3 janvier à 19h00 (heure de Paris)",
+            "Stade : Nissan Stadium Nashville",
             "Diffusion : à confirmer",
-            "Classement : 2e de l'AFC Nord (8-5-1)",
-            "Adversaire au classement : 1er de l'NFC Sud (8-6)",
+            "Classement : 2e de l'AFC Nord (8-6-1)",
+            "Adversaire au classement : 4e de l'AFC Sud (3-12)",
             "Actus du jour :",
+            "📰 T.J. Watt estime que les problèmes en coulisses des Steelers ne s'améliorent pas (DAZN)",
             "📰 Pittsburgh Steelers - Carolina Panthers en direct - NFL : Football US Scores & Résultats - 27/12/2026 (Eurosport)",
-            "📰 Pittsburgh Steelers - Carolina Panthers Statistiques: Football US Scores & Résultats (Eurosport)",
-            "📰 Aaron Rodgers viré par les Pittsburgh Steelers en NFL après avoir critiqué son entraîneur (L'Équipe)"
+            "📰 Drew Allar titulaire chez les Pittsburgh Steelers en NFL (KarloBag.eu)"
           ],
           "sources": [
             {
@@ -262,16 +272,16 @@
               "url": "https://www.thesportsdb.com/team/134925"
             },
             {
+              "name": "DAZN",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObS1SdWx5WExydHd6VWtJZlhxUjFvNlFGdS15V1E4cnVKMVpUaEJwYWJTQlM2dlJzUHVyVmFiNWR1LWJaZlk5S3pFQVd1c21KUnktQ3JzaXc5LXEyYXgtYjFIUk1kcTQ5ZnRmQVRFaEFzTTk0WEdCa2hmV3VrdTNtNUphc1plSUgzRlRzVmdRVlRUQVViRi1fNDFyVmloT3JxMmI0QTZpNHc5NnV4?oc=5"
+            },
+            {
               "name": "Eurosport",
               "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHR0d2Y0ZzNFMDdCbGM4WkdWMkZ3VHJmRmx5NnY2bTgtb1dZR3hKSXRIcEVxMTJyQ0FiZnVRVnhWT1RBcDlYdXJCc2Y5N2xCS3FpWDhaYnh5NXNjTDY5QzgzTHFRejczakJmMk1hUnhWNHJHOG1vVVA3eVhoZFY1alBGUG0tQ19zRG81bWhGNWo2S0lHTWwtN0dTNzJuNTZ4b2RjSHk5eEVkdw?oc=5"
             },
             {
-              "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYnN2VGtsVkNfYWsxLWhBNXRTWVJ2VjM2eEZpLXdTQ18wN2ExY3hKMkJieUxHYUU5SllYVkdSUW0zTXc0cFQzUnl3aGxSODg4Y2JvMWs2OFpJRnlQb20wQzNxRU9mWjRtSzlPWjIySGZ3WFktQlEtTGJsb1JFQjdDckxwVHFTZTdqa0FOUWpxUGFUVFNta3NBOWo4elVoZGZYUGJ1RzdDVW1sbkRsZ2dXaFlB?oc=5"
-            },
-            {
-              "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdkZicy04c2FXclJ5Q3E4QVRtdFppaENLc0NzbmZQOVJNQVhsNEJ1MW02NnN6b2xvZ3hkWE5iUlN6bmlxTXlvbTRpV19HY3BLUTFxdlo0dmJvdWJPLWM2MW4yVVVuUGoyTzh1alpqX3R1MmoxN3UyRExOeEdIdmNjVC1Od1k5aVlUTUo1RUdMSFJaWnljRFkwMWxpeXJKS0RIWGJkRzcxSFdJV0ZVMUozcWRiQnNvWGhhZ3dtdkRGbjVkX25EMDdJUlQtSm1vRW9kendoclE5R3JnR093eFpqRVdvUE0?oc=5"
+              "name": "KarloBag.eu",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV2ZwcTRhSW9JSDEwNFoyZ2YzTjB4VGVnRkdNQ3BNX3ZCUHl4UHRSemY2NGZBYm9kbTJ0aUpZSUtMTFlieU5iV2R6NERIZ0RyaW5oMF9haUJ2cmpOR3JtQk9kX2d6SWktT0VLN19LMmxaR0gxTVVpd0EwcXFZS201cEcyQTBuZEpyeGZZNzhhaDZvQWRkWUZ5VTFKb25sODExZ1RpTFlIR3NkYjNrSHhmektpQ096R2s?oc=5"
             }
           ]
         }
@@ -291,9 +301,9 @@
             "Ligue des champions : 3e de la phase de ligue (14 pts)",
             "Adversaire au classement : 10e de Ligue 1 (20 pts)",
             "Actus du jour :",
-            "📰 Neymar à Paris pour six mois ? C’est proposé (Sport.fr)",
-            "📰 C’est confirmé : le PSG fonce sur « le futur Désiré Doué » (Football365)",
-            "📰 Mercato PSG : un ancien flop pourrait rapporter le jackpot à Paris (Foot Sur 7)"
+            "📰 Le prix des places pour Concarneau-PSG provoque la colère des supporters (SO FOOT.com)",
+            "📰 Coupe de France : la colère des supporters de Concarneau avant le choc face au PSG (Foot Mercato)",
+            "📰 Les informations billetterie : US Concarneau – Paris Saint-Germain (US Concarneau)"
           ],
           "sources": [
             {
@@ -301,16 +311,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "Sport.fr",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc3l1Q1h2UG1VU2F3NElNM2JjMnlZMFVHUzE3bjFVNGZZaVl5SjdyUVNMSllUQkk1QWJaZGU0RFczanZLTkI5MEd1WHJha0tXWE8tMGkzdzVzbFF5MjllaW42VUYwNFhtVkg4Y0lIcVJKMzI5X1lLZXU3QTItNlAyNjZmZWtOb3FBXzJIdA?oc=5"
+              "name": "SO FOOT.com",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjE4U1E5TU82RldLekw2VnVPSTVtWGxLcUVXY3gxWklwSUFPc3Bra1l4ZEVEMVRmbmc3MFRBQWNMNXQybjFPenBtb3dqVExpNmJRWXMxWFNocUw5Zl8ybzYzVjMyNWFOeFVoS1VSOE1zUDFKYUdWdjJvM0hLSjZuSjJZczEtX05MdWpMdk9CbjJZR252TmVBMlFGWldtYlRlV1pnS0ZGeXh3VTFuZlJKNDV1cTVKQUFGQnc?oc=5"
             },
             {
-              "name": "Football365",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYjI3NEFybElwMWlRbkJ1OUZZdWVhSml0UE0tSHRsSm1tRTR2OVFjUXpoVS1Hcnd5T3h6VGJaZDE0U0tTTy1JVEt2MHdvNjk5RVQzZ01LUlBRWUN5UkR4UU5tbVNOTGpyUlc4cV9YS1FlWXVHc2tSZmNXLW14OUNOcC03N01UbWZKUElCaDJvN2JFaXpVX2hr?oc=5"
+              "name": "Foot Mercato",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZzhHS1BUeDF3T1E4UlYxNkZKRU1PcmJpS0JJSWlIcnhQak9BZ1BuUlNDVUttM0lyMXh6R3VPaGVlOV9Ncy12NlF5Ukcybnl6cXpienVQQXdlbmxXSy1KcHY2OEEzUUttcTFYZmsxZkU3LThPRUlPcHI1LUtBbHJQOTJQS0dDbm1lc1BiSzM3aEVyUjhvMFZlbWxZbGFiWml1OG1RUW9tR3BpUDNqR2RaZmh1TlRLcXhXRHZkaUlzZ1E0R204OE5R?oc=5"
             },
             {
-              "name": "Foot Sur 7",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTjJvTjRJSnhtdVIyNV9BY1N0Q1J3Q1JPYmVvNzZnMTJkR1pKNEZOUkt3aGdsVV9EUnRlblhJZjNwOGsxZGlCY3kxY1laYUp0NFlLQzZEeWVyZWZ2Y0ZXTjdvN1FHWkpKQ3lnRDUwY25xOHNETTVkanVjZ2F2RzJCMmdGc1d1OW51Ry1pd3cwWXZteUpZbmNNckI5VUk?oc=5"
+              "name": "US Concarneau",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWlhZRVlWcEUySmhFY1FpNW1OQkxOYXZibWRBdHRMdE14QjNLcG1FN3pBaGtrRHFYMlJJZkoxRXllYkVfLU8wcTdIS05HVFNTNWNDVzdORE9JZEtxd0RJNXZnYVRFbFhYZkxUaVlvTmJONG9kNFBPT2VVNWd4ZXhfMTdfNEszZFhZUkZYOGJnTmI4Y3JwLUdBN1VR?oc=5"
             }
           ]
         }
@@ -322,10 +332,10 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Philadelphia Eagles – Houston Texans · 11h30 · beIN SPORTS 3 · rediffusion",
-            "Seattle Seahawks – Los Angeles Rams · 16h00 · beIN SPORTS 1 · rediffusion",
-            "Baltimore Ravens – Cleveland Browns · 19h00 · beIN SPORTS 1 · direct",
-            "Kansas City Chiefs – San Francisco 49ers · 22h30 · beIN SPORTS 1 · direct"
+            "Dallas Cowboys – Jacksonville Jaguars · 02h15 · beIN SPORTS 1 · direct",
+            "Baltimore Ravens – Cleveland Browns · 13h30 · beIN SPORTS 1 · rediffusion",
+            "Kansas City Chiefs – San Francisco 49ers · 16h00 · beIN SPORTS 1 · rediffusion",
+            "Dallas Cowboys – Jacksonville Jaguars · 23h45 · beIN SPORTS 2 · rediffusion"
           ],
           "sources": [
             {
