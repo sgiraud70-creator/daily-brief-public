@@ -1,124 +1,124 @@
 {
   "current": {
     "temp": 7,
-    "feels": 3,
-    "code": 3,
+    "feels": 4,
+    "code": 53,
     "is_night": true,
     "tmax": 8,
-    "tmin": 6,
-    "precip_prob": 35,
-    "wind": 18
+    "tmin": 5,
+    "precip_prob": 15,
+    "wind": 13
   },
   "steps": [
     {
       "hh": "07h",
-      "code": 3,
+      "code": 53,
       "is_night": false,
       "temp": 7,
-      "precip": 0.3,
-      "wind": 18
+      "precip": 0.2,
+      "wind": 9
     },
     {
       "hh": "09h",
-      "code": 53,
+      "code": 3,
       "is_night": false,
       "temp": 7,
-      "precip": 0.4,
-      "wind": 18
+      "precip": 0.0,
+      "wind": 11
     },
     {
       "hh": "11h",
-      "code": 53,
+      "code": 61,
       "is_night": false,
       "temp": 8,
-      "precip": 0.5,
-      "wind": 16
+      "precip": 0.0,
+      "wind": 12
     },
     {
       "hh": "13h",
-      "code": 53,
+      "code": 3,
       "is_night": false,
       "temp": 8,
-      "precip": 0.8,
-      "wind": 17
+      "precip": 0.0,
+      "wind": 11
     },
     {
       "hh": "15h",
-      "code": 61,
+      "code": 3,
       "is_night": false,
       "temp": 8,
-      "precip": 0.7,
-      "wind": 15
+      "precip": 0.0,
+      "wind": 11
     },
     {
       "hh": "17h",
-      "code": 61,
+      "code": 3,
       "is_night": false,
-      "temp": 8,
-      "precip": 0.2,
-      "wind": 12
+      "temp": 7,
+      "precip": 0.0,
+      "wind": 9
     },
     {
       "hh": "19h",
-      "code": 53,
+      "code": 3,
       "is_night": false,
-      "temp": 8,
-      "precip": 0.3,
-      "wind": 12
+      "temp": 6,
+      "precip": 0.0,
+      "wind": 9
     },
     {
       "hh": "21h",
       "code": 3,
       "is_night": true,
-      "temp": 8,
+      "temp": 6,
       "precip": 0.0,
-      "wind": 8
+      "wind": 12
     },
     {
       "hh": "23h",
-      "code": 2,
+      "code": 3,
       "is_night": true,
-      "temp": 8,
+      "temp": 5,
       "precip": 0.0,
-      "wind": 8
+      "wind": 12
     }
   ],
   "days": [
     {
-      "name": "Mar",
-      "code": 61,
-      "tmax": 8,
-      "tmin": 5
-    },
-    {
       "name": "Mer",
       "code": 61,
-      "tmax": 9,
-      "tmin": 3
+      "tmax": 8,
+      "tmin": 4
     },
     {
       "name": "Jeu",
-      "code": 61,
-      "tmax": 9,
+      "code": 95,
+      "tmax": 8,
       "tmin": 3
     },
     {
       "name": "Ven",
-      "code": 61,
-      "tmax": 5,
-      "tmin": 2
+      "code": 80,
+      "tmax": 8,
+      "tmin": 3
     },
     {
       "name": "Sam",
-      "code": 80,
-      "tmax": 10,
+      "code": 75,
+      "tmax": 7,
       "tmin": 3
     },
     {
       "name": "Dim",
-      "code": 80,
-      "tmax": 8,
-      "tmin": 2
+      "code": 95,
+      "tmax": 10,
+      "tmin": 1
+    },
+    {
+      "name": "Lun",
+      "code": 3,
+      "tmax": 2,
+      "tmin": -2
     }
   ],
   "source": "Open-Meteo",

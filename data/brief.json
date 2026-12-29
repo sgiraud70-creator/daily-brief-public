@@ -1,5 +1,5 @@
 {
-  "date_str": "Lundi 28 décembre 2026",
+  "date_str": "Mardi 29 décembre 2026",
   "audio_minutes": 11,
   "read_minutes": 5,
   "rubriques": [
@@ -7,12 +7,12 @@
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Innocent et Gaspard",
+          "title": "Aujourd'hui, on souhaite la fête : Abigaël, David et Eloha",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/28/12/2026/28-Décembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/29/12/2026/29-Décembre-2026.html"
             }
           ]
         }
@@ -22,32 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Guillaume Letourneur analyse la composition du RN",
+          "title": "Présidentielle 2027 : la violence politique qualifiée de poison pour la démocratie",
           "bullets": [
-            "Le politologue Guillaume Letourneur publie un livre intitulé « A la conquête de la “France des oubliés” »",
-            "Il estime que le Rassemblement National ne reflète pas entièrement la diversité sociale des zones rurales françaises",
-            "Cette observation intervient dans le contexte d’un débat sur l’évolution du parti",
-            "L’ouvrage propose une réflexion sur les enjeux sociopolitiques des territoires périphériques"
+            "Le scrutin présidentiel de 2027 approche à grands pas",
+            "Des responsables politiques dénoncent la montée de la violence dans le débat public",
+            "Cette violence est présentée comme un danger pour le fonctionnement démocratique",
+            "Le propos a été publié dans un article d'opinion du Monde le 29 décembre 2026"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/idees/article/2026/12/28/guillaume-letourneur-politiste-dans-sa-composition-sociale-le-rn-ne-reflete-pas-completement-la-diversite-de-la-france-rurale_6826032_3232.html"
+              "url": "https://www.lemonde.fr/idees/article/2026/12/29/presidentielle-2027-la-violence-politique-est-un-poison-pour-la-democratie_6826198_3232.html"
             }
           ]
         },
         {
-          "title": "Enquête sur le déclassement économique de la France",
+          "title": "Après l’attentat de Trappes, l’antiracisme divise la gauche",
           "bullets": [
-            "Le quotidien Le Monde publie une enquête intitulée « La France à l’heure du déclassement »",
-            "Elle décrit la peur du déclassement français et la désindustrialisation du pays",
-            "L’étude analyse les conséquences sociales et économiques de ce phénomène",
-            "Elle met en lumière les défis auxquels le modèle français est confronté aujourd’hui"
+            "Un attentat a eu lieu à Trappes récemment",
+            "Le débat sur la lutte antiraciste crée des tensions au sein de la gauche",
+            "Certains acteurs estiment que la stratégie actuelle divise davantage qu’elle ne rassemble",
+            "Le sujet est traité dans Le Monde le 29 décembre 2026"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html"
             }
           ]
         }
@@ -57,32 +57,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "L’UE prépare un embargo sur le GNL russe",
+          "title": "Échange de 700 prisonniers entre Kiev et Moscou annoncé",
           "bullets": [
-            "L’Union européenne prévoit d’interdire les importations de gaz naturel liquéfié russe à partir du 1er janvier",
-            "Cette mesure vise à réduire la dépendance énergétique de l’UE vis‑à‑vis de la Russie",
-            "L’embargo aura des répercussions économiques pour les pays fournisseurs et pour les consommateurs européens",
-            "Il s’inscrit dans le cadre d’une politique de sanctions plus large contre Moscou"
+            "Le président ukrainien Volodymyr Zelensky a annoncé sur Telegram un échange de prisonniers",
+            "Les deux parties prévoient de libérer 700 détenus cette semaine",
+            "Cet échange s’inscrit dans le cadre des pourparlers de paix en cours",
+            "L’information provient d’un article en direct du Monde le 29 décembre 2026"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html"
+              "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html"
             }
           ]
         },
         {
-          "title": "Racisme croissant envers les citoyens arabes en Israël",
+          "title": "Cuba : la population partagée entre crainte d’escalade et espoir de changement",
           "bullets": [
-            "Des citoyens arabes en Israël font face à une recrudescence de violences racistes",
-            "Le reportage cite des témoignages évoquant la peur de voir des personnes mourir dans la rue",
-            "Cette situation s’est aggravée depuis l’arrivée du nouveau gouvernement israélien",
-            "Le phénomène soulève des inquiétudes quant à la cohésion sociale et aux droits des minorités"
+            "Des Cubains expriment à la fois peur d’une escalade et désir de réformes",
+            "Le contexte fait suite à une attaque américaine récente",
+            "Le reportage analyse les réactions à La Havane",
+            "Publié par Le Monde le 29 décembre 2026"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/28/en-israel-les-citoyens-arabes-confrontes-a-un-deferlement-de-racisme-nous-nous-attendons-a-voir-des-gens-mourir-dans-les-rues_6826030_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/29/a-la-havane-les-cubains-partages-entre-crainte-d-une-escalade-et-espoir-de-changement_6826201_3210.html"
             }
           ]
         }
@@ -92,32 +92,17 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Incendie d’une habitation en Haute‑Saône",
+          "title": "La Guinguette du 31 revient à Vesoul après une longue absence",
           "bullets": [
-            "Un feu s’est déclaré dans une maison située en Haute‑Saône",
-            "Les secours ont été mobilisés pour maîtriser l’incendie",
-            "Aucun détail supplémentaire n’est fourni dans le résumé disponible",
-            "L’incident a été relayé par Les Affiches de la Haute‑Saône"
-          ],
-          "sources": [
-            {
-              "name": "Les Affiches de la Haute-Saône",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTWp5c2JWMXdidzhCb2JBT01DX2drQWd5UXNqTWFGT1o4YVdtekFqX09PZlVIZ2Utci02UVhNQ0FjLUxHbzJoZlJoLWVGQ0EzTUZFTDNsVVRYeFJhNjAzMXkwVFhid3RjVFlTTk9BZ0R4dC1WQ09MNmkzbElVX1JNbnhoZEx5SS0tTFln?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Décès de Raymond Brenet, figure du sport local à Vesoul",
-          "bullets": [
-            "Raymond Brenet, acteur emblématique du paysage sportif vesoulois, est décédé",
-            "Sa mort a été annoncée dans une nécrologie publiée par L’Est Républicain",
-            "Il était reconnu pour ses contributions au sport régional",
-            "L’article ne précise pas les circonstances du décès"
+            "L’événement musical a été organisé à Vesoul",
+            "Les habitants ont exprimé un fort engouement pour ce retour",
+            "Le spectacle s’est tenu le 29 décembre 2026",
+            "L’information provient de L’Est Républicain"
           ],
           "sources": [
             {
               "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbFJvV0l4WXpmUEdVbUpudTBjWUxYbXdnN0pBbW5XMkJleC1qZmkzTnBKa0wtNF9faVJCRW4waVdWNUt1M2stcHRhUmg2M0J5Mlk2Z1hzdnpXc2NqaTE2UmpEaFlsQlNOc3Q2QlFjUHpvVlB3VVBScTM4UVpDUTRyNm1oWjVwOUlFWURCUHlzZDIyUmhmNzhvdW5NLXBoVXZFcjhhT05NMDlmYWY4a0tKWFFOVQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVU9abENGR1A4bnU5VkdHR2lYOUVDM3M2T0pHSjRxZEdwNGw0QkQ3RzZueG1hUl9kUzBJc0pNUW0xYnctMWNLWEktQ1hxZ3lneVVHYTdObjl4Y0VYU3BMLUNRMy0tUUE1akNYMEViOG8xVktpbDV2cnpXRERENTFYWnd3eFF2WDdsbl9JOENqTDFoOXMxNzF5cjZ6bExDTDc2NHF1Wkd5ZjZBN3lvM2dHejRXMW5JbndFNWZSbnJEUFBpcjEwZE1sc1dXM2VNUVYzcUxrYXQ4QnRBY0pn?oc=5"
             }
           ]
         }
@@ -127,32 +112,32 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "L’inférence, indicateur clé pour les géants de l’IA",
+          "title": "La Suède autorise le FSD de Tesla sans attendre la validation UE complète",
           "bullets": [
-            "L’inférence désigne le coût énergétique de chaque réponse générée par les IA comme ChatGPT ou Claude",
-            "Les grands acteurs de l’intelligence artificielle surveillent cet indicateur pour optimiser leurs modèles",
-            "Le sujet est développé dans un article de Numerama",
-            "Il souligne l’importance de la maîtrise des dépenses liées à l’inférence"
+            "Le Full Self‑Driving (FSD) de Tesla a reçu l’accord de la Suède",
+            "Cette décision intervient avant la fin du processus d’homologation européen",
+            "Le FSD supervisé sera disponible sur le marché suédois",
+            "Article publié sur Numerama le 29 décembre 2026"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/tech/2407275-son-cout-obsede-les-geants-de-lia-cest-quoi-linference.html"
+              "url": "https://www.numerama.com/vroom/2409209-aucune-raison-dattendre-la-suede-valide-le-fsd-de-tesla-sans-attendre-la-fin-du-processus-de-lue.html"
             }
           ]
         },
         {
-          "title": "Essai du Jaecoo 5 et du Tesla FSD sous le sapin",
+          "title": "Guide des éditions Harry Potter à l’occasion de la série HBO",
           "bullets": [
-            "Le site Vroom de Numerama propose un récapitulatif des essais du véhicule Jaecoo 5 et du système Full Self‑Driving de Tesla",
-            "Les tests sont présentés comme des cadeaux de Noël pour plusieurs pays",
-            "L’article donne un aperçu des performances et des retours d’expérience",
-            "Il s’adresse aux passionnés d’automobile et de technologies embarquées"
+            "Une série HBO basée sur Harry Potter a été lancée",
+            "Le guide propose un panorama des différentes éditions du livre",
+            "Il vise les lecteurs souhaitant approfondir l’univers après la diffusion",
+            "Publié sur Numerama le 29 décembre 2026"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/vroom/2407855-lessai-du-jaecoo-5-et-du-tesla-fsd-sous-le-sapin-pour-plusieurs-pays-le-recap-vroom-de-la-semaine.html"
+              "url": "https://www.numerama.com/pop-culture/2397249-harry-potter-la-serie-hbo-vous-donne-envie-de-lire-les-livres-voici-notre-guide-ultime-des-editions.html"
             }
           ]
         }
@@ -162,32 +147,32 @@
       "label": "Applications · no-code · automatisation",
       "sujets": [
         {
-          "title": "Amazon ouvre son site à un agent IA externe",
+          "title": "Meta dévoile Muse, un agent IA autonome",
           "bullets": [
-            "Amazon autorise pour la première fois un agent d’intelligence artificielle externe à accéder à son site",
-            "Cette initiative est annoncée par CB News via un flux RSS",
-            "Elle ouvre la voie à de nouvelles intégrations et services automatisés",
-            "Aucun détail supplémentaire n’est fourni dans le résumé"
+            "Meta a présenté Muse, un agent d’intelligence artificielle autonome",
+            "Le système est conçu pour interagir et exécuter des tâches sans supervision humaine directe",
+            "L’annonce a été relayée par RTS le 29 décembre 2026",
+            "Le projet s’inscrit dans la stratégie d’automatisation de Meta"
           ],
           "sources": [
             {
-              "name": "CB News",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMGE2OHJIeS04Y3ZpVExTVjdsek5JVjVvRTdTaDFFdVNRQWhFV1N6UFpyY1NJX3JEeUpsT0lTc2x0ZzB6VGJZeUs0cC02UHV6dWMzSHRCaVB2ajBwVXFlYnVxX2lHZUd3S3RQbG1IbFpNekdkdXA3U2tPTE5EVHZBUDlzaFpvWDhYOVJKWU4tcEIzQQ?oc=5"
+              "name": "rts.ch",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTRfUFQwRVE3LVJJN2NOYzQxMlduZFVvVkZUTkZuQV9wY0JzdmhtSk92M2RiMkVRb2ZTVzRnbUh6Qmk0aFdWQ0pSUDJESXlObUtJc01Yc3ZHMTljeENzczdRc0dsSjFpUlhON2JsRGVrOHBxRWlwVmhYMDFnZzliWWlVU1JIaDZYdzJwVHJ4QllxR0NTcTZHbW04VWdocnY2dEM4Vnd1Ql83VVZnTS1mc1g4YUNzcU1xS3c?oc=5"
             }
           ]
         },
         {
-          "title": "Zapier et la conformité RGPD pour les connecteurs no‑code",
+          "title": "IA et automatisation redessinent le marché du travail à l’horizon 2032",
           "bullets": [
-            "Zapier propose des solutions pour encadrer les flux automatisés et les jetons OAuth dans le respect du RGPD",
-            "L’article, publié par dpo partage, détaille les bonnes pratiques à adopter",
-            "Il vise à sécuriser les échanges de données entre applications no‑code",
-            "Le sujet concerne les professionnels de la conformité et de l’automatisation"
+            "Une étude analyse l’impact de l’IA et de l’automatisation sur l’emploi futur",
+            "Les prévisions indiquent des transformations majeures d’ici 2032",
+            "Le rapport souligne à la fois des risques de suppression d’emplois et de création de nouveaux métiers",
+            "Publication de SNRTnews le 29 décembre 2026"
           ],
           "sources": [
             {
-              "name": "dpo partage",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GTEQ5UUl2a21nSTFjWHp5NnJiMUt5LURLYWVBQm9vWGNJNEpOdUtWS1Z6Z1N6aHhOakdzdzRkZVhELTBvYmNaMzkzVG5USnRtWk1pVV9Ub2UyQ2Y1b2tvUUZUMFh6enVCalh4UTJkbVZJSDRKaFlBWXRZTHlnbUU?oc=5"
+              "name": "SNRTnews",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNkZXcllYZ1Zmc09wTTA4SWpWV0VtU2RJM09YT1lteENRZGszYWNqZDVwY3pwTVlNZUx2MmRrdkwyZUtyNFU1d0pwQ2NjQlRxRTJzVHpjWUlsQ0JLSndqaEJOZnJzQTktTnJjY1hPUkhKck9rY0xOb0VZbjlvX2tDYzRWb1JDMWZjSUs3YkREb0FTYXlsY3V6ZmtPMVlwSTA2NlhlX29ZOGpHWFVxQUlJYVpPNnpmam9EbVp0dlVB?oc=5"
             }
           ]
         }
@@ -197,32 +182,32 @@
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "ETH Zurich explore l’impression 3D de matériaux de construction à base de bactéries",
+          "title": "Les meilleurs fichiers STL de 2026 sélectionnés par 3Dnatives",
           "bullets": [
-            "Des chercheurs de l’ETH Zurich, dirigés par un architecte, étudient la fabrication de matériaux de construction via des bactéries et l’impression 3D",
-            "Le projet vise à créer des solutions durables pour le secteur du bâtiment",
-            "L’article est publié sur 3dnatives.com",
-            "Il s’inscrit dans la recherche de nouvelles méthodes de construction écologiques"
+            "Une compilation des fichiers STL les plus populaires de l’année a été publiée",
+            "Elle couvre divers domaines, du design à l’ingénierie",
+            "Le classement a été présenté sur 3Dnatives le 29 décembre 2026",
+            "Il s’agit d’une référence pour les makers et professionnels du secteur"
           ],
           "sources": [
             {
               "name": "3dnatives.com",
-              "url": "https://www.3dnatives.com/impression-3d-construction-bacteries-28122026/"
+              "url": "https://www.3dnatives.com/fichiers-stl-de-2026-29122026/"
             }
           ]
         },
         {
-          "title": "Semaine d’impression 3D #573",
+          "title": "INSPACE équipe Veltz de deux imprimantes 3D pour la recherche",
           "bullets": [
-            "Une compilation d’actualités et de projets d’impression 3D est présentée dans la semaine #573",
-            "Le récapitulatif est diffusé par Les Imprimantes 3D .fr via un flux RSS",
-            "Il couvre divers développements et innovations du secteur",
-            "Le contenu exact n’est pas détaillé dans le résumé fourni"
+            "Le fabricant INSPACE a choisi Veltz comme fournisseur",
+            "Deux imprimantes 3D seront destinées à des projets de recherche",
+            "L’accord a été annoncé le 29 décembre 2026",
+            "L’information provient d’un article de 3d adept"
           ],
           "sources": [
             {
-              "name": "Les Imprimantes 3D .fr",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYUUwtR3JjbGV4dHE0SnRtN2lTSzdnVURVU2VoSUV1M08xQmZqVTUtYzd4d2JoRnJCWnZrUk5vZlNwTjRYbUlLREdianFGTnRGblRaOVRWQU9lUXRfRV9PZnVFYjhVYUR3NWxOOEZNV2pMRjg5SVE?oc=5"
+              "name": "3d adept",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lSGV5aWdEZ0p2R25ORERzQm9TQXJFTHJYY0hpOFBibjVscjN0MEYwUEU3U19hWGJFZU1LM3FkaHlLQ1Y1MkNrUDFveHZTU2FNZG5GVFd6NTBUelBLSlRmaTNzcXpkMHpuZmZneWE1clNSNC0xMHc?oc=5"
             }
           ]
         }
@@ -232,17 +217,32 @@
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Changements prévus en France pour 2027",
+          "title": "Taxe méconnue susceptible d’augmenter de 50 % en 2027",
           "bullets": [
-            "Le Parisien détaille les évolutions attendues en matière d’impôts, de retraites et d’énergie à l’horizon 2027",
-            "Ces réformes toucheront l’ensemble des contribuables français",
-            "L’article propose un aperçu des mesures envisagées et de leurs impacts",
-            "Il s’adresse aux citoyens souhaitant anticiper les changements législatifs"
+            "Une taxe peu connue pourrait connaître une hausse de moitié l’an prochain",
+            "Le changement affecterait les contribuables à partir de 2027",
+            "Les détails fiscaux sont exposés dans un article de RMC",
+            "Publication le 29 décembre 2026"
           ],
           "sources": [
             {
-              "name": "Le Parisien",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY0hsQ2FQQnhRU2ROclFGQmtxa1dwNjJmR0RZbFQya0hURlhMSTY0YzZ2V3h3VkctLXhyWVd2ZnptR3RySFJYUlk2TUZZQWI3ek92Y2oyZWpQbXFKMTh4YW5neEs2dm45S1Nrc2xLVVJqWE5HaGo0MnJVUUk1YWJQWmMycVB5dDVfbTVpdnJKVUZvdWNzWkNvVGY3aktSY0RlNl9EYzNTeFB0eHNPNUc1VGZLYl96cXpQWTdsTG9wamdfM3FGN2dF?oc=5"
+              "name": "RMC",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMjc3UXh4V19HWnYzbkNpX1NYWmJtbzNhV2QzbEVIazg2VVQ0dGlfNHFpQll4Nkh3YkNuT2NfSGN2dldPVXc0VkI0VW9vVnM5dGphVWNWU1hmLUNUMmwxUXpFV2dCeGdFZ0IybUVFU1FxT29VVFY3NklJazJlRm8yN19meDB0X2FJY0lXLWdDYTJGUHMwUF9JeU8zR19FREFValVnSkwxa1pKcnliTnE1YXBCUWw2ZVUwdlgtWktQWnpSV25CSmlWenNSblE0TGFKMEd3QQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Ce qui change au 1er janvier 2027 : retraites, impôts, gaz, santé",
+          "bullets": [
+            "Un récapitulatif des principales réformes prévues pour 2027",
+            "Les sujets abordés incluent les retraites, la fiscalité, le gaz et la santé",
+            "L’article détaille les impacts pour les citoyens français",
+            "Publié par Notre Temps le 29 décembre 2026"
+          ],
+          "sources": [
+            {
+              "name": "Notre Temps",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDNGYUV1VVdCUWtzaTlRUllMUFBCMUVhaDRxaHViNU1LOXdhLXVaODhNN29GVkhtbW1BbjZyYVkzb0RQeGZkd25xUEF4aWxfakJabDV2djBuaWVkUWxXaS1uYzRQM3hwVElVOHZ5WDM1QWEtYzFSM2VFRFdnYmRmeG1CT2lqMVlNUlVCTG9hVkMtMnFxTEV5bm42dnVnX3VacGF0WA?oc=5"
             }
           ]
         }
@@ -264,7 +264,7 @@
             "Actus du jour :",
             "📰 T.J. Watt estime que les problèmes en coulisses des Steelers ne s'améliorent pas (DAZN)",
             "📰 Pittsburgh Steelers - Carolina Panthers en direct - NFL : Football US Scores & Résultats - 27/12/2026 (Eurosport)",
-            "📰 Drew Allar titulaire chez les Pittsburgh Steelers en NFL (KarloBag.eu)"
+            "📰 Aaron Rodgers de retour chez les Pittsburgh Steelers ? (KarloBag.eu)"
           ],
           "sources": [
             {
@@ -281,7 +281,7 @@
             },
             {
               "name": "KarloBag.eu",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV2ZwcTRhSW9JSDEwNFoyZ2YzTjB4VGVnRkdNQ3BNX3ZCUHl4UHRSemY2NGZBYm9kbTJ0aUpZSUtMTFlieU5iV2R6NERIZ0RyaW5oMF9haUJ2cmpOR3JtQk9kX2d6SWktT0VLN19LMmxaR0gxTVVpd0EwcXFZS201cEcyQTBuZEpyeGZZNzhhaDZvQWRkWUZ5VTFKb25sODExZ1RpTFlIR3NkYjNrSHhmektpQ096R2s?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHJxQ2ZJU0t1T3czckwycVhvUFZPQXF1X1ZSY2dQQmUwZ1NIR1NhOUcxLWVoZDVBd25meU0zQnFsTzVVbDVWMmFZTjdwbmF5b3BLYzNvdndYYkljck9CSjRPUTAwYksyZWJrWGlQOG9uNzN2MVRQRGZ2Zm1ubDRkX3dMbkJ6VlhPZjhKcDNMRkJKMm1oZlprWEdQMmNUN0h3al9na3JOMHR1alB1WXB0Y1dIRGZZUVU?oc=5"
             }
           ]
         }
@@ -301,9 +301,9 @@
             "Ligue des champions : 3e de la phase de ligue (14 pts)",
             "Adversaire au classement : 10e de Ligue 1 (20 pts)",
             "Actus du jour :",
-            "📰 Le prix des places pour Concarneau-PSG provoque la colère des supporters (SO FOOT.com)",
-            "📰 Coupe de France : la colère des supporters de Concarneau avant le choc face au PSG (Foot Mercato)",
-            "📰 Les informations billetterie : US Concarneau – Paris Saint-Germain (US Concarneau)"
+            "📰 « Dégagez, c’est chez nous » : ambiance électrique en U13 lors d’un match entre le Paris Saint-Germain et le FC Barcelone (Ouest-France)",
+            "📰 Des jeunes du PSG provoquent un scandale dans un tournoi en Espagne (Foot Mercato)",
+            "📰 Football: les U13 du PSG éliminent les pépites du Barça et s'offrent un chambrage XXL après la qualification (RMC Sport)"
           ],
           "sources": [
             {
@@ -311,16 +311,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "SO FOOT.com",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjE4U1E5TU82RldLekw2VnVPSTVtWGxLcUVXY3gxWklwSUFPc3Bra1l4ZEVEMVRmbmc3MFRBQWNMNXQybjFPenBtb3dqVExpNmJRWXMxWFNocUw5Zl8ybzYzVjMyNWFOeFVoS1VSOE1zUDFKYUdWdjJvM0hLSjZuSjJZczEtX05MdWpMdk9CbjJZR252TmVBMlFGWldtYlRlV1pnS0ZGeXh3VTFuZlJKNDV1cTVKQUFGQnc?oc=5"
+              "name": "Ouest-France",
+              "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxObHl1SVpQNTVuMHM5RVFNQ09rZWZPRk52TEwzSElIbzZ3dzU3ck9maVFrX2xWbGhBUUxVVVZRdlZhcmJWcTMtY3JzaTVJWnpmN3FLRjktdFhWbGh6NzhlYU5rMU9GeDF6TzZ4ZEhLcmRSZVpkeU9CUTBsQjctSHhNOVNmb2hKT1NkcGRENTVQX2NkS0wycDBHZzBvdDd5V2lUZE1mRGx3ZlVVTlhFd2VEVWE1TkFXa2RSdGh6TlNnMlNiU1Jpb25ET21DN2VvQi1MQXE2QTRsYUxNOEZNa0FNYmUtTi16ZDR5M05wWjNULUk0YWJvQnZFVXpxeHFRa1JSbEJ2eFlLdTY2cjVkb3JNT2pFbFZMY3VZV2ppZjdxQzBMMGRWV0RWZQ?oc=5"
             },
             {
               "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZzhHS1BUeDF3T1E4UlYxNkZKRU1PcmJpS0JJSWlIcnhQak9BZ1BuUlNDVUttM0lyMXh6R3VPaGVlOV9Ncy12NlF5Ukcybnl6cXpienVQQXdlbmxXSy1KcHY2OEEzUUttcTFYZmsxZkU3LThPRUlPcHI1LUtBbHJQOTJQS0dDbm1lc1BiSzM3aEVyUjhvMFZlbWxZbGFiWml1OG1RUW9tR3BpUDNqR2RaZmh1TlRLcXhXRHZkaUlzZ1E0R204OE5R?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeU5zamUwZzFxc2lwRXBtazQyMUhiTEVOTmR0bWw0YWNUVUN5YzZFT2hDSlNiVDdsOWRpZUVsSlNTNmVYV2U1c1h3WVVNT3lpRlJJdHRrcUdXcE1zcVdpa3ZkaXAwRTB2MG5vQmtOOUk0MDFEUU9GUjVXREhpUmx1NV9sTzM4Vk1vTzVDOExZeHRmeWsxV200M3h0bTJxdlRkMXhjZ0xxZUJxQ2p1Q0RlVjZKb1otS0E?oc=5"
             },
             {
-              "name": "US Concarneau",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWlhZRVlWcEUySmhFY1FpNW1OQkxOYXZibWRBdHRMdE14QjNLcG1FN3pBaGtrRHFYMlJJZkoxRXllYkVfLU8wcTdIS05HVFNTNWNDVzdORE9JZEtxd0RJNXZnYVRFbFhYZkxUaVlvTmJONG9kNFBPT2VVNWd4ZXhfMTdfNEszZFhZUkZYOGJnTmI4Y3JwLUdBN1VR?oc=5"
+              "name": "RMC Sport",
+              "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPblpSLU1OTjE3bXc3RllWSTJsLUdXTjVTMHIwd0ZxX3l3UDdsZnplaDhjbmhrWVczMzU3VzJPY0RnME1yUkpmR0J1OVA5Rl92UjV1T1NxbmZvNEhEUEs1aG9SQlhERE9kdkZ2ejhycjlvNEVldDBQV2NnaDRNSmdfUEZQUlZTa203UlFOMXhnVEVEUGlOdTRleldxZC0xTGxlNTg2aHZRN1RqV0thdHdFak5HR2VFclZuNElBdEJNRXpaMkZpOXlUc3dYa2lxQXBYcGl1RVNyNUZfMThiZzlOMkxnUWZaSmNNUnl4LVo3SWIwMUd0dkZKanI1QTktcXFhdmJlSkNSaDZWNGxBZXRISTU3UnU?oc=5"
             }
           ]
         }
@@ -332,10 +332,9 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Dallas Cowboys – Jacksonville Jaguars · 02h15 · beIN SPORTS 1 · direct",
-            "Baltimore Ravens – Cleveland Browns · 13h30 · beIN SPORTS 1 · rediffusion",
-            "Kansas City Chiefs – San Francisco 49ers · 16h00 · beIN SPORTS 1 · rediffusion",
-            "Dallas Cowboys – Jacksonville Jaguars · 23h45 · beIN SPORTS 2 · rediffusion"
+            "Detroit Lions – New York Giants · 02h15 · beIN SPORTS 2 · direct",
+            "Detroit Lions – New York Giants · 13h30 · beIN SPORTS 1 · rediffusion",
+            "Detroit Lions – New York Giants · 20h30 · beIN SPORTS 3 · rediffusion"
           ],
           "sources": [
             {
