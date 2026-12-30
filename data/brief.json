@@ -1,18 +1,18 @@
 {
-  "date_str": "Mardi 29 décembre 2026",
+  "date_str": "Mercredi 30 décembre 2026",
   "audio_minutes": 11,
-  "read_minutes": 5,
+  "read_minutes": 4,
   "rubriques": [
     {
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Abigaël, David et Eloha",
+          "title": "Aujourd'hui, on souhaite la fête : Roger",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/29/12/2026/29-Décembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/30/12/2026/30-Decembre-2026.html"
             }
           ]
         }
@@ -22,32 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Présidentielle 2027 : la violence politique qualifiée de poison pour la démocratie",
+          "title": "Présidentielle 2027 : contraintes liées aux nouvelles dates du scrutin",
           "bullets": [
-            "Le scrutin présidentiel de 2027 approche à grands pas",
-            "Des responsables politiques dénoncent la montée de la violence dans le débat public",
-            "Cette violence est présentée comme un danger pour le fonctionnement démocratique",
-            "Le propos a été publié dans un article d'opinion du Monde le 29 décembre 2026"
+            "Le calendrier du premier tour est avancé d’une semaine",
+            "Cette modification complique l’organisation logistique des bureaux de vote",
+            "Les partis doivent ajuster leurs campagnes électorales",
+            "Le Conseil constitutionnel doit valider le nouveau calendrier"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/idees/article/2026/12/29/presidentielle-2027-la-violence-politique-est-un-poison-pour-la-democratie_6826198_3232.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/30/presidentielle-2027-les-contraintes-que-creent-les-nouvelles-dates-du-scrutin_6826549_823448.html"
             }
           ]
         },
         {
-          "title": "Après l’attentat de Trappes, l’antiracisme divise la gauche",
+          "title": "Logement, pierre angulaire du sentiment de déclassement en France",
           "bullets": [
-            "Un attentat a eu lieu à Trappes récemment",
-            "Le débat sur la lutte antiraciste crée des tensions au sein de la gauche",
-            "Certains acteurs estiment que la stratégie actuelle divise davantage qu’elle ne rassemble",
-            "Le sujet est traité dans Le Monde le 29 décembre 2026"
+            "Une enquête mesure le sentiment de déclassement à 4/10",
+            "Le coût du logement et les taux d’intérêt sont identifiés comme facteurs majeurs",
+            "Le phénomène touche surtout les ménages modestes",
+            "Il alimente un sentiment de relégation sociale"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html"
+              "url": "https://www.lemonde.fr/societe/article/2026/12/30/la-france-a-l-heure-du-declassement-le-logement-pierre-angulaire-du-sentiment-de-relegation_6826485_3224.html"
             }
           ]
         }
@@ -57,32 +57,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Échange de 700 prisonniers entre Kiev et Moscou annoncé",
+          "title": "Corée du Sud accuse la Corée du Nord d’un vol de 7 milliards $ en cryptomonnaies",
           "bullets": [
-            "Le président ukrainien Volodymyr Zelensky a annoncé sur Telegram un échange de prisonniers",
-            "Les deux parties prévoient de libérer 700 détenus cette semaine",
-            "Cet échange s’inscrit dans le cadre des pourparlers de paix en cours",
-            "L’information provient d’un article en direct du Monde le 29 décembre 2026"
+            "Sécurité sud-coréenne affirme que le Nord a détourné 7 milliards de dollars numériques en 2026",
+            "Le piratage viserait des plateformes d’échange majeures",
+            "Le FBI a déjà lié Pyongyang à d’autres cyber‑attaques",
+            "Cette affaire pourrait entraîner de nouvelles sanctions internationales"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html"
+              "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html"
             }
           ]
         },
         {
-          "title": "Cuba : la population partagée entre crainte d’escalade et espoir de changement",
+          "title": "Elizabeth Holmes et l’escroquerie Theranos expliquée en trois minutes",
           "bullets": [
-            "Des Cubains expriment à la fois peur d’une escalade et désir de réformes",
-            "Le contexte fait suite à une attaque américaine récente",
-            "Le reportage analyse les réactions à La Havane",
-            "Publié par Le Monde le 29 décembre 2026"
+            "Vidéo de compréhension résume l’affaire Theranos et la fraude de la fondatrice",
+            "Holmes promettait des analyses sanguines révolutionnaires qui n’existaient pas",
+            "Le scandale a conduit à la condamnation de Holmes et à la fermeture de l’entreprise",
+            "Le contenu vise à vulgariser les mécanismes de l’escroquerie dans la Silicon Valley"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/29/a-la-havane-les-cubains-partages-entre-crainte-d-une-escalade-et-espoir-de-changement_6826201_3210.html"
+              "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/30/you-can-see-everything-comment-elizabeth-holmes-a-monte-l-une-des-plus-grandes-escroqueries-de-la-silicon-valley-comprendre-en-trois-minutes_6826559_6176282.html"
             }
           ]
         }
@@ -92,17 +92,32 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "La Guinguette du 31 revient à Vesoul après une longue absence",
+          "title": "Haute‑Saône : fin des restrictions d’usage de l’eau",
           "bullets": [
-            "L’événement musical a été organisé à Vesoul",
-            "Les habitants ont exprimé un fort engouement pour ce retour",
-            "Le spectacle s’est tenu le 29 décembre 2026",
-            "L’information provient de L’Est Républicain"
+            "Le préfet a levé les mesures limitant la consommation d’eau",
+            "Cette décision suit l’amélioration des réserves hydriques",
+            "Les agriculteurs et les usagers domestiques retrouvent un usage normal",
+            "Le conseil départemental surveillera les prochains indicateurs de sécheresse"
+          ],
+          "sources": [
+            {
+              "name": "Le Trois",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdnByd0FUZjlpQl8zaG5CRl9kLU9hLTRyeldqNWJlX05QUTY1QWFsQnhseDhDQ1NubEtnN1Rvb19WSTRzdDk2WXpEc1Q5NHZubWtuaWZWSmRCS2s4aE9rdTlqMWdXd0VKS1dpR1hPclV6Z2M2TVI1LTBhZEFEd2ZXOElycHhhM25wRkdaV1JrRXBIb0Q1RlBodFRTb3R1VVhNUXlHQjlhcTRQZw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Vesoul : rassemblement de solidarité avec Cuba devant la préfecture",
+          "bullets": [
+            "Un rassemblement est prévu mardi à 17 h devant la préfecture de Vesoul",
+            "Les manifestants expriment leur soutien au peuple cubain",
+            "L’événement est organisé par des associations locales",
+            "Aucune mesure de sécurité exceptionnelle n’a été annoncée"
           ],
           "sources": [
             {
               "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVU9abENGR1A4bnU5VkdHR2lYOUVDM3M2T0pHSjRxZEdwNGw0QkQ3RzZueG1hUl9kUzBJc0pNUW0xYnctMWNLWEktQ1hxZ3lneVVHYTdObjl4Y0VYU3BMLUNRMy0tUUE1akNYMEViOG8xVktpbDV2cnpXRERENTFYWnd3eFF2WDdsbl9JOENqTDFoOXMxNzF5cjZ6bExDTDc2NHF1Wkd5ZjZBN3lvM2dHejRXMW5JbndFNWZSbnJEUFBpcjEwZE1sc1dXM2VNUVYzcUxrYXQ4QnRBY0pn?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeGpUX0QzMEdJU1hTeHZHcDhHVmdoNWhLR3pqOXNIUGNidWVvOEhlQVE1Vy1LRXlia0doOU5vLW1XdnZPd1dzNHljcG1HZ0tGUjBrQzdrUnJveHNwbGJia3J4Y0RRa1B3VkJpVTJ1aGhJNmE1aEtncTJLQnR5VmhqLVlNLU9rRUNLN2NQUHYyaGVSUloxcXFRNC1TMS02OG9fbEt2bXA0OEVKVzZWeXZMcU5oN0dHRV9ZdHhEbkYyZTZBSU5hWXNYRndJTkI5VUhQMGc?oc=5"
             }
           ]
         }
@@ -112,32 +127,32 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "La Suède autorise le FSD de Tesla sans attendre la validation UE complète",
+          "title": "MKBHD teste le Tesla Cybercab et relève ses limites",
           "bullets": [
-            "Le Full Self‑Driving (FSD) de Tesla a reçu l’accord de la Suède",
-            "Cette décision intervient avant la fin du processus d’homologation européen",
-            "Le FSD supervisé sera disponible sur le marché suédois",
-            "Article publié sur Numerama le 29 décembre 2026"
+            "Le YouTuber Marques Brownlee teste le prototype de taxi autonome à Austin",
+            "Il constate que le véhicule ne gère pas encore les autoroutes, la pluie ni le grand froid",
+            "Les performances en ville sont jugées satisfaisantes",
+            "Les observations soulignent les défis restants pour la commercialisation"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/vroom/2409209-aucune-raison-dattendre-la-suede-valide-le-fsd-de-tesla-sans-attendre-la-fin-du-processus-de-lue.html"
+              "url": "https://www.numerama.com/vroom/2409989-pas-dautoroute-ni-de-pluie-ou-de-grand-froid-mkbhd-teste-son-tesla-cybercab-et-pointe-ses-limites.html"
             }
           ]
         },
         {
-          "title": "Guide des éditions Harry Potter à l’occasion de la série HBO",
+          "title": "Bambu Lab P1S Combo : imprimante 3D à moins de 500 €",
           "bullets": [
-            "Une série HBO basée sur Harry Potter a été lancée",
-            "Le guide propose un panorama des différentes éditions du livre",
-            "Il vise les lecteurs souhaitant approfondir l’univers après la diffusion",
-            "Publié sur Numerama le 29 décembre 2026"
+            "La version Combo inclut l’AMS 2 Pro pour la gestion des matériaux",
+            "Le prix a été réduit de 50 € et se situe sous la barre des 500 €",
+            "Le modèle est présenté comme performant pour les utilisateurs avancés",
+            "L’offre est disponible en ligne avec livraison prévue sous quelques jours"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/pop-culture/2397249-harry-potter-la-serie-hbo-vous-donne-envie-de-lire-les-livres-voici-notre-guide-ultime-des-editions.html"
+              "url": "https://www.numerama.com/tech/2409847-bambu-lab-p1s-lexcellente-imprimante-3d-dans-sa-version-combo-avec-lams-2-pro-est-a-moins-de-500-e.html"
             }
           ]
         }
@@ -145,69 +160,39 @@
     },
     {
       "label": "Applications · no-code · automatisation",
-      "sujets": [
-        {
-          "title": "Meta dévoile Muse, un agent IA autonome",
-          "bullets": [
-            "Meta a présenté Muse, un agent d’intelligence artificielle autonome",
-            "Le système est conçu pour interagir et exécuter des tâches sans supervision humaine directe",
-            "L’annonce a été relayée par RTS le 29 décembre 2026",
-            "Le projet s’inscrit dans la stratégie d’automatisation de Meta"
-          ],
-          "sources": [
-            {
-              "name": "rts.ch",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTRfUFQwRVE3LVJJN2NOYzQxMlduZFVvVkZUTkZuQV9wY0JzdmhtSk92M2RiMkVRb2ZTVzRnbUh6Qmk0aFdWQ0pSUDJESXlObUtJc01Yc3ZHMTljeENzczdRc0dsSjFpUlhON2JsRGVrOHBxRWlwVmhYMDFnZzliWWlVU1JIaDZYdzJwVHJ4QllxR0NTcTZHbW04VWdocnY2dEM4Vnd1Ql83VVZnTS1mc1g4YUNzcU1xS3c?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "IA et automatisation redessinent le marché du travail à l’horizon 2032",
-          "bullets": [
-            "Une étude analyse l’impact de l’IA et de l’automatisation sur l’emploi futur",
-            "Les prévisions indiquent des transformations majeures d’ici 2032",
-            "Le rapport souligne à la fois des risques de suppression d’emplois et de création de nouveaux métiers",
-            "Publication de SNRTnews le 29 décembre 2026"
-          ],
-          "sources": [
-            {
-              "name": "SNRTnews",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNkZXcllYZ1Zmc09wTTA4SWpWV0VtU2RJM09YT1lteENRZGszYWNqZDVwY3pwTVlNZUx2MmRrdkwyZUtyNFU1d0pwQ2NjQlRxRTJzVHpjWUlsQ0JLSndqaEJOZnJzQTktTnJjY1hPUkhKck9rY0xOb0VZbjlvX2tDYzRWb1JDMWZjSUs3YkREb0FTYXlsY3V6ZmtPMVlwSTA2NlhlX29ZOGpHWFVxQUlJYVpPNnpmam9EbVp0dlVB?oc=5"
-            }
-          ]
-        }
-      ]
+      "sujets": [],
+      "note": "source indisponible ce matin"
     },
     {
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "Les meilleurs fichiers STL de 2026 sélectionnés par 3Dnatives",
+          "title": "EPFL reconfigure des structures imprimées en 3D post‑fabrication",
           "bullets": [
-            "Une compilation des fichiers STL les plus populaires de l’année a été publiée",
-            "Elle couvre divers domaines, du design à l’ingénierie",
-            "Le classement a été présenté sur 3Dnatives le 29 décembre 2026",
-            "Il s’agit d’une référence pour les makers et professionnels du secteur"
+            "Des chercheurs de l’EPFL modifient les géométries après impression",
+            "L’objectif est d’améliorer la résistance mécanique des lattices",
+            "La méthode combine impression additive et reconfiguration numérique",
+            "Les résultats ouvrent des perspectives pour l’architecture et l’aéronautique"
           ],
           "sources": [
             {
               "name": "3dnatives.com",
-              "url": "https://www.3dnatives.com/fichiers-stl-de-2026-29122026/"
+              "url": "https://www.3dnatives.com/epfl-materiaux-architectures-impression-3d-30122026/"
             }
           ]
         },
         {
-          "title": "INSPACE équipe Veltz de deux imprimantes 3D pour la recherche",
+          "title": "Bambu Lab P1S Combo rééditée sur flux RSS",
           "bullets": [
-            "Le fabricant INSPACE a choisi Veltz comme fournisseur",
-            "Deux imprimantes 3D seront destinées à des projets de recherche",
-            "L’accord a été annoncé le 29 décembre 2026",
-            "L’information provient d’un article de 3d adept"
+            "Le même modèle d’imprimante 3D est relayé via un flux RSS",
+            "L’article reprend les caractéristiques et le prix sous 500 €",
+            "Il souligne la disponibilité du produit en Europe",
+            "Le contenu confirme les informations déjà publiées sur Numerama"
           ],
           "sources": [
             {
-              "name": "3d adept",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lSGV5aWdEZ0p2R25ORERzQm9TQXJFTHJYY0hpOFBibjVscjN0MEYwUEU3U19hWGJFZU1LM3FkaHlLQ1Y1MkNrUDFveHZTU2FNZG5GVFd6NTBUelBLSlRmaTNzcXpkMHpuZmZneWE1clNSNC0xMHc?oc=5"
+              "name": "Numerama",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbk9sRnQzaUZjaUpUMVR0dXVXSHRhOTBZZ05kNGtFdXFQaVBYdXByMnF1SkFyNGlQWF9ya0k0RUxZVzdXUkdDOTI1dVJvSlNwWXdiN0xGcXh0dC1YaC0zOUppOTZ5MFJ4TDkzTFZ5dUhDUllYQ3hKTE81TXRWVHhMWjF1bHMxNXloWnRrX1NocEd5ZDlpYnhvMGF6LUl0TXlScEd5c0s4YjFPYTdSa3k1QUtKYjhUOVJvc010Yjd1T0xud0ZZdXVGSF85bVFFcV94Q0M4MHRCNUk?oc=5"
             }
           ]
         }
@@ -217,32 +202,32 @@
       "label": "À savoir · vie pratique",
       "sujets": [
         {
-          "title": "Taxe méconnue susceptible d’augmenter de 50 % en 2027",
+          "title": "Chèque énergie refusé : comment le faire accepter et récupérer la somme",
           "bullets": [
-            "Une taxe peu connue pourrait connaître une hausse de moitié l’an prochain",
-            "Le changement affecterait les contribuables à partir de 2027",
-            "Les détails fiscaux sont exposés dans un article de RMC",
-            "Publication le 29 décembre 2026"
+            "Le vendeur peut refuser le chèque énergie pour des raisons de conformité",
+            "Il faut fournir une facture détaillée et demander le remboursement au service client",
+            "Le consommateur peut saisir la DGCCRF en cas de litige persistant",
+            "Le processus de récupération peut prendre plusieurs semaines"
           ],
           "sources": [
             {
-              "name": "RMC",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMjc3UXh4V19HWnYzbkNpX1NYWmJtbzNhV2QzbEVIazg2VVQ0dGlfNHFpQll4Nkh3YkNuT2NfSGN2dldPVXc0VkI0VW9vVnM5dGphVWNWU1hmLUNUMmwxUXpFV2dCeGdFZ0IybUVFU1FxT29VVFY3NklJazJlRm8yN19meDB0X2FJY0lXLWdDYTJGUHMwUF9JeU8zR19FREFValVnSkwxa1pKcnliTnE1YXBCUWw2ZVUwdlgtWktQWnpSV25CSmlWenNSblE0TGFKMEd3QQ?oc=5"
+              "name": "Reda KOHEN",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaGhTMC1GUnZZRFBFeVN1NmFGdmg4SUNZckVpdFN1N1NNRHp5a3NIeVNQWE5xRG5hYkxXMU9BR0hGZ1BIRzlIUDVQSjI5QTlFRzJraF94b2NocjZHOGkyYTJwTVVoNk9oS2xFM1c0cDFIZk1pMlhXR2JTbEUwSy13bkRvYnlxN1BmeWhFb2R2LXVncXctU0NCMDZVVHhTeDU4ZEcwMkFQQWJTT0swSm5TalpTdmwxZkdXWXc?oc=5"
             }
           ]
         },
         {
-          "title": "Ce qui change au 1er janvier 2027 : retraites, impôts, gaz, santé",
+          "title": "Chèque énergie : certains bénéficiaires pourraient toucher deux fois l’aide",
           "bullets": [
-            "Un récapitulatif des principales réformes prévues pour 2027",
-            "Les sujets abordés incluent les retraites, la fiscalité, le gaz et la santé",
-            "L’article détaille les impacts pour les citoyens français",
-            "Publié par Notre Temps le 29 décembre 2026"
+            "Des cas de double versement ont été signalés dans plusieurs départements",
+            "Le dispositif de contrôle automatisé n’a pas détecté les doublons immédiatement",
+            "Les bénéficiaires concernés sont invités à rembourser le trop‑perçu",
+            "Le ministère de l’Économie prévoit de renforcer les vérifications"
           ],
           "sources": [
             {
               "name": "Notre Temps",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDNGYUV1VVdCUWtzaTlRUllMUFBCMUVhaDRxaHViNU1LOXdhLXVaODhNN29GVkhtbW1BbjZyYVkzb0RQeGZkd25xUEF4aWxfakJabDV2djBuaWVkUWxXaS1uYzRQM3hwVElVOHZ5WDM1QWEtYzFSM2VFRFdnYmRmeG1CT2lqMVlNUlVCTG9hVkMtMnFxTEV5bm42dnVnX3VacGF0WA?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWkVjN0xUSldJUTlpOXU5V3pRTXp6bVg4R3p5Z3BCUWV3TEZ4OGg0d0ZYOW1ERWZmWHRiWWZBdkZ6a1NYODUzTGJSdjFJemNDN2dDaEhrLUlrZmhHdFd5OFVIdGwtc29QRWNycThTVFFoZVJMaEQxZHdpWFNDMTFLekNhMWdrRGdRY3I0UW9PREdVUk9idWd5OFhKdE5vRTdxZDhIdmlfQzBTMkVjbDNfbUllYUhMaXh1VURFVTg4RDBabGdVYk1NenF2aWJBOUdnMFZpQXI0eGo4NW56SUs0aU9Wd1dxdUFVU3VudldRWUJ5djB2amJ2ZkE1N3d3ZEhYOHFnbVJhTQ?oc=5"
             }
           ]
         }
@@ -264,7 +249,7 @@
             "Actus du jour :",
             "📰 T.J. Watt estime que les problèmes en coulisses des Steelers ne s'améliorent pas (DAZN)",
             "📰 Pittsburgh Steelers - Carolina Panthers en direct - NFL : Football US Scores & Résultats - 27/12/2026 (Eurosport)",
-            "📰 Aaron Rodgers de retour chez les Pittsburgh Steelers ? (KarloBag.eu)"
+            "📰 Aaron Rodgers viré par les Pittsburgh Steelers en NFL après avoir critiqué son entraîneur (L'Équipe)"
           ],
           "sources": [
             {
@@ -280,8 +265,8 @@
               "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHR0d2Y0ZzNFMDdCbGM4WkdWMkZ3VHJmRmx5NnY2bTgtb1dZR3hKSXRIcEVxMTJyQ0FiZnVRVnhWT1RBcDlYdXJCc2Y5N2xCS3FpWDhaYnh5NXNjTDY5QzgzTHFRejczakJmMk1hUnhWNHJHOG1vVVA3eVhoZFY1alBGUG0tQ19zRG81bWhGNWo2S0lHTWwtN0dTNzJuNTZ4b2RjSHk5eEVkdw?oc=5"
             },
             {
-              "name": "KarloBag.eu",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHJxQ2ZJU0t1T3czckwycVhvUFZPQXF1X1ZSY2dQQmUwZ1NIR1NhOUcxLWVoZDVBd25meU0zQnFsTzVVbDVWMmFZTjdwbmF5b3BLYzNvdndYYkljck9CSjRPUTAwYksyZWJrWGlQOG9uNzN2MVRQRGZ2Zm1ubDRkX3dMbkJ6VlhPZjhKcDNMRkJKMm1oZlprWEdQMmNUN0h3al9na3JOMHR1alB1WXB0Y1dIRGZZUVU?oc=5"
+              "name": "L'Équipe",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdkZicy04c2FXclJ5Q3E4QVRtdFppaENLc0NzbmZQOVJNQVhsNEJ1MW02NnN6b2xvZ3hkWE5iUlN6bmlxTXlvbTRpV19HY3BLUTFxdlo0dmJvdWJPLWM2MW4yVVVuUGoyTzh1alpqX3R1MmoxN3UyRExOeEdIdmNjVC1Od1k5aVlUTUo1RUdMSFJaWnljRFkwMWxpeXJKS0RIWGJkRzcxSFdJV0ZVMUozcWRiQnNvWGhhZ3dtdkRGbjVkX25EMDdJUlQtSm1vRW9kendoclE5R3JnR093eFpqRVdvUE0?oc=5"
             }
           ]
         }
@@ -301,9 +286,9 @@
             "Ligue des champions : 3e de la phase de ligue (14 pts)",
             "Adversaire au classement : 10e de Ligue 1 (20 pts)",
             "Actus du jour :",
-            "📰 « Dégagez, c’est chez nous » : ambiance électrique en U13 lors d’un match entre le Paris Saint-Germain et le FC Barcelone (Ouest-France)",
-            "📰 Des jeunes du PSG provoquent un scandale dans un tournoi en Espagne (Foot Mercato)",
-            "📰 Football: les U13 du PSG éliminent les pépites du Barça et s'offrent un chambrage XXL après la qualification (RMC Sport)"
+            "📰 Transferts - Le PSG veut aller vite pour l'ailier Kenan Yildiz et pourrait proposer 100 millions d'euros à la Juventus Turin (Eurosport)",
+            "📰 PSG : Yildiz n'a pas demandé de bon de sortie à la Juventus (Foot01)",
+            "📰 Le PSG va dégainer une première offre XXL pour Kenan Yildiz ! (Foot Mercato)"
           ],
           "sources": [
             {
@@ -311,16 +296,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "Ouest-France",
-              "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxObHl1SVpQNTVuMHM5RVFNQ09rZWZPRk52TEwzSElIbzZ3dzU3ck9maVFrX2xWbGhBUUxVVVZRdlZhcmJWcTMtY3JzaTVJWnpmN3FLRjktdFhWbGh6NzhlYU5rMU9GeDF6TzZ4ZEhLcmRSZVpkeU9CUTBsQjctSHhNOVNmb2hKT1NkcGRENTVQX2NkS0wycDBHZzBvdDd5V2lUZE1mRGx3ZlVVTlhFd2VEVWE1TkFXa2RSdGh6TlNnMlNiU1Jpb25ET21DN2VvQi1MQXE2QTRsYUxNOEZNa0FNYmUtTi16ZDR5M05wWjNULUk0YWJvQnZFVXpxeHFRa1JSbEJ2eFlLdTY2cjVkb3JNT2pFbFZMY3VZV2ppZjdxQzBMMGRWV0RWZQ?oc=5"
+              "name": "Eurosport",
+              "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPOHdQU1pYTjVwYmMtMFA0eGdNQ29XSFpvR1RlZ2cxZUJkeEttN0FOVWJTb0xwTVk0b04xdkJpRk5ZZkthemxGOVIwVkszU2otUktMMjV0WE04NER6V2dMWWFmSFZLd0p2eGtockxCRXpSQTBoN3lFdjNhLTIwMUtFcUxRcVRiWjYxWlpjRnV3a1BhUkxFWlU1UjduNTIxRXBhbHEySVBaRE5INGpXbjlGdmtJQmFzVWNiLVM1SURuODYzUzBlQnNlbmI2TnA5c1pFVzU0dE9vbUJIZG45R0dsMHJXRmlDWmlPLVhVZ0JSSDZyZkJCODZ1dDBxbGhHby1MY1Q2S2JYdGg2YWxEX2hFWUJNQmlyZFkzMnlOVFBuOW5HMk11U3c?oc=5"
+            },
+            {
+              "name": "Foot01",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYWlTVlNfYUs2OUdHc2FpaFBsVEJ5Tl85X3dIRm5HRmZtVW1NRlh3eDVnWjlJR2lvTUFkdWo2RzRGbHdkOVFEQTlVN25oOVRObllLUmFzU0M3SDZSY09yNGtya3JQd3FOSjlvT196LWpaOFk1eFZ1Y2xaRFV6WXNNc2gySlZfaksxN3NPLTV3?oc=5"
             },
             {
               "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeU5zamUwZzFxc2lwRXBtazQyMUhiTEVOTmR0bWw0YWNUVUN5YzZFT2hDSlNiVDdsOWRpZUVsSlNTNmVYV2U1c1h3WVVNT3lpRlJJdHRrcUdXcE1zcVdpa3ZkaXAwRTB2MG5vQmtOOUk0MDFEUU9GUjVXREhpUmx1NV9sTzM4Vk1vTzVDOExZeHRmeWsxV200M3h0bTJxdlRkMXhjZ0xxZUJxQ2p1Q0RlVjZKb1otS0E?oc=5"
-            },
-            {
-              "name": "RMC Sport",
-              "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPblpSLU1OTjE3bXc3RllWSTJsLUdXTjVTMHIwd0ZxX3l3UDdsZnplaDhjbmhrWVczMzU3VzJPY0RnME1yUkpmR0J1OVA5Rl92UjV1T1NxbmZvNEhEUEs1aG9SQlhERE9kdkZ2ejhycjlvNEVldDBQV2NnaDRNSmdfUEZQUlZTa203UlFOMXhnVEVEUGlOdTRleldxZC0xTGxlNTg2aHZRN1RqV0thdHdFak5HR2VFclZuNElBdEJNRXpaMkZpOXlUc3dYa2lxQXBYcGl1RVNyNUZfMThiZzlOMkxnUWZaSmNNUnl4LVo3SWIwMUd0dkZKanI1QTktcXFhdmJlSkNSaDZWNGxBZXRISTU3UnU?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXJEME9KaVRGeTB3cG5vcnBUcGE1eVlhWmt4U3ZUQXVmRndQSHV5TFlWWUtvMXVKZkNVbkxTQnJ6ZHBLanFfNFFMcnJMRXVPamo2VmI4bnFUZVFkN3JmX3A4eGFsaTdiXzBZVUtKUnMtRnZZSzl3RktFV3loclg3Uk5oWFJoWXZ2bXMyZTdmZ3dDOFQwTHIzRjhKUzVJVVJxVlZFWEVRQ0xuckUw?oc=5"
             }
           ]
         }
@@ -332,9 +317,7 @@
         {
           "title": "Football américain à la télévision (heures de Paris)",
           "bullets": [
-            "Detroit Lions – New York Giants · 02h15 · beIN SPORTS 2 · direct",
-            "Detroit Lions – New York Giants · 13h30 · beIN SPORTS 1 · rediffusion",
-            "Detroit Lions – New York Giants · 20h30 · beIN SPORTS 3 · rediffusion"
+            "Detroit Lions – New York Giants · 22h45 · beIN SPORTS 3 · rediffusion"
           ],
           "sources": [
             {
