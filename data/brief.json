@@ -1,18 +1,18 @@
 {
-  "date_str": "Mercredi 30 décembre 2026",
+  "date_str": "Jeudi 31 décembre 2026",
   "audio_minutes": 11,
-  "read_minutes": 4,
+  "read_minutes": 10,
   "rubriques": [
     {
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Roger",
+          "title": "Aujourd'hui, on souhaite la fête : François Régis, Jean François, Régis et Sylvestre",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/30/12/2026/30-Decembre-2026.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/31/12/2026/31-Décembre-2026.html"
             }
           ]
         }
@@ -22,32 +22,107 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Présidentielle 2027 : contraintes liées aux nouvelles dates du scrutin",
+          "title": "Derniers vœux présidentiels d'Emmanuel Macron",
           "bullets": [
-            "Le calendrier du premier tour est avancé d’une semaine",
-            "Cette modification complique l’organisation logistique des bureaux de vote",
-            "Les partis doivent ajuster leurs campagnes électorales",
-            "Le Conseil constitutionnel doit valider le nouveau calendrier"
+            "Le chef de l'État s'adresse aux Français jeudi 31 décembre pour ses derniers vœux du quinquennat.",
+            "Cette allocution intervient dans un contexte de fin de mandat complexe pour le président sortant.",
+            "L'avenir politique d'Emmanuel Macron reste en suspens, ce dernier n'excluant pas de futures perspectives.",
+            "Ce discours constitue un rendez-vous traditionnel délicat de prise de parole face à la nation."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/30/presidentielle-2027-les-contraintes-que-creent-les-nouvelles-dates-du-scrutin_6826549_823448.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html"
             }
           ]
         },
         {
-          "title": "Logement, pierre angulaire du sentiment de déclassement en France",
+          "title": "Démission de Sabrina Roubache du gouvernement",
           "bullets": [
-            "Une enquête mesure le sentiment de déclassement à 4/10",
-            "Le coût du logement et les taux d’intérêt sont identifiés comme facteurs majeurs",
-            "Le phénomène touche surtout les ménages modestes",
-            "Il alimente un sentiment de relégation sociale"
+            "Sabrina Roubache a officiellement présenté sa démission de ses fonctions ministérielles.",
+            "Elle exerçait la charge de ministre déléguée chargée de l'apprentissage.",
+            "Dans son courrier de départ, elle exprime sa reconnaissance au chef de l'État pour la confiance accordée.",
+            "L'ancienne ministre a indiqué vouloir retourner à ses activités professionnelles dans la vie civile."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/societe/article/2026/12/30/la-france-a-l-heure-du-declassement-le-logement-pierre-angulaire-du-sentiment-de-relegation_6826485_3224.html"
+              "url": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html"
+            }
+          ]
+        },
+        {
+          "title": "Indemnisation des essais nucléaires : loi validée par les Sages",
+          "bullets": [
+            "Le Conseil constitutionnel a validé la majeure partie de la nouvelle loi sur les essais nucléaires.",
+            "Le texte prévoit d'élargir significativement l'indemnisation des victimes des essais français.",
+            "Les Sages ont notamment retenu le principe d'une présomption incontestable d'exposition.",
+            "Cette mesure spécifique constituait pourtant l'un des points les plus contestés par le gouvernement."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html"
+            }
+          ]
+        },
+        {
+          "title": "Didier Lallement nommé expert à la commission sur les émeutes",
+          "bullets": [
+            "L'ancien préfet de police de Paris rejoint la commission de qualification des émeutes en tant qu'expert.",
+            "Sa méthode de maintien de l'ordre lors des manifestations parisiennes avait fait l'objet de fortes contestations.",
+            "L'ex-haut fonctionnaire est parallèlement visé par deux informations judiciaires distinctes.",
+            "Cette nomination relance les débats sur le rôle et le profil des membres de cette commission."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/societe/article/2026/12/30/didier-lallement-ancien-prefet-de-police-de-paris-siegera-en-tant-qu-expert-a-la-commission-de-qualification-des-emeutes_6826642_3224.html"
+            }
+          ]
+        },
+        {
+          "title": "Budget 2027 : publication des textes définitifs validés",
+          "bullets": [
+            "Le Conseil constitutionnel a achevé l'examen du projet de loi de finances pour 2027.",
+            "Les mesures portent sur les indemnités de licenciement, contrats solaires et arrêts de travail.",
+            "Des ajustements notables concernent aussi les donations financières et le prêt à taux zéro.",
+            "Le texte finalise également la mise en place d'un mécanisme de taxe sur les rendez-vous médicaux non honorés."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/budget-2027-que-contiennent-les-textes-definitifs-apres-leur-passage-par-le-conseil-constitutionnel-le-detail-mesure-par-mesure_6822890_4355771.html"
+            }
+          ]
+        },
+        {
+          "title": "Le recul scientifique français mis en évidence",
+          "bullets": [
+            "La production scientifique française montre une nette baisse au classement mondial de publication.",
+            "En nombre d'articles publiés, la France est passée du 6e au 13e rang entre 2005 et 2024.",
+            "La communauté des chercheurs pointe les difficultés structurelles et budgétaires actuelles.",
+            "Les professionnels de la recherche appellent à une dynamique nouvelle pour enrayer ce recul."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/sciences/article/2026/12/31/la-france-a-l-heure-du-declassement-les-scientifiques-a-la-recherche-d-un-nouveau-souffle_6826879_1650684.html"
+            }
+          ]
+        },
+        {
+          "title": "Entrée au musée des slogans des manifestations lycéennes",
+          "bullets": [
+            "Des pancartes et banderoles des mouvements lycéens rejoignent les fonds patrimoniaux.",
+            "Le Musée de l'histoire vivante, situé à Montreuil, a collecté ces pièces militantes.",
+            "Les slogans sur carton illustrent les revendications et l'imagerie politique de l'automne.",
+            "Cette conservation documente l'évolution des formes d'expression et de contestation de la jeunesse."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/31/bismillah-c-est-les-tenebres-du-balai-les-fachos-a-montreuil-la-deuxieme-vie-des-pancartes-du-mouvement-lyceen_6826854_4500055.html"
             }
           ]
         }
@@ -57,32 +132,96 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Corée du Sud accuse la Corée du Nord d’un vol de 7 milliards $ en cryptomonnaies",
+          "title": "Tensions à Cuba après des frappes américaines",
           "bullets": [
-            "Sécurité sud-coréenne affirme que le Nord a détourné 7 milliards de dollars numériques en 2026",
-            "Le piratage viserait des plateformes d’échange majeures",
-            "Le FBI a déjà lié Pyongyang à d’autres cyber‑attaques",
-            "Cette affaire pourrait entraîner de nouvelles sanctions internationales"
+            "Plusieurs figures de la dissidence ont été appréhendées sur le territoire cubain.",
+            "Ces vagues d'arrestations font suite aux bombardements américains menés sur La Havane le 28 décembre.",
+            "Le président Miguel Diaz-Canel a publiquement lancé un appel à résister face à Washington.",
+            "La crise et les accusations mutuelles se sont rapidement déplacées devant l'enceinte de l'ONU."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/31/a-cuba-des-opposants-interpelles-tandis-que-miguel-diaz-canel-appelle-a-resister-a-washington_6826947_3210.html"
+            },
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/idees/article/2026/12/31/l-attaque-americaine-contre-cuba-est-une-parfaite-illustration-de-l-effondrement-de-l-ordre-international-et-de-l-hypocrisie-de-ses-acteurs_6826785_3232.html"
             }
           ]
         },
         {
-          "title": "Elizabeth Holmes et l’escroquerie Theranos expliquée en trois minutes",
+          "title": "Méfiance européenne en Bulgarie et en Roumanie",
           "bullets": [
-            "Vidéo de compréhension résume l’affaire Theranos et la fraude de la fondatrice",
-            "Holmes promettait des analyses sanguines révolutionnaires qui n’existaient pas",
-            "Le scandale a conduit à la condamnation de Holmes et à la fermeture de l’entreprise",
-            "Le contenu vise à vulgariser les mécanismes de l’escroquerie dans la Silicon Valley"
+            "Vingt ans après l'adhésion de 2007, les populations expriment un fort ressentiment.",
+            "Une majorité d'habitants s'estiment considérés comme des citoyens européens de seconde zone.",
+            "Les deux pays font face à une progression notable des courants eurosceptiques.",
+            "Ce désenchantement questionne les effets de l'intégration au sein de l'Union européenne."
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/30/you-can-see-everything-comment-elizabeth-holmes-a-monte-l-une-des-plus-grandes-escroqueries-de-la-silicon-valley-comprendre-en-trois-minutes_6826559_6176282.html"
+              "url": "https://www.lemonde.fr/international/article/2026/12/31/les-bulgares-et-les-roumains-se-voient-comme-des-citoyens-europeens-de-seconde-zone-vingt-ans-apres-leur-entree-dans-l-ue_6826852_3210.html"
+            }
+          ]
+        },
+        {
+          "title": "Baltes : cohésion renforcée face à la pression russe",
+          "bullets": [
+            "La pression exercée par Moscou resserre les liens au sein des sociétés baltes.",
+            "La propagande russe tente principalement d'influencer les populations russophones de Lettonie et d'Estonie.",
+            "Cette stratégie d'ingérence produit un renforcement de la solidarité nationale locale.",
+            "La situation sécuritaire régionale demeure sous étroite vigilance des autorités."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/international/article/2026/12/31/dans-les-etats-baltes-la-menace-russe-soude-de-plus-en-plus-les-societes_6826783_3210.html"
+            }
+          ]
+        },
+        {
+          "title": "Essor des infrastructures d'IA à Ulanqab en Chine",
+          "bullets": [
+            "La ville d'Ulanqab, en Mongolie-Intérieure, s'affirme comme pôle chinois des centres de données.",
+            "Le climat frais et les tarifs d'électricité locaux favorisent le déploiement massif de serveurs.",
+            "La proximité géographique relative avec Pékin constitue un atout stratégique pour le réseau.",
+            "Le secteur technologique y concentre d'importants investissements dédiés à l'intelligence artificielle."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html"
+            }
+          ]
+        },
+        {
+          "title": "Crans-Montana : tentative de relance après l'incendie meurtrier",
+          "bullets": [
+            "La station du Valais tente de redresser son image un an après un drame sans précédent.",
+            "L'incendie du bar Le Constellation avait provoqué la mort de 41 personnes et fait plus de 100 blessés.",
+            "La collectivité suisse subit une forte baisse de sa fréquentation touristique.",
+            "Les acteurs locaux s'efforcent de relancer l'activité économique tout en respectant le deuil."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/international/article/2026/12/31/un-an-apres-le-tragique-incendie-de-crans-montana-la-station-suisse-tente-de-reparer-son-image-nous-n-oublions-rien-mais-nous-ne-pouvons-pas-arreter-de-vivre_6826782_3210.html"
+            }
+          ]
+        },
+        {
+          "title": "Ralentissement d'activité de fin d'année en Afrique du Sud",
+          "bullets": [
+            "Le mois de décembre impose un rythme particulier dans les grands centres sud-africains.",
+            "La capitale connaît un apaisement notable avec le départ en vacances des habitants.",
+            "D'importants flux de mobilité interne traversent l'ensemble du territoire à cette période.",
+            "Ce climat festif et détendu marque traditionnellement la clôture de l'année civile."
+          ],
+          "sources": [
+            {
+              "name": "lemonde.fr",
+              "url": "https://www.lemonde.fr/afrique/article/2026/12/31/decembre-le-mois-du-carpe-diem-en-afrique-du-sud_6826784_3212.html"
             }
           ]
         }
@@ -92,32 +231,96 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Haute‑Saône : fin des restrictions d’usage de l’eau",
+          "title": "Lycée Les Haberges : reprise après une fermeture brutale",
           "bullets": [
-            "Le préfet a levé les mesures limitant la consommation d’eau",
-            "Cette décision suit l’amélioration des réserves hydriques",
-            "Les agriculteurs et les usagers domestiques retrouvent un usage normal",
-            "Le conseil départemental surveillera les prochains indicateurs de sécheresse"
-          ],
-          "sources": [
-            {
-              "name": "Le Trois",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdnByd0FUZjlpQl8zaG5CRl9kLU9hLTRyeldqNWJlX05QUTY1QWFsQnhseDhDQ1NubEtnN1Rvb19WSTRzdDk2WXpEc1Q5NHZubWtuaWZWSmRCS2s4aE9rdTlqMWdXd0VKS1dpR1hPclV6Z2M2TVI1LTBhZEFEd2ZXOElycHhhM25wRkdaV1JrRXBIb0Q1RlBodFRTb3R1VVhNUXlHQjlhcTRQZw?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Vesoul : rassemblement de solidarité avec Cuba devant la préfecture",
-          "bullets": [
-            "Un rassemblement est prévu mardi à 17 h devant la préfecture de Vesoul",
-            "Les manifestants expriment leur soutien au peuple cubain",
-            "L’événement est organisé par des associations locales",
-            "Aucune mesure de sécurité exceptionnelle n’a été annoncée"
+            "L'établissement scolaire Les Haberges avait dû fermer ses portes du jour au lendemain en mai.",
+            "Les équipes pédagogiques et les élèves tirent un bilan résilient de cette période perturbée.",
+            "Les structures administratives et scolaires sont parvenues à maintenir la continuité éducative.",
+            "La communauté scolaire aborde l'avenir avec une organisation consolidée."
           ],
           "sources": [
             {
               "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeGpUX0QzMEdJU1hTeHZHcDhHVmdoNWhLR3pqOXNIUGNidWVvOEhlQVE1Vy1LRXlia0doOU5vLW1XdnZPd1dzNHljcG1HZ0tGUjBrQzdrUnJveHNwbGJia3J4Y0RRa1B3VkJpVTJ1aGhJNmE1aEtncTJLQnR5VmhqLVlNLU9rRUNLN2NQUHYyaGVSUloxcXFRNC1TMS02OG9fbEt2bXA0OEVKVzZWeXZMcU5oN0dHRV9ZdHhEbkYyZTZBSU5hWXNYRndJTkI5VUhQMGc?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVkNEeWVuNlNOaEVqOGp6MDNfRG80U2paZE9sZFdVdHNrUl9lMV9hSFVUNlBVdDkzUlZqUmVhU3dZT2hrd1h2a28wSVpXZTdZUzBoNWJORzhLU3JfdXpjX0pZaVYtODFUSUVCM09tUXUwWk9ITU5NbFRpNmpWMEpNdFZZMVEtS2toZmt0SEFVeGlWWEdlVEIzdURzVEtTX3E2TjIxTlpfNmRZeThVSjRudmVLRzZjTG9PMExoLWFFTnFNdlIzbVdoR3BVY3cyamREN25ydmN5c3hkQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Haute-Saône : recyclage écologique des sapins par des chèvres",
+          "bullets": [
+            "Des éleveurs de Haute-Saône utilisent des sapins de Noël pour nourrir leurs troupeaux de chèvres.",
+            "Les animaux consomment les aiguilles avec appétit, offrant un débouché utile aux résineux.",
+            "Cette démarche permet de valoriser les déchets végétaux après les fêtes de fin d'année.",
+            "L'initiative s'inscrit dans un cadre de circuit court et de réduction des résidus."
+          ],
+          "sources": [
+            {
+              "name": "ici.fr",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYXg2V09SMFkzSDRRZ0hQNVk5VWFqTl9XZHFFSkh1dTBEcWpNazM0TUhVM3pLZ2FtdUlEaXBqWXgtb2NjWXExbFduZ0lzRzNWRXFxSmZSc3dYbDlwSmk1dlhuS0hiNXFGNFdPUUhlc0hqQlpadzNaM0xYeGVsQVZRMTFCdHZZbE8tNmNxb193V2RqSUZXZzBoQ2tlTXdWV042MzA3RkYxajJxTV96eUF5TGVJQkd1Z1RqUXgzdkRlRk1KblVJalcwa3NzMHdGYjNZTEE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Parcours d'une bécasse suisse observée en Haute-Saône",
+          "bullets": [
+            "Un spécimen de bécasse des bois bagué en Suisse a été retrouvé en Haute-Saône.",
+            "L'oiseau a refait son apparition 404 jours après l'enregistrement initial de son suivi.",
+            "Cette observation fournit des informations utiles aux spécialistes des flux de migration.",
+            "Le suivi par bague confirme les axes de déplacement aviaire entre l'arc alpin et la région."
+          ],
+          "sources": [
+            {
+              "name": "France 3 Régions",
+              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNTQxdm0zQllSLTY5RDZmVnhlbTZxT3hCUlVla25ZaXBidXk2TUJNR0N2cmFWOFQ1NEtXZTRYN2NPb0VRN0xPUVJUb3luc0lyRHBoSXhOQUNuT1pndjhWYUh1c0FvelhuWFNBUXlvbnhLX041dDF4ZVBsUXc0U2NzSjlsbWpaaEh1RDVmNVVDMF9zTE9PSjFTdEhwcGw0bDFiU3dWLVlFc25QV09zNTgxS2FVU3VIWVJWMnp2UC1zZlN3TjFabEhRXzRDNnk1TVduZTNlXzdZdUFXdGg4YzZuM2RDTGVSMUMyeXZvSjJ0UG00dGs?oc=5"
+            },
+            {
+              "name": "Chasse Passion",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQV29FdXJlTlJudVgwWjZ5OEFoNC1uQUNDZ2tBbGJ0aHc3dkRHM2x2ZS1LX0VpdkVOejl2QWwySS1sZndiczZ6VWh0WFE0Ukw2MzJESVlMYUlwUnhRODZaU3ZiTDdCR05IbU1uMm9FdmN1VDVOU2MtcEJsRE9hV2pISnBWN3pBcU1LclBSLXVzLWR6RGN0dmxLM3k2WXJ2T2FXYW1zNHUyZVBvUzh6VkR6SERPd1FMUjdrdG9xTkRWNl9JdzMxTVZkbFpMN1BtMFhZa09aaS1mel96elA2eEc1ZGoteU9sQ2tfdlE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Déménagement du centre Capa’Santé à Vaivre-et-Montoille",
+          "bullets": [
+            "L'organisme Capa’Santé quitte ses locaux historiques basés à Vesoul.",
+            "La structure effectue sa réinstallation sur la commune de Vaivre-et-Montoille.",
+            "Ce changement de site opérationnel est planifié pour la rentrée d'activité.",
+            "Le déménagement vise à adapter les infrastructures aux besoins d'accueil des usagers."
+          ],
+          "sources": [
+            {
+              "name": "L'Est Républicain",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFZ6TkRLUms3azVZdlQ1dVBscVZqZ3Mzc0VHaFJwRlRQc3VIQkk0T2U2dHRtbG5YX0JxZWU4eFc0OXV5UkFZN3NfWmc4dEhKOHkyY1hkcHoyZE56ZDlHdkJJTHZ0T1pJMThRZEJiY1ZlOVRrMkdnUlFtZGlxYmQyNjBURDA4dWJEWXBqUHBKRDhnNTNjVldDWjM2SHpkT3hMNkptV1hzRUtSNS1kMGZKS0FyR0ZzWTJwamFyNDVscVYxNGM?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Podcast sur la mémoire familiale au CLAS de Vesoul",
+          "bullets": [
+            "Des enfants accueillis au contrat local d'accompagnement à la scolarité (CLAS) ont conçu un projet audio.",
+            "Les participants partagent et racontent leurs origines familiales au micro.",
+            "L'action d'expression a été menée dans le cadre des activités éducatives vésuliennes.",
+            "Le format podcast a servi d'outil pédagogique pour travailler la transmission orale."
+          ],
+          "sources": [
+            {
+              "name": "Bondy Blog",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQlR1Z0dmeTd5TXl6OXlxVk1MUEJRbDN1NU9WQS0zbzNtd2gtdUh1dWtlTHVvWU95Wndma0U3ZkJJcG1GdW9hMExBSmFBWlp3UlVkM2YzWF9UWnIxTkZkdGRBVnZ0dnduZUdRNHo1eGZfV1E5SkZ1c2taNTUtZER1dXpVdGQ1QXF5MVNDYTR4YU1sUlF4QTFDcWd6OC1sejRveVVtanZLeVRuSzViSkxoSg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Ascension de la handballeuse Laura Glauser en Haute-Saône",
+          "bullets": [
+            "Un éclairage est porté sur la trajectoire sportive de la gardienne tricolore Laura Glauser.",
+            "La joueuse a débuté sa pratique au sein du club départemental HBC Val de Saône.",
+            "Elle est désormais installée au plus haut niveau de la scène européenne du handball féminin.",
+            "Son parcours met en valeur le rôle formateur des associations sportives locales."
+          ],
+          "sources": [
+            {
+              "name": "Les Affiches de la Haute-Saône",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMHhNd0RhTWxmOWJqcDEwMV9pcnNhbkRqZnZDZUx4ZnFudGdTMVB1OWlvSVdVbWdyVWF1LVV1blAtSHBFRGk0WjQ3ZHNXQVFnUDlvQldTYkM3c1JBb0hCUkNBazIzTEprM3o2b2FWOHh2SF9ZUVY1MGV4QU1OclpVWWdKcEZfR21LTWR2d1U0WFRKQkRrN1d0SWZqdTM1amFiWkFXQ1FnTWJ0SnlOTEFrMGdEb09kY3g0WnlR?oc=5"
             }
           ]
         }
@@ -127,32 +330,66 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "MKBHD teste le Tesla Cybercab et relève ses limites",
+          "title": "Un anonyme soumet 18 millions de lignes de calculs mathématiques",
           "bullets": [
-            "Le YouTuber Marques Brownlee teste le prototype de taxi autonome à Austin",
-            "Il constate que le véhicule ne gère pas encore les autoroutes, la pluie ni le grand froid",
-            "Les performances en ville sont jugées satisfaisantes",
-            "Les observations soulignent les défis restants pour la commercialisation"
+            "Une contribution anonyme prétend résoudre un problème majeur de l'unification mathématique.",
+            "Le document soumis représente un volume de 18 millions de lignes d'instructions.",
+            "Les vérifications automatiques lancées par ordinateur n'ont pour le moment détecté aucune anomalie.",
+            "La communauté scientifique examine cette proposition liée à un problème complexe vieux de soixante ans."
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/vroom/2409989-pas-dautoroute-ni-de-pluie-ou-de-grand-froid-mkbhd-teste-son-tesla-cybercab-et-pointe-ses-limites.html"
+              "url": "https://www.numerama.com/tech/2410587-un-anonyme-affirme-avoir-resolu-une-partie-de-la-grande-unification-des-maths-et-les-ordinateurs-nont-trouve-aucune-erreur-pour-linstant.html"
             }
           ]
         },
         {
-          "title": "Bambu Lab P1S Combo : imprimante 3D à moins de 500 €",
+          "title": "Disparités européennes face au déploiement du Tesla FSD",
           "bullets": [
-            "La version Combo inclut l’AMS 2 Pro pour la gestion des matériaux",
-            "Le prix a été réduit de 50 € et se situe sous la barre des 500 €",
-            "Le modèle est présenté comme performant pour les utilisateurs avancés",
-            "L’offre est disponible en ligne avec livraison prévue sous quelques jours"
+            "Le système de conduite autonome de Tesla est désormais autorisé dans 23 pays à travers le monde.",
+            "Bien qu'ayant émis un vote favorable au niveau de l'UE, la France reporte encore l'activation du service.",
+            "De son côté, l'Autriche a choisi d'interdire l'option sur ses routes malgré un accord communautaire.",
+            "Le cadre légal et sécuritaire autour du logiciel FSD reste contrasté au sein de l'Union."
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/tech/2409847-bambu-lab-p1s-lexcellente-imprimante-3d-dans-sa-version-combo-avec-lams-2-pro-est-a-moins-de-500-e.html"
+              "url": "https://www.numerama.com/vroom/2272643-voici-tous-les-pays-ou-est-disponible-le-tesla-fsd-toujours-pas-en-france.html"
+            },
+            {
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/vroom/2410349-lautriche-a-vote-pour-le-tesla-fsd-en-europe-mais-linterdit-quand-meme-sur-ses-routes.html"
+            }
+          ]
+        },
+        {
+          "title": "Cyberattaques en série : le gouvernement appelle à la résilience",
+          "bullets": [
+            "Plusieurs plateformes informatiques du secteur public subissent des coupures d'accès temporaires.",
+            "Ces indisponibilités font suite à des cyberattaques constatées ou à des mesures préventives.",
+            "Le Premier ministre Sébastien Lecornu a pris la parole le 30 décembre pour justifier les interruptions.",
+            "Les usagers sont invités à accepter ces phases de maintenance pour sécuriser l'infrastructure."
+          ],
+          "sources": [
+            {
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/cyberguerre/2410413-il-faudra-encore-accepter-ces-interruptions-apres-les-piratages-en-serie-sebastien-lecornu-demande-aux-francais-de-shabituer-aux-sites-en-maintenance.html"
+            }
+          ]
+        },
+        {
+          "title": "Recherche sur les mécanismes d'auto-réparation du béton ancien",
+          "bullets": [
+            "Des ingénieurs étudient un édifice belge centenaire capable de combler spontanément ses fissures.",
+            "Certains mélanges de béton présentent des propriétés d'auto-cicatrisation structurelle sans intervention.",
+            "Les réactions physico-chimiques à l'origine de ce processus font l'objet d'analyses approfondies.",
+            "Cette étude vise à améliorer la durabilité des futurs matériaux de construction."
+          ],
+          "sources": [
+            {
+              "name": "numerama.com",
+              "url": "https://www.numerama.com/sciences/2410243-ce-batiment-belge-a-plus-dun-siecle-et-il-referme-ses-fissures-tout-seul.html"
             }
           ]
         }
@@ -160,74 +397,114 @@
     },
     {
       "label": "Applications · no-code · automatisation",
-      "sujets": [],
-      "note": "source indisponible ce matin"
-    },
-    {
-      "label": "Impression 3D",
       "sujets": [
         {
-          "title": "EPFL reconfigure des structures imprimées en 3D post‑fabrication",
+          "title": "Samsung lance l'agent SPICA pour sa bureautique interne",
           "bullets": [
-            "Des chercheurs de l’EPFL modifient les géométries après impression",
-            "L’objectif est d’améliorer la résistance mécanique des lattices",
-            "La méthode combine impression additive et reconfiguration numérique",
-            "Les résultats ouvrent des perspectives pour l’architecture et l’aéronautique"
+            "L'entreprise coréenne Samsung accélère son virage vers l'automatisation interne du travail.",
+            "Le groupe commence le déploiement d'un agent d'intelligence artificielle baptisé SPICA.",
+            "L'outil est conçu pour assister les collaborateurs dans leurs tâches administratives et bureautiques.",
+            "Cette application concrète illustre l'intégration croissante des assistants IA au sein des entreprises."
           ],
           "sources": [
             {
-              "name": "3dnatives.com",
-              "url": "https://www.3dnatives.com/epfl-materiaux-architectures-impression-3d-30122026/"
+              "name": "Linformatique.org",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVm4tV3k5d29tYVN0Sk1iTTZ4WnB4V1hKR3FYcGRMdmJQVWZrSlFrc1RNc3BlSld2MmRtVnd4ZlhMcXZkRGpfdE94Y2VpT2FNTjR2elp6WFNtSmJlRGJlOE5pNXVfYTZ4RFNEU2hpYmhoTHNXRExTa3dQOG9rMmRfRFBMaw?oc=5"
             }
           ]
         },
         {
-          "title": "Bambu Lab P1S Combo rééditée sur flux RSS",
+          "title": "Acquisition stratégique de Hetwin par DeLaval",
           "bullets": [
-            "Le même modèle d’imprimante 3D est relayé via un flux RSS",
-            "L’article reprend les caractéristiques et le prix sous 500 €",
-            "Il souligne la disponibilité du produit en Europe",
-            "Le contenu confirme les informations déjà publiées sur Numerama"
+            "Le constructeur DeLaval annonce le rachat de l'entreprise technologique Hetwin.",
+            "L'opération vise à consolider son catalogue de solutions d'automatisation des exploitations.",
+            "Hetwin développe des technologies dédiées aux tâches automatisées pour l'élevage.",
+            "Cette transaction confirme la tendance à la mécanisation robotique et logicielle du secteur."
           ],
           "sources": [
             {
-              "name": "Numerama",
-              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbk9sRnQzaUZjaUpUMVR0dXVXSHRhOTBZZ05kNGtFdXFQaVBYdXByMnF1SkFyNGlQWF9ya0k0RUxZVzdXUkdDOTI1dVJvSlNwWXdiN0xGcXh0dC1YaC0zOUppOTZ5MFJ4TDkzTFZ5dUhDUllYQ3hKTE81TXRWVHhMWjF1bHMxNXloWnRrX1NocEd5ZDlpYnhvMGF6LUl0TXlScEd5c0s4YjFPYTdSa3k1QUtKYjhUOVJvc010Yjd1T0xud0ZZdXVGSF85bVFFcV94Q0M4MHRCNUk?oc=5"
+              "name": "PLM magazine",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWpqaC1SNDhVYTJPeFl0RlgwQ0liTGRibnkxclFpaTJoano4RWM5eVVzTkdXbjk1ZHp3UGpuVjVXTVlZT3Viam5USlRwT0thdVdlR3F2Y2RPZWwwX0NUcVFrWGYxNWU1MjhfdldXVEdBMmVaR3JDZmhDVHZjanViQTdadGU4SDNsWDFRODZLbE81X0RGWkV2UTI1ZFpURVU1S1Qtall1NTBxNlIwSlVLT2dR?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Gouvernance RGPD pour les agents IA sur messageries d'équipe",
+          "bullets": [
+            "L'intégration d'agents IA dans les flux collaboratifs soulève de nouveaux impératifs juridiques.",
+            "Le déploiement sur les canaux de communication interne nécessite une revue de conformité RGPD.",
+            "Les flux de données personnelles partagées entre utilisateurs et bots doivent être tracés.",
+            "Des recommandations techniques précisent l'encadrement des droits d'accès aux échanges."
+          ],
+          "sources": [
+            {
+              "name": "dpo partage",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UTGtqQTgzazdiUHB0SmtqSFdWRFZ0Z1hUQVlTbDQ2M1pBUjRNRXpuYU04cC1VSmJwV0IzZ2hQVGpTYmVGSXhBR1dqUG1kM1ZrSEdyWEN1QzVuRnRvMU5WYnlqRkRZVDdwQk40Tk9obFk4aWhKcERuVGsxOFc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Débats éthiques sur l'automatisation algorithmique du recrutement",
+          "bullets": [
+            "Les plateformes de recrutement s'appuient massivement sur des algorithmes de tri automatisé.",
+            "Des observateurs alertent sur les dérives potentielles d'une déshumanisation des candidatures.",
+            "L'usage exclusif de critères statistiques pose la question des biais de sélection à l'embauche.",
+            "Les professionnels appellent à maintenir un contrôle humain face aux décisions automatisées."
+          ],
+          "sources": [
+            {
+              "name": "Mediavenir",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeFVwSnFtX0JNZmRPTHdxU3pNc2VTNnRSUk1rVGJsdEkwN0dNQ1JyVjFRekJ3cUVHckVoRWtfbjZwNldMSWw0NkJxc1pOclZ0OG5JQ1NLWDFnU1J5SXZlRDhhRV81dnhpWG1tRTdoeEcxMFFzY1lueGhJMXhIa3BNejY1OWVXOXdWb2pyMHNFMFZvRjVIR2N0c2ZGLWxCQ0FOTG43VA?oc=5"
             }
           ]
         }
       ]
     },
     {
-      "label": "À savoir · vie pratique",
+      "label": "Impression 3D",
       "sujets": [
         {
-          "title": "Chèque énergie refusé : comment le faire accepter et récupérer la somme",
+          "title": "La technologie T200 de Sailong sélectionnée en Chine",
           "bullets": [
-            "Le vendeur peut refuser le chèque énergie pour des raisons de conformité",
-            "Il faut fournir une facture détaillée et demander le remboursement au service client",
-            "Le consommateur peut saisir la DGCCRF en cas de litige persistant",
-            "Le processus de récupération peut prendre plusieurs semaines"
+            "L'imprimante 3D métallique T200 a franchi l'étape de présélection d'un programme d'équipements.",
+            "Le projet est encadré par les autorités industrielles régionales du Shaanxi.",
+            "Sailong développe des matériels de fabrication additive orientés vers les alliages métalliques.",
+            "Ce choix valide la maturité des procédés d'impression par frittage pour l'industrie lourde."
           ],
           "sources": [
             {
-              "name": "Reda KOHEN",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaGhTMC1GUnZZRFBFeVN1NmFGdmg4SUNZckVpdFN1N1NNRHp5a3NIeVNQWE5xRG5hYkxXMU9BR0hGZ1BIRzlIUDVQSjI5QTlFRzJraF94b2NocjZHOGkyYTJwTVVoNk9oS2xFM1c0cDFIZk1pMlhXR2JTbEUwSy13bkRvYnlxN1BmeWhFb2R2LXVncXctU0NCMDZVVHhTeDU4ZEcwMkFQQWJTT0swSm5TalpTdmwxZkdXWXc?oc=5"
+              "name": "3D Adept",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vbFY1eEtnZlhvOHVkbzhVODB5WWtOVEluSW9tWThKc2QtMWp4SWZEMDdQZHZTZGxtX3ZaTnB1Ynp3T3dGVzFQUlZLX3Y1bktpMFh1T20yRTRRY2tCZnZZQjJqLXZ2UnFmY3VzRXltczBEaWtsWTl2dVFqVGt4ajA?oc=5"
             }
           ]
         },
         {
-          "title": "Chèque énergie : certains bénéficiaires pourraient toucher deux fois l’aide",
+          "title": "Avancée médicale majeure en bio-impression musculaire",
           "bullets": [
-            "Des cas de double versement ont été signalés dans plusieurs départements",
-            "Le dispositif de contrôle automatisé n’a pas détecté les doublons immédiatement",
-            "Les bénéficiaires concernés sont invités à rembourser le trop‑perçu",
-            "Le ministère de l’Économie prévoit de renforcer les vérifications"
+            "Des chercheurs ont réalisé une étape clé pour la création de tissus musculaires fonctionnels.",
+            "Le procédé repose sur la production séparée du muscle et de ses réseaux vasculaires en 3D.",
+            "L'assemblage des deux structures permet de garantir la viabilité et l'oxygénation cellulaire.",
+            "Cette technique ouvre des perspectives thérapeutiques directes pour la reconstruction musculaire."
           ],
           "sources": [
             {
-              "name": "Notre Temps",
-              "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWkVjN0xUSldJUTlpOXU5V3pRTXp6bVg4R3p5Z3BCUWV3TEZ4OGg0d0ZYOW1ERWZmWHRiWWZBdkZ6a1NYODUzTGJSdjFJemNDN2dDaEhrLUlrZmhHdFd5OFVIdGwtc29QRWNycThTVFFoZVJMaEQxZHdpWFNDMTFLekNhMWdrRGdRY3I0UW9PREdVUk9idWd5OFhKdE5vRTdxZDhIdmlfQzBTMkVjbDNfbUllYUhMaXh1VURFVTg4RDBabGdVYk1NenF2aWJBOUdnMFZpQXI0eGo4NW56SUs0aU9Wd1dxdUFVU3VudldRWUJ5djB2amJ2ZkE1N3d3ZEhYOHFnbVJhTQ?oc=5"
+              "name": "Head Topics",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY1lxN2xJal9ITnNKR2RGaFNmbDNDOGlNT0dpcU00cFRUNHAtYklIVzlieGEtUi1OektqVUh4MVRua19DdkNwZTBMNkQ3d2d2OVozMGZPNWtOMU9MVzB1a1VDME5RUWJzWEdDeno1ek9CZW1aRTRPN1pnYUZZRFlsMzBnZXoxeUFlUVcwUG9vYkk?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Transformation numérique locale vers la 3D à Saint-Marcel",
+          "bullets": [
+            "Le parcours de reconversion d'Anthony Dussaillant illustre la vitalité des services 3D artisanaux.",
+            "L'entrepreneur a opéré une mutation d'activité axée sur la fabrication numérique de pièces.",
+            "La structure répond à des commandes de prototypage et de petites séries pour les acteurs locaux.",
+            "L'initiative s'inscrit dans la diffusion progressive de la micro-industrie dans les territoires."
+          ],
+          "sources": [
+            {
+              "name": "Le JSL",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRGtCaTNZQVVHczFsNkFjdGZibjU2YjdDcUtvdWZrWVhRUnF6ZDhuQ2pVaW9GNi1ZcXdZQnFHbXh0N3h2ZE1VOHcxU3QydHVva2ZzX0FFckdpT0VvMGpWcXNSaUd3b3htRWdhbjZZWFhHRWc5NmstZUVUZ1BQeExrODNWMEltZTRIVnNlWmJ6ejBQcElERVlLNw?oc=5"
             }
           ]
         }
@@ -247,9 +524,9 @@
             "Classement : 2e de l'AFC Nord (8-6-1)",
             "Adversaire au classement : 4e de l'AFC Sud (3-12)",
             "Actus du jour :",
+            "📰 Pittsburgh Steelers - Carolina Panthers Statistiques: Football US Scores & Résultats (Eurosport)",
             "📰 T.J. Watt estime que les problèmes en coulisses des Steelers ne s'améliorent pas (DAZN)",
-            "📰 Pittsburgh Steelers - Carolina Panthers en direct - NFL : Football US Scores & Résultats - 27/12/2026 (Eurosport)",
-            "📰 Aaron Rodgers viré par les Pittsburgh Steelers en NFL après avoir critiqué son entraîneur (L'Équipe)"
+            "📰 Steelers – Texans (13-10) : Houston se saborde (Touchdown Actu)"
           ],
           "sources": [
             {
@@ -257,16 +534,16 @@
               "url": "https://www.thesportsdb.com/team/134925"
             },
             {
+              "name": "Eurosport",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYnN2VGtsVkNfYWsxLWhBNXRTWVJ2VjM2eEZpLXdTQ18wN2ExY3hKMkJieUxHYUU5SllYVkdSUW0zTXc0cFQzUnl3aGxSODg4Y2JvMWs2OFpJRnlQb20wQzNxRU9mWjRtSzlPWjIySGZ3WFktQlEtTGJsb1JFQjdDckxwVHFTZTdqa0FOUWpxUGFUVFNta3NBOWo4elVoZGZYUGJ1RzdDVW1sbkRsZ2dXaFlB?oc=5"
+            },
+            {
               "name": "DAZN",
               "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObS1SdWx5WExydHd6VWtJZlhxUjFvNlFGdS15V1E4cnVKMVpUaEJwYWJTQlM2dlJzUHVyVmFiNWR1LWJaZlk5S3pFQVd1c21KUnktQ3JzaXc5LXEyYXgtYjFIUk1kcTQ5ZnRmQVRFaEFzTTk0WEdCa2hmV3VrdTNtNUphc1plSUgzRlRzVmdRVlRUQVViRi1fNDFyVmloT3JxMmI0QTZpNHc5NnV4?oc=5"
             },
             {
-              "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHR0d2Y0ZzNFMDdCbGM4WkdWMkZ3VHJmRmx5NnY2bTgtb1dZR3hKSXRIcEVxMTJyQ0FiZnVRVnhWT1RBcDlYdXJCc2Y5N2xCS3FpWDhaYnh5NXNjTDY5QzgzTHFRejczakJmMk1hUnhWNHJHOG1vVVA3eVhoZFY1alBGUG0tQ19zRG81bWhGNWo2S0lHTWwtN0dTNzJuNTZ4b2RjSHk5eEVkdw?oc=5"
-            },
-            {
-              "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdkZicy04c2FXclJ5Q3E4QVRtdFppaENLc0NzbmZQOVJNQVhsNEJ1MW02NnN6b2xvZ3hkWE5iUlN6bmlxTXlvbTRpV19HY3BLUTFxdlo0dmJvdWJPLWM2MW4yVVVuUGoyTzh1alpqX3R1MmoxN3UyRExOeEdIdmNjVC1Od1k5aVlUTUo1RUdMSFJaWnljRFkwMWxpeXJKS0RIWGJkRzcxSFdJV0ZVMUozcWRiQnNvWGhhZ3dtdkRGbjVkX25EMDdJUlQtSm1vRW9kendoclE5R3JnR093eFpqRVdvUE0?oc=5"
+              "name": "Touchdown Actu",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QWENsTXZUd1dGbnFha0NTaUp0cFRQTGVQclhOMExrdEdsWEZGQ3JRTlJ5NnprU2VzbktqS3A1eWNkWjM1Z0xnMFZ4UnVSWVViSGlNQkNBU1ExSU0tQnlBaXRVMXdGMnczNE5QZlltWmpHZ1FGYlB3OVNQQmRWWFU?oc=5"
             }
           ]
         }
@@ -286,9 +563,9 @@
             "Ligue des champions : 3e de la phase de ligue (14 pts)",
             "Adversaire au classement : 10e de Ligue 1 (20 pts)",
             "Actus du jour :",
-            "📰 Transferts - Le PSG veut aller vite pour l'ailier Kenan Yildiz et pourrait proposer 100 millions d'euros à la Juventus Turin (Eurosport)",
-            "📰 PSG : Yildiz n'a pas demandé de bon de sortie à la Juventus (Foot01)",
-            "📰 Le PSG va dégainer une première offre XXL pour Kenan Yildiz ! (Foot Mercato)"
+            "📰 PSG : Al-Khelaifi veut se venger du Paris FC (Foot01)",
+            "📰 Coupe de France : que devient le VHF, le finaliste héros en 2018 contre le PSG ? (Foot Mercato)",
+            "📰 Le PSG veut chiper un international U17 français au Paris FC (Foot Mercato)"
           ],
           "sources": [
             {
@@ -296,33 +573,16 @@
               "url": "https://fr.wikipedia.org/wiki/Saison_2026-2027_du_Paris_Saint-Germain"
             },
             {
-              "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPOHdQU1pYTjVwYmMtMFA0eGdNQ29XSFpvR1RlZ2cxZUJkeEttN0FOVWJTb0xwTVk0b04xdkJpRk5ZZkthemxGOVIwVkszU2otUktMMjV0WE04NER6V2dMWWFmSFZLd0p2eGtockxCRXpSQTBoN3lFdjNhLTIwMUtFcUxRcVRiWjYxWlpjRnV3a1BhUkxFWlU1UjduNTIxRXBhbHEySVBaRE5INGpXbjlGdmtJQmFzVWNiLVM1SURuODYzUzBlQnNlbmI2TnA5c1pFVzU0dE9vbUJIZG45R0dsMHJXRmlDWmlPLVhVZ0JSSDZyZkJCODZ1dDBxbGhHby1MY1Q2S2JYdGg2YWxEX2hFWUJNQmlyZFkzMnlOVFBuOW5HMk11U3c?oc=5"
-            },
-            {
               "name": "Foot01",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYWlTVlNfYUs2OUdHc2FpaFBsVEJ5Tl85X3dIRm5HRmZtVW1NRlh3eDVnWjlJR2lvTUFkdWo2RzRGbHdkOVFEQTlVN25oOVRObllLUmFzU0M3SDZSY09yNGtya3JQd3FOSjlvT196LWpaOFk1eFZ1Y2xaRFV6WXNNc2gySlZfaksxN3NPLTV3?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZdlBYeTctWkZNY25IdjR6U0VtQWRvRmU1bTJ1OGJCdXhDUUtqT21zeGpPWDNGTmtYdGFVYnBfVi1wU2VyOG13bHBVUXZOVVV5Z0s0Wjl1Tmc0NGZBOUJVLUlyWk9Bd0lIX09RZTV6WjZDYTZJVGl4OTlMSQ?oc=5"
             },
             {
               "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXJEME9KaVRGeTB3cG5vcnBUcGE1eVlhWmt4U3ZUQXVmRndQSHV5TFlWWUtvMXVKZkNVbkxTQnJ6ZHBLanFfNFFMcnJMRXVPamo2VmI4bnFUZVFkN3JmX3A4eGFsaTdiXzBZVUtKUnMtRnZZSzl3RktFV3loclg3Uk5oWFJoWXZ2bXMyZTdmZ3dDOFQwTHIzRjhKUzVJVVJxVlZFWEVRQ0xuckUw?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Sport — NFL à la TV aujourd'hui",
-      "sujets": [
-        {
-          "title": "Football américain à la télévision (heures de Paris)",
-          "bullets": [
-            "Detroit Lions – New York Giants · 22h45 · beIN SPORTS 3 · rediffusion"
-          ],
-          "sources": [
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWpDZEtBaHFXOEZPMGZkejFLcXFoTWhDXzg3Q25YQ3lzVlVyNXFEdXptN2RzbHhFWktZY0xrYzNQOTNYeUJnZ0s2WjlYT3Itc0YxUm04dl8wZUNrZE9Xdmd0cnRwOGxGS0VnTDVYVnJDczU4c3J0WTdnMmVBQ1Bobk9xU1lKdlBpX2xJbVdINldxLUJnSnZCQWdOZFRSSnFQemFMRUV3MWJBeVVQa0s1d1BwQVJuOUp2M0lVag?oc=5"
+            },
             {
-              "name": "tv-sports.fr",
-              "url": "https://tv-sports.fr/football-americain/nfl"
+              "name": "Foot Mercato",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXByMXMxX1ZVaG8zWnNTeXVwaWhOMWVRTHc4TGx1bzRVdkZkY3l6VnF0TGRubmhmLWt3V2hOUTA4MV9xXzJwWjhfYnF3b0hXeWN6YUNZdGtPLWlHX0tvalUyYjZsZmNUY3dJc1FZUEpSd2F5X3F5Zkt1ZEdqRGEyY3RVY21rMnFOQmNacS1icGZtX2FPYjBKSUFUQU9vZmRpWS0tSWxlU3FqMjE0SXc?oc=5"
             }
           ]
         }
