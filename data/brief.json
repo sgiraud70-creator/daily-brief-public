@@ -1,18 +1,18 @@
 {
-  "date_str": "Vendredi 1 janvier 2027",
+  "date_str": "Samedi 2 janvier 2027",
   "audio_minutes": 11,
-  "read_minutes": 10,
+  "read_minutes": 4,
   "rubriques": [
     {
       "label": "Fête du jour",
       "sujets": [
         {
-          "title": "Aujourd'hui, on souhaite la fête : Clair, Fulgence et Zdislava",
+          "title": "Aujourd'hui, on souhaite la fête : Basile, Grégoire, Séraphin et Stéphanie",
           "bullets": [],
           "sources": [
             {
               "name": "Nominis",
-              "url": "https://nominis.cef.fr/contenus/fetes/1/1/2027/1-Janvier-2027.html"
+              "url": "https://nominis.cef.fr/contenus/fetes/2/1/2027/2-Janvier-2027.html"
             }
           ]
         }
@@ -22,85 +22,32 @@
       "label": "France",
       "sujets": [
         {
-          "title": "Derniers vœux présidentiels d'Emmanuel Macron",
+          "title": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
           "bullets": [
-            "Le chef de l'État a prononcé ses derniers vœux pour clore ses deux quinquennats à l'Élysée.",
-            "Il s'est attaché à défendre longuement son bilan et a loué « l'esprit de résistance » du pays.",
-            "Emmanuel Macron a admis qu'il n'avait « pas tout réussi », citant notamment la réforme des retraites et le redressement des comptes publics.",
-            "Il est également revenu sur les grandes crises traversées par la France durant ses mandats."
+            "Le Premier ministre Sébastien Lecornu a fait adopter le budget 2027",
+            "Le texte sort de l’impasse budgétaire précédente",
+            "L’incertitude persiste en vue de l’élection présidentielle de 2027",
+            "Les mesures budgétaires restent à préciser"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html"
-            },
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/31/ce-qu-il-faut-retenir-des-v-ux-d-emmanuel-macron-les-derniers-de-ses-deux-quinquennats_6827015_823448.html"
+              "url": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html"
             }
           ]
         },
         {
-          "title": "Mesure de bienveillance fiscale sur les indemnités de rupture",
+          "title": "Présidentielle 2027 : les sondages prennent-ils trop de place ?",
           "bullets": [
-            "Sébastien Lecornu a demandé à l'administration fiscale d'adopter une attitude compréhensive envers certains contribuables.",
-            "La mesure concerne les personnes imposées sur leurs indemnités de licenciement ou de rupture conventionnelle.",
-            "En cas de difficultés financières avérées, les bénéficiaires auront la possibilité d'étaler leurs paiements.",
-            "Cette consigne vise à assouplir la charge pesant sur les salariés concernés."
+            "Quatre mois avant le premier tour, les études d’intentions sont très médiatisées",
+            "Le débat porte sur l’influence des sondages sur les électeurs",
+            "Des experts questionnent la place accordée aux prévisions",
+            "Le sujet alimente le débat public"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html"
-            }
-          ]
-        },
-        {
-          "title": "Cyberattaque contre le site de l'Assemblée nationale",
-          "bullets": [
-            "Le site officiel de l'Assemblée nationale a subi un piratage informatique dans la nuit de mardi à mercredi.",
-            "Des données personnelles appartenant à des visiteurs ont potentiellement été compromises.",
-            "Selon l'institution parlementaire, la majorité des informations dérobées étaient en réalité publiques.",
-            "Aucune donnée relative aux députés n'a été dérobée durant l'incident."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html"
-            }
-          ]
-        },
-        {
-          "title": "Lancement sous contrainte du centre hospitalier universitaire en Guyane",
-          "bullets": [
-            "Le CHU de Guyane est désormais officiellement opérationnel sur le territoire.",
-            "Cette mise en place fait suite à la fusion des trois établissements hospitaliers locaux avec l'université de Guyane.",
-            "Le projet se concrétise dix-huit mois après la signature de la convention de partenariat initiale.",
-            "La nouvelle structure fait néanmoins face à de fortes tensions budgétaires dès son ouverture."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/societe/article/2026/12/31/en-guyane-le-centre-hospitalier-universitaire-enfin-operationnel-mais-deja-sous-pression-budgetaire_6826997_3224.html"
-            }
-          ]
-        },
-        {
-          "title": "Fermeture préventive du portail impots.gouv.fr",
-          "bullets": [
-            "Le site web de l'administration fiscale a été suspendu jusqu'au 4 janvier.",
-            "Cette décision a été prise par précaution face à une recrudescence générale de cyberattaques.",
-            "L'indisponibilité temporaire empêche les contribuables de mener à bien leurs démarches en ligne.",
-            "Les services techniques visent un rétablissement complet de la plateforme à l'issue de cette coupure."
-          ],
-          "sources": [
-            {
-              "name": "Le Monde.fr",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPM2tvcHlERXJSdVp4WGRSWDg5VjcwbVJDTzdxZ21MSHFlOEFjN1pLYlV0Y2E4TklZamFOdTFEWXVqM0NMeTY5VDVZWk9DcndMUm9ESlFoTVBrNFlwQ1F0amFrbkkxUWFsRTNEVlVzQm5vcXN6MWR6cTRZdTRBN29INVlWYzNRVWx3TTRDLV9Bc1RLU2pDRXhRT3JHQXZlV0NCT3N0dHJLOTcxT0RxMUVKZUlad1lMVFNoSXU4b3pxbE14ZUFDeDVNQ29RajlpVnpTSEo2YnNhZVRCSzduQkE?oc=5"
-            },
-            {
-              "name": "Les Echos",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUUVkRW9POS1qUWZLYVpLeDZXMldiVHF3ejNjdm55eHFmTk1WcjM1ZmtZak9ZbEFEYXN2TmJxeGJLU1FXVjcwOTR3M3hJMU5lV21BbmNnRUNFNUtzR25SelBIb1VLX3ZEM2d6LU9YQm5BVGpseDA4bUtZRkRQVWlsMnlSNXN2RmR2M1R0X0F6RE14QzZPdVRPYTFSdERHUVZ3c1FZVFEtTWtGXzYxcWI3bGY1eFluZnA1eTZCUzRaV2JqeUIyekJPUA?oc=5"
+              "url": "https://www.lemonde.fr/podcasts/article/2027/01/02/presidentielle-2027-les-sondages-prennent-ils-trop-de-place_6827443_5463015.html"
             }
           ]
         }
@@ -110,107 +57,32 @@
       "label": "International",
       "sujets": [
         {
-          "title": "Tensions commerciales entre les États-Unis et le Canada sur l'automobile",
+          "title": "Dans le sud du Liban, les restes explosifs de la guerre font peser un danger mortel",
           "bullets": [
-            "Washington a officialisé la hausse de ses droits de douane visant les voitures construites au Canada.",
-            "Ottawa a vivement réagi en qualifiant ces pénalités douanières de décisions totalement injustifiées.",
-            "Un taux réduit de 10 % est parallèlement prévu pour les fabricants développant leurs capacités de production.",
-            "Cette initiative pèse lourdement sur les échanges transfrontaliers du secteur automobile nord-américain."
+            "Depuis le cessez‑le‑feu du 20 juin 2026, 16 accidents liés aux munitions non explosées ont été recensés",
+            "Les civils craignent d’activer des bombes en manipulant des objets suspects",
+            "Le risque persiste dans les zones rurales du sud du Liban",
+            "Les autorités locales appellent à la vigilance"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html"
+              "url": "https://www.lemonde.fr/international/article/2027/01/02/dans-le-sud-du-liban-les-restes-explosifs-de-la-guerre-font-peser-un-danger-mortel-si-je-passe-un-appel-est-ce-que-je-ne-risque-pas-de-declencher-la-bombe_6827458_3210.html"
             }
           ]
         },
         {
-          "title": "Accord de trêve d'un mois en République démocratique du Congo",
+          "title": "L’idéal universaliste de l’ONU ébranlé par les guerres du XXIᵉ siècle",
           "bullets": [
-            "Le gouvernement de Kinshasa et le groupe armé antigouvernemental FRN ont convenu d'un cessez-le-feu.",
-            "L'accord a pris la forme d'une pause humanitaire appliquée à partir du 31 décembre au soir.",
-            "Le texte prévoit une suspension immédiate des combats et des hostilités sur l'ensemble des lignes de front.",
-            "Cette accalmie doit permettre de faciliter l'acheminement des secours dans les zones troublées."
+            "Le multilatéralisme de l’ONU est remis en question par les conflits récents",
+            "Le texte analyse l’impact des guerres sur les principes universistes de l’ONU",
+            "Des experts soulignent une crise de légitimité",
+            "Le débat porte sur la capacité de l’ONU à s’adapter"
           ],
           "sources": [
             {
               "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html"
-            }
-          ]
-        },
-        {
-          "title": "Excuses de la Russie à la Finlande après la violation de son espace aérien",
-          "bullets": [
-            "Vladimir Poutine a officiellement présenté ses excuses à son homologue finlandais Alexander Stubb.",
-            "Le président russe a pris contact après qu'un missile russe a survolé le territoire finlandais.",
-            "Moscou a cherché à désamorcer l'incident auprès d'Helsinki dans un contexte régional délicat.",
-            "Cette démarche diplomatique montre une volonté inhabituelle d'apaisement de la part du Kremlin."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html"
-            }
-          ]
-        },
-        {
-          "title": "Un adolescent tué à Kharkiv malgré le cessez-le-feu",
-          "bullets": [
-            "Un jeune civil a trouvé la mort à la suite de la frappe d'un drone russe sur la ville de Kharkiv.",
-            "Cette attaque mortelle est intervenue au moment où une période de trêve était pourtant en vigueur.",
-            "Moscou a justifié ses manœuvres en affirmant que l'Ukraine avait enfreint la trêve par des centaines de tirs.",
-            "Ce nouveau drame illustre la grande précarité des pauses militaires sur le terrain."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html"
-            }
-          ]
-        },
-        {
-          "title": "Mesures de fermeté de l'Irak face aux milices pro-iraniennes",
-          "bullets": [
-            "Le premier ministre irakien Ali Al-Zaidi prend de nouvelles dispositions contre les factions armées chiites.",
-            "Le gouvernement de Bagdad cherche activement à ramener ces milices sous l'autorité exclusive de l'État.",
-            "L'exécutif irakien mène cette stratégie sécuritaire en s'appuyant sur l'appui diplomatique des États-Unis.",
-            "Ces mesures renforcent la tension politique intérieure vis-à-vis des groupes paramilitaires soutenus par Téhéran."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html"
-            }
-          ]
-        },
-        {
-          "title": "Blocage des transferts de fonds vers la Somalie depuis les États-Unis",
-          "bullets": [
-            "Donald Trump a décrété l'interdiction de tout transfert d'argent depuis les États-Unis vers la Somalie.",
-            "L'administration américaine justifie cette sanction financière par la volonté de tarir le financement du terrorisme.",
-            "De très nombreux ménages somaliens dépendent directement de ces envois réguliers provenant de l'étranger.",
-            "La mesure suscite l'inquiétude alors que le pays souffre déjà d'un manque criant d'aide humanitaire."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html"
-            }
-          ]
-        },
-        {
-          "title": "La tradition des collections d'art chez les particuliers en Belgique",
-          "bullets": [
-            "L'engouement pour l'accumulation d'œuvres d'art s'impose comme une spécificité remarquée en Belgique.",
-            "Depuis la fin de la Seconde Guerre mondiale, ce mouvement est essentiellement porté par des collectionneurs privés.",
-            "Les motivations réunissent la quête de prestige social, les perspectives financières et le goût personnel.",
-            "Ce phénomène contribue de manière déterminante au dynamisme du marché de l'art dans le pays."
-          ],
-          "sources": [
-            {
-              "name": "lemonde.fr",
-              "url": "https://www.lemonde.fr/culture/article/2027/01/01/la-collectionnite-une-manie-bien-ancree-en-belgique_6827243_3246.html"
+              "url": "https://www.lemonde.fr/international/article/2027/01/02/l-ideal-universaliste-de-l-onu-ebranle-par-les-guerres-du-xxi-siecle_6827457_3210.html"
             }
           ]
         }
@@ -220,32 +92,27 @@
       "label": "Actualité locale",
       "sujets": [
         {
-          "title": "Grave collision routière en Haute-Saône",
+          "title": "Deux NRO de Free coupés dans le Doubs et en Haute‑Saône",
           "bullets": [
-            "Un important accident de la circulation s'est produit dans la commune de Grandvelle-et-le-Perrenot.",
-            "Quatre véhicules ont été impliqués dans ce choc sur les routes départementales.",
-            "Le bilan fait état de deux personnes très grièvement blessées lors de la collision.",
-            "Les secours ont dû être déployés en urgence pour sécuriser les lieux et soigner les victimes."
+            "Des satellites de télécommunications Free ont perdu le signal dans le Doubs et la Haute‑Saône",
+            "L’incident affecte les services internet et télévision de la zone",
+            "Free enquête sur les causes de la coupure",
+            "Les usagers sont invités à contacter le support"
+          ],
+          "sources": []
+        },
+        {
+          "title": "Haute‑Saône : cinquantaine d’interventions des pompiers pour la tempête Eric",
+          "bullets": [
+            "Une tempête nommée Eric a provoqué de nombreuses interventions en Haute‑Saône",
+            "Environ cinquante équipes de secours ont été mobilisées",
+            "Les dégâts concernent routes, arbres et bâtiments",
+            "Les services d’urgence continuent de surveiller la situation"
           ],
           "sources": [
             {
               "name": "L'Est Républicain",
-              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ1dWNXJLaGR1NzJMLS1uQ0VSTjB2NGxxZ3RtbTNiMkNJTExnWklhOG9qMGRZNVZ3YVFOWnIwSml4YnZjRkUtbGk3TkdnU2FqZUVUbnE2eXJSSmVxUU9wcWdOX0ppUDJTeFdwbElnSEZKY0pBUFpWRWlBSXBTSllKWFZEdF8yZG1IUVdHX2NPZUs0VU1zcTE4ckxMazlDb3hKbVpFZjJBdC1sOXR0MXVzWk11Q1l1akF4SG9PTWREZVR4REc4UVZNUExDemVzYldhZlBTYTVjek5MMzEySlYyX1lSRXlCQQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Prévention routière pour la Saint-Sylvestre en Haute-Saône",
-          "bullets": [
-            "Les militaires du groupement de Haute-Saône ont mis en place des actions ciblées pour le 31 décembre.",
-            "Le dispositif de sensibilisation portait prioritairement sur les dangers majeurs de l'alcool au volant.",
-            "L'opération ciblait les automobilistes circulant à l'occasion des célébrations du Nouvel An.",
-            "Les autorités visaient à limiter les conduites à risque lors des retours de soirée."
-          ],
-          "sources": [
-            {
-              "name": "Radio France",
-              "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSV9fQlRrRUlVRVgwX2NoU19nZlU0aWM3b2N2NThjc1J5RW9ncHQtRk5sdk9UNms4aGZjalRPX3RPZzJuN3dHcXp4V0hfSnREYWthWE11dUtVQ25aQW9KRmUzenFHSTZPamh1YlNyQV9lbHdFZzB0TlBSYUxtWnJUUU56cVJFS0JoX2d0M2dXOGpWVzcyNWhmYUZkNkFLZzcyaEF2QW81YVVBcjJOMnp3YThKNEJ2TW5YMjIxd0d4dndld0tjaGFZc0RwaGYwOEdnNkJ1dllzZWo1T2xWcEtDUnhDaWFCUzlUVHkyeElrMEVUNGl2aUg5UlVEY1poT2tFVnVvUTdTQnpDSVNrLVNYaQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUlJFQ2gwb1FJbUwzQjlyWkxJdC1UZmJwVUtIU3gxSXFONjU0Um1iUEp1eFlmZk1Ddzdla1hOdll2ekZrWk9CcEJXUC1pTk5sVG9tZWhYVXBYdTRQZk9ybDM5YjVnTkdUd2owN2dmMlZWeldPZ0NhQ3NIN3UyaERrMnJpZUJ4NkRVUXdGZTVWSXRPSkp0aWVOVnBNWUNFQnBDQU5jN3dWVUhXYjVvQzN5Y3BVX1V2V1VEODZ2US1mazhKd2h3a0lIUkthTDg1eWQ4MFphQUZvSQ?oc=5"
             }
           ]
         }
@@ -255,62 +122,32 @@
       "label": "IA & nouvelles technologies",
       "sujets": [
         {
-          "title": "Restricton des accès Disney+ pour les utilisateurs hors domicile",
+          "title": "MacBook Neo, forfait Free Max, agents IA… Nos 7 coups de cœur tech de 2026",
           "bullets": [
-            "Disney+ a modifié ses règles d'usage en restreignant les comptes lors de déplacements extérieurs.",
-            "Cette initiative technique bloque désormais les abonnés cherchant à visionner des vidéos hors de chez eux.",
-            "La plateforme de streaming suscite de vives critiques chez ses utilisateurs réguliers.",
-            "Cette décision fait suite à des révisions de tarifs antérieures et à l'introduction d'offres sponsorisées."
+            "Sélection de sept produits et services technologiques marquants de 2026",
+            "Inclut le MacBook Neo, le forfait Free Max et des agents d’intelligence artificielle",
+            "Chaque coup de cœur est présenté avec ses points forts",
+            "Le dossier s’adresse aux passionnés de technologie"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/pop-culture/2411467-disney-est-sous-le-feu-des-critiques-la-plateforme-bloque-desormais-ses-abonnes-en-deplacement.html"
+              "url": "https://www.numerama.com/tech/2409169-macbook-neo-forfait-free-max-agents-ia-voici-nos-7-coups-de-coeur-tech-de-2026.html"
             }
           ]
         },
         {
-          "title": "Un défi mathématique mondial pour simplifier la preuve de Fermat via l'IA",
+          "title": "2026 : l’année des petits points rouges perdus au fond de l’Univers",
           "bullets": [
-            "Un chercheur du MIT a lancé un concours scientifique international autour du théorème de Fermat.",
-            "L'objectif est de produire la démonstration informatique certifiée la plus courte possible.",
-            "Les mathématiciens concurrents exploitent divers outils d'intelligence artificielle pour comprimer la preuve.",
-            "La complexité de la formulation originale mobilise les spécialistes pour trouver une écriture minimale."
+            "Des observations du télescope spatial James Webb ont révélé de petits points rouges lointains",
+            "Ces objets intriguent les astronomes par leur nature et leur origine",
+            "L’étude ouvre de nouvelles questions en cosmologie",
+            "Les découvertes sont publiées en 2026"
           ],
           "sources": [
             {
               "name": "numerama.com",
-              "url": "https://www.numerama.com/tech/2411253-encore-trop-grosse-pour-tenir-dans-la-marge-des-matheux-saffrontent-a-coups-dia-pour-dompter-la-preuve-monstre-du-theoreme-de-fermat.html"
-            }
-          ]
-        },
-        {
-          "title": "Fermeture programmée du service d'autopartage Free2move à Paris",
-          "bullets": [
-            "Free2move a informé l'ensemble de ses usagers franciliens de l'arrêt complet de ses opérations à Paris.",
-            "Le retrait du service de véhicules partagés prendra officiellement effet le 31 janvier 2027.",
-            "L'annonce par courrier électronique a surpris la clientèle régulière de la métropole.",
-            "L'entreprise met ainsi fin prématurément à son empreinte commerciale sur le marché locatif parisien."
-          ],
-          "sources": [
-            {
-              "name": "numerama.com",
-              "url": "https://www.numerama.com/vroom/2411263-cest-la-fin-de-free2move-le-service-dautopartage-annonce-son-arret-a-paris.html"
-            }
-          ]
-        },
-        {
-          "title": "Rétablissement de la compatibilité Withings sur les systèmes alternatifs",
-          "bullets": [
-            "Le fabricant Withings a officialisé le retour de son application sur le système sécurisé GrapheneOS.",
-            "Les propriétaires d'appareils utilisant ces distributions Android alternatives avaient été bloqués fin décembre.",
-            "La firme a affirmé que l'incompatibilité constatée ne résultait pas d'une volonté d'exclusion ciblée.",
-            "Une nouvelle mise à jour va corriger les restrictions d'accès pour les utilisateurs concernés."
-          ],
-          "sources": [
-            {
-              "name": "numerama.com",
-              "url": "https://www.numerama.com/tech/2411133-ca-na-jamais-ete-notre-objectif-withings-va-debloquer-son-application-sur-grapheneos.html"
+              "url": "https://www.numerama.com/sciences/2410433-2026-lannee-ou-des-petits-points-rouges-perdus-au-fond-de-lunivers-ont-fascine-les-astronomes.html"
             }
           ]
         }
@@ -318,58 +155,24 @@
     },
     {
       "label": "Applications · no-code · automatisation",
-      "sujets": [
-        {
-          "title": "Alerte du directeur de Microsoft AI sur les dérives de l'automatisation",
-          "bullets": [
-            "Le dirigeant de la branche Microsoft AI s'est exprimé sur l'accélération technologique pour 2027.",
-            "Il met en avant la perspective d'une automatisation industrielle et numérique à très grande échelle.",
-            "Le responsable a également manifesté son inquiétude face au risque de perte de contrôle des systèmes.",
-            "Ses propos relancent le débat sur l'encadrement des flux autonomes au sein des entreprises."
-          ],
-          "sources": [
-            {
-              "name": "Le Monde Informatique",
-              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWFowalA5ZVhNVHhpSXRVOHItcUhDd0VzT3VaNVF6UGhObzVFN3dDUEY3Zm5BeGpQMlRLT3VJQ1F4UWVXS0tlbkJ0VXpzYjEtbVRKbHAxWUIzS0JYSzBWd2hMZGkyYllvaGliUEtRUVZDa0Z3cEFfUHpHUDBGZ1FCVEhja2hzOVRaR3dtSHlTWTlmck92ODNQVFhZMmVtdGVhdGdyVXN0UHp4eG1SLW8tTy1NOEsySnBTcDdjQUF1Z0NMSXNPMGJSWElnd2RVMmNNbnplTERBZG4waG9BeVI1T01zU2hWUQ?oc=5"
-            }
-          ]
-        }
-      ]
+      "sujets": [],
+      "note": "source indisponible ce matin"
     },
     {
       "label": "Impression 3D",
       "sujets": [
         {
-          "title": "Arrivée d'une imprimante 3D open source capable de traiter l'acier inoxydable",
+          "title": "DIO X : imprimante 3D à 749 $ avec deux têtes, impression UV et découpe laser",
           "bullets": [
-            "Un nouveau modèle d'imprimante 3D s'appuyant sur des plans open source a été dévoilé.",
-            "La machine se distingue par sa capacité technique à imprimer directement des pièces en inox.",
-            "Cette avancée matérielle pourrait faire évoluer les coûts et méthodes de production métallique.",
-            "Elle rend l'accès au prototypage industriel en acier plus simple pour les concepteurs indépendants."
+            "Nouvelle imprimante 3D DIO X proposée à 749 dollars",
+            "Équipée de deux têtes d’outil, d’une fonction d’impression UV et d’un module de découpe laser",
+            "Le produit suscite l’intérêt des makers et professionnels",
+            "Les spécifications sont détaillées dans l’article"
           ],
           "sources": [
             {
-              "name": "Journal du Geek",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU0NlZ3NpVWhLOFNfOUk0YjdoeWdVYnpITVNwdVBocHFRRkVnaDRzc3Rjd1VIY2J5QjdtN3JjbF9PNnJxLTFmRDAxTzNHYUd2WG0ydGNhR2dtV0EzQ3prY3ZfTHdHbzV1cHNvaDBveThBQzlJN285enpZS3dxbVIwYTBPdldtQ3hRa2tqSmF6ZjlzRGlZT0xHejNJa2tld3lyUHJFWWc0X0dCcE9IVGY1WEtScWRWcmxLUjlTc3VWend3eUI4bG5sNzloSElHSW9n?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "La trilogie Grand Theft Auto adaptée sur écran d'imprimante 3D",
-          "bullets": [
-            "Des développeurs sont parvenus à porter les jeux vidéo de la franchise GTA sur une imprimante 3D.",
-            "Les épisodes GTA III, Vice City ainsi que San Andreas ont été rendus pleinement opérationnels sur ces circuits.",
-            "Cette expérimentation rappelle les célèbres défis informatiques consistant à détourner le jeu Doom.",
-            "La prouesse démontre la polyvalence et les ressources méconnues de certaines cartes mères de fabrication additive."
-          ],
-          "sources": [
-            {
-              "name": "PhonAndroid",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcnViWC1LRzZCeFNJcHRSR2hrbWM3RjBnYTlCT3p0cVRGQmhSOWNUUFFFNU9fbUdsSXlsd29VQ1pvR0xXV0tWeGcycEtmVGJJbXhsY1dMenJRajZudDlDeGY0cTJfOWdYMWNtRkx0eHhkbUpCN0psRWk2S0pqY044aHNkaUQzZ2U2dkNzdnc2c1pPcFVoMUd3NlcybTRuRkFaV0tyOE1OcGthMlNvM3Y2MGx2bFdDWkxmOEZtYXNNUG82VGtoeGFJYnZUS3EyRkVkSEE?oc=5"
-            },
-            {
-              "name": "Cowcotland.com",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNW5LRW9zT1JjYko3QWhJYkdfTUZvanB3MTh1dDJ1MG9lcjhOZkJ2RkFBb2d0LUN5eUtnVy1UZUx2Mi0yTHphX2VIMXNUem5NZnQ0cExCOVAydkxveW9HNXJNcWZaeGlCVXpjYkN4S0MyVjRkbmFDUlJKSlI2SlQzTWRxTGlFMURXUzJmX3ZVeDZKWHhiOHZwRFVFZE5NRGlXMVdNOFNVeXhwOGJSRUdENC1JRE1wdTVPRFdURVVR?oc=5"
+              "name": "Notebookcheck.fr",
+              "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOOFB4eVNSRUJkeGhxY2lyX0pxcnhYR2FpU3dFc1FZb091dEVKWkhmT0RZTzBRMnlDZm1WdTBUblpYZDlxZFFWYmhzalNrTkxKam9YZ0ppM1p5cFlCSFZUMzJidlVOWE1ZZHhwbUNndkR6YmFFV0V6Qm5Rak9OU2JzWXJzVVFGQ0VfT1l1YmV4VXg4Q1pBclExVGlGdi15d1dOR3NJdW51VkhDTHpBZW03WV9jZ2xaV2h2M21KcUtEMExEN1BCR3lxRnpFTnRtN3Nlc3M5RXhrTVFvYm1CRjVYQUZCMnZZU2pkblA0b0w1Y2RMTFVTZlQ2aGhsd2Z1TzFfd3N0WHJDVXRFVDR1WlU3MWt3V2ZkNm5hb2U4?oc=5"
             }
           ]
         }
@@ -377,73 +180,34 @@
     },
     {
       "label": "À savoir · vie pratique",
-      "sujets": [],
-      "note": "source indisponible ce matin"
-    },
-    {
-      "label": "Sport général",
       "sujets": [
         {
-          "title": "Les rendez-vous majeurs de la scène sportive pour 2027",
+          "title": "Jusqu’à quand le site des impôts sera-t-il inaccessible ?",
           "bullets": [
-            "L'année 2027 s'annonce dense avec plusieurs compétitions internationales de premier plan.",
-            "Sont notamment programmés la Coupe du monde de rugby ainsi que le Mondial de basket-ball.",
-            "Le calendrier cycliste mettra à nouveau à l'honneur le Tour de France sur plusieurs semaines.",
-            "Les Mondiaux de natation figurent également parmi les grandes épreuves très attendues."
+            "Le site des impôts rencontre des problèmes d’accès prolongés",
+            "Les usagers sont invités à consulter les alternatives proposées",
+            "Le délai d’indisponibilité reste incertain",
+            "Des explications sont attendues de l’administration fiscale"
           ],
           "sources": [
             {
-              "name": "RMC Sport",
-              "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZENwUWJMYkJTLXJrUmp5REhrTVlsVDg1MF9nVXFNYVNjbGNHMjNmZXlTXzB5eW1nRVV5cGktTU9GVGNWUklvOVZ0b3psMll2dnZzQmd2RExvRDhLS1NiODNXVjdzYkh0d1lOalE1LUJ1OFllUGt5Y2Iyb3JraEZkQXgtUWlwTjBSek16YTNySnM5NnhITHhNMm93VXZjWU0wTEN5YTZ5Z3pZeTNzcmRISVdZWUVqb2w2WTZoRWlqVWFUb0kzR3hWRHlQcHVRTlVKNnpiZUlxakJNaUo4dDlkSE9zQ3E4N2VGcDFabm1CZDJnTmJUWHI4YkN4NXgwQ3M3eXg5eDJB?oc=5"
-            },
-            {
-              "name": "Le Figaro",
-              "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVUl2Qkxta3BQbUl0RnF3QnZZcnAxUUxxZVVnQWxpUzl6Y0g2X1FnTmhNaXFwbnVLQVgtc19LMWdNVkI2RWFWV0dGZVVobXNXb08xOHYxUFNkN2tEdUl3al9wNnBnckJvc3l0MUVmTlJ4a1RWd2thYkJlOVlhY2VpN1lpdzdtR3hGaDh4ZHVKTXJmTlprOFAwWlNZLWNDMzNGS1VYUG1GOERfLWNhdUh3TGU5RkQzSVdYUFdrbGJYcFhXVUJCdGRzM3J3SWR0Y1dLaFpIeWxQeVplZE1qWDk1di1MYXlGV1d3bUVneUpPRVo5cm42YXRBU1ZNSlJfa1FnUmJtbjl0OA?oc=5"
+              "name": "Le Parisien",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeWE0b2dOQWdVQjFQZ3Z5WVZvdUgtWDRmRDg1bnBPVG5sMGR5eVZxRlhXWDhmNC1lSTVocG1xTEF1MmV6S0RkdHkxcU81MHBNbHB0T1ZRT3h1aElac2ZUX0daSEp4Xy1wMzkxQjhFMFJ2UHN1ZUVVWjBGdnZmTElCcjVfYzdzalJWdTZqOFoxQnRwUWdLTnpBbjZNZG5vV3QtLXJKZ0w3akJPNVNUZVNicDdNbC1sTlhreXA2ck5tTFFFTmNlRzNlT3BGNA?oc=5"
             }
           ]
         },
         {
-          "title": "Nadir Hifi s'affirme parmi les figures du basket tricolore",
+          "title": "Chèque énergie : déduction automatique réservée à la Corse et aux outre‑mer",
           "bullets": [
-            "Le basketteur français Nadir Hifi continue de se démarquer par ses performances sur les parquets.",
-            "Il s'impose progressivement comme une référence majeure pour le basket-ball national.",
-            "Son parcours et son niveau de jeu actuel attirent l'attention médiatique et sportive.",
-            "Le joueur confirme les espoirs placés en lui au fil de sa progression sportive."
+            "Une déduction automatique du chèque énergie est mise en place pour la Corse et les DOM‑COM",
+            "Le dispositif vise à simplifier l’accès aux aides énergétiques",
+            "Les bénéficiaires concernés sont précisés dans l’article",
+            "Cette mesure s’inscrit dans la politique de soutien énergétique"
           ],
           "sources": [
             {
-              "name": "franceinfo",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWEZ5cWpuN290ODJVZElrU1REOXFuOUhHdjRWRjV6TEdWTUlLWEpmVTFvY1RZMW1KT2lnRF83a0hkU2JINmFETU1BMDRxT2ZHbHV4QWJfRDJDSXpnTWNPdktiOHVqTl9kTzhtRmtTVWtMemhfdmxvRDk3YXhXOHdSOWRLVUdIYTEwSjB0V2lLVi1hc0JEelA5SVFSRQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Spéculations autour du futur sportif de Paul Seixas",
-          "bullets": [
-            "La situation contractuelle du jeune cycliste Paul Seixas fait l'objet de vifs débats.",
-            "Un ancien directeur sportif a publiquement déclaré qu'il ne resterait pas au sein de l'équipe Decathlon.",
-            "Ces prises de position alimentent les rumeurs sur l'avenir professionnel de l'athlète.",
-            "Le coureur suscite l'intérêt quant aux prochaines étapes de sa carrière dans le peloton."
-          ],
-          "sources": [
-            {
-              "name": "Ouest-France",
-              "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQbF80Wjl4Tmp6MzNOdFpQT0ZHVHRRUHRpMC0waDlpSVFxSTEtSVR2ZFBSdmhQTkJVLUdxd0VfSFlVcjNkTk0wUFJRbTZJM0ZJbjItMmZNcnhZQ0tkUVRTakdyWGVEYmhrRjJTZng2ZHRBTDZlZXIxclhhb19LZlYtQlNxa0tPeUpIc3RXbWlPS1hoTnBlWjlXX1ZkeXlVcHY2amxIeml4UDg5TDF2NkdyakR6czFvZDA4UVBSZmFqRFJJcGl4YThmVmdSck1qbmh5OUgtaDBhZmJDR0l3LXByS1ZWQU12bzZsUVVzaF9tRU9zN2dwMHZ5NEJsNlctSWl3MTk3b3VEZlByVFNMT3BnX2pybnlrTzd3elhPVEk0eFl6NTBOXzBwOTR4dE9RTmMxT1JZWGJ3?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Bilan statistique à la mi-saison du Top 14",
-          "bullets": [
-            "Le championnat de France de rugby tire le bilan chiffré de sa première partie de saison.",
-            "Les performances des équipes sont évaluées selon des critères d'offloads et de franchissements.",
-            "La rigueur et la discipline sur le terrain servent également à classer les meilleurs élèves du Top 14.",
-            "Ce premier arrêt sur image dessine les forces en présence avant la phase retour."
-          ],
-          "sources": [
-            {
-              "name": "L'Équipe",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeVJ6aFpFTXlOMWdaQ1haZkFITjExYnNoRElfT2RjWHpWd3dWOG9JQllLUWY1SG1weXNrLXlzMktMX3JtbDRlYkZsb3hYLTRKNWtVTTZSWGVRU3FrYUdjUUNuQkhQeEczZ2ViS2VDSG1iWmJCUlZIMVFnaDZzamJKWE5uN1hINDU0NDJVaHlianB5SXFGcVpCSXI4ZkhyNEprUzZuNWZ2SWg1V0ROaXp6MDhJQ2EwWm0zZzk4TXVOamJVWFBCenF0Yi1yTkFsbTRpcFE?oc=5"
+              "name": "Corse Matin",
+              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOd2JtTDlEOE1NbUwtWGozeFBfUVB6VW5EcHlCOWRPN2pnMnZReEVrRHJqcHNRaEVnOWtreklhNGhKYTZHdWx6cHNyanM3empFV2ZLcUkwTldjSzctRi1MSFBPVGduNVFXanVBRU9IYk5JOHdNTnNKQklKS0ZFT25kOWI3SDlsRHdvckcxMEtuazQ3RklxWEsyd1UtaTRXY3Q0TG9ueG01bHVvaEc1SmlEU1ZMbmZVUVlxeWlQOHRDR2pESURiQ3dOckpzRml6Ymd3Q0JaV0pKeWFRTWZxdmhWeXVGeDA0T3NqcEZyVXNOWk5ZUWc?oc=5"
             }
           ]
         }
@@ -463,7 +227,7 @@
             "Classement : 2e de l'AFC Nord (8-6-1)",
             "Adversaire au classement : 4e de l'AFC Sud (3-12)",
             "Actus du jour :",
-            "📰 Pittsburgh Steelers - Carolina Panthers Statistiques: Football US Scores & Résultats (Eurosport)",
+            "📰 Tennessee Titans - Pittsburgh Steelers Statistiques: Football US Scores & Résultats (Eurosport)",
             "📰 T.J. Watt estime que les problèmes en coulisses des Steelers ne s'améliorent pas (DAZN)",
             "📰 Pronostic Tennessee Titans Pittsburgh Steelers : analyse et cotes (03/01/2027) | Analyse IA (Paris Sportifs LeFigaro)"
           ],
@@ -474,7 +238,7 @@
             },
             {
               "name": "Eurosport",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYnN2VGtsVkNfYWsxLWhBNXRTWVJ2VjM2eEZpLXdTQ18wN2ExY3hKMkJieUxHYUU5SllYVkdSUW0zTXc0cFQzUnl3aGxSODg4Y2JvMWs2OFpJRnlQb20wQzNxRU9mWjRtSzlPWjIySGZ3WFktQlEtTGJsb1JFQjdDckxwVHFTZTdqa0FOUWpxUGFUVFNta3NBOWo4elVoZGZYUGJ1RzdDVW1sbkRsZ2dXaFlB?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0luaFlyaEk3UHRYaWc5ci1nTmlKXzM0bU11dmpfaERaR2RFa2lXQU0ydlA3d0syZC14eFpNU2o1NFh1V3VuTWpCM1lsbG5QRkpaLXdWTzg1anBJczVvQUFtVHRXd0JIMmp4UU5XOTZTSUdiOEJMWDRIODNwSHhMNmlCckkwV2FscmpRNnJtbEhDd0dVMmpzWHI5aHhjOE1KZERJdWFqZVA0WUJIdDhzUQ?oc=5"
             },
             {
               "name": "DAZN",
@@ -502,9 +266,9 @@
             "Ligue des champions : 3e de la phase de ligue (14 pts)",
             "Adversaire au classement : 10e de Ligue 1 (20 pts)",
             "Actus du jour :",
-            "📰 PSG : le dossier Randal Kolo Muani pourrait tout changer pour Kenan Yildiz (Foot Mercato)",
-            "📰 Yildiz pour 70 ME, le coup de maître du PSG (Foot01)",
-            "📰 Pourquoi Kenan Yıldız suscite-t-il autant de folies ? (SO FOOT.com)"
+            "📰 Le montage financier XXL du PSG pour s’offrir Kenan Yildiz (Foot Mercato)",
+            "📰 Mercato : ce que le PSG propose à Yildiz (Maxifoot)",
+            "📰 Mercato PSG - Une bonne nouvelle tombe pour le PSG dans le dossier Kenan Yildiz ! (MadeInFoot)"
           ],
           "sources": [
             {
@@ -513,33 +277,15 @@
             },
             {
               "name": "Foot Mercato",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMVBvM2hJZUdvWHhSOXlORnd1MU1IUkdpSXpjY2dNWVdId0ZzS3N4VVpYRFgtcnN0V2tpZ3Q0VURNRlFiWlk5V2p6aTlWcTRlMFg2WG05YUNOZ0RnUlcyZllPZFE5UzRRVWVZakJkY2ZYR1o0OUlrLVo4ZkFoV0JhOWNKXzdNb1k4Ulk5WEZmVllhekMwSFNPb0FoWHNkVlIxcXZjQzEwR1R2X1Vzc2oxRkpxOVgxNFFDcEVnREFn?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN0JRWkNnLVBNbWpuLXVnSUFYeDcxOHoxUWZtZzJXc3BabEl0NkZnV2RSNGp1WlpObDM3UmhlVjBSSHhTNHBnRFRBYXhUMEhRNGN2MXRCT1pJUU8tbDg0aXhrUkVEd0FqRDZSNzNVZkpQOWJkZ3E1UW1BT2pYWE5CV1hIQzdNZkdBUk9pSHRzck1xeThjSW5TTzRBQkN2dWpKWUZBNHAzSUdVdw?oc=5"
             },
             {
-              "name": "Foot01",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5cGNwbTVxR0MzejRCRDF2MEEwdTY5LU9vNXA2bEtTVnladU5EV0ZiVGQwNWJ4Wkp1bDg3YW02VjFVeE93UUx2cUxBMjkxb1V3NWlEYUpuaG5ONDhpb29mcm5teG4wamlrOHFHbkcxNDNiS1U0YXljZGExaw?oc=5"
+              "name": "Maxifoot",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rU0lBUk9FRXVFZU1wU3dmRHFNbzhXdWpsemtVY1IzZmItSkpKZFBXWThUWFZXdVhES3llNndjelJITmppeWswMDhMc1Y5QzNHWEg1TkNrdlFJbkMzS3lv?oc=5"
             },
             {
-              "name": "SO FOOT.com",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUm1Wa1BMU0tQR3QtYkpPVWhQa1BfaHRUWl9KQ0gwdVllUkpJb0pKdVJHdUM0QnR5dHB5Qm1QTnczSURpUngwaVVHcjRVZFo1dmlxdDdDTnZYNkkyREUwWlBFeC0tUUN2VlRDcVFBS0g0YkQzLWpOcjVzN1kwc3FBb1RFRUtSM0FDOWJ4RlFGZUlpY2VCWnRKR293MXpVT2xKclIxMDU5OGRIcjZmRXc?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "label": "Sport — NFL à la TV aujourd'hui",
-      "sujets": [
-        {
-          "title": "Football américain à la télévision (heures de Paris)",
-          "bullets": [
-            "Cincinnati Bengals – Baltimore Ravens · 02h15 · beIN SPORTS 1 · direct",
-            "Cincinnati Bengals – Baltimore Ravens · 11h00 · beIN SPORTS 1 · rediffusion"
-          ],
-          "sources": [
-            {
-              "name": "tv-sports.fr",
-              "url": "https://tv-sports.fr/football-americain/nfl"
+              "name": "MadeInFoot",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ2d3X0o5Z2F5ajNiSVdLVGlIUDRVTWhoUHVXRGx6em1JejZFSkFjQ01aM3NkekkyeEY3akNWV2FPYXRvNXhQRUplNlBwbmk1MGRoLVotbURUVDRhZlN2TmhFUFUwaWpiaTJpN2p2UDFpaUs3WFFlX1BFWkVTVGlQSUZ1S1VfdFlkSXoxVlB5SW1PNXdiVXFQd3BabkxfcURkZDQtQWc0SjhURFN5WlpIblNibG9MT3h5aXNFSnVtT1V6QmtjcUJ5UEtRZmo4Tl8wS2pvVw?oc=5"
             }
           ]
         }

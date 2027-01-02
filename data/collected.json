@@ -2,18 +2,39 @@
   "rubriques": {
     "France": [
       {
+        "title": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
+        "url": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
+        "source": "lemonde.fr",
+        "summary": "Le premier ministre, Sébastien Lecornu, est parvenu à faire passer son budget grâce à un compromis qui repose en partie sur sa rétractibilité, mais qui nuit également à sa crédibilité sur les marchés.",
+        "published": "2027-01-02T04:30:12"
+      },
+      {
+        "title": "Présidentielle 2027 : les sondages prennent-ils trop de place ?",
+        "url": "https://www.lemonde.fr/podcasts/article/2027/01/02/presidentielle-2027-les-sondages-prennent-ils-trop-de-place_6827443_5463015.html",
+        "source": "lemonde.fr",
+        "summary": "A quatre mois de l’élection présidentielle, les études d’intentions de vote scandent chaque jour la campagne. Ont-elles déjà occupé une telle place ? Eléments de réponse dans ce podcast vidéo avec Julie Carriat, journaliste au « Monde », et Mathieu Gallard, directeur d’études chez Ipsos.",
+        "published": "2027-01-02T04:00:20"
+      },
+      {
+        "title": "Les échecs du double quinquennat d’Emmanuel Macron",
+        "url": "https://www.lemonde.fr/idees/article/2027/01/01/les-echecs-du-double-quinquennat-d-emmanuel-macron_6827325_3232.html",
+        "source": "lemonde.fr",
+        "summary": "Lors de ses derniers vœux depuis l’Elysée, jeudi, le chef de l’Etat a défendu son bilan. Mais ses réponses volontaristes à la pandémie de Covid-19 et à la guerre en Ukraine ne sauraient masquer ses nombreuses défaites, telles que la dégradation des comptes publics, son renoncement sur l’environnement ou la montée de l’extrême droite.",
+        "published": "2027-01-01T16:31:14"
+      },
+      {
+        "title": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
+        "url": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html",
+        "source": "lemonde.fr",
+        "summary": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défaillance supposée de l’Etat.",
+        "published": "2027-01-01T15:00:07"
+      },
+      {
         "title": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
         "url": "https://www.lemonde.fr/politique/article/2027/01/01/pour-lutter-contre-la-fraude-fiscale-bercy-ouvre-sa-cellule-de-degrisement-pour-les-contribuables-repentis_6827178_823448.html",
         "source": "lemonde.fr",
         "summary": "A partir du 1ᵉʳ janvier, un dispositif exceptionnel va permettre aux contribuables en situation irrégulière de déclarer leurs actifs cachés, notamment en cryptomonnaie. Le gouvernement espère récupérer 1 milliard d’euros en un an.",
         "published": "2027-01-01T04:00:08"
-      },
-      {
-        "title": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
-        "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
-        "source": "lemonde.fr",
-        "summary": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français.",
-        "published": "2026-12-31T23:41:17"
       },
       {
         "title": "VIDÉO | Vœux d’Emmanuel Macron : les principaux extraits de son allocution",
@@ -23,564 +44,458 @@
         "published": "2026-12-31T20:45:39"
       },
       {
-        "title": "Ce qu’il faut retenir des vœux d’Emmanuel Macron, les derniers de ses deux quinquennats",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/31/ce-qu-il-faut-retenir-des-v-ux-d-emmanuel-macron-les-derniers-de-ses-deux-quinquennats_6827015_823448.html",
+        "title": "Pourquoi les cours des cryptomonnaies ont plongé en 2026",
+        "url": "https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html",
         "source": "lemonde.fr",
-        "summary": "Le président a reconnu qu’il n’avait « pas tout réussi », évoquant la réforme des retraites, le redressement des comptes publics et l’indépendance de la France. « Le temps passera, l’histoire jugera » son bilan, a-t-il déclaré.",
-        "published": "2026-12-31T20:07:09"
+        "summary": "Inquiétudes autour du chiffrement cryptographique, échec de la dérégulation américaine, concurrence de l’intelligence artificielle et scandales de piratage ont fait chuter la valeur des jetons numériques. Alors même qu’ils n’avaient cessé de battre des records en 2025.",
+        "published": "2027-01-02T05:30:04"
       },
       {
-        "title": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+        "title": "Nouriel Roubini, économiste : « Que penserait Marx de l’IA ? Deux de ses célèbres idées nous offrent des indices »",
+        "url": "https://www.lemonde.fr/idees/article/2027/01/02/nouriel-roubini-economiste-que-penserait-marx-de-l-ia-deux-de-ses-celebres-idees-nous-offrent-des-indices_6827454_3232.html",
         "source": "lemonde.fr",
-        "summary": "En cas de difficultés financières, les contribuables ayant perçu une indemnité de licenciement ou de rupture conventionnelle pourront étaler le paiement du surplus d’impôt qui leur sera appliqué rétroactivement dans le cadre du budget 2027, a annoncé Matignon, jeudi 31 décembre.",
-        "published": "2026-12-31T18:01:20"
+        "summary": "Dans une tribune au « Monde », l’Américain connu pour avoir prédit la grande crise de 2008, explique que, pour échapper à la menace d’un effondrement dû à un chômage technologique massif, une distribution à tous les citoyens d’une part de la richesse créée par l’intelligence artificielle pourrait être envisagée.",
+        "published": "2027-01-02T05:25:09"
       },
       {
-        "title": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
-        "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
+        "title": "Thomas Piketty : « Une égalisation des revenus entre les femmes et les hommes reviendrait simplement à mettre la réalité pratique en accord avec le droit »",
+        "url": "https://www.lemonde.fr/la-chronique-de-thomas-piketty/article/2027/01/02/thomas-piketty-une-egalisation-des-revenus-entre-les-femmes-et-les-hommes-reviendrait-simplement-a-mettre-la-realite-pratique-en-accord-avec-le-droit_6827453_6649149.html",
         "source": "lemonde.fr",
-        "summary": "Selon un communiqué de l’Assemblée, la plupart des données qui ont pu être extraites lors de la cyberattaque dans la nuit de mardi à mercredi « étaient déjà publiques ». Le site Internet devrait être à nouveau accessible « dans les plus brefs délais », selon l’institution.",
-        "published": "2026-12-31T17:50:22"
+        "summary": "Dans le but de rapprocher les revenus de deux conjoints après impôt, l’économiste propose, dans sa chronique au « Monde », de mettre en place un système de quotient conjugal égalitaire afin que chaque partenaire perçoive le même salaire net mensuel.",
+        "published": "2027-01-02T05:20:13"
       },
       {
-        "title": "En Guyane, le centre hospitalier universitaire enfin opérationnel, mais déjà sous pression budgétaire",
-        "url": "https://www.lemonde.fr/societe/article/2026/12/31/en-guyane-le-centre-hospitalier-universitaire-enfin-operationnel-mais-deja-sous-pression-budgetaire_6826997_3224.html",
+        "title": "Le transfert sans frais, un atout-clé du PER à exploiter",
+        "url": "https://www.lemonde.fr/argent/article/2027/01/02/le-transfert-sans-frais-un-atout-cle-du-per-a-exploiter_6827450_1657007.html",
         "source": "lemonde.fr",
-        "summary": "Dix-huit mois après la convention passée entre l’hôpital de Cayenne et l’université de Guyane, la fusion des trois établissements hospitaliers du territoire, vendredi 1ᵉʳ janvier, marque l’ultime étape de la création du CHU, entité réclamée de longue date pour renforcer l’offre locale de soins et réduire les nombreuses évacuations sanitaires.",
-        "published": "2026-12-31T15:00:00"
+        "summary": "Passé cinq ans d’immobilisation, chaque plan d’épargne-retraite peut être échangé contre une formule plus compétitive sans rien payer. Une démarche éclairée s’impose toutefois pour profiter pleinement de cet atout concurrentiel.",
+        "published": "2027-01-02T05:00:28"
       },
       {
-        "title": "La France à l’heure du déclassement : l’objectif « irréaliste » de la réindustrialisation",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html",
+        "title": "Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie",
+        "url": "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html",
         "source": "lemonde.fr",
-        "summary": "« La peur du déclassement français » (7/10). La désindustrialisation en France, qui s’était arrêtée pendant une décennie, a repris depuis trois ans. En Europe, elle touche maintenant jusqu’à l’Allemagne. Et les objectifs de réindustrialisation de la Commission européenne semblent hors de portée.",
-        "published": "2026-12-31T13:00:05"
+        "summary": "« Après quatorze jours sans train entre Antony et Le Guichet, je vous annonce que la ligne B rouvre samedi matin », avec « un service normal », a déclaré à des journalistes Yann Gérard, directeur du RER B.",
+        "published": "2027-01-01T18:03:57"
       },
       {
-        "title": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
+        "title": "Au Zimbabwe, le pari risqué de la transformation locale de lithium",
+        "url": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
         "source": "lemonde.fr",
-        "summary": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements.",
-        "published": "2026-12-31T13:00:02"
+        "summary": "L’embargo zimbabwéen sur les exportations de concentré de lithium entre en vigueur le 1ᵉʳ janvier. Alors qu’il est destiné à inciter les industriels à produire du sulfate de lithium, davantage valorisé, ces derniers, pour la plupart, n’en ont pas encore les moyens. Pour éviter l’impasse, l’Etat zimbabwéen devrait accorder des dérogations et taxer davantage les exportations.",
+        "published": "2027-01-01T15:58:04"
       },
       {
-        "title": "Mouvement étudiant : « Le gouvernement veut contraindre les universités à un recours systématique à la police »",
-        "url": "https://www.lemonde.fr/idees/article/2026/12/31/mouvement-etudiant-le-gouvernement-opere-pour-que-les-universites-recourent-de-maniere-systematique-a-la-police_6826977_3232.html",
+        "title": "Travailleurs des plateformes : faux départ pour le prélèvement à la source des cotisations sociales qui devait entrer en vigueur au 1ᵉʳ janvier",
+        "url": "https://www.lemonde.fr/economie/article/2027/01/01/travailleurs-des-plateformes-faux-depart-pour-le-prelevement-a-la-source-des-cotisations-sociales-qui-devait-entrer-en-vigueur-au-1-janvier_6827309_3234.html",
         "source": "lemonde.fr",
-        "summary": "Un collectif d’universitaires, de représentants syndicaux et d’associations dénonce, dans une tribune au « Monde », la remise en question des franchises universitaires par l’exécutif et met en garde contre ses effets sur la liberté académique.",
-        "published": "2026-12-31T11:30:08"
+        "summary": "Le précompte des cotisations Urssaf, désormais obligatoire pour les milliers de microentrepreneurs travaillant pour des plateformes, vise à lutter contre la fraude et à sécuriser leurs droits sociaux. Uber, Malt, Etsy ou Airbnb ont annoncé qu’elles n’appliqueraient pas la mesure avant juillet.",
+        "published": "2027-01-01T14:00:06"
       },
       {
-        "title": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
-        "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez_6826957_4408996.html",
+        "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+        "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
         "source": "lemonde.fr",
-        "summary": "« Nous avons eu une intrusion dans le système de France Titres », plus précisément « le système qui gère les demandes de permis de conduire sans qu’il y ait eu exfiltration de données », a expliqué le ministre de l’intérieur, jeudi.",
-        "published": "2026-12-31T08:53:53"
+        "summary": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient.",
+        "published": "2027-01-01T12:30:28"
       },
       {
-        "title": "Réveillon du Nouvel An : 93 000 membres des forces de sécurité mobilisés, annonce Laurent Nuñez",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/31/reveillon-du-nouvel-an-93-000-membres-des-forces-de-securite-mobilises-annonce-laurent-nunez_6826956_823448.html",
+        "title": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+        "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
         "source": "lemonde.fr",
-        "summary": "Vingt-deux mille sapeurs-pompiers seront également mobilisés dans toute la France, a expliqué le ministre de l’intérieur lors d’un point presse en fin d’après-midi.",
-        "published": "2026-12-31T08:18:47"
+        "summary": "Les voitures électriques représentent désormais près d’un modèle vendu sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en Europe en 2027, face aux quotas d’importation sur leurs voitures hybrides.",
+        "published": "2027-01-01T11:45:00"
       },
       {
-        "title": "Le calendrier des jours fériés en 2027 (et pour les années suivantes)",
-        "url": "https://www.lemonde.fr/les-decodeurs/article/2027/01/01/le-calendrier-des-jours-feries-en-2027-et-pour-les-annees-suivantes_6827177_4355770.html",
+        "title": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
+        "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html",
         "source": "lemonde.fr",
-        "summary": "Grâce à notre générateur, vous pouvez connaître tous les jours non travaillés et organiser vos ponts pour toute l’année (et ce jusqu’en 2100).",
-        "published": "2027-01-01T04:00:05"
-      },
-      {
-        "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
-        "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
-        "source": "lemonde.fr",
-        "summary": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027.",
-        "published": "2027-01-01T01:56:56"
-      },
-      {
-        "title": "Polémique chez Kering après la diffusion d’une vidéo où Luca de Meo traite ses clients de « vaches à lait » et de « fous »",
-        "url": "https://www.lemonde.fr/economie/video/2026/12/31/polemique-chez-kering-apres-la-diffusion-d-une-video-ou-luca-de-meo-traite-ses-clients-de-vaches-a-lait-et-de-fous_6827008_3234.html",
-        "source": "lemonde.fr",
-        "summary": "Le directeur général du groupe de luxe Kering a présenté ses excuses dans une vidéo sur LinkedIn après que plusieurs extraits d’une assemblée interne, où il qualifie ses clients de « vaches » à lait et de « fous », ont été publiés.",
-        "published": "2026-12-31T17:23:02"
-      },
-      {
-        "title": "Les Africains qui ont marqué l’année 2026 : Fatima Ezzahra El-Mansouri, Aliko Dangote, Cheba Warda, Moussa Kaka…",
-        "url": "https://www.lemonde.fr/international/article/2026/12/31/les-africains-qui-ont-marque-l-annee-2026-fatima-ezzahra-el-mansouri-aliko-dangote-cheba-warda-moussa-kaka_6827006_3210.html",
-        "source": "lemonde.fr",
-        "summary": "Soignants en première ligne contre Ebola, militants, journalistes emprisonnés, Prix Nobel, sportifs ou encore artistes… En 2026, ils se sont distingués, par leurs succès ou leurs excès, et ont fait la une de l’actualité africaine.",
-        "published": "2026-12-31T17:00:10"
-      },
-      {
-        "title": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html",
-        "source": "lemonde.fr",
-        "summary": "Le leader français de la volaille a annoncé que la présidence d’HappyVore serait conservée par Guillaume Dubois, cofondateur de l’entreprise de produits végétariens, sans préciser le montant de l’opération.",
-        "published": "2026-12-31T15:53:04"
-      },
-      {
-        "title": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
-        "url": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html",
-        "source": "lemonde.fr",
-        "summary": "Le président américain accuse cet argent de financer le terrorisme, alors que de nombreuses familles en dépendent dans un pays où l’aide humanitaire s’est effondrée depuis 2024. Pour contourner la mesure, les transferts pourraient désormais s’effectuer en liquide et par des réseaux informels.",
-        "published": "2026-12-31T15:00:00"
-      },
-      {
-        "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
-        "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
-        "source": "lemonde.fr",
-        "summary": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
-        "published": "2026-12-31T15:00:00"
-      },
-      {
-        "title": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
-        "source": "lemonde.fr",
-        "summary": "Le projet de loi avait été adopté par le Congrès américain le 17 décembre, après le scandale impliquant le géant des semi-conducteurs Nvidia. Il fait suite à une réglementation de l’ex-président Joe Biden.",
-        "published": "2026-12-31T14:37:45"
+        "summary": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin.",
+        "published": "2027-01-01T10:03:40"
       }
     ],
     "International": [
       {
-        "title": "La collectionnite, une manie bien ancrée en Belgique",
-        "url": "https://www.lemonde.fr/culture/article/2027/01/01/la-collectionnite-une-manie-bien-ancree-en-belgique_6827243_3246.html",
+        "title": "Dans le sud du Liban, les restes explosifs de la guerre font peser un danger mortel : « Si je passe un appel, est-ce que je ne risque pas de déclencher la bombe ? »",
+        "url": "https://www.lemonde.fr/international/article/2027/01/02/dans-le-sud-du-liban-les-restes-explosifs-de-la-guerre-font-peser-un-danger-mortel-si-je-passe-un-appel-est-ce-que-je-ne-risque-pas-de-declencher-la-bombe_6827458_3210.html",
         "source": "lemonde.fr",
-        "summary": "Dans le pays, ce sont surtout des individus qui ont investi dans l’art après 1945, pour des questions de prestige, d’intérêt financier ou de goût personnel, donnant naissance à de grandes collections privées et de nombreuses fondations.",
-        "published": "2027-01-01T05:30:10"
+        "summary": "Depuis le cessez-le-feu entré en vigueur le 20 juin 2026, 16 accidents liés à des munitions explosives ont été enregistrés, faisant 8 morts et 29 blessés. L’armée libanaise et des ONG sont mobilisées pour déminer et sensibiliser les populations.",
+        "published": "2027-01-02T05:30:15"
       },
       {
-        "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
-        "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
+        "title": "L’idéal universaliste de l’ONU ébranlé par les guerres du XXIᵉ siècle",
+        "url": "https://www.lemonde.fr/international/article/2027/01/02/l-ideal-universaliste-de-l-onu-ebranle-par-les-guerres-du-xxi-siecle_6827457_3210.html",
         "source": "lemonde.fr",
-        "summary": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027.",
-        "published": "2027-01-01T01:56:56"
+        "summary": "« ONU, le multilatéralisme en crise » (2/5). Les Nations unies traversent la crise la plus grave de leur histoire, ce dont les guerres à Gaza et en Ukraine sont les symboles les plus criants. Malgré ce constat douloureux, les défenseurs du droit international ne veulent pas abdiquer, convaincus que les opinions publiques restent plus attachées que les dirigeants aux principes du multilatéralisme.",
+        "published": "2027-01-02T05:30:12"
       },
       {
-        "title": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
-        "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html",
+        "title": "Pourquoi les cours des cryptomonnaies ont plongé en 2026",
+        "url": "https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html",
         "source": "lemonde.fr",
-        "summary": "Les deux parties ont annoncé le début, le 31 décembre au soir, d’une « pause humanitaire » prévoyant l’interruption des hostilités « sur tous les fronts actifs ».",
-        "published": "2026-12-31T22:54:56"
+        "summary": "Inquiétudes autour du chiffrement cryptographique, échec de la dérégulation américaine, concurrence de l’intelligence artificielle et scandales de piratage ont fait chuter la valeur des jetons numériques. Alors même qu’ils n’avaient cessé de battre des records en 2025.",
+        "published": "2027-01-02T05:30:04"
       },
       {
-        "title": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien",
-        "url": "https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html",
+        "title": "EN DIRECT, Iran : ​les Etats-Unis et Israël bombardent massivement l’Iran, disant viser le Guide suprême et les capacités nucléaires de Téhéran",
+        "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html",
         "source": "lemonde.fr",
-        "summary": "Le président de la Russie a présenté ses excuses à son homologue finlandais Alexander Stubb pour le missile qui a survolé le pays nordique, en même temps qu’il démentait l’origine russe d’un drone qui s’est écrasé en Pologne. Une manière de « diviser les membres de l’Alliance atlantique », a suggéré le premier ministre polonais Donald Tusk.",
-        "published": "2026-12-31T19:00:08"
+        "summary": "L’armée américaine a dit avoir largué sur une île iranienne sa bombe conventionnelle la plus puissante. Dans un message publié sur Truth Social, Donald Trump évoque « le comportement de plus en plus effronté de l’Iran », énumérant une série d’actes menaçants attribués à Téhéran. Plusieurs pays du Moyen-Orient ont signalé des explosions et des missiles dans leur espace aérien, après le lancement de",
+        "published": "2027-01-02T05:19:02"
       },
       {
-        "title": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv",
-        "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html",
+        "title": "Le Ghana, un « pays tiers » très arrangeant pour la politique d’expulsion massive de l’administration Trump",
+        "url": "https://www.lemonde.fr/international/article/2027/01/02/le-ghana-un-pays-tiers-tres-arrangeant-pour-la-politique-d-expulsion-massive-de-l-administration-trump_6827448_3210.html",
         "source": "lemonde.fr",
-        "summary": "La Russie a accusé l’Ukraine de ne pas avoir respecté cette trêve en menant plusieurs centaines d’attaques d’artillerie et de drones. Une dernière trêve doit avoir lieu du 6 au 8 janvier, pour la célébration de Noël orthodoxe.",
-        "published": "2026-12-31T18:20:24"
+        "summary": "« Afrique, les expulsés de Trump » (3/4). Depuis la mi-2026, une fois par mois en moyenne, un vol atterrit à l’aéroport international d’Accra, avec à son bord des ressortissants étrangers envoyés par Washington. Malgré la mobilisation de la société civile ghanéenne, ils sont 135, depuis septembre 2025, à avoir été débarqués dans le pays, qui les réexpulse presque immédiatement.",
+        "published": "2027-01-02T05:00:14"
       },
       {
-        "title": "En Irak, Bagdad accentue la pression sur les milices pro-iraniennes pour reprendre leur contrôle",
-        "url": "https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html",
+        "title": "EN DIRECT, guerre en Ukraine : la deuxième trêve a pris fin vendredi soir",
+        "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-deuxieme-treve-a-pris-fin-vendredi-soir_6825724_3210.html",
         "source": "lemonde.fr",
-        "summary": "Fort du soutien de Washington, le premier ministre irakien, Ali Al-Zaidi, multiplie les mesures visant à reprendre le contrôle des factions armées chiites. Les résistances au désarmement de ces groupes, profondément ancrés dans l’appareil étatique, restent néanmoins fortes.",
-        "published": "2026-12-31T17:30:03"
+        "summary": "Entré en vigueur mercredi soir, ce cessez-le-feu temporaire et fragile, dans une guerre qui approche de son cinquième anniversaire, s’est achevé à 22 h 01 (heure de Paris).",
+        "published": "2027-01-02T04:01:30"
       },
       {
-        "title": "Les Africains qui ont marqué l’année 2026 : Fatima Ezzahra El-Mansouri, Aliko Dangote, Cheba Warda, Moussa Kaka…",
-        "url": "https://www.lemonde.fr/international/article/2026/12/31/les-africains-qui-ont-marque-l-annee-2026-fatima-ezzahra-el-mansouri-aliko-dangote-cheba-warda-moussa-kaka_6827006_3210.html",
+        "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+        "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
         "source": "lemonde.fr",
-        "summary": "Soignants en première ligne contre Ebola, militants, journalistes emprisonnés, Prix Nobel, sportifs ou encore artistes… En 2026, ils se sont distingués, par leurs succès ou leurs excès, et ont fait la une de l’actualité africaine.",
-        "published": "2026-12-31T17:00:10"
+        "summary": "Plusieurs médias américains ont rapporté mercredi que le président américain, Donald Trump, envisagerait de lancer une nouvelle série de frappes sur l’Iran.",
+        "published": "2027-01-01T20:33:00"
       },
       {
-        "title": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
-        "url": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html",
+        "title": "L’élection controversée d’Israël au conseil d’administration de l’Unicef",
+        "url": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html",
         "source": "lemonde.fr",
-        "summary": "Le président américain accuse cet argent de financer le terrorisme, alors que de nombreuses familles en dépendent dans un pays où l’aide humanitaire s’est effondrée depuis 2024. Pour contourner la mesure, les transferts pourraient désormais s’effectuer en liquide et par des réseaux informels.",
-        "published": "2026-12-31T15:00:00"
+        "summary": "L’Etat hébreu siège, à partir du 1ᵉʳ janvier et pour une durée d’un an, au conseil d’administration de l’agence onusienne. Une participation qui suscite la polémique pour un pays dont les opérations militaires ont coûté la vie à plus de 22 050 enfants à Gaza depuis le massacre du 7-Octobre.",
+        "published": "2027-01-01T19:07:49"
       },
       {
-        "title": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
+        "title": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment »",
+        "url": "https://www.lemonde.fr/international/article/2027/01/01/a-kiev-des-adieux-a-un-soldat-dans-un-cimetiere-a-une-soiree-festive-en-club-techno-un-reveillon-entre-gravite-et-determination-j-aimerais-que-ca-aille-mieux-en-2027-mais-on-n-y-croit-plus-vraiment_6827337_3210.html",
         "source": "lemonde.fr",
-        "summary": "Le projet de loi avait été adopté par le Congrès américain le 17 décembre, après le scandale impliquant le géant des semi-conducteurs Nvidia. Il fait suite à une réglementation de l’ex-président Joe Biden.",
-        "published": "2026-12-31T14:37:45"
+        "summary": "Au cours des trois derniers jours de l’année 2026, « Le Monde » a sillonné les rues de la capitale ukrainienne, en guerre depuis près de cinq ans. Rencontre avec des habitants d’une ville plongée dans le noir, à la suite des intenses bombardements russes qui ont précédé la trêve du Nouvel An.",
+        "published": "2027-01-01T19:00:09"
       },
       {
-        "title": "En Russie, le déclin de la population met à mal les rêves impérialistes de Vladimir Poutine",
-        "url": "https://www.lemonde.fr/international/article/2026/12/31/en-russie-le-declin-de-la-population-met-a-mal-les-reves-imperialistes-de-vladimir-poutine_6826992_3210.html",
+        "title": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
+        "url": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
         "source": "lemonde.fr",
-        "summary": "Malgré des données démographiques tenues secrètes et les mesures pour encourager les femmes à devenir mères, la baisse de la natalité se poursuit en Russie. En parallèle, le pouvoir s’efforce de dissimuler la surmortalité masculine liée à la guerre en Ukraine.",
-        "published": "2026-12-31T14:30:09"
+        "summary": "Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts. La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d’un demi-siècle.",
+        "published": "2027-01-01T18:19:16"
       },
       {
-        "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle les Ukrainiens à rester unis et à œuvrer pour protéger leur mémoire à l’occasion du Nouvel An",
-        "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html",
+        "title": "Entre spas pour chevaux et toboggan de mille mètres, la ville de Kisvarda est devenue l’emblème de la corruption jusqu’à l’absurde des années Orban en Hongrie",
+        "url": "https://www.lemonde.fr/international/article/2027/01/01/entre-spas-pour-chevaux-et-toboggan-de-mille-metres-la-ville-de-kisvarda-est-devenue-l-embleme-de-la-corruption-jusqu-a-l-absurde-des-annees-orban-en-hongrie_6827316_3211.html",
         "source": "lemonde.fr",
-        "summary": "« Le Nouvel An ukrainien n’invite pas à tout laisser derrière soi. En effet, tout ce que nous avons vécu et ressenti fait partie de nous », a écrit le président ukrainien sur Telegram alors qu’une trêve de deux jours est en cours avec la Russie.",
-        "published": "2026-12-31T14:16:18"
+        "summary": "Une luxueuse maison de retraite sans retraités, des écuries sans chevaux, une académie de tennis délaissée… Les infrastructures de la ville en disent long sur un régime qui se serait servi de l’argent public et des subventions européennes pour construire des complexes sans usage et démesurés dans le but d’enrichir quelques personnes.",
+        "published": "2027-01-01T17:56:25"
       },
       {
-        "title": "Cuba : l’opposant Manuel Cuesta Morua, arrêté après les bombardements américains, a été libéré",
-        "url": "https://www.lemonde.fr/international/article/2026/12/31/cuba-l-opposant-manuel-cuesta-morua-arrete-apres-les-bombardements-americains-a-ete-libere_6826991_3210.html",
+        "title": "Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La Havane",
+        "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html",
         "source": "lemonde.fr",
-        "summary": "Malgré sa libération, le dissident ne peut toutefois ni quitter son domicile ni recevoir de visites, et n’a pas été informé de la durée de ces restrictions, affirme le Conseil pour la transition démocratique à Cuba, dont il est président.",
-        "published": "2026-12-31T14:14:04"
+        "summary": "« Il y avait entre 20 et 30 drones aériens, sur lesquels nous étions en train de travailler. Et pour les drones navals, autour de 50 », a affirmé le capitaine Lazaro Hernandez Gomez, directeur de l’entreprise militaire industrielle Granma.",
+        "published": "2027-01-01T16:53:05"
       },
       {
-        "title": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
-        "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+        "title": "Assassinats de responsables et attaques chimiques : la justification des frappes en Iran par Trump",
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-assassinats-de-responsables-et-attaques-chimiques-la-justification-des-frappes-en-iran-par-trump",
         "source": "france24.com",
-        "summary": "Un nouvel échange de 350 prisonniers de guerre de chaque camp a eu lieu entre l'Ukraine et la Russie jeudi, la dernière étape d'un échange de grande ampleur portant sur 3 404 personnes au total et annoncé en novembre.",
-        "published": "2026-12-31T22:05:03"
+        "summary": "Pour justifier les frappes en Iran, \"Donald Trump ne parle plus seulement du nucléaire iranien\", relève Matthieu Mabin, correspondant pour France 24 à Washington, qui décrypte la communication de Donald Trump sur son réseau social. Il évoque des projets d'assassinat, le développement d'armes chimiques et des projets d'attentats en Occident, ou d'attaques contre le transport maritime international ",
+        "published": "2027-01-02T01:48:04"
       },
       {
-        "title": "Rétrospective de 2026 : nos correspondants nous racontent leur évènement marquant de l'année",
-        "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e",
-        "source": "france24.com",
-        "summary": "A l'occasion du dernier journal de l'Afrique de l'année, nos correspondants nous racontent l'évènement qui les a marqués en 2026. De la visite historique du Pape Léon XIV au Cameroun en passant par la nouvelle épidémie Ebola déclarée en RD Congo sans oublier les Jeux Olympiques de la jeunesse à Dakar, les premiers sur le continent africain.",
-        "published": "2026-12-31T21:46:37"
-      },
-      {
-        "title": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
-        "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
-        "source": "france24.com",
-        "summary": "Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi.",
-        "published": "2026-12-31T21:12:12"
-      },
-      {
-        "title": "🔴 En direct : Emmanuel Macron présente ses derniers vœux du Nouvel An avant la fin de son mandat",
-        "url": "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir",
+        "title": "🔴 En direct : les États-Unis et Israël frappent l'Iran, Téhéran avertit de \"lourdes conséquences\"",
+        "url": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
         "source": "france24.com",
         "summary": "",
-        "published": "2026-12-31T18:58:30"
+        "published": "2027-01-02T00:35:23"
       },
       {
-        "title": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
+        "title": "Voyager en Afrique en 2027 : les destinations incontournables de Sandy Abena",
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-voyager-en-afrique-en-2027-les-destinations-incontournables-de-sandy-abena",
         "source": "france24.com",
-        "summary": "🇸🇩 Les tensions montent entre le Soudan et l’Éthiopie. Khartoum accuse Addis-Abeba de faciliter les incursions des paramilitaires des Forces de soutien rapide sur son territoire. Une escalade qui fait craindre une extension régionale du conflit.",
-        "published": "2026-12-31T18:47:59"
+        "summary": "Et si l’Afrique était votre prochaine destination de vacances ? Pour commencer l’année 2027, le Journal de l’Afrique reçoit Sandy Abena, globe-trotteuse guadeloupéenne et fondatrice d’Abenafrica.\n \nAprès avoir parcouru le continent en solitaire, elle publie Voyage dans l’Afro World, un beau livre qui invite à découvrir l’Afrique autrement. Destinations insolites, rencontres, gastronomies, cultures",
+        "published": "2027-01-01T22:08:09"
       },
       {
-        "title": "Les événements qui ont marqué l’actualité en 2026",
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-les-%C3%A9v%C3%A9nements-qui-ont-marqu%C3%A9-l-actualit%C3%A9-en-2026",
+        "title": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
+        "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
         "source": "france24.com",
-        "summary": "Alors que 2026 touche à sa fin, France 24 vous propose de revenir sur les événements qui ont marqué l’actualité cette année.",
-        "published": "2026-12-31T16:27:30"
+        "summary": "Dans l'est de la République démocratique du Congo, les forces gouvernementales et les rebelles du FRN, soutenus par le Rwanda, ont signé un accord de « pause humanitaire » d’un mois renouvelable.. Cet accord a été négocié sous la médiation de plusieurs acteurs, notamment le Qatar et les Etats… Objectif : permettre l'acheminement de l'aide humanitaire dans les zones touchées par le conflit.",
+        "published": "2027-01-01T21:57:37"
       },
       {
-        "title": "2027 ! Les premières festivités en Australie et Nouvelle-Zélande",
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-2027-les-premi%C3%A8res-festivit%C3%A9s-en-australie-et-nouvelle-z%C3%A9lande",
+        "title": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
+        "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
         "source": "france24.com",
-        "summary": "Sydney, la ville portuaire du sud-est de l'Australie, autoproclamée \"capitale mondiale du Nouvel An\", sera parmi les premières à accueillir 2027.",
-        "published": "2026-12-31T16:26:57"
+        "summary": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
+        "published": "2027-01-01T20:15:15"
       },
       {
-        "title": "Sénégal : une jeune pâtissière met en valeur les produits locaux",
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-s%C3%A9n%C3%A9gal-une-jeune-p%C3%A2tissi%C3%A8re-met-en-valeur-les-produits-locaux",
+        "title": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation",
         "source": "france24.com",
-        "summary": "🇸🇳 Au Sénégal, une jeune pâtissière donne aux douceurs des fêtes un goût de terroir. Elle revisite chocolats et petits gâteaux avec du bouye, du bissap et du cajou. Une façon de mettre les produits locaux à l’honneur.",
-        "published": "2026-12-31T16:20:50"
+        "summary": "🇸🇳 Bassirou Diomaye Faye espère une année 2027 \"moins rude\" pour le Sénégal. Après une année de tensions autour de la dette, le président salue l’obtention d’un prêt du FMI. Selon lui, cet accord lève l’incertitude sur les finances du pays.",
+        "published": "2027-01-01T17:58:07"
+      },
+      {
+        "title": "Retro 2026 : nos correspondants racontent leur événement marquant de l'année",
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-retro-2026-nos-correspondants-racontent-leur-%C3%A9v%C3%A9nement-marquant-de-l-ann%C3%A9e",
+        "source": "france24.com",
+        "summary": "🌍 Quels événements ont marqué nos correspondants en 2026 ? Pour le dernier Journal de l’Afrique de l’année, ils nous en racontent. Du pape Léon XIV au Cameroun à Ebola en RDC, jusqu’aux premiers JOJ africains à Dakar...",
+        "published": "2027-01-01T17:45:48"
+      },
+      {
+        "title": "Avalanches dans le Cachemire indien : plus de 70 morts et une dizaine de disparus",
+        "url": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus",
+        "source": "france24.com",
+        "summary": "Les recherches continuent pour retrouver d'éventuels survivants dans le Cachemire indien, où des chutes de neige historiques ont provoqué des avalanches faisant au moins 72 morts, alors que dix personnes sont toujours portées disparues selon les autorités.",
+        "published": "2027-01-01T16:36:14"
       }
     ],
     "Actualité locale": [
       {
-        "title": "Haute-Saône. Grandvelle-et-le-Perrenot : un accident impliquant quatre voitures fait deux blessés graves",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ1dWNXJLaGR1NzJMLS1uQ0VSTjB2NGxxZ3RtbTNiMkNJTExnWklhOG9qMGRZNVZ3YVFOWnIwSml4YnZjRkUtbGk3TkdnU2FqZUVUbnE2eXJSSmVxUU9wcWdOX0ppUDJTeFdwbElnSEZKY0pBUFpWRWlBSXBTSllKWFZEdF8yZG1IUVdHX2NPZUs0VU1zcTE4ckxMazlDb3hKbVpFZjJBdC1sOXR0MXVzWk11Q1l1akF4SG9PTWREZVR4REc4UVZNUExDemVzYldhZlBTYTVjek5MMzEySlYyX1lSRXlCQQ?oc=5",
-        "source": "L'Est Républicain",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ1dWNXJLaGR1NzJMLS1uQ0VSTjB2NGxxZ3RtbTNiMkNJTExnWklhOG9qMGRZNVZ3YVFOWnIwSml4YnZjRkUtbGk3TkdnU2FqZUVUbnE2eXJSSmVxUU9wcWdOX0ppUDJTeFdwbElnSEZKY0pBUFpWRWlBSXBTSllKWFZEdF8yZG1IUVdHX2NPZUs0VU1zcTE4ckxMazlDb3hKbVpFZjJBdC1sOXR0MXVzWk11Q1l1akF4SG9PTWREZVR4REc4UVZNUExDemVzYldhZlBTYTVjek5MMzEySlYyX1lSRXlCQQ?oc=5\" target=\"_blank\">Haute-Saône. Gran",
-        "published": "2026-12-31T04:24:00"
+        "title": "Deux NRO de Free coupés dans le Doubs et en Haute-Saône",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWxzNmR2dThVY05QN2hIWE5tOUpDVGRJM0hiOHpmWGE5eDRlU0lqZXBlMGQ2dDVrSFI4Tm9Ud1A2WmozVTFINkdLM2FKUXVlejJ2S0kxUkZRa0FUVVpWSnV0bXdmbmtabFRSZWpEM2tHRlB3MDNscFV3U0Z5M2RBdjRPQmFvX2JyZTBHZUlhamhXaUQwSW5FNTNyRFprTll1QkNj0gGoAUFVX3lxTFBOTmd2Z2taU0diOXdrU0h2MFNrYV9oMjhtdEIwUkxScWdCbWdMNDhFbGxpN1BxTFAtTG5iay1hcVE2Q2pyVjZXWXpqRi1iYTZKYmJJanVXVnc5NENxSXBKM3ZUcng5VXVDdHpvdDNlWm8tS0ZKNGl6R1J3cWhZaExOR1BBQzdiOGJjNmxCcjZqbUJfSlJTTGJqNjhOaTNYT1dpRlU3bGFFMQ?oc=5",
+        "source": "Univers Freebox",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWxzNmR2dThVY05QN2hIWE5tOUpDVGRJM0hiOHpmWGE5eDRlU0lqZXBlMGQ2dDVrSFI4Tm9Ud1A2WmozVTFINkdLM2FKUXVlejJ2S0kxUkZRa0FUVVpWSnV0bXdmbmtabFRSZWpEM2tHRlB3MDNscFV3U0Z5M2RBdjRPQmFvX2JyZTBHZUlhamhXaUQwSW5FNTNyRFprTll1QkNj0gGoAUFVX3lxTFBOTmd2Z2taU0diOXdrU0h2MFNrYV9oMjhtdEIwUkxScWdCbWdMNDhFbGxpN1BxTFAtTG5iay1hcVE2Q2pyVjZXWXpqRi1iYTZKYmJJanVXVnc5NENxSX",
+        "published": "2027-01-02T00:45:19"
       },
       {
-        "title": "Les gendarmes de Haute-Saône sensibilisent aux dangers de l'alcool au volant pour le réveillon du 31 décembre",
-        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSV9fQlRrRUlVRVgwX2NoU19nZlU0aWM3b2N2NThjc1J5RW9ncHQtRk5sdk9UNms4aGZjalRPX3RPZzJuN3dHcXp4V0hfSnREYWthWE11dUtVQ25aQW9KRmUzenFHSTZPamh1YlNyQV9lbHdFZzB0TlBSYUxtWnJUUU56cVJFS0JoX2d0M2dXOGpWVzcyNWhmYUZkNkFLZzcyaEF2QW81YVVBcjJOMnp3YThKNEJ2TW5YMjIxd0d4dndld0tjaGFZc0RwaGYwOEdnNkJ1dllzZWo1T2xWcEtDUnhDaWFCUzlUVHkyeElrMEVUNGl2aUg5UlVEY1poT2tFVnVvUTdTQnpDSVNrLVNYaQ?oc=5",
-        "source": "Radio France",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxQSV9fQlRrRUlVRVgwX2NoU19nZlU0aWM3b2N2NThjc1J5RW9ncHQtRk5sdk9UNms4aGZjalRPX3RPZzJuN3dHcXp4V0hfSnREYWthWE11dUtVQ25aQW9KRmUzenFHSTZPamh1YlNyQV9lbHdFZzB0TlBSYUxtWnJUUU56cVJFS0JoX2d0M2dXOGpWVzcyNWhmYUZkNkFLZzcyaEF2QW81YVVBcjJOMnp3YThKNEJ2TW5YMjIxd0d4dndld0tjaGFZc0RwaGYwOEdnNkJ1dllzZWo1T2xWcEtDUnhDaWFCUzlUVHkyeElrMEVUNGl2aUg5UlVEY1poT2tFVnVvUT",
-        "published": "2026-12-31T06:32:30"
+        "title": "Haute-Saône. Une cinquantaine d'intervention des pompiers : le point sur la tempête Eric en Haute-Saône",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUlJFQ2gwb1FJbUwzQjlyWkxJdC1UZmJwVUtIU3gxSXFONjU0Um1iUEp1eFlmZk1Ddzdla1hOdll2ekZrWk9CcEJXUC1pTk5sVG9tZWhYVXBYdTRQZk9ybDM5YjVnTkdUd2owN2dmMlZWeldPZ0NhQ3NIN3UyaERrMnJpZUJ4NkRVUXdGZTVWSXRPSkp0aWVOVnBNWUNFQnBDQU5jN3dWVUhXYjVvQzN5Y3BVX1V2V1VEODZ2US1mazhKd2h3a0lIUkthTDg1eWQ4MFphQUZvSQ?oc=5",
+        "source": "L'Est Républicain",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUlJFQ2gwb1FJbUwzQjlyWkxJdC1UZmJwVUtIU3gxSXFONjU0Um1iUEp1eFlmZk1Ddzdla1hOdll2ekZrWk9CcEJXUC1pTk5sVG9tZWhYVXBYdTRQZk9ybDM5YjVnTkdUd2owN2dmMlZWeldPZ0NhQ3NIN3UyaERrMnJpZUJ4NkRVUXdGZTVWSXRPSkp0aWVOVnBNWUNFQnBDQU5jN3dWVUhXYjVvQzN5Y3BVX1V2V1VEODZ2US1mazhKd2h3a0lIUkthTDg1eWQ4MFphQUZvSQ?oc=5\" target=\"_blank\">Haute-Saône. Une cinquantaine d'inter",
+        "published": "2027-01-01T03:44:32"
+      },
+      {
+        "title": "Haute-Saône. La coopérative scolaire de Froideconche collecte papier et carton au profit des enfants",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdkNYWXpyeWRES2ZLY1RHUTNkWGVNTEtTRFk1U2hJZkhiaVFrTHc5VllTd2FESTU1MTdPWnBJTW9iSHBYckd2c0JDc3ZaVWlzcGpScE1Bc05zTXh3VHJYYnJSaTVPWVlKWktJVlhjQ2hxXzBEMndzSVZkMFR5dDZER2t0Sng1Mktqd05EaFJ0U1Z1WG45RGNCRGVQMHU2YXpvbDJCOUM5UVBSandUVUNUbXhiS29kTnNLM0dHOWdlVlpxTW5ZRTIyM2l1bnJRdk1NbU5wWXViVmJtdw?oc=5",
+        "source": "L'Est Républicain",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdkNYWXpyeWRES2ZLY1RHUTNkWGVNTEtTRFk1U2hJZkhiaVFrTHc5VllTd2FESTU1MTdPWnBJTW9iSHBYckd2c0JDc3ZaVWlzcGpScE1Bc05zTXh3VHJYYnJSaTVPWVlKWktJVlhjQ2hxXzBEMndzSVZkMFR5dDZER2t0Sng1Mktqd05EaFJ0U1Z1WG45RGNCRGVQMHU2YXpvbDJCOUM5UVBSandUVUNUbXhiS29kTnNLM0dHOWdlVlpxTW5ZRTIyM2l1bnJRdk1NbU5wWXViVmJtdw?oc=5\" target=\"_blank\">Haute-Saône. La coopérative scola",
+        "published": "2027-01-02T05:31:13"
+      },
+      {
+        "title": "[Rétabli] Coupure Free en cours dans le Doubs et en Haute-Saône",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOenVTRGNvdDBlQjNzX0VNVVRYTS1HUEcwdVJld1NWRm80eHBMb2ptTFBCTXRKcVQ4UVI2Vlh4cU9EeFpISHUzMzFZckw1dzc5SHV0dXJ2ZHdoWTBlY1JBZ0lmbWZMYVZOcktjcjlZQXNyNW1XM3U2MEFHajFIckRfYXhsTnE4M2dUQ09Fb2hxa0FleGdNeGRsd3Z4elUyMWln0gGmAUFVX3lxTE54T2tkYlFCazdfdUZRMVEtSDJIU2NySjFqS3ZSNVNJeFFRM3VHM21JNFI0V0dKbkxNejgxOVkyTHZIUFVUbnZtX3VzQXFob3l5dThCR2pvcmVFMFkxdzFqNzFOTmhudmx2Vk1XVmRzTWhNM3lGdERHNW9WRG1sRFFTa2pRWUJNMzFHYS00V2gtUFVMNUMtNUdaX1F4V1kxSnJ4RGVmRUE?oc=5",
+        "source": "Univers Freebox",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOenVTRGNvdDBlQjNzX0VNVVRYTS1HUEcwdVJld1NWRm80eHBMb2ptTFBCTXRKcVQ4UVI2Vlh4cU9EeFpISHUzMzFZckw1dzc5SHV0dXJ2ZHdoWTBlY1JBZ0lmbWZMYVZOcktjcjlZQXNyNW1XM3U2MEFHajFIckRfYXhsTnE4M2dUQ09Fb2hxa0FleGdNeGRsd3Z4elUyMWln0gGmAUFVX3lxTE54T2tkYlFCazdfdUZRMVEtSDJIU2NySjFqS3ZSNVNJeFFRM3VHM21JNFI0V0dKbkxNejgxOVkyTHZIUFVUbnZtX3VzQXFob3l5dThCR2pvcmVFMFkxdzFqNz",
+        "published": "2027-01-01T20:15:14"
+      },
+      {
+        "title": "Arbres arrachés, coupures d'électricité, pompiers mobilisés : le point sur la tempête Eric en Franche-Comté",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNMS10R1VwQTdYckV2bDRweElpeEdrRkRFMHpxeHdaOEF4cVA3QjZGRm5lSDFycFBKMU8tb3BZbnlSLTZoQVpLd3kyODhtQ3BEWlNjZWwzVHNrYXJTbmoxaVBOY0NCOGdoeGNYR0w4d05aVmlCSFFMdWMwdlVTLVpsamNjU0dweWwtdjl3eS1kNUpWczJNeWNYN01tNm1SMTlhWXRDdFNDX1U1Qm9zWVRwU3NUTmNZLXcwXzZwOE55VmVxWFJ3MjV1ejN3ckphQmhZTzdESVlWZnN0aExBeERTTzRNa1JmQXI2ZF9WMy1TNnQ3Qkxqek9uUHhvRGlqS1JqUWc?oc=5",
+        "source": "ici.fr",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxNMS10R1VwQTdYckV2bDRweElpeEdrRkRFMHpxeHdaOEF4cVA3QjZGRm5lSDFycFBKMU8tb3BZbnlSLTZoQVpLd3kyODhtQ3BEWlNjZWwzVHNrYXJTbmoxaVBOY0NCOGdoeGNYR0w4d05aVmlCSFFMdWMwdlVTLVpsamNjU0dweWwtdjl3eS1kNUpWczJNeWNYN01tNm1SMTlhWXRDdFNDX1U1Qm9zWVRwU3NUTmNZLXcwXzZwOE55VmVxWFJ3MjV1ejN3ckphQmhZTzdESVlWZnN0aExBeERTTzRNa1JmQXI2ZF9WMy1TNnQ3Qkxqek9uUHhvRGlqS1JqUWc?oc",
+        "published": "2027-01-01T16:26:32"
       }
     ],
     "IA & nouvelles technologies": [
       {
-        "title": "Disney+ est sous le feu des critiques, la plateforme bloque désormais ses abonnés en déplacement",
-        "url": "https://www.numerama.com/pop-culture/2411467-disney-est-sous-le-feu-des-critiques-la-plateforme-bloque-desormais-ses-abonnes-en-deplacement.html",
+        "title": "MacBook Neo, forfait Free Max, agents IA… Voici nos 7 coups de cœur tech de 2026",
+        "url": "https://www.numerama.com/tech/2409169-macbook-neo-forfait-free-max-agents-ia-voici-nos-7-coups-de-coeur-tech-de-2026.html",
         "source": "numerama.com",
-        "summary": "Après les hausses de tarifs à répétition et l'extension de la publicité, Disney+ s’attire une nouvelle fois les foudres de ses abonnés. En cause, sa politique contre le partage de compte, qui limite le nombre d’utilisations de l’option « Je suis en voyage » (« I’m Away From Home » en version originale) et empêche certains utilisateurs d’accéder à leur abonnement en déplacement, y compris pendant l",
-        "published": "2026-12-31T16:19:00"
+        "summary": "2026 n'a pas été qu'une année de crises et de hausses de prix : plusieurs épisodes majeurs ont rythmé l'année. Numerama vous propose une sélection des 7 réussites qui ont marqué l'année des nouvelles technologies. Un autre article est consacré aux ratés de l'année.",
+        "published": "2027-01-01T17:13:00"
       },
       {
-        "title": "Harry Potter : ce personnage et son interprète volent complètement la vedette",
-        "url": "https://www.numerama.com/pop-culture/2411339-harry-potter-ce-personnage-et-son-interprete-volent-completement-la-vedette.html",
+        "title": "2026, l’année où des petits points rouges perdus au fond de l’Univers ont fasciné les astronomes",
+        "url": "https://www.numerama.com/sciences/2410433-2026-lannee-ou-des-petits-points-rouges-perdus-au-fond-de-lunivers-ont-fascine-les-astronomes.html",
         "source": "numerama.com",
-        "summary": "Alors que le lancement de la série&nbsp;Harry Potter&nbsp;sur HBO fait vibrer la communauté, un personnage s’impose déjà comme le grand phénomène des réseaux sociaux : Drago Malefoy. Plébiscité par les fans pour son charisme et sa justesse, le jeune acteur derrière le rival de Harry fait l’unanimité.",
-        "published": "2026-12-31T14:50:00"
+        "summary": "Vus à plusieurs reprises par le télescope spatial James Webb, des petits points rouges extrêmement lointains ont été au cœur de nombreuses recherches au cours de cette année 2026. Avec beaucoup de questions, d’hypothèses, mais peu de réponses.",
+        "published": "2027-01-01T15:32:00"
       },
       {
-        "title": "Le petit vidéoprojecteur Full HD Philips NeoPix 244 voit son prix baisser de 100 €",
-        "url": "https://www.numerama.com/tech/2411057-le-petit-videoprojecteur-full-hd-philips-neopix-244-voit-son-prix-baisser-de-100-e.html",
+        "title": "Les 10 séries et nouveautés manga que l’on attend le plus en 2027",
+        "url": "https://www.numerama.com/pop-culture/2409901-les-10-series-et-nouveautes-manga-que-lon-attend-le-plus-en-2027.html",
         "source": "numerama.com",
-        "summary": "[Deal du jour] Les longues soirées d'hiver laissent du temps pour les films en famille et les parties de console. Quoi de mieux qu'un grand écran pour en profiter ? Electro Dépôt fait justement passer le vidéoprojecteur Philips NeoPix 244 de 229 € à 129 €, avec une résolution Full HD native.",
-        "published": "2026-12-31T14:30:00"
+        "summary": "Shōnen, shōjo ou seinen, 2027 s'annonce riche en nouveautés pour les amateurs de manga. Entre nouvelles séries, grands classiques réédités et éditions Deluxe, voici les dix mangas que l'on attend le plus en France cette année.",
+        "published": "2027-01-01T14:16:00"
       },
       {
-        "title": "« Encore trop grosse pour tenir dans la marge » : des matheux s’affrontent à coups d’IA pour dompter la preuve monstre du théorème de Fermat",
-        "url": "https://www.numerama.com/tech/2411253-encore-trop-grosse-pour-tenir-dans-la-marge-des-matheux-saffrontent-a-coups-dia-pour-dompter-la-preuve-monstre-du-theoreme-de-fermat.html",
+        "title": "Une étoile à 25 000 km/s, une main de 67 800 ans, l’IA qui affole les maths : les 10 découvertes scientifiques qui ont marqué 2026",
+        "url": "https://www.numerama.com/sciences/2410659-une-etoile-a-25-000-km-s-une-main-de-67-800-ans-lia-qui-affole-les-maths-les-10-decouvertes-scientifiques-qui-ont-marque-2026.html",
         "source": "numerama.com",
-        "summary": "Un mathématicien du MIT a lancé un concours pour obtenir la preuve informatique la plus courte possible du théorème de Fermat. Aidés par des IA, les participants l'ont déjà bien dégraissée. Mais plus courte ne veut pas dire plus claire, et l'enjeu dépasse le jeu : garder la main sur les preuves produites par les machines.",
-        "published": "2026-12-31T14:26:27"
+        "summary": "Une main vieille d’au moins 67 800 ans, quatre astronautes autour de la Lune et des problèmes de maths légendaires pris d’assaut par l’IA : l’année 2026 a été chargée sur le plan scientifique. Voici les 10 découvertes et avancées à retenir.",
+        "published": "2027-01-01T12:15:00"
       },
       {
-        "title": "« Le marché s’oriente vers une consommation réactive » : Harry Potter sur HBO Max fait jusqu’à +423 % d’inscriptions en un seul week-end",
-        "url": "https://www.numerama.com/pop-culture/2411183-le-marche-soriente-vers-une-consommation-reactive-harry-potter-sur-hbo-max-fait-jusqua-423-dinscriptions-en-un-seul-week-end.html",
+        "title": "Bannissement de voitures chinoises, excuses de Volkswagen et MKBHD teste son Cybercab : le récap Vroom de la semaine",
+        "url": "https://www.numerama.com/vroom/2411373-bannissement-de-voitures-chinoises-excuses-de-volkswagen-et-mkbhd-teste-son-cybercab-le-recap-vroom-de-la-semaine.html",
         "source": "numerama.com",
-        "summary": "Le lancement de la série Harry Potter sur HBO Max, le 25 décembre 2026, a fait grimper les abonnements à la plateforme. Selon les données publiées par la plateforme de co-abonnement Spliiit, les souscriptions à HBO Max passées par son service ont bondi de 423 % sur le week-end de Noël. Le jour de la sortie, elles étaient en hausse de 833 % par rapport au vendredi précédent.",
-        "published": "2026-12-31T13:27:11"
+        "summary": "À la une sur Vroom cette semaine : Un député argentin propose d’interdire les véhicules électrifiés chinois, des dirigeants de Volkswagen et Audi ont présenté leurs excuses à des concessionnaires et MKBHD juge le Cybercab après une première prise en main.",
+        "published": "2027-01-01T11:03:00"
       },
       {
-        "title": "C’est la fin de Free2move : le service d’autopartage annonce son arrêt à Paris",
-        "url": "https://www.numerama.com/vroom/2411263-cest-la-fin-de-free2move-le-service-dautopartage-annonce-son-arret-a-paris.html",
+        "title": "« Jusqu’à ce que tous les problèmes de maths soient résolus » : un tableau de bord recense les copies rendues par l’IA en 2026, les humains ont une montagne de corrections pour 2027",
+        "url": "https://www.numerama.com/tech/2409627-jusqua-ce-que-tous-les-problemes-de-maths-soient-resolus-un-tableau-de-bord-recense-les-copies-rendues-par-lia-en-2026-les-humains-ont-une-montagne-de-corrections-pour-2027.html",
         "source": "numerama.com",
-        "summary": "Par mail, Free2move annonce à ses clients parisiens qu'il cessera son service d'autopartage à Paris le 31 janvier 2027. C'est une surprise : Free2move n'avait à notre connaissance pas évoqué jusqu'à maintenant une fin possible de son service de location de voitures.",
-        "published": "2026-12-31T13:26:39"
+        "summary": "Un site recense chaque semaine les grands problèmes de maths qui tombent, presque toujours avec l'aide de l'IA. Après une année 2026 hors norme, les mathématiciens doivent maintenant comprendre des preuves que leurs propres auteurs ne maîtrisent pas toujours.",
+        "published": "2027-01-01T10:30:00"
       },
       {
-        "title": "Le vélo, ça ne s’oublie pas. Sauf après cinq minutes sur cet appareil",
-        "url": "https://www.numerama.com/sciences/2410941-le-velo-ca-ne-soublie-pas-sauf-apres-cinq-minutes-sur-cet-appareil.html",
+        "title": "Des Dents de la mer à Nemo : ce que les films de requins nous font croire, à tort, sur les squales",
+        "url": "https://www.numerama.com/sciences/2410415-des-dents-de-la-mer-a-nemo-ce-que-les-films-de-requins-nous-font-croire-a-tort.html",
         "source": "numerama.com",
-        "summary": "Un vélo à la direction inversée suffit à faire oublier à des cyclistes comment se servir d’un véhicule ordinaire. Un changement d’habitude qui se produit en à peine cinq minutes et qui montre la plasticité du cerveau, même si dix minutes sur un vélo normal suffisent ensuite à retrouver ses repères.",
-        "published": "2026-12-31T12:00:00"
+        "summary": "Les films, des Dents de la mer au Monde de Nemo, façonnent notre perception des requins et entretiennent des idées fausses sur leur comportement. Les requins ne chassent pas les humains. Les morsures, très rares, peuvent notamment résulter d’une confusion avec leurs proies habituelles. Présentés comme des prédateurs dangereux, les requins sont pourtant bien plus menacés par les activités humaines,",
+        "published": "2027-01-01T08:45:00"
       },
       {
-        "title": "« Ça n'a jamais été notre objectif » : Withings va débloquer son application sur GrapheneOS",
-        "url": "https://www.numerama.com/tech/2411133-ca-na-jamais-ete-notre-objectif-withings-va-debloquer-son-application-sur-grapheneos.html",
+        "title": "Netflix France : 11 films et séries en streaming à voir en janvier 2027",
+        "url": "https://www.numerama.com/pop-culture/2408775-netflix-france-11-films-et-series-a-voir-en-janvier-2027.html",
         "source": "numerama.com",
-        "summary": "Withings va rétablir l'accès à son application Android sur GrapheneOS et les autres systèmes alternatifs. Bloqués par une mise à jour du 21 décembre, leurs utilisateurs pourront de nouveau s'en servir avec une nouvelle version, prévue le 4 janvier. Une bonne nouvelle alors que la marque française a plutôt tendance à se refermer ces derniers mois.",
-        "published": "2026-12-31T11:42:00"
-      },
-      {
-        "title": "« Nous sommes désolés » : OpenAI parodie les excuses d’Anthropic et profite du scandale Umber Finch pour draguer les déçus de Claude",
-        "url": "https://www.numerama.com/tech/2411009-nous-sommes-desoles-openai-parodie-les-excuses-danthropic-et-profite-du-scandale-umber-finch-pour-draguer-les-decus-de-claude.html",
-        "source": "numerama.com",
-        "summary": "Deux jours après le mea culpa d'Anthropic sur le mouchard caché dans Claude, un dirigeant d'OpenAI en a repris la trame pour vanter ses propres produits. Un coup de com bien calculé, qui se termine par l'annonce d'une nouvelle remise à zéro des compteurs de Codex.",
-        "published": "2026-12-31T11:29:00"
-      },
-      {
-        "title": "Les effets spéciaux d’Avengers: Doomsday sont tellement ratés que les vrais décors ressemblent à des fonds verts",
-        "url": "https://www.numerama.com/pop-culture/2410877-les-effets-speciaux-davengers-doomsday-sont-tellement-rates-que-memes-les-vrais-decors-ressemblent-a-de-fonds-verts.html",
-        "source": "numerama.com",
-        "summary": "Les faiblesses d'Avengers: Doomsday, pointées par la presse et par de nombreux spectateurs, ne sont pas que narratives. Visuellement, le film ressemble à un assemblage de fonds verts. Le making-of publié par Marvel Studios ce mardi 29 décembre raconte pourtant une autre histoire…",
-        "published": "2026-12-31T10:42:00"
-      },
-      {
-        "title": "8 millions d’utilisateurs en plus : la loi fait pour Firefox ce que Firefox ne pouvait plus faire seul",
-        "url": "https://www.numerama.com/tech/2410873-8-millions-dutilisateurs-en-plus-la-loi-fait-pour-firefox-ce-que-firefox-ne-pouvait-plus-faire-seul.html",
-        "source": "numerama.com",
-        "summary": "Firefox a gagné plus de 8 millions d'utilisateurs grâce aux écrans de choix du navigateur imposés par le Digital Markets Act, affirme Anthony Enzor-DeMeo, CEO de Mozilla, dans une interview publiée ce mardi 29 décembre. Aux États-Unis, où aucune règle de ce type n'existe, Firefox plafonne à 3&nbsp;% de parts de marché.",
-        "published": "2026-12-31T10:31:10"
-      },
-      {
-        "title": "Donald Trump ferme la porte aux voitures chinoises jusqu’en 2042, mais la Chine tient les clés des batteries",
-        "url": "https://www.numerama.com/vroom/2410921-donald-trump-ferme-la-porte-aux-voitures-chinoises-jusquen-2042-mais-la-chine-tient-les-cles-des-batteries.html",
-        "source": "numerama.com",
-        "summary": "Donald Trump a signé un texte qui interdit les voitures chinoises aux États-Unis jusqu'en 2042 au moins. Le texte grave dans la loi un blocus que les droits de douane et la réglementation imposaient déjà.",
-        "published": "2026-12-31T10:16:03"
+        "summary": "Netflix démarre l'année 2027 en mettant en avant une courte sélection de films et de séries. Elle est marquée par la deuxième saison du Problème à 3 corps, adaptée de la trilogie de Liu Cixin.",
+        "published": "2027-01-01T07:00:00"
       }
     ],
-    "Applications · no-code · automatisation": [
-      {
-        "title": "IA en 2027 : le patron de Microsoft AI prédit une automatisation massive et redoute une perte de contrôle",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWFowalA5ZVhNVHhpSXRVOHItcUhDd0VzT3VaNVF6UGhObzVFN3dDUEY3Zm5BeGpQMlRLT3VJQ1F4UWVXS0tlbkJ0VXpzYjEtbVRKbHAxWUIzS0JYSzBWd2hMZGkyYllvaGliUEtRUVZDa0Z3cEFfUHpHUDBGZ1FCVEhja2hzOVRaR3dtSHlTWTlmck92ODNQVFhZMmVtdGVhdGdyVXN0UHp4eG1SLW8tTy1NOEsySnBTcDdjQUF1Z0NMSXNPMGJSWElnd2RVMmNNbnplTERBZG4waG9BeVI1T01zU2hWUQ?oc=5",
-        "source": "Le Monde Informatique",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWFowalA5ZVhNVHhpSXRVOHItcUhDd0VzT3VaNVF6UGhObzVFN3dDUEY3Zm5BeGpQMlRLT3VJQ1F4UWVXS0tlbkJ0VXpzYjEtbVRKbHAxWUIzS0JYSzBWd2hMZGkyYllvaGliUEtRUVZDa0Z3cEFfUHpHUDBGZ1FCVEhja2hzOVRaR3dtSHlTWTlmck92ODNQVFhZMmVtdGVhdGdyVXN0UHp4eG1SLW8tTy1NOEsySnBTcDdjQUF1Z0NMSXNPMGJSWElnd2RVMmNNbnplTERBZG4waG9BeVI1T01zU2hWUQ?oc=5\" target=\"_blank\">IA en 2027 : le p",
-        "published": "2026-12-31T09:13:45"
-      }
-    ],
+    "Applications · no-code · automatisation": [],
     "Impression 3D": [
       {
-        "title": "Cette imprimante 3D open source imprime en inox, et elle pourrait bien révolutionner le marché",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU0NlZ3NpVWhLOFNfOUk0YjdoeWdVYnpITVNwdVBocHFRRkVnaDRzc3Rjd1VIY2J5QjdtN3JjbF9PNnJxLTFmRDAxTzNHYUd2WG0ydGNhR2dtV0EzQ3prY3ZfTHdHbzV1cHNvaDBveThBQzlJN285enpZS3dxbVIwYTBPdldtQ3hRa2tqSmF6ZjlzRGlZT0xHejNJa2tld3lyUHJFWWc0X0dCcE9IVGY1WEtScWRWcmxLUjlTc3VWend3eUI4bG5sNzloSElHSW9n?oc=5",
-        "source": "Journal du Geek",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU0NlZ3NpVWhLOFNfOUk0YjdoeWdVYnpITVNwdVBocHFRRkVnaDRzc3Rjd1VIY2J5QjdtN3JjbF9PNnJxLTFmRDAxTzNHYUd2WG0ydGNhR2dtV0EzQ3prY3ZfTHdHbzV1cHNvaDBveThBQzlJN285enpZS3dxbVIwYTBPdldtQ3hRa2tqSmF6ZjlzRGlZT0xHejNJa2tld3lyUHJFWWc0X0dCcE9IVGY1WEtScWRWcmxLUjlTc3VWend3eUI4bG5sNzloSElHSW9n?oc=5\" target=\"_blank\">Cette imprimante 3D open source imprime en inox",
-        "published": "2026-12-31T14:01:11"
-      },
-      {
-        "title": "GTA Vice City et San Andreas sont désormais jouables sur une imprimante 3D, le meme Doom fait des petits",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcnViWC1LRzZCeFNJcHRSR2hrbWM3RjBnYTlCT3p0cVRGQmhSOWNUUFFFNU9fbUdsSXlsd29VQ1pvR0xXV0tWeGcycEtmVGJJbXhsY1dMenJRajZudDlDeGY0cTJfOWdYMWNtRkx0eHhkbUpCN0psRWk2S0pqY044aHNkaUQzZ2U2dkNzdnc2c1pPcFVoMUd3NlcybTRuRkFaV0tyOE1OcGthMlNvM3Y2MGx2bFdDWkxmOEZtYXNNUG82VGtoeGFJYnZUS3EyRkVkSEE?oc=5",
-        "source": "PhonAndroid",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcnViWC1LRzZCeFNJcHRSR2hrbWM3RjBnYTlCT3p0cVRGQmhSOWNUUFFFNU9fbUdsSXlsd29VQ1pvR0xXV0tWeGcycEtmVGJJbXhsY1dMenJRajZudDlDeGY0cTJfOWdYMWNtRkx0eHhkbUpCN0psRWk2S0pqY044aHNkaUQzZ2U2dkNzdnc2c1pPcFVoMUd3NlcybTRuRkFaV0tyOE1OcGthMlNvM3Y2MGx2bFdDWkxmOEZtYXNNUG82VGtoeGFJYnZUS3EyRkVkSEE?oc=5\" target=\"_blank\">GTA Vice City et San Andreas sont désormais ",
-        "published": "2026-12-31T18:00:00"
-      },
-      {
-        "title": "Les jeux GTA III, Vice City et San Andreas sont jouables sur une imprimante 3D !",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNW5LRW9zT1JjYko3QWhJYkdfTUZvanB3MTh1dDJ1MG9lcjhOZkJ2RkFBb2d0LUN5eUtnVy1UZUx2Mi0yTHphX2VIMXNUem5NZnQ0cExCOVAydkxveW9HNXJNcWZaeGlCVXpjYkN4S0MyVjRkbmFDUlJKSlI2SlQzTWRxTGlFMURXUzJmX3ZVeDZKWHhiOHZwRFVFZE5NRGlXMVdNOFNVeXhwOGJSRUdENC1JRE1wdTVPRFdURVVR?oc=5",
-        "source": "Cowcotland.com",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPNW5LRW9zT1JjYko3QWhJYkdfTUZvanB3MTh1dDJ1MG9lcjhOZkJ2RkFBb2d0LUN5eUtnVy1UZUx2Mi0yTHphX2VIMXNUem5NZnQ0cExCOVAydkxveW9HNXJNcWZaeGlCVXpjYkN4S0MyVjRkbmFDUlJKSlI2SlQzTWRxTGlFMURXUzJmX3ZVeDZKWHhiOHZwRFVFZE5NRGlXMVdNOFNVeXhwOGJSRUdENC1JRE1wdTVPRFdURVVR?oc=5\" target=\"_blank\">Les jeux GTA III, Vice City et San Andreas sont jouables sur une imprim",
-        "published": "2026-12-31T08:36:45"
+        "title": "DIO X: Cette imprimante 3D à 749 $ dotée de deux têtes d’outil, de l’impression UV et d’un module de découpe laser est-elle trop belle pour être vraie",
+        "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOOFB4eVNSRUJkeGhxY2lyX0pxcnhYR2FpU3dFc1FZb091dEVKWkhmT0RZTzBRMnlDZm1WdTBUblpYZDlxZFFWYmhzalNrTkxKam9YZ0ppM1p5cFlCSFZUMzJidlVOWE1ZZHhwbUNndkR6YmFFV0V6Qm5Rak9OU2JzWXJzVVFGQ0VfT1l1YmV4VXg4Q1pBclExVGlGdi15d1dOR3NJdW51VkhDTHpBZW03WV9jZ2xaV2h2M21KcUtEMExEN1BCR3lxRnpFTnRtN3Nlc3M5RXhrTVFvYm1CRjVYQUZCMnZZU2pkblA0b0w1Y2RMTFVTZlQ2aGhsd2Z1TzFfd3N0WHJDVXRFVDR1WlU3MWt3V2ZkNm5hb2U4?oc=5",
+        "source": "Notebookcheck.fr",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwJBVV95cUxOOFB4eVNSRUJkeGhxY2lyX0pxcnhYR2FpU3dFc1FZb091dEVKWkhmT0RZTzBRMnlDZm1WdTBUblpYZDlxZFFWYmhzalNrTkxKam9YZ0ppM1p5cFlCSFZUMzJidlVOWE1ZZHhwbUNndkR6YmFFV0V6Qm5Rak9OU2JzWXJzVVFGQ0VfT1l1YmV4VXg4Q1pBclExVGlGdi15d1dOR3NJdW51VkhDTHpBZW03WV9jZ2xaV2h2M21KcUtEMExEN1BCR3lxRnpFTnRtN3Nlc3M5RXhrTVFvYm1CRjVYQUZCMnZZU2pkblA0b0w1Y2RMTFVTZlQ2aGhsd2Z1TzFfd3N0WH",
+        "published": "2027-01-01T12:19:00"
       }
     ],
     "À savoir · vie pratique": [
       {
-        "title": "Cyberattaques : le site des impôts inaccessible, la série noire continue",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUUVkRW9POS1qUWZLYVpLeDZXMldiVHF3ejNjdm55eHFmTk1WcjM1ZmtZak9ZbEFEYXN2TmJxeGJLU1FXVjcwOTR3M3hJMU5lV21BbmNnRUNFNUtzR25SelBIb1VLX3ZEM2d6LU9YQm5BVGpseDA4bUtZRkRQVWlsMnlSNXN2RmR2M1R0X0F6RE14QzZPdVRPYTFSdERHUVZ3c1FZVFEtTWtGXzYxcWI3bGY1eFluZnA1eTZCUzRaV2JqeUIyekJPUA?oc=5",
-        "source": "Les Echos",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUUVkRW9POS1qUWZLYVpLeDZXMldiVHF3ejNjdm55eHFmTk1WcjM1ZmtZak9ZbEFEYXN2TmJxeGJLU1FXVjcwOTR3M3hJMU5lV21BbmNnRUNFNUtzR25SelBIb1VLX3ZEM2d6LU9YQm5BVGpseDA4bUtZRkRQVWlsMnlSNXN2RmR2M1R0X0F6RE14QzZPdVRPYTFSdERHUVZ3c1FZVFEtTWtGXzYxcWI3bGY1eFluZnA1eTZCUzRaV2JqeUIyekJPUA?oc=5\" target=\"_blank\">Cyberattaques : le site des impôts inaccessible, la série",
-        "published": "2026-12-31T10:50:25"
-      },
-      {
-        "title": "Le site des impôts fermé jusqu’au 4 janvier à titre préventif face à la recrudescence de cyberattaques",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPM2tvcHlERXJSdVp4WGRSWDg5VjcwbVJDTzdxZ21MSHFlOEFjN1pLYlV0Y2E4TklZamFOdTFEWXVqM0NMeTY5VDVZWk9DcndMUm9ESlFoTVBrNFlwQ1F0amFrbkkxUWFsRTNEVlVzQm5vcXN6MWR6cTRZdTRBN29INVlWYzNRVWx3TTRDLV9Bc1RLU2pDRXhRT3JHQXZlV0NCT3N0dHJLOTcxT0RxMUVKZUlad1lMVFNoSXU4b3pxbE14ZUFDeDVNQ29RajlpVnpTSEo2YnNhZVRCSzduQkE?oc=5",
-        "source": "Le Monde.fr",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPM2tvcHlERXJSdVp4WGRSWDg5VjcwbVJDTzdxZ21MSHFlOEFjN1pLYlV0Y2E4TklZamFOdTFEWXVqM0NMeTY5VDVZWk9DcndMUm9ESlFoTVBrNFlwQ1F0amFrbkkxUWFsRTNEVlVzQm5vcXN6MWR6cTRZdTRBN29INVlWYzNRVWx3TTRDLV9Bc1RLU2pDRXhRT3JHQXZlV0NCT3N0dHJLOTcxT0RxMUVKZUlad1lMVFNoSXU4b3pxbE14ZUFDeDVNQ29RajlpVnpTSEo2YnNhZVRCSzduQkE?oc=5\" target=\"_blank\">Le site des impôts fermé jus",
-        "published": "2026-12-31T11:13:33"
-      },
-      {
-        "title": "Cyberattaque : le site des impôts fermé de manière « préventive » jusqu’au 4 janvier",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdzRRZFJzNS1ieVBoajRhSWNKeW9sSHJRME5CY2ZDdUV2bTAtUVJ1cTFSYzlyaG9acDR1RzllMUhFUFhIYklJRllrMUE3TVNQR0hpcVNGczBfQVZKaXlpcEozTFBzdERodEVOZlhIMHAzcEVJY0I3dzZxZWJFc081dW5iZmk4UGhxNUphQVRSX0V1eHJudFIyc1JOT3A1ZTd2dTM4eWZidlZCWm1pRVRieUMzamxRcko2WGVZZk9RMkxPVXhZNmZoa0FvUmh0QWhnd25tQzhiV0dGRURpakRBdTdjemRZdW93Zk5CZWV5LURfNkZmV2c?oc=5",
-        "source": "Ouest-France",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdzRRZFJzNS1ieVBoajRhSWNKeW9sSHJRME5CY2ZDdUV2bTAtUVJ1cTFSYzlyaG9acDR1RzllMUhFUFhIYklJRllrMUE3TVNQR0hpcVNGczBfQVZKaXlpcEozTFBzdERodEVOZlhIMHAzcEVJY0I3dzZxZWJFc081dW5iZmk4UGhxNUphQVRSX0V1eHJudFIyc1JOT3A1ZTd2dTM4eWZidlZCWm1pRVRieUMzamxRcko2WGVZZk9RMkxPVXhZNmZoa0FvUmh0QWhnd25tQzhiV0dGRURpakRBdTdjemRZdW93Zk5CZWV5LURfNkZmV2c?oc=5\" target=\"_bla",
-        "published": "2026-12-31T11:49:37"
-      },
-      {
-        "title": "Le site des impôts fermé jusqu’au 4 janvier « de manière préventive »",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObGdLNFY3a25KVGw5RlVwbGZ4UFh0WTRQUDNxX1lxM05vblFoNXFkX0FOSDN2RmUweHhBckpjMGlCY3g1bzQweVkxRFNkVjlWblpyNVlhN2VVMVF0ODd0blJGQmk2MGxiUUI2TWJpbi1yVUViSGk4OFA0eWhhLURFWDFyZ2RjWC1NSG5XbW81MGtLUk0zQVJKa1E5Y2lJQ1RFSm1laXJWN0VSd29hRG9Pd05UcHV5anAwTWcwdTVMMk5uQjZJY3B2SUNNZTRQd2s4YmZhb0xoWVN3aVpoajhiTHVuN0tiN3Faak9xdw?oc=5",
+        "title": "Jusqu’à quand le site des impôts sera-t-il inaccessible ?",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeWE0b2dOQWdVQjFQZ3Z5WVZvdUgtWDRmRDg1bnBPVG5sMGR5eVZxRlhXWDhmNC1lSTVocG1xTEF1MmV6S0RkdHkxcU81MHBNbHB0T1ZRT3h1aElac2ZUX0daSEp4Xy1wMzkxQjhFMFJ2UHN1ZUVVWjBGdnZmTElCcjVfYzdzalJWdTZqOFoxQnRwUWdLTnpBbjZNZG5vV3QtLXJKZ0w3akJPNVNUZVNicDdNbC1sTlhreXA2ck5tTFFFTmNlRzNlT3BGNA?oc=5",
         "source": "Le Parisien",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxObGdLNFY3a25KVGw5RlVwbGZ4UFh0WTRQUDNxX1lxM05vblFoNXFkX0FOSDN2RmUweHhBckpjMGlCY3g1bzQweVkxRFNkVjlWblpyNVlhN2VVMVF0ODd0blJGQmk2MGxiUUI2TWJpbi1yVUViSGk4OFA0eWhhLURFWDFyZ2RjWC1NSG5XbW81MGtLUk0zQVJKa1E5Y2lJQ1RFSm1laXJWN0VSd29hRG9Pd05UcHV5anAwTWcwdTVMMk5uQjZJY3B2SUNNZTRQd2s4YmZhb0xoWVN3aVpoajhiTHVuN0tiN3Faak9xdw?oc=5\" target=\"_blank\">Le site d",
-        "published": "2026-12-31T10:20:05"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNeWE0b2dOQWdVQjFQZ3Z5WVZvdUgtWDRmRDg1bnBPVG5sMGR5eVZxRlhXWDhmNC1lSTVocG1xTEF1MmV6S0RkdHkxcU81MHBNbHB0T1ZRT3h1aElac2ZUX0daSEp4Xy1wMzkxQjhFMFJ2UHN1ZUVVWjBGdnZmTElCcjVfYzdzalJWdTZqOFoxQnRwUWdLTnpBbjZNZG5vV3QtLXJKZ0w3akJPNVNUZVNicDdNbC1sTlhreXA2ck5tTFFFTmNlRzNlT3BGNA?oc=5\" target=\"_blank\">Jusqu’à quand le site des impôts sera-t-il inaccessib",
+        "published": "2027-01-01T16:59:01"
       },
       {
-        "title": "Chèque énergie 2027 : date d'envoi, bénéficiaires et demande",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS2M0RjVwaVA3YXlaUHV2VjlJN1M3b3JJdFZLMkUzZXNhWDBfaFhrQ09XX2FZTGlZU1VqaFJIdlpSRXVQZTBLY0VKd1BpX3ZkblFMNEhyRmx6TXdiUmF2MHN1ZldTY213WWJ0Tm1JY20yM0NKZVV2bDY5YUlqZkdOUGl0RmlnNzFZOEFCSjJROEJnenVVdDhmd2trVWlpQ3VpLXdiUUdMRWlxdzkwRXE0eG1oeTl4OXlJWG9DTm1GYUlyMG5rU1JyRzRvSG1GSFh1MldjRw?oc=5",
-        "source": "JDN",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS2M0RjVwaVA3YXlaUHV2VjlJN1M3b3JJdFZLMkUzZXNhWDBfaFhrQ09XX2FZTGlZU1VqaFJIdlpSRXVQZTBLY0VKd1BpX3ZkblFMNEhyRmx6TXdiUmF2MHN1ZldTY213WWJ0Tm1JY20yM0NKZVV2bDY5YUlqZkdOUGl0RmlnNzFZOEFCSjJROEJnenVVdDhmd2trVWlpQ3VpLXdiUUdMRWlxdzkwRXE0eG1oeTl4OXlJWG9DTm1GYUlyMG5rU1JyRzRvSG1GSFh1MldjRw?oc=5\" target=\"_blank\">Chèque énergie 2027 : date d'envoi, bénéf",
-        "published": "2027-01-01T04:30:03"
+        "title": "Chèque énergie : ce qu'il faut savoir sur la déduction automatique réservée à la Corse et aux outre-mer",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOd2JtTDlEOE1NbUwtWGozeFBfUVB6VW5EcHlCOWRPN2pnMnZReEVrRHJqcHNRaEVnOWtreklhNGhKYTZHdWx6cHNyanM3empFV2ZLcUkwTldjSzctRi1MSFBPVGduNVFXanVBRU9IYk5JOHdNTnNKQklKS0ZFT25kOWI3SDlsRHdvckcxMEtuazQ3RklxWEsyd1UtaTRXY3Q0TG9ueG01bHVvaEc1SmlEU1ZMbmZVUVlxeWlQOHRDR2pESURiQ3dOckpzRml6Ymd3Q0JaV0pKeWFRTWZxdmhWeXVGeDA0T3NqcEZyVXNOWk5ZUWc?oc=5",
+        "source": "Corse Matin",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxOd2JtTDlEOE1NbUwtWGozeFBfUVB6VW5EcHlCOWRPN2pnMnZReEVrRHJqcHNRaEVnOWtreklhNGhKYTZHdWx6cHNyanM3empFV2ZLcUkwTldjSzctRi1MSFBPVGduNVFXanVBRU9IYk5JOHdNTnNKQklKS0ZFT25kOWI3SDlsRHdvckcxMEtuazQ3RklxWEsyd1UtaTRXY3Q0TG9ueG01bHVvaEc1SmlEU1ZMbmZVUVlxeWlQOHRDR2pESURiQ3dOckpzRml6Ymd3Q0JaV0pKeWFRTWZxdmhWeXVGeDA0T3NqcEZyVXNOWk5ZUWc?oc=5\" target=\"_blank\">",
+        "published": "2027-01-01T11:56:59"
       },
       {
-        "title": "Cyberattaques : le site officiel des impôts indisponible jusqu'au 4 janvier \"par précaution\"",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUlRKRzl0YmxlNWRXUWZ4TFBVek9xSWFlWklzdzNSU2lmb09FX2IzVndpV0ZDcjBBNGRWNE1BMjZOTVR1SVY5ZW45ekFxYmtzNjhFUzlxQkZfZlNnNnRSTWtra0RkR0g1WEpCWEVQMGpHdDYzcUpoTWZxV0xPWmxLaVMwdkhUTGJSbGNwek1KRDd1ZUdPVEVmUHk5aXlIbUxtV2xqMDQwZnFnSkhLeFZ3NmpSbmJGak5uT1NGYmhtWWlKN3ZfRFlwWmVQQXllNkhPMDg1OFgtWHZ1TXFCWUE?oc=5",
-        "source": "TF1 Info",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUlRKRzl0YmxlNWRXUWZ4TFBVek9xSWFlWklzdzNSU2lmb09FX2IzVndpV0ZDcjBBNGRWNE1BMjZOTVR1SVY5ZW45ekFxYmtzNjhFUzlxQkZfZlNnNnRSTWtra0RkR0g1WEpCWEVQMGpHdDYzcUpoTWZxV0xPWmxLaVMwdkhUTGJSbGNwek1KRDd1ZUdPVEVmUHk5aXlIbUxtV2xqMDQwZnFnSkhLeFZ3NmpSbmJGak5uT1NGYmhtWWlKN3ZfRFlwWmVQQXllNkhPMDg1OFgtWHZ1TXFCWUE?oc=5\" target=\"_blank\">Cyberattaques : le site offi",
-        "published": "2026-12-31T12:54:30"
+        "title": "Permis, carte grise, passeport, impôts : quels sites sont fermés et comment faire quand même",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMThvVm1kQzA3WWtsTVNzMGhFR0MwdHFVQzVyNlFZMmg4T2hUb0xuckpGZTJaSllyWW5JMi1wQ0tPT1hDMHlVM0NSNEZOM1Z4WWdCQkFlZ2dDcm82TmJ5WXNXT01BMkR1ZFFoZTdXNmVLXzEzajY4N21ZSDhla0duNDlQd0pfS0tFcUl2eVpWRVlQeGlnXzA4c3JXbFdPVVRtUlpYQnJqWm5hWlQyUy1STEREZmJ2Y2JQdVh0U2tBbjZWb05CTnRBQ1B5QQ?oc=5",
+        "source": "L'Éclaireur Fnac",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQMThvVm1kQzA3WWtsTVNzMGhFR0MwdHFVQzVyNlFZMmg4T2hUb0xuckpGZTJaSllyWW5JMi1wQ0tPT1hDMHlVM0NSNEZOM1Z4WWdCQkFlZ2dDcm82TmJ5WXNXT01BMkR1ZFFoZTdXNmVLXzEzajY4N21ZSDhla0duNDlQd0pfS0tFcUl2eVpWRVlQeGlnXzA4c3JXbFdPVVRtUlpYQnJqWm5hWlQyUy1STEREZmJ2Y2JQdVh0U2tBbjZWb05CTnRBQ1B5QQ?oc=5\" target=\"_blank\">Permis, carte grise, passeport, impôts : quels sites ",
+        "published": "2027-01-01T15:33:35"
       },
       {
-        "title": "Impôts : le site impots.gouv.fr suspendu jusqu'au 4 janvier, quelles démarches sont concernées",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcHBGZXpWZVdHTGRQQ2R5Z19ReWt5dExOV1JOM1kxSTVzVEsySkEzUTJhS0NXWmtMd05Cc1kwYmc5aHpvTkhKZ0xXUkQ5UzRjVDhhWWhQYUpXeWZNOFRpZWdIQk5vOFZDNFZRZkU4cThZOTNKSnIwbXk4X1BNWmxkX0owbzVQd1BfMTZBUVB1US1UWl9xbUtQU24xUDdQSEw1dG1qSFBmVGJPdzRqS1M5d0pUX1ZWT2V2dFdfdlE1V29SVmNOR2ZRcS0xRlh2SHR2bjNQRzA5U2Z6SVBZeGRNQ3M3a3FObGM?oc=5",
-        "source": "Le Revenu",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcHBGZXpWZVdHTGRQQ2R5Z19ReWt5dExOV1JOM1kxSTVzVEsySkEzUTJhS0NXWmtMd05Cc1kwYmc5aHpvTkhKZ0xXUkQ5UzRjVDhhWWhQYUpXeWZNOFRpZWdIQk5vOFZDNFZRZkU4cThZOTNKSnIwbXk4X1BNWmxkX0owbzVQd1BfMTZBUVB1US1UWl9xbUtQU24xUDdQSEw1dG1qSFBmVGJPdzRqS1M5d0pUX1ZWT2V2dFdfdlE1V29SVmNOR2ZRcS0xRlh2SHR2bjNQRzA5U2Z6SVBZeGRNQ3M3a3FObGM?oc=5\" target=\"_blank\">Impôts : le site",
-        "published": "2026-12-31T16:38:00"
+        "title": "Impôts locaux : cette petite taxe qui pourrait bondir en 2027",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNXFFN3lrNU9uSVZKUms2R3k0VXJaZ2daeTVIRXVrUFVHeERLM2hqQndHdzZ2WWpPT0JjRGRNYmJDQ3FtQ3ZJaDBOZ0lvXzctTU9YMlBmcUJ0Sk8xeVlUd0JlS09DcUdmVFE1dmF2aGE0a2pNc3gzVEFQMFBiRk1aME9RVWF5VFdtVERTak52dVo1OXBaOVFVMjgwNVpwMWNpX0c0ZXB3ZENVdw?oc=5",
+        "source": "Le Télégramme",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNXFFN3lrNU9uSVZKUms2R3k0VXJaZ2daeTVIRXVrUFVHeERLM2hqQndHdzZ2WWpPT0JjRGRNYmJDQ3FtQ3ZJaDBOZ0lvXzctTU9YMlBmcUJ0Sk8xeVlUd0JlS09DcUdmVFE1dmF2aGE0a2pNc3gzVEFQMFBiRk1aME9RVWF5VFdtVERTak52dVo1OXBaOVFVMjgwNVpwMWNpX0c0ZXB3ZENVdw?oc=5\" target=\"_blank\">Impôts locaux : cette petite taxe qui pourrait bondir en 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f",
+        "published": "2027-01-02T04:58:02"
       },
       {
-        "title": "INFO RADIO FRANCE. Cyberattaques : le site des impôts suspendu à titre préventif jusqu'au 4 janvier",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRERtOEJNUHJJZlJJdVNWUnBpUHRtaUJhaFh1eWp5VGl5MXlyX3NfNl82MmZ5ajAtanlmNUltZ0tVQVllNzB5VWdOSlRrYnN4amZxX2FJR2dJalZRcURBREJsdkhRallyVS1YREdJU1hiZ040XzBqRW9pSWZQbkM2RlUwM0FmYVFpTkl6Q0NhN3NPU1hfMkhnWXdKVzI2eDdGdTVmV216d2gxd3dFUTFKcVpZeXBjMjM2RVlORzhFVXZaMUJmeVV5RGZhWDdKSzFIWjNwQWZ6alRHc1g2TVJNUzlFQkxMYjNnaU9XaWt1MG42Nk1fWERqUGFzc2x1aUpOeDV6dEFWVGdKTGNp?oc=5",
-        "source": "franceinfo",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxQRERtOEJNUHJJZlJJdVNWUnBpUHRtaUJhaFh1eWp5VGl5MXlyX3NfNl82MmZ5ajAtanlmNUltZ0tVQVllNzB5VWdOSlRrYnN4amZxX2FJR2dJalZRcURBREJsdkhRallyVS1YREdJU1hiZ040XzBqRW9pSWZQbkM2RlUwM0FmYVFpTkl6Q0NhN3NPU1hfMkhnWXdKVzI2eDdGdTVmV216d2gxd3dFUTFKcVpZeXBjMjM2RVlORzhFVXZaMUJmeVV5RGZhWDdKSzFIWjNwQWZ6alRHc1g2TVJNUzlFQkxMYjNnaU9XaWt1MG42Nk1fWERqUGFzc2x1aUpOeDV6dE",
-        "published": "2026-12-31T09:25:08"
+        "title": "Stations-service : attention à cette arnaque qui siphonne votre compte!",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQkt2eW4tXzFDeDNvLU05VGI0QW0wUzEwdnlweEZPeE5RNVlER2E3a1g2R2pvdHRZc256bkNPdjNBanZjOE1oSEdiQW1iMFJJNkNWR3V1by10U19iTy1LZXlJNjl5aU1HUlBIUmJrOXdYYjl4YVhpMXVtYjZtb3NFNk5nV0xaVnpKaWVxcG43QWZyR2h1X2VwREI1cXNvRnNib0xWaUU1bi1uZjVwMHV1RnNaM0EyYkFMZHg5ZEdzdGE0aW9uOU5IemtGQVc0M2thcW04bEl2WGprWkd5c0VN0gHkAUFVX3lxTE8yWGE1NUNSbGFxeEhKYzAtYk5RRjZBekJCU0xVMFBvNW5SQnVIUWhkN1BEUlYyM21NaEI5U0hFV1ZPTTR0ejkyYUZFWlRRSjAwLU5tUEswQmNROF9kVUt0VWhrZnkyRk1tcEsyYmU4VUNvLVBNRlhsSEp4dlZGQV94ZTlUVmktWGlJWGtLNmdSRWozNTZRYncwOXJNVU5Vb0FkU3BlVGNfTy02Qll5LWgzNTROX3FmQVRvUV9QeE1UclY1R2dSZEVmb2JmQ2RxdEhsU1VmeVYyTmtvd3BtM1F0ajdtTw?oc=5",
+        "source": "Boursorama",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQkt2eW4tXzFDeDNvLU05VGI0QW0wUzEwdnlweEZPeE5RNVlER2E3a1g2R2pvdHRZc256bkNPdjNBanZjOE1oSEdiQW1iMFJJNkNWR3V1by10U19iTy1LZXlJNjl5aU1HUlBIUmJrOXdYYjl4YVhpMXVtYjZtb3NFNk5nV0xaVnpKaWVxcG43QWZyR2h1X2VwREI1cXNvRnNib0xWaUU1bi1uZjVwMHV1RnNaM0EyYkFMZHg5ZEdzdGE0aW9uOU5IemtGQVc0M2thcW04bEl2WGprWkd5c0VN0gHkAUFVX3lxTE8yWGE1NUNSbGFxeEhKYzAtYk5RRjZBekJCU0",
+        "published": "2027-01-01T17:56:58"
       },
       {
-        "title": "Revenus, impôts, retraite, santé, logement… la liste de tout ce qui change au 1er janvier 2027",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTGdoMkU2dEl0YnhFWFFiSTlqRjRPRFFCYmJxYmpzczhzbVM5QVo1TlpOa3ctb0xETHlNXy1RdDBFWHI3WmRKVDNCUUNUMHNXaHdmNGpGWE5pbGJTYUtzWlRIc1E2cnRDZ1NBTlEtLUhJbXpfSWw1UUhwQ2JERUVHRjNqQ3J3YjI4aWZFWWwyU1pRUEFCVVJYV0hDbFpkS1I2YTVBVnZGT2RtajRITkRlazBVYmg1ZElXaWxwM1NpSjFEcXR1ZUE?oc=5",
-        "source": "Actu.fr",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOTGdoMkU2dEl0YnhFWFFiSTlqRjRPRFFCYmJxYmpzczhzbVM5QVo1TlpOa3ctb0xETHlNXy1RdDBFWHI3WmRKVDNCUUNUMHNXaHdmNGpGWE5pbGJTYUtzWlRIc1E2cnRDZ1NBTlEtLUhJbXpfSWw1UUhwQ2JERUVHRjNqQ3J3YjI4aWZFWWwyU1pRUEFCVVJYV0hDbFpkS1I2YTVBVnZGT2RtajRITkRlazBVYmg1ZElXaWxwM1NpSjFEcXR1ZUE?oc=5\" target=\"_blank\">Revenus, impôts, retraite, santé, logement… la liste de tout",
-        "published": "2027-01-01T05:26:02"
+        "title": "Le site des impôts a fermé avant la date limite : ce que risquent ceux qui voulaient contester leur taxe foncière",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX0JkTlYzUnZNWmpQcF9IaGd4Z2FQa0p5M2JLQzBrbFVOV0loXzM3YXNqM2FJVHhuR3R4OFdGVGtsdWtHNTNaVW9mRUJKbXY4MVVjY2IzNzlYcWxrSVVjZHItWGIzeExwSE0yd0RRdVh6WG9jZzRVck5RUENYVjYxZjZSNUtHcmM1dElrNG1HaUYzdWliNEdMM0hxSW9hSFhmai1yeE5yRklFeVFSZ05yeTBoczBfVXA1cmtyVzNscmllY1pPYVc4TWk5SnZVMlF0S3dTUEVEMmg4bF81RnR3ckZzYllTZGlhY21V?oc=5",
+        "source": "Capital.fr",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX0JkTlYzUnZNWmpQcF9IaGd4Z2FQa0p5M2JLQzBrbFVOV0loXzM3YXNqM2FJVHhuR3R4OFdGVGtsdWtHNTNaVW9mRUJKbXY4MVVjY2IzNzlYcWxrSVVjZHItWGIzeExwSE0yd0RRdVh6WG9jZzRVck5RUENYVjYxZjZSNUtHcmM1dElrNG1HaUYzdWliNEdMM0hxSW9hSFhmai1yeE5yRklFeVFSZ05yeTBoczBfVXA1cmtyVzNscmllY1pPYVc4TWk5SnZVMlF0S3dTUEVEMmg4bF81RnR3ckZzYllTZGlhY21V?oc=5\" target=\"_blank\">Le site des",
+        "published": "2027-01-01T10:52:00"
       },
       {
-        "title": "L'ÉDITO ÉCO - Impôts, logement, retraites... Ce qui change en 2027",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSmU0VTM0T0wtWUo5NlQ1SnNRdDB4ZVpZYmtIZHpiZ3I5TzBXVFFXd25iOXRGVFl0M29GalBZXzZWY0hOekhYN0lvbGctODZKU0paN1FyWnR4REwwc2JoMmdXYndLaDFDZ2xDTFMxVTVrc2o4QVZ6TWU4MGw0WS1jcXJIamtjbEJ4NHpmRkJIdEUyU2Q5TWxEMHQwNWhaNDVMNy1Wb0dqYVI0OFVPSlFKV0F1THNwaDBzMXZXOHRfNGZGVEZEQnpUR0o1clVxZUMzTEVfWA?oc=5",
-        "source": "BFM",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSmU0VTM0T0wtWUo5NlQ1SnNRdDB4ZVpZYmtIZHpiZ3I5TzBXVFFXd25iOXRGVFl0M29GalBZXzZWY0hOekhYN0lvbGctODZKU0paN1FyWnR4REwwc2JoMmdXYndLaDFDZ2xDTFMxVTVrc2o4QVZ6TWU4MGw0WS1jcXJIamtjbEJ4NHpmRkJIdEUyU2Q5TWxEMHQwNWhaNDVMNy1Wb0dqYVI0OFVPSlFKV0F1THNwaDBzMXZXOHRfNGZGVEZEQnpUR0o1clVxZUMzTEVfWA?oc=5\" target=\"_blank\">L'ÉDITO ÉCO - Impôts, logement, retraites",
-        "published": "2027-01-01T05:34:32"
-      },
-      {
-        "title": "Impôts, retraites, épargne : enfin des bonnes nouvelles pour 2027 !",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTVPdFhUeDViM0FuMmxOeG80ZFFvUGY5WDZPNXBwekNRQWJVTjA3a1p5dlRLdWpjbUpyTGstTm5kMnNMRGQ1N2xlYmxvOVhYTFNfNXFKcjZVZk52U1p5ZTJkbktGNG1xQUxnUUVWUUlIV05qcXhXbTdNUFMtRE5FeUJzWkZUbFZJTnNxYm5WeXZOaFRVTS1EMWVzMA?oc=5",
-        "source": "Sud Radio",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTVPdFhUeDViM0FuMmxOeG80ZFFvUGY5WDZPNXBwekNRQWJVTjA3a1p5dlRLdWpjbUpyTGstTm5kMnNMRGQ1N2xlYmxvOVhYTFNfNXFKcjZVZk52U1p5ZTJkbktGNG1xQUxnUUVWUUlIV05qcXhXbTdNUFMtRE5FeUJzWkZUbFZJTnNxYm5WeXZOaFRVTS1EMWVzMA?oc=5\" target=\"_blank\">Impôts, retraites, épargne : enfin des bonnes nouvelles pour 2027 !</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sud Radio</f",
-        "published": "2026-12-31T12:08:05"
+        "title": "Le site des impôts ferme par peur d'une cyberattaques d'ampleur : le fisc coupe tout au pire moment",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcVh0SzI5R2NBR3dGSlc0OTZrc3BSMkFDLUdmUXRoOUdpWUx3MTE4aV9fbnJDUlB1XzFMOVB0OFRWd3VSYm1wZHFxenF2QzZWSlNNWXJFVC1UWmlIakZyLTZ4ZmV0TXl6YWRjazVqakxhYU1OLWdMdld6enV2c2JBeThxS2tuMkNjN25idF96U21TcGU2TlZldlZXTjNiMlQweWQya3JFaHhqa2lwMlN6N1RaMEpFWjZVbGhWSjJwY3BtTGZuYUdfMXgwZDJram9IRkVGRkpyamNuX2k3WkZISTBZalVfRjNKdnhOX1hwZw?oc=5",
+        "source": "Les Numériques",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcVh0SzI5R2NBR3dGSlc0OTZrc3BSMkFDLUdmUXRoOUdpWUx3MTE4aV9fbnJDUlB1XzFMOVB0OFRWd3VSYm1wZHFxenF2QzZWSlNNWXJFVC1UWmlIakZyLTZ4ZmV0TXl6YWRjazVqakxhYU1OLWdMdld6enV2c2JBeThxS2tuMkNjN25idF96U21TcGU2TlZldlZXTjNiMlQweWQya3JFaHhqa2lwMlN6N1RaMEpFWjZVbGhWSjJwY3BtTGZuYUdfMXgwZDJram9IRkVGRkpyamNuX2k3WkZISTBZalVfRjNKdnhOX1hwZw?oc=5\" target=\"_blank\">Le si",
+        "published": "2027-01-01T13:00:00"
       }
     ],
     "Sport général": [
       {
-        "title": "Coupe du monde de rugby, Tour de France, Mondial de basket… le calendrier des événements sportifs à ne pas manquer en 2027",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZENwUWJMYkJTLXJrUmp5REhrTVlsVDg1MF9nVXFNYVNjbGNHMjNmZXlTXzB5eW1nRVV5cGktTU9GVGNWUklvOVZ0b3psMll2dnZzQmd2RExvRDhLS1NiODNXVjdzYkh0d1lOalE1LUJ1OFllUGt5Y2Iyb3JraEZkQXgtUWlwTjBSek16YTNySnM5NnhITHhNMm93VXZjWU0wTEN5YTZ5Z3pZeTNzcmRISVdZWUVqb2w2WTZoRWlqVWFUb0kzR3hWRHlQcHVRTlVKNnpiZUlxakJNaUo4dDlkSE9zQ3E4N2VGcDFabm1CZDJnTmJUWHI4YkN4NXgwQ3M3eXg5eDJB?oc=5",
-        "source": "RMC Sport",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgJBVV95cUxNZENwUWJMYkJTLXJrUmp5REhrTVlsVDg1MF9nVXFNYVNjbGNHMjNmZXlTXzB5eW1nRVV5cGktTU9GVGNWUklvOVZ0b3psMll2dnZzQmd2RExvRDhLS1NiODNXVjdzYkh0d1lOalE1LUJ1OFllUGt5Y2Iyb3JraEZkQXgtUWlwTjBSek16YTNySnM5NnhITHhNMm93VXZjWU0wTEN5YTZ5Z3pZeTNzcmRISVdZWUVqb2w2WTZoRWlqVWFUb0kzR3hWRHlQcHVRTlVKNnpiZUlxakJNaUo4dDlkSE9zQ3E4N2VGcDFabm1CZDJnTmJUWHI4YkN4NXgwQ3M3eXg5eD",
-        "published": "2026-12-31T23:05:00"
+        "title": "5 changements face à Vannes",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaVZGekwxT3BaZ3NMdm85Ui1yblJmXzlqZjFuYjJkQXRjTkJXQzJRV1A5djJnXzJKdnB0Sm90c0xldWpoYTdRS01WU256TWJMS3hSTGhuaDYtcjVHQ1huYjhGTmdjVjFPenNpSExJSGFfM1A3M2Z0VnRMTVE1VTlpZ2FGQTg?oc=5",
+        "source": "ASM Rugby",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQaVZGekwxT3BaZ3NMdm85Ui1yblJmXzlqZjFuYjJkQXRjTkJXQzJRV1A5djJnXzJKdnB0Sm90c0xldWpoYTdRS01WU256TWJMS3hSTGhuaDYtcjVHQ1huYjhGTmdjVjFPenNpSExJSGFfM1A3M2Z0VnRMTVE1VTlpZ2FGQTg?oc=5\" target=\"_blank\">5 changements face à Vannes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ASM Rugby</font>",
+        "published": "2027-01-01T17:04:50"
       },
       {
-        "title": "Nadir Hifi, l'autre star du basket français",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWEZ5cWpuN290ODJVZElrU1REOXFuOUhHdjRWRjV6TEdWTUlLWEpmVTFvY1RZMW1KT2lnRF83a0hkU2JINmFETU1BMDRxT2ZHbHV4QWJfRDJDSXpnTWNPdktiOHVqTl9kTzhtRmtTVWtMemhfdmxvRDk3YXhXOHdSOWRLVUdIYTEwSjB0V2lLVi1hc0JEelA5SVFSRQ?oc=5",
-        "source": "franceinfo",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNWEZ5cWpuN290ODJVZElrU1REOXFuOUhHdjRWRjV6TEdWTUlLWEpmVTFvY1RZMW1KT2lnRF83a0hkU2JINmFETU1BMDRxT2ZHbHV4QWJfRDJDSXpnTWNPdktiOHVqTl9kTzhtRmtTVWtMemhfdmxvRDk3YXhXOHdSOWRLVUdIYTEwSjB0V2lLVi1hc0JEelA5SVFSRQ?oc=5\" target=\"_blank\">Nadir Hifi, l'autre star du basket français</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">franceinfo</font>",
-        "published": "2026-12-31T15:00:02"
-      },
-      {
-        "title": "Cyclisme. « Il ne restera pas chez Decathlon » : pour un (sulfureux) ex directeur sportif, l’avenir de Paul Seixas est déjà scellé",
-        "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQbF80Wjl4Tmp6MzNOdFpQT0ZHVHRRUHRpMC0waDlpSVFxSTEtSVR2ZFBSdmhQTkJVLUdxd0VfSFlVcjNkTk0wUFJRbTZJM0ZJbjItMmZNcnhZQ0tkUVRTakdyWGVEYmhrRjJTZng2ZHRBTDZlZXIxclhhb19LZlYtQlNxa0tPeUpIc3RXbWlPS1hoTnBlWjlXX1ZkeXlVcHY2amxIeml4UDg5TDF2NkdyakR6czFvZDA4UVBSZmFqRFJJcGl4YThmVmdSck1qbmh5OUgtaDBhZmJDR0l3LXByS1ZWQU12bzZsUVVzaF9tRU9zN2dwMHZ5NEJsNlctSWl3MTk3b3VEZlByVFNMT3BnX2pybnlrTzd3elhPVEk0eFl6NTBOXzBwOTR4dE9RTmMxT1JZWGJ3?oc=5",
-        "source": "Ouest-France",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgJBVV95cUxQbF80Wjl4Tmp6MzNOdFpQT0ZHVHRRUHRpMC0waDlpSVFxSTEtSVR2ZFBSdmhQTkJVLUdxd0VfSFlVcjNkTk0wUFJRbTZJM0ZJbjItMmZNcnhZQ0tkUVRTakdyWGVEYmhrRjJTZng2ZHRBTDZlZXIxclhhb19LZlYtQlNxa0tPeUpIc3RXbWlPS1hoTnBlWjlXX1ZkeXlVcHY2amxIeml4UDg5TDF2NkdyakR6czFvZDA4UVBSZmFqRFJJcGl4YThmVmdSck1qbmh5OUgtaDBhZmJDR0l3LXByS1ZWQU12bzZsUVVzaF9tRU9zN2dwMHZ5NEJsNlctSWl3MTk3b3",
-        "published": "2026-12-31T13:36:07"
-      },
-      {
-        "title": "Coupes du monde de rugby et de basket, Mondiaux de natation, Tour de France… Les événements sportifs à ne pas manquer en 2027",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVUl2Qkxta3BQbUl0RnF3QnZZcnAxUUxxZVVnQWxpUzl6Y0g2X1FnTmhNaXFwbnVLQVgtc19LMWdNVkI2RWFWV0dGZVVobXNXb08xOHYxUFNkN2tEdUl3al9wNnBnckJvc3l0MUVmTlJ4a1RWd2thYkJlOVlhY2VpN1lpdzdtR3hGaDh4ZHVKTXJmTlprOFAwWlNZLWNDMzNGS1VYUG1GOERfLWNhdUh3TGU5RkQzSVdYUFdrbGJYcFhXVUJCdGRzM3J3SWR0Y1dLaFpIeWxQeVplZE1qWDk1di1MYXlGV1d3bUVneUpPRVo5cm42YXRBU1ZNSlJfa1FnUmJtbjl0OA?oc=5",
-        "source": "Le Figaro",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxNVUl2Qkxta3BQbUl0RnF3QnZZcnAxUUxxZVVnQWxpUzl6Y0g2X1FnTmhNaXFwbnVLQVgtc19LMWdNVkI2RWFWV0dGZVVobXNXb08xOHYxUFNkN2tEdUl3al9wNnBnckJvc3l0MUVmTlJ4a1RWd2thYkJlOVlhY2VpN1lpdzdtR3hGaDh4ZHVKTXJmTlprOFAwWlNZLWNDMzNGS1VYUG1GOERfLWNhdUh3TGU5RkQzSVdYUFdrbGJYcFhXVUJCdGRzM3J3SWR0Y1dLaFpIeWxQeVplZE1qWDk1di1MYXlGV1d3bUVneUpPRVo5cm42YXRBU1ZNSlJfa1FnUmJtbj",
-        "published": "2026-12-31T18:30:00"
-      },
-      {
-        "title": "Lavaur. C’est la trêve au handball",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzRjA5WHRUalc4OFZieXJXVmFlTmhKZ0RrVHRIQ2w2MXBqUC1BQVJHQlhONlppWERpUm9DWXZNSVdlNnFhdWE2cEZ1VzBaVU5KLWg3X29yWHc2dDhOUVROZzU0c1JENV9wZFRmcnJMYnB0QU9tWXB0c3BvdklKbnM?oc=5",
-        "source": "ladepeche.fr",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFAzRjA5WHRUalc4OFZieXJXVmFlTmhKZ0RrVHRIQ2w2MXBqUC1BQVJHQlhONlppWERpUm9DWXZNSVdlNnFhdWE2cEZ1VzBaVU5KLWg3X29yWHc2dDhOUVROZzU0c1JENV9wZFRmcnJMYnB0QU9tWXB0c3BvdklKbnM?oc=5\" target=\"_blank\">Lavaur. C’est la trêve au handball</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ladepeche.fr</font>",
-        "published": "2027-01-01T04:06:00"
-      },
-      {
-        "title": "Franchissements, offloads, discipline... Les podiums des bons élèves de la phase aller du Top 14",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeVJ6aFpFTXlOMWdaQ1haZkFITjExYnNoRElfT2RjWHpWd3dWOG9JQllLUWY1SG1weXNrLXlzMktMX3JtbDRlYkZsb3hYLTRKNWtVTTZSWGVRU3FrYUdjUUNuQkhQeEczZ2ViS2VDSG1iWmJCUlZIMVFnaDZzamJKWE5uN1hINDU0NDJVaHlianB5SXFGcVpCSXI4ZkhyNEprUzZuNWZ2SWg1V0ROaXp6MDhJQ2EwWm0zZzk4TXVOamJVWFBCenF0Yi1yTkFsbTRpcFE?oc=5",
+        "title": "La Rochelle - Pau, Top 14 2026-2027, match en direct le 02-01-2027",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUlqcm5UTUlfbVlfTGVLb19XNTU3RXIyNEI4MkxycmZsRmkxd3Q1Z3o1MHhOUnBKaDFhYnRoSDNHaTFfSXNTR0h2Z1BUYjZENlpGTDYtSEZadUQtZG5tUEJtY2dwYkViNm9jejFHeVdJeWNFMXV1bnJ6bjRuZG03cXd2WWQ2YnRYRm8tOXpB?oc=5",
         "source": "L'Équipe",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeVJ6aFpFTXlOMWdaQ1haZkFITjExYnNoRElfT2RjWHpWd3dWOG9JQllLUWY1SG1weXNrLXlzMktMX3JtbDRlYkZsb3hYLTRKNWtVTTZSWGVRU3FrYUdjUUNuQkhQeEczZ2ViS2VDSG1iWmJCUlZIMVFnaDZzamJKWE5uN1hINDU0NDJVaHlianB5SXFGcVpCSXI4ZkhyNEprUzZuNWZ2SWg1V0ROaXp6MDhJQ2EwWm0zZzk4TXVOamJVWFBCenF0Yi1yTkFsbTRpcFE?oc=5\" target=\"_blank\">Franchissements, offloads, discipline... Les",
-        "published": "2027-01-01T04:25:00"
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUlqcm5UTUlfbVlfTGVLb19XNTU3RXIyNEI4MkxycmZsRmkxd3Q1Z3o1MHhOUnBKaDFhYnRoSDNHaTFfSXNTR0h2Z1BUYjZENlpGTDYtSEZadUQtZG5tUEJtY2dwYkViNm9jejFHeVdJeWNFMXV1bnJ6bjRuZG03cXd2WWQ2YnRYRm8tOXpB?oc=5\" target=\"_blank\">La Rochelle - Pau, Top 14 2026-2027, match en direct le 02-01-2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">L'Équipe</font>",
+        "published": "2027-01-02T05:44:44"
       },
       {
-        "title": "À vous qui faites vivre le rugby français ! - Fédération Française de Rugby",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSHNJZ3dGTmZEbmYxWVRtTjhvUFpWRlFFZG1SWVhHWmsxb0xxZ3E5RlI0QVNveDBhYW40ZDI1aXBLcGI4cl9MYW5jeldXMkQxb2c3SmxJb0NDYV8wQmh6ak8wd3hWTm9rT29TaFVtZ2ZuRTl1VXhOOFJhZFIwNUtYaGRuYi1GSVpIV3c?oc=5",
-        "source": "FFR",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQSHNJZ3dGTmZEbmYxWVRtTjhvUFpWRlFFZG1SWVhHWmsxb0xxZ3E5RlI0QVNveDBhYW40ZDI1aXBLcGI4cl9MYW5jeldXMkQxb2c3SmxJb0NDYV8wQmh6ak8wd3hWTm9rT29TaFVtZ2ZuRTl1VXhOOFJhZFIwNUtYaGRuYi1GSVpIV3c?oc=5\" target=\"_blank\">À vous qui faites vivre le rugby français !</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fédération Française de Rugby - FFR</font>",
-        "published": "2026-12-31T12:25:03"
+        "title": "Une ancienne de Metz Handball annonce elle aussi son départ de Györ",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMEtYcFlmREduN2RlOUtoNmtBSnBsdjVzeXZ2N2JTRk02bEN1M3hWNWhqRlB4anJLNEpNeV82U0RlU0ZoS1FEVDl2NDFPNnFiZzFzSVVKSEhJQXB5bVFYOEJOTmtIQUtJb1FJMGNMVGp1eTVjaXo4aGhxaEFUZEExMmEzMGUzT25zejFSRzJRUUhlZ0JPTmc?oc=5",
+        "source": "Let's Go Metz",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNMEtYcFlmREduN2RlOUtoNmtBSnBsdjVzeXZ2N2JTRk02bEN1M3hWNWhqRlB4anJLNEpNeV82U0RlU0ZoS1FEVDl2NDFPNnFiZzFzSVVKSEhJQXB5bVFYOEJOTmtIQUtJb1FJMGNMVGp1eTVjaXo4aGhxaEFUZEExMmEzMGUzT25zejFSRzJRUUhlZ0JPTmc?oc=5\" target=\"_blank\">Une ancienne de Metz Handball annonce elle aussi son départ de Györ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Let's Go Metz</font",
+        "published": "2027-01-01T20:27:21"
       },
       {
-        "title": "Quiz | Avez-vous bien suivi l’année basket 2026 ?",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDlhMzNHTEhrWjRsTnZ3ZGRPZjAza0YtckhiUkZrNUJKUUdQd1h3SHhzNmpobUJmVkhXdUpwMWlQQXlVcmhKQ2J0MHhDYkRfYndhNVZpX0I0bFhXdm9vckF3aGs2RzVBZkxHUlZvOFh3Nmg5SV9pdlZ3Z3ZjQ1NUUFd3dndDMDRmUFR3?oc=5",
-        "source": "Basket USA",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDlhMzNHTEhrWjRsTnZ3ZGRPZjAza0YtckhiUkZrNUJKUUdQd1h3SHhzNmpobUJmVkhXdUpwMWlQQXlVcmhKQ2J0MHhDYkRfYndhNVZpX0I0bFhXdm9vckF3aGs2RzVBZkxHUlZvOFh3Nmg5SV9pdlZ3Z3ZjQ1NUUFd3dndDMDRmUFR3?oc=5\" target=\"_blank\">Quiz | Avez-vous bien suivi l’année basket 2026 ?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Basket USA</font>",
-        "published": "2026-12-31T16:24:30"
+        "title": "Rugby, basket, handball... Voici les événements sportifs à ne pas manquer en 2027",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjcyRE80NkM4UTIwYUFUMUowNmRWTXZiVWpJbmdzczVwY1lVeFdBa0gxNHFVR3BJanFEYk1xRUI5c1VETFRKeVRYNWcwTGpHVDZUbThaNmtVdm1WVUtlSmxJUFN1T3JYQmN6dVNVQ0xhMlVHUzFrY2RBdVdQN1pYR1dNaFNHZlczUWtiVEdsX2dXTk15Z05BVDBYb3BxUndGcVBGR3JoOHdKb1F2dmJXRDNaSQ?oc=5",
+        "source": "Europe 1",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjcyRE80NkM4UTIwYUFUMUowNmRWTXZiVWpJbmdzczVwY1lVeFdBa0gxNHFVR3BJanFEYk1xRUI5c1VETFRKeVRYNWcwTGpHVDZUbThaNmtVdm1WVUtlSmxJUFN1T3JYQmN6dVNVQ0xhMlVHUzFrY2RBdVdQN1pYR1dNaFNHZlczUWtiVEdsX2dXTk15Z05BVDBYb3BxUndGcVBGR3JoOHdKb1F2dmJXRDNaSQ?oc=5\" target=\"_blank\">Rugby, basket, handball... Voici les événements sportifs à ne pas manquer en 2027</a>",
+        "published": "2027-01-01T17:23:00"
       },
       {
-        "title": "Travaux, biennale, festivals et cyclisme : ce qui vous attend en 2027 dans la Loire et la Haute-Loire",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOXFUOFpwMUlKSjl5NmttV0tjSm4wa3Rpcjl6Z09mS2lhVlBhOFpGQXJtejFIX1NGS21FeU9hQXZraFJtSFpNOU13MVg3S1M3Nm9yemJwdTZ1bVBkMGhUaC1RakVNTGJ0OGRTd2YtR3RWY21sZUhOcWxyUUl1ZGlVRUVPR2t0Qm5rVW1JQWlzN3BLUGxrTDd5T05IVmVfUHFvMlJ2aGttWWtzaENDUWREbHVIY1RpQ19jUk95SlF1TVk3RndIYVBVLXFNVGZFa3RmVC15SUlMejZ1bnh4NXBKOTMzQjJ4V2pnQmpzUU16OVB0NUttRTNvWEJ6ZktuVm9I?oc=5",
-        "source": "ici.fr",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxOOXFUOFpwMUlKSjl5NmttV0tjSm4wa3Rpcjl6Z09mS2lhVlBhOFpGQXJtejFIX1NGS21FeU9hQXZraFJtSFpNOU13MVg3S1M3Nm9yemJwdTZ1bVBkMGhUaC1RakVNTGJ0OGRTd2YtR3RWY21sZUhOcWxyUUl1ZGlVRUVPR2t0Qm5rVW1JQWlzN3BLUGxrTDd5T05IVmVfUHFvMlJ2aGttWWtzaENDUWREbHVIY1RpQ19jUk95SlF1TVk3RndIYVBVLXFNVGZFa3RmVC15SUlMejZ1bnh4NXBKOTMzQjJ4V2pnQmpzUU16OVB0NUttRTNvWEJ6ZktuVm9I?oc=5\"",
-        "published": "2027-01-01T05:32:30"
+        "title": "Mega Basket recrute Boxin Zhao, géant chinois de 16 ans",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZldNMHVMNFRXM0NqTGFpVWdmUGxwMlFLSEEybTdQdFg4ZERtZHgzcFNQTUdDSTEyazZ0ZW1PeGdJdTlGZVJBd01objVnampETlh2TkN0a3EwVVpDek55d1JpYjVsTS1YUjJSYnU0Q19DdE91SnlGV0VTMEdBOUI5Q1R5d25ZVDh4Mmhz?oc=5",
+        "source": "BeBasket",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZldNMHVMNFRXM0NqTGFpVWdmUGxwMlFLSEEybTdQdFg4ZERtZHgzcFNQTUdDSTEyazZ0ZW1PeGdJdTlGZVJBd01objVnampETlh2TkN0a3EwVVpDek55d1JpYjVsTS1YUjJSYnU0Q19DdE91SnlGV0VTMEdBOUI5Q1R5d25ZVDh4Mmhz?oc=5\" target=\"_blank\">Mega Basket recrute Boxin Zhao, géant chinois de 16 ans</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BeBasket</font>",
+        "published": "2027-01-01T18:30:00"
       },
       {
-        "title": "HANDBALL ROCBARON VAL D'ISSOLE 3 vs HB GARDEEN 2",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ1h0MjMxd1RzZ0lZeE5uR3hSVnhpalBUWmF2NGtEeEhRdEtFb0NCbzlNTXFadHJENzd0THhhbWtwNUVPb0c2bDJwYVV0RUk2ZFpHOWhZYzkwVF9yOVdQcms5XzEyU05ZV25HNUtuTVpTLXMzZG5BeDFCY1hSb3NiOFVpVVBpMm9IYW5tYkhvNnppYmMzSFZ1ckwtNzJTX1E0NEF4NDdrSDZDYnhFdHJJaHA3VW9zX3Vma05fMzJPbEd3S0RPN3R5dkNJWUVMeEpX?oc=5",
-        "source": "Fédération Française de Handball",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ1h0MjMxd1RzZ0lZeE5uR3hSVnhpalBUWmF2NGtEeEhRdEtFb0NCbzlNTXFadHJENzd0THhhbWtwNUVPb0c2bDJwYVV0RUk2ZFpHOWhZYzkwVF9yOVdQcms5XzEyU05ZV25HNUtuTVpTLXMzZG5BeDFCY1hSb3NiOFVpVVBpMm9IYW5tYkhvNnppYmMzSFZ1ckwtNzJTX1E0NEF4NDdrSDZDYnhFdHJJaHA3VW9zX3Vma05fMzJPbEd3S0RPN3R5dkNJWUVMeEpX?oc=5\" target=\"_blank\">HANDBALL ROCBARON VAL D'ISSOLE 3 vs HB GARDEEN ",
-        "published": "2026-12-31T16:51:23"
+        "title": "Castéra-Verduzan. Basket : les filles ont une carte à jouer",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa3FNT2gtTGhIUVVCREZHbVNCRFMxV0R0d3JFNWxQUUF2OXQxZk51VjZOR2llY1BPblhQaHJ2Y3pCSWoxNjF0dkxaSjVqRl9zYXVqVm9jbzFVMDZaeUhaTW5na2RXMGxud2FHWVZLVVRpX2xoZnByckY4dE9qeGE0cE9ZaER2Q005OHRWT1JPZ1Fadw?oc=5",
+        "source": "ladepeche.fr",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQa3FNT2gtTGhIUVVCREZHbVNCRFMxV0R0d3JFNWxQUUF2OXQxZk51VjZOR2llY1BPblhQaHJ2Y3pCSWoxNjF0dkxaSjVqRl9zYXVqVm9jbzFVMDZaeUhaTW5na2RXMGxud2FHWVZLVVRpX2xoZnByckY4dE9qeGE0cE9ZaER2Q005OHRWT1JPZ1Fadw?oc=5\" target=\"_blank\">Castéra-Verduzan. Basket : les filles ont une carte à jouer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ladepeche.fr</font>",
+        "published": "2027-01-02T04:10:00"
       },
       {
-        "title": "Les 10 moments marquants de l’année basket 2026",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWFQxbW01LUpYZG5SZTFkcnh6Qms2NU12YnhtRzhQRGRRcmFQMkE5aDFwaUVFS19jalBsa2tvc0d0WlZaczVpVDVKX3NzcHZJanNtX2Z2REpNdVlwTmNxU1daRDJpYTJ6SENLcDVqWjRaRlFzUzFOUGs4REtrZ1R5c21BY2Ytdw?oc=5",
-        "source": "TrashTalk",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOWFQxbW01LUpYZG5SZTFkcnh6Qms2NU12YnhtRzhQRGRRcmFQMkE5aDFwaUVFS19jalBsa2tvc0d0WlZaczVpVDVKX3NzcHZJanNtX2Z2REpNdVlwTmNxU1daRDJpYTJ6SENLcDVqWjRaRlFzUzFOUGs4REtrZ1R5c21BY2Ytdw?oc=5\" target=\"_blank\">Les 10 moments marquants de l’année basket 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TrashTalk</font>",
-        "published": "2026-12-31T16:28:00"
+        "title": "Le FC Grenoble Rugby se réjouit d’annoncer le retour en Rouge & Bleu de Mathis Sarragallet, talonneur formé à Grenoble, jusqu’en 2029.",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdmV3VWRSYUVjZ2NwVHh2T1Z2OG5PVUZNcktWXzV3cDdBWnVFQzBSS0lBSmRBLTV2alpVWGFEZHhUVndZTTJMckRIYzNoTE9lc3JaQXZ2bm9PQkxfSHpSczU2a1JsdHR4MHZzWTZSUVVoZWxXaDB0SE5XUWw4S21CTndWMHVjaXFiZ0lkVVB0dklPT2VoMUoyaXZaQkpldWJvUlRlUE9vRXdqTDMyNWdCbEJkYXZsR0gzNVBZdVByT2ZaVGgyeVpISFFPdHFic0o3Ynh3MTNCSU5ibjA2VmRVdEx1R2FibFhhallVdGwwa2YwVkprZFNJVEZYNjFwSUtsMG1B?oc=5",
+        "source": "FC Grenoble Rugby",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxPdmV3VWRSYUVjZ2NwVHh2T1Z2OG5PVUZNcktWXzV3cDdBWnVFQzBSS0lBSmRBLTV2alpVWGFEZHhUVndZTTJMckRIYzNoTE9lc3JaQXZ2bm9PQkxfSHpSczU2a1JsdHR4MHZzWTZSUVVoZWxXaDB0SE5XUWw4S21CTndWMHVjaXFiZ0lkVVB0dklPT2VoMUoyaXZaQkpldWJvUlRlUE9vRXdqTDMyNWdCbEJkYXZsR0gzNVBZdVByT2ZaVGgyeVpISFFPdHFic0o3Ynh3MTNCSU5ibjA2VmRVdEx1R2FibFhhallVdGwwa2YwVkprZFNJVEZYNjFwSUtsMG1B?o",
+        "published": "2027-01-01T19:08:00"
       },
       {
-        "title": "Tennis : les féminines décrochent un nouveau titre départemental",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMm5kbDV4MzZ1TUVwRXZfWWFVZndtRGlwcUpyekpzenN5SldJdjZnM3FGYlQyREZQMHM2MEVHV3NNd3pXZHJIR1NjcnNiRXBGZldFWHRyN0dJWXZobWZTb1BFdGFKU0lBVVlJeGhNbWRuRGdkUHliU2g0eDZjeG5hakpiQ25rQ0NtemV5UW5nMWVLMV96MHE1VWtROGhHSmxKX1J5RFpwVzdBYTN3Wklubg?oc=5",
-        "source": "Midi Libre",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOMm5kbDV4MzZ1TUVwRXZfWWFVZndtRGlwcUpyekpzenN5SldJdjZnM3FGYlQyREZQMHM2MEVHV3NNd3pXZHJIR1NjcnNiRXBGZldFWHRyN0dJWXZobWZTb1BFdGFKU0lBVVlJeGhNbWRuRGdkUHliU2g0eDZjeG5hakpiQ25rQ0NtemV5UW5nMWVLMV96MHE1VWtROGhHSmxKX1J5RFpwVzdBYTN3Wklubg?oc=5\" target=\"_blank\">Tennis : les féminines décrochent un nouveau titre départemental</a>&nbsp;&nbsp;<font col",
-        "published": "2026-12-31T21:00:00"
+        "title": "Cyclisme. « J’avais l’impression d’aller vite ! » : pour commencer 2027, Paul Seixas s’essaye au ski de fond",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxObHBEc2FzbnFrVkljZG84Y3pEZ0E0UFU0c0k1eWRyZU8ySHNFU0VHYTM0YnRjZ19ZQ1pJN2pDUmlWWDJkaGNRaXVoSFJtZ2Fyb2tnSnZadDBTeEtMS3FON1lMcTZhdmpid1FiYm5uMUpMd1FJb1oyMVFEM01oQ3NJbVp2R3ZzY2lucTMxUWJKQVlUaFFEeGpSb1BFYkRNUU1TRXRyem10U01CejZ5MnBZWHpYS2dSbFkwcnViNFRKek94VDhLTWphZ0oyX1lEcmQ5V1JmODB2aDNGRkFzSVllTHpoYWFoVnV2R2I1QW5CQndvWlROX0tMNi0ydnY2Y3Y3dTVsdDZYRU1HaGlXeHVpMzNDWlA?oc=5",
+        "source": "Ouest-France",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAJBVV95cUxObHBEc2FzbnFrVkljZG84Y3pEZ0E0UFU0c0k1eWRyZU8ySHNFU0VHYTM0YnRjZ19ZQ1pJN2pDUmlWWDJkaGNRaXVoSFJtZ2Fyb2tnSnZadDBTeEtMS3FON1lMcTZhdmpid1FiYm5uMUpMd1FJb1oyMVFEM01oQ3NJbVp2R3ZzY2lucTMxUWJKQVlUaFFEeGpSb1BFYkRNUU1TRXRyem10U01CejZ5MnBZWHpYS2dSbFkwcnViNFRKek94VDhLTWphZ0oyX1lEcmQ5V1JmODB2aDNGRkFzSVllTHpoYWFoVnV2R2I1QW5CQndvWlROX0tMNi0ydnY2Y3Y3dTVsdD",
+        "published": "2027-01-01T21:22:49"
+      },
+      {
+        "title": "AIX MAURIENNE SAVOIE BASKET VOUS SOUHAITE UNE BELLE ANNÉE 2027 !",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLV9PS3QxYmcyR1lSZ1F5ZjdDYTN4UzFNNUJyLWk5TGlqMmJpSmt0c1hRVjRFTHhvbi1abWQzZlhLOUxEMWl1cFBjZE1zSFdJMDlfTmNlcWtIc192Q05HRXVwLTcwTW9SNms2THFqaWJ3cmt5TUpCM25mQXZZVFJlOW1OLWNPUVZnR2hDY0RkSDdZTmQyN0VKUQ?oc=5",
+        "source": "AIX MAURIENNE SAVOIE BASKET",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPLV9PS3QxYmcyR1lSZ1F5ZjdDYTN4UzFNNUJyLWk5TGlqMmJpSmt0c1hRVjRFTHhvbi1abWQzZlhLOUxEMWl1cFBjZE1zSFdJMDlfTmNlcWtIc192Q05HRXVwLTcwTW9SNms2THFqaWJ3cmt5TUpCM25mQXZZVFJlOW1OLWNPUVZnR2hDY0RkSDdZTmQyN0VKUQ?oc=5\" target=\"_blank\">AIX MAURIENNE SAVOIE BASKET VOUS SOUHAITE UNE BELLE ANNÉE 2027 !</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AIX MAURIENNE SAVOI",
+        "published": "2027-01-01T23:35:59"
+      },
+      {
+        "title": "Les 5 articles rugby les plus lus en 2026 : clash avec Antoine Dupont, arbitrage, colosse de 135 kilos...",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQkZTamJGZWpHRlVrRjFDbk50Y29qZ1N2N3pPblJkdk96RU5QVXNpVGlENlJ1VEM2V1M1RUFlX1o2ZFVldzJpYko3YUl5bVVvUlJwWVVGUV9uRUE4bFdPVjZLZFY5ak1YcmZvcjhIbmVPbjY3MUZSWVlncFFtUE5GclFtWXpBaEhMTW1KX2N0OHlRRnNsdk5ISjR5X1FHeTZTVEVWUkFVZ1JVa095VGFUU3lBNS16X2pONEE4WjBlMDlMTVZ1MGlobmQ4UmhtVWxZUkdzS1dCSnN0cmI4Unc?oc=5",
+        "source": "Actu.fr",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQkZTamJGZWpHRlVrRjFDbk50Y29qZ1N2N3pPblJkdk96RU5QVXNpVGlENlJ1VEM2V1M1RUFlX1o2ZFVldzJpYko3YUl5bVVvUlJwWVVGUV9uRUE4bFdPVjZLZFY5ak1YcmZvcjhIbmVPbjY3MUZSWVlncFFtUE5GclFtWXpBaEhMTW1KX2N0OHlRRnNsdk5ISjR5X1FHeTZTVEVWUkFVZ1JVa095VGFUU3lBNS16X2pONEE4WjBlMDlMTVZ1MGlobmQ4UmhtVWxZUkdzS1dCSnN0cmI4Unc?oc=5\" target=\"_blank\">Les 5 articles rugby les plu",
+        "published": "2027-01-01T19:00:32"
+      },
+      {
+        "title": "Mondial de Rugby 2027 : on sait quand la France affrontera l'Angleterre pour se préparer",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUh2WkQ0VlAzRGhLUWdwdFpDWlNkNDdlN0otWVFlWElfM21sZDA3anlmSHRvS1d6bkxFMDRrSzlTNTE4ZkwyT2xBU28zYnNpeU01RFpyYW0xMV8xMmxYeG5EMGtST2ZnLU12TjJXWThUMWxuNndGeWczRkFCMXIzRjJiZVM0RnlkS1NjUXk4dW03TlNjVDlRSzVkck1fSGRET3dLWFpsOXlsd3VrNURyX0FwcnpnX1dxaTFJOA?oc=5",
+        "source": "CNews",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUh2WkQ0VlAzRGhLUWdwdFpDWlNkNDdlN0otWVFlWElfM21sZDA3anlmSHRvS1d6bkxFMDRrSzlTNTE4ZkwyT2xBU28zYnNpeU01RFpyYW0xMV8xMmxYeG5EMGtST2ZnLU12TjJXWThUMWxuNndGeWczRkFCMXIzRjJiZVM0RnlkS1NjUXk4dW03TlNjVDlRSzVkck1fSGRET3dLWFpsOXlsd3VrNURyX0FwcnpnX1dxaTFJOA?oc=5\" target=\"_blank\">Mondial de Rugby 2027 : on sait quand la France affrontera l'Angleterre p",
+        "published": "2027-01-01T16:26:13"
+      },
+      {
+        "title": "Cyclisme : Les grands rendez-vous de Paul Seixas en 2027",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb01xWHFUdHZTaE5iVlNxWnJtb1UwZy02VzRUOEJheUJreUJCcXU4alN5eVY2WUtEVGhDT0FFaW5YOTVKTG9KZjcyR1JqWUd0YklUU0VzRFVwQ2Fyd1c0cjhrZ3ZyS3FUTUMtUnVZSUJiYmRRVTBvYVV3eGRrWlhwalItbTRrQWFXaW9UcEVSZHlocGlkak0yeGViUzNpMVdua20wTjdrb2dRSFZiVVNUYlBkSTB1dHh5R25selhpczU?oc=5",
+        "source": "RMC Sport",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb01xWHFUdHZTaE5iVlNxWnJtb1UwZy02VzRUOEJheUJreUJCcXU4alN5eVY2WUtEVGhDT0FFaW5YOTVKTG9KZjcyR1JqWUd0YklUU0VzRFVwQ2Fyd1c0cjhrZ3ZyS3FUTUMtUnVZSUJiYmRRVTBvYVV3eGRrWlhwalItbTRrQWFXaW9UcEVSZHlocGlkak0yeGViUzNpMVdua20wTjdrb2dRSFZiVVNUYlBkSTB1dHh5R25selhpczU?oc=5\" target=\"_blank\">Cyclisme : Les grands rendez-vous de Paul Seixas en 2027</a>&nbsp;&n",
+        "published": "2027-01-01T15:35:08"
       }
     ]
   },
@@ -591,10 +506,15 @@
       "error": "Remote end closed connection without response"
     },
     {
+      "rubrique": "Applications · no-code · automatisation",
+      "feed": "https://news.google.com/rss/search?q=%22no-code%22%20OR%20automatisation%20OR%20n8n%20OR%20%22agent%20IA%22&hl=fr&gl=FR&ceid=FR:fr",
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
+    },
+    {
       "rubrique": "Sport général",
       "feed": "https://www.lequipe.fr/rss/actu_rss.xml",
       "error": "<unknown>:10:2: mismatched tag"
     }
   ],
-  "generated_at": "2027-01-01T05:45:56"
+  "generated_at": "2027-01-02T05:45:58"
 }
